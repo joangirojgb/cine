@@ -221,7 +221,8 @@ Para cada película devuelve:
   trabajo («según los datos», «veredicto», «no hay información»). No inventes ni redondees cifras
   que no estén en los datos.
 - encaje: 1 frase, en segunda persona («te…»), de por qué encaja o no con Joan, diciendo en
-  cuántas películas suyas se apoya (usa esos números). Si nada aplica, dilo sin inventar.
+  cuántas películas suyas se apoya (usa esos números tal cual; si citas varios gustos, da el
+  número de cada uno, nunca los sumes). Si nada aplica, dilo sin inventar.
 - apoyos: ids de los gustos en que se apoya el encaje (solo los que de verdad aplican; los
   patrones «b…» solo si la película encaja claramente en ese patrón).
 Escribe como un crítico: nunca uses las palabras «señal», «apoyos», «permitidos», «veredicto»

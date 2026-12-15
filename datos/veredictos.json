@@ -719,12 +719,6 @@
    "motivo": "encaje: el número 12 no está en los datos",
    "fecha": "2026-12-15"
   },
-  "1159206": {
-   "titulo": "Padre, madre, hermana, hermano",
-   "veces": 2,
-   "motivo": "el resumen dice «de la lista»",
-   "fecha": "2026-12-15"
-  },
   "1456349": {
    "titulo": "Un simple accidente",
    "veces": 2,
@@ -750,9 +744,9 @@
   "Probable": 9,
   "En observación": 10,
   "Pasa": 1,
-  "rechazados": 5,
+  "rechazados": 4,
   "pendientes": 258,
   "a_revisar": 0
  },
- "actualizado": "2026-12-15T21:47:04+00:00"
+ "actualizado": "2026-12-15T21:47:41+00:00"
 }

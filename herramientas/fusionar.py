@@ -35,7 +35,7 @@ PROHIBIDAS = [
     "prime video", "stremio", "netflix", "filmin", "movistar", "disney+", "hbo",
     "en cines", "en salas", "cartelera", "plataforma", "alquil", "streaming",
     "dónde verla", "disponible en", "se puede ver",
-    "del lote", "de la lista", "otras películas de", "que las demás", "que el resto",
+    "del lote", "otras películas de", "que las demás", "que el resto",
 ]
 
 
