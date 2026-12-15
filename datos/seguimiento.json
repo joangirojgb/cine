@@ -1753,7 +1753,8 @@
     "digital"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "blue-moon-2025"
   },
   "1429713": {
    "titulo_letterboxd": "Bucking Fastard",
@@ -3441,7 +3442,8 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/1bcX2146IaCIMwfrBUUymaUo1Km.jpg",
    "donde": [],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "dao-2026"
   },
   "1013822": {
    "titulo_letterboxd": "The Dreamed Adventure",
@@ -3594,7 +3596,8 @@
     "digital"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "all-of-a-sudden-2026"
   },
   "1242434": {
    "letterboxd": "highest-2-lowest",
@@ -4961,7 +4964,8 @@
     "digital"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "the-secret-agent-2025"
   },
   "1168719": {
    "letterboxd": "silent-friend",
@@ -5896,7 +5900,8 @@
     "digital"
    ],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "the-beloved-2026"
   },
   "1329673": {
    "titulo_letterboxd": "The Sun Rises on Us All",
@@ -7133,7 +7138,8 @@
     "cines"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "fatherland-2026"
   },
   "1401459": {
    "titulo_letterboxd": "Fjord",
@@ -8372,7 +8378,8 @@
     "digital"
    ],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "hope-2026"
   },
   "1227877": {
    "letterboxd": "i-love-boosters",
@@ -8744,7 +8751,9 @@
    "titulo": "Jianyu Laide Mama",
    "titulo_original": "重复待使用",
    "anio_tmdb": null,
-   "directores": [],
+   "directores": [
+    "Xiaoyu Qin"
+   ],
    "reparto": [],
    "sinopsis": "Hong pasó diez años en prisión por matar a su esposo. Gracias a su contribución al taller de arte de la prisión, recibe una oportunidad inesperada de reducir su sentencia. Su hijo, Lele, fue criado por su abuela y nunca estuvo preparado para vivir con su madre. Después de su reunión, Lele siempre la trata con frialdad. Frente a una abuela solitaria que anhela que Lele regrese con ella y una sociedad que trata mal a los ex convictos, ¿podrá Hong escapar de su prisión invisible y recuperar la felicidad?",
    "duracion": 86,
@@ -9333,7 +9342,8 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/hHP8fvXcTSULxsONiXp2fqxYUpY.jpg",
    "donde": [],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "the-unknown-2026"
   },
   "1412795": {
    "titulo_letterboxd": "The Spiral",
@@ -13485,7 +13495,8 @@
     "digital"
    ],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "no-other-choice-2025"
   },
   "1254808": {
    "titulo_letterboxd": "Nouvelle Vague",
@@ -13594,7 +13605,8 @@
     "digital"
    ],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "nouvelle-vague-2025"
   },
   "661603": {
    "letterboxd": "our-land-2025-1",
@@ -14584,7 +14596,8 @@
     "digital"
    ],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "paper-tiger-2026"
   },
   "1287141": {
    "letterboxd": "pillion-2025",
@@ -15592,7 +15605,8 @@
     "digital"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "resurrection-2025"
   },
   "1597199": {
    "titulo_letterboxd": "Back to Buenos Aires",
@@ -15845,7 +15859,8 @@
     "cines"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "rose-2026"
   },
   "1399525": {
    "letterboxd": "rose-of-nevada",
@@ -16760,7 +16775,8 @@
     "digital"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "sirat-2025"
   },
   "1303613": {
    "titulo_letterboxd": "Deaf",
@@ -18210,7 +18226,8 @@
     "digital"
    ],
    "peso": 3,
-   "vista": false
+   "vista": false,
+   "letterboxd": "the-mastermind-2025"
   },
   "760329": {
    "titulo_letterboxd": "The Smashing Machine",
@@ -18541,7 +18558,8 @@
    "fondo": "https://images.justwatch.com/backdrop/350341474/s1440/cuidado-carinoso-y-atento.jpg",
    "donde": [],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "tender-loving-care-2026"
   },
   "1119547": {
    "titulo_letterboxd": "In a Whisper",
@@ -19635,7 +19653,8 @@
     "digital"
    ],
    "peso": 4,
-   "vista": false
+   "vista": false,
+   "letterboxd": "sentimental-value-2025"
   },
   "1455247": {
    "letterboxd": "i-see-buildings-fall-like-lightning",
@@ -20215,7 +20234,7 @@
    "titulo_jw": "Yes",
    "anio_jw": 2025,
    "sinopsis_jw": "Israel, tras el 7 de octubre. Y., un músico de jazz que lucha por sobrevivir, y su esposa Jasmine, bailarina, venden su arte, alma y cuerpo a la élite, brindando placer y consuelo a una nación desangrada. Pronto, Y. recibe una misión de suma importancia: musicalizar un nuevo himno nacional.",
-   "duracion_jw": 152,
+   "duracion_jw": 149,
    "poster_jw": "https://images.justwatch.com/poster/341543056/s592/yes-2025.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/337239898/s1440/yes-2025.jpg",
    "prime": null,
@@ -21015,7 +21034,7 @@
   "fuera": 18,
   "sin_plataformas": 70
  },
- "actualizado": "2026-12-15T20:48:15+00:00",
+ "actualizado": "2026-12-15T20:55:45+00:00",
  "no_encontradas": {
   "minotaur-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
