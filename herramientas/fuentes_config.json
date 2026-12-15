@@ -1,0 +1,20 @@
+{
+ "_ayuda": "Fuentes semanales. Festivales y premios: el nombre de la página de Wikipedia en inglés, con {anio} o {ordinal} (edición = año - base). Listas: URL pública de una lista de Letterboxd; 'max' limita cuántas películas entran. Cada diciembre hay que añadir las listas del año nuevo. Pesos: premio gordo > otros premios > listas/nominación a mejor película > competición.",
+ "pesos": {"premio_gordo": 5, "premio": 4, "lista": 3, "nominacion": 3, "competicion": 2},
+ "festivales": [
+  {"nombre": "Cannes", "pagina": "{anio} Cannes Film Festival", "premio_gordo": "Palme d'Or"},
+  {"nombre": "Venecia", "pagina": "{ordinal} Venice International Film Festival", "base": 1943, "premio_gordo": "Golden Lion"},
+  {"nombre": "Berlín", "pagina": "{ordinal} Berlin International Film Festival", "base": 1950, "premio_gordo": "Golden Bear"},
+  {"nombre": "San Sebastián", "pagina": "{ordinal} San Sebastián International Film Festival", "base": 1952, "premio_gordo": "Golden Shell"}
+ ],
+ "premios": [
+  {"nombre": "Óscar", "pagina": "{ordinal} Academy Awards", "base": 1928, "categoria": "Best Picture"},
+  {"nombre": "Goya", "pagina": "{ordinal} Goya Awards", "base": 1986, "categoria": "Best Film"}
+ ],
+ "listas": [
+  {"nombre": "Sight and Sound: mejores de 2026", "url": "https://letterboxd.com/sightsoundmag/list/sight-and-sounds-best-films-of-2026/", "max": 50},
+  {"nombre": "Sight and Sound: mejores de 2025", "url": "https://letterboxd.com/bfi/list/sight-and-sounds-50-best-films-of-2025/", "max": 50},
+  {"nombre": "Cahiers du cinéma: top 10 de 2026", "url": "https://letterboxd.com/renaud/list/cahiers-du-cinema-top-10-2026-extended/", "max": 10},
+  {"nombre": "Cahiers du cinéma: top 10 de 2025", "url": "https://letterboxd.com/les_cahiers/list/cahiers-du-cinema-top-10-l-2025/", "max": 10}
+ ]
+}

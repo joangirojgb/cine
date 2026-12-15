@@ -219,7 +219,8 @@ def jw(query, variables):
 def buscar_jw(peli):
     """Devuelve (nodo, motivo_si_no). Primero por id de TMDB/IMDb, si no título+año+director."""
     vistos = set()
-    titulos = [peli.get("titulo_original"), peli.get("titulo"), peli.get("titulo_letterboxd")]
+    titulos = [peli.get("titulo_original"), peli.get("titulo"), peli.get("titulo_letterboxd")] + \
+        list(peli.get("titulos_alt") or [])
     rechazos = []
     for t in titulos:
         if not t or normalizar(t) in vistos:
@@ -292,7 +293,8 @@ def ofertas(nodo):
 
 # ---------------------------------------------------------------- candidatas
 def candidatas(correcciones):
-    """Películas a seguir, con su origen. Clave provisional = slug de Letterboxd."""
+    """Películas a seguir, con su origen: watchlist + crítico + festivales/listas/premios.
+    Clave provisional: slug de Letterboxd o «titulo-normalizado-año»."""
     lb = leer_json("letterboxd.json", {"peliculas": {}})
     series = set(correcciones.get("series_a_mano", []))
     salida = {}
@@ -305,56 +307,93 @@ def candidatas(correcciones):
             "imdb": p.get("imdb"), "serie": p.get("serie") or slug in series,
             "origenes": [{"tipo": "watchlist", "peso": 1}],
         }
-    # Fase 3: critico.json y fuentes.json añadirán aquí sus películas
     for archivo in ("critico.json", "fuentes.json"):
         extra = leer_json(archivo, {}).get("seguimiento", {})
         for clave, p in extra.items():
             c = salida.setdefault(clave, {**p, "origenes": []})
-            c["origenes"] += p.get("origenes", [])
+            for k in ("tmdb", "imdb", "letterboxd"):
+                c[k] = c.get(k) or p.get(k)
+            c["origenes"] = c["origenes"] + p.get("origenes", [])
+            if clave in series or str(c.get("tmdb")) in series:
+                c["serie"] = True
     return salida, lb
+
+
+def buscar_tmdb(tmdb, cand):
+    """Busca por título (original y alternativos) con la regla de años y el director.
+    Sin coincidencia exacta de título, solo vale si el director coincide de verdad."""
+    titulos = [t for t in [cand.get("titulo_letterboxd")] + (cand.get("titulos_alt") or []) if t]
+    anio = cand.get("anio")
+    probados = set()
+    for t in dict.fromkeys(titulos):
+        for con_anio in ([True, False] if anio else [False]):
+            for r in tmdb.buscar(t, anio if con_anio else None)[:6]:
+                if r["id"] in probados:
+                    continue
+                probados.add(r["id"])
+                ra = int(r["release_date"][:4]) if r.get("release_date") else None
+                if not anio_valido(anio, ra):
+                    continue
+                titulo_ok = normalizar(t) in (normalizar(r.get("title")), normalizar(r.get("original_title")))
+                if not titulo_ok and not cand.get("directores"):
+                    continue
+                det = tmdb.pelicula(r["id"])
+                if not det:
+                    continue
+                dirs = datos_tmdb(det)["directores"]
+                na = {normalizar(x) for x in cand.get("directores") or []} - {""}
+                nb = {normalizar(x) for x in dirs} - {""}
+                if titulo_ok and directores_coinciden(cand.get("directores"), dirs):
+                    return det
+                if not titulo_ok and na and nb and na & nb:
+                    return det
+    return None
 
 
 # ---------------------------------------------------------------- principal
 def procesar(clave, cand, anterior, tmdb, corr, datos, descartes):
     corr = corr.get(clave, {})
     if corr.get("ignorar"):
-        descartes.append((clave, cand, f"ignorada a mano: {corr['ignorar']}"))
+        descartes.append((clave, cand, f"ignorada a mano: {corr['ignorar']}", "fuera"))
         return None
     if cand.get("serie"):
-        descartes.append((clave, cand, "es una serie (la app es solo de películas)"))
+        descartes.append((clave, cand, "es una serie (la app es solo de películas)", "fuera"))
         return None
     if corr.get("tmdb"):
         cand["tmdb"] = corr["tmdb"]
+    # lo que TMDB no encontró se reintenta una vez por semana (o al corregirlo a mano)
+    cache = datos.setdefault("no_encontradas", {})
+    hace_semana = (HOY - timedelta(days=7)).isoformat()
+    if clave in cache and cache[clave]["fecha"] > hace_semana and not corr.get("tmdb"):
+        descartes.append((clave, cand, cache[clave]["motivo"], "fuera"))
+        return None
 
     p = dict(anterior or {})
-    p.update({k: cand[k] for k in ("letterboxd", "titulo_letterboxd", "anio", "origenes") if k in cand})
+    p.update({k: cand[k] for k in ("letterboxd", "titulo_letterboxd", "anio", "origenes") if cand.get(k)})
+    p["claves"] = [clave]
 
     # --- TMDB (se refresca cada pocos días)
     hace = (HOY - timedelta(days=REFRESCO_TMDB_DIAS)).isoformat()
     if tmdb.activo and (not p.get("tmdb_leido") or p["tmdb_leido"] < hace):
-        det = tmdb.pelicula(cand["tmdb"]) if cand.get("tmdb") else None
-        if det is None and not cand.get("tmdb"):
-            for r in tmdb.buscar(cand.get("titulo_letterboxd"), cand.get("anio")):
-                det = tmdb.pelicula(r["id"])
-                d = datos_tmdb(det)
-                if directores_coinciden(cand.get("directores"), d["directores"]):
-                    break
-                det = None
+        tmdb_id = cand.get("tmdb") or p.get("tmdb")
+        det = tmdb.pelicula(tmdb_id) if tmdb_id else buscar_tmdb(tmdb, cand)
+        motivo = None
         if det is None:
-            if tmdb.es_serie(cand.get("titulo_letterboxd") or "") and not cand.get("tmdb"):
-                descartes.append((clave, cand, "TMDB solo la encuentra como serie"))
-            else:
-                descartes.append((clave, cand, "TMDB no la encuentra como película"))
+            titulo = cand.get("titulo_letterboxd") or ""
+            motivo = ("TMDB solo la encuentra como serie" if not tmdb_id and tmdb.es_serie(titulo)
+                      else "TMDB no la encuentra como película (título + año + director)")
+        else:
+            d = datos_tmdb(det)
+            if not anio_valido(cand.get("anio"), d["anio_tmdb"]):
+                motivo = f"TMDB da el año {d['anio_tmdb']}: fuera de rango"
+        if motivo:
+            cache[clave] = {"motivo": motivo, "fecha": HOY.isoformat()}
+            descartes.append((clave, cand, motivo, "fuera"))
             return None
-        d = datos_tmdb(det)
-        if not anio_valido(cand.get("anio"), d["anio_tmdb"]):
-            descartes.append((clave, cand, f"TMDB da el año {d['anio_tmdb']}: fuera de rango"))
-            return None
-        # con el id de TMDB que da Letterboxd la película ya está identificada;
-        # el director solo se comprueba si se ha buscado por título
-        if not cand.get("tmdb") and not directores_coinciden(cand.get("directores"), d["directores"]):
-            descartes.append((clave, cand, f"TMDB da otro director ({', '.join(d['directores'])})"))
-            return None
+        cache.pop(clave, None)
+        # TMDB a veces da el nombre en su alfabeto (小林正樹): se usa el de la fuente
+        if cand.get("directores") and any(not normalizar(x) for x in d["directores"]):
+            d["directores"] = cand["directores"]
         p.update(d)
         p["tmdb_leido"] = HOY.isoformat()
     else:
@@ -364,20 +403,21 @@ def procesar(clave, cand, anterior, tmdb, corr, datos, descartes):
         p.setdefault("titulo", cand.get("titulo_letterboxd"))
 
     # --- JustWatch (cada día)
-    nodo = None
+    nodo, motivo = None, None
     if corr.get("justwatch"):
         nodo = jw(Q_NODO, {"id": corr["justwatch"]}).get("node")
     if not nodo:
         nodo, motivo = buscar_jw({**p, "titulo_letterboxd": cand.get("titulo_letterboxd"),
-                                  "anio": cand.get("anio")})
+                                  "titulos_alt": cand.get("titulos_alt"), "anio": cand.get("anio"),
+                                  "directores": p.get("directores") or cand.get("directores")})
     if nodo:
         p.update(ofertas(nodo))
         p.pop("sin_justwatch", None)
     else:
         p["sin_justwatch"] = motivo
-        descartes.append((clave, cand, f"sin plataformas: {motivo}"))
-        for k in ("prime", "cines_jw"):
-            p.setdefault(k, None if k == "prime" else False)
+        descartes.append((clave, cand, motivo, "sin_plataformas"))
+        p.setdefault("prime", None)
+        p.setdefault("cines_jw", False)
         p.setdefault("otras_plataformas", [])
         p.setdefault("alquiler_compra", [])
 
@@ -403,16 +443,37 @@ def procesar(clave, cand, anterior, tmdb, corr, datos, descartes):
     return p
 
 
+def fusionar(a, b):
+    """Dos fuentes que resultan ser la misma película (mismo id de TMDB)."""
+    vistos = {json.dumps(o, sort_keys=True) for o in a.get("origenes", [])}
+    for o in b.get("origenes", []):
+        if json.dumps(o, sort_keys=True) not in vistos:
+            a.setdefault("origenes", []).append(o)
+    a["claves"] = sorted(set(a.get("claves", [])) | set(b.get("claves", [])))
+    a["letterboxd"] = a.get("letterboxd") or b.get("letterboxd")
+    return a
+
+
 def escribir_descartadas(descartes):
     lineas = ["# Películas descartadas o incompletas", "",
               "Lo genera `herramientas/seguimiento.py` en cada ejecución. Para arreglar un caso, "
               "añade una corrección en `herramientas/correcciones.json` (tmdb, justwatch o ignorar).", ""]
+    grupos = [("fuera", "## Fuera del seguimiento", "No se han podido identificar o no son películas."),
+              ("sin_plataformas", "## En seguimiento pero sin datos de JustWatch",
+               "Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en España.")]
     if not descartes:
         lineas.append("Ninguna: todas las películas seguidas se han emparejado bien.")
-    for clave, cand, motivo in sorted(descartes, key=lambda x: x[0]):
-        titulo = cand.get("titulo_letterboxd") or cand.get("titulo") or clave
-        lineas.append(f"- **{titulo}** ({cand.get('anio') or '¿año?'}) · `{clave}` · {motivo}")
-    texto = "\n".join(lineas) + "\n"
+    for tipo, titulo_g, ayuda in grupos:
+        filas = sorted((d for d in descartes if d[3] == tipo), key=lambda x: x[0])
+        if not filas:
+            continue
+        lineas += [titulo_g, "", ayuda, ""]
+        for clave, cand, motivo, _ in filas:
+            titulo = cand.get("titulo_letterboxd") or cand.get("titulo") or clave
+            origen = ", ".join(sorted({o.get("fuente") or o["tipo"] for o in cand.get("origenes", [])}))
+            lineas.append(f"- **{titulo}** ({cand.get('anio') or '¿año?'}) · {origen} · `{clave}` · {motivo}")
+        lineas.append("")
+    texto = "\n".join(lineas).rstrip() + "\n"
     ruta = os.path.join(RAIZ, "descartadas.md")
     if not os.path.exists(ruta) or open(ruta, encoding="utf-8").read() != texto:
         with open(ruta, "w", encoding="utf-8", newline="\n") as f:
@@ -426,49 +487,53 @@ def main():
     if not tmdb.activo:
         print("AVISO: sin TMDB_API_KEY; solo se usa JustWatch")
     datos = leer_json(ARCHIVO, {"peliculas": {}})
-    previas = {p.get("letterboxd") or k: (k, p) for k, p in datos["peliculas"].items()}
+    previas = {}
+    for k, p in datos["peliculas"].items():
+        for c in p.get("claves") or [p.get("letterboxd") or k]:
+            previas[c] = (k, p)
     cands, lb = candidatas(correcciones)
+    vistas_tmdb = {str(p["tmdb"]) for p in lb["peliculas"].values() if p.get("vista") and p.get("tmdb")}
     nuevas, descartes = {}, []
-    jw_bloqueado = tmdb_bloqueado = False
+    bloqueado = False
     print(f"- Películas a seguir: {len(cands)}")
     for clave, cand in cands.items():
         clave_ant, anterior = previas.get(clave, (None, None))
         id_fallo = f"peli:{clave}"
-        if jw_bloqueado or tmdb_bloqueado:
-            if anterior:
-                nuevas[clave_ant] = anterior  # se conserva lo de ayer
+        p = None
+        if bloqueado:
+            p = anterior  # se conserva lo de ayer
+        else:
+            try:
+                p = procesar(clave, cand, anterior, tmdb, corr, datos, descartes)
+                sin_fallo(datos, id_fallo)
+            except Bloqueado as e:
+                print(f"  {e}: se para y se sigue mañana (se conserva lo guardado)")
+                bloqueado = True
+                p = anterior
+            except Exception as e:
+                fallo(datos, id_fallo, e)
+                p = anterior
+        if not p:
             continue
-        try:
-            p = procesar(clave, cand, anterior, tmdb, corr, datos, descartes)
-        except Bloqueado as e:
-            print(f"  {e}: se para y se sigue mañana (se conserva lo guardado)")
-            jw_bloqueado = "JustWatch" in str(e)
-            tmdb_bloqueado = not jw_bloqueado
-            if anterior:
-                nuevas[clave_ant] = anterior
-            continue
-        except Exception as e:
-            fallo(datos, id_fallo, e)
-            if anterior:
-                nuevas[clave_ant] = anterior
-            continue
-        sin_fallo(datos, id_fallo)
-        if p:
-            nuevas[str(p.get("tmdb") or clave)] = p
-    # las vistas en Letterboxd se quedan, marcadas (la app las quita de las listas)
+        k = str(p.get("tmdb") or clave_ant or clave)
+        nuevas[k] = fusionar(nuevas[k], p) if k in nuevas else p
+    for k, p in nuevas.items():
+        p["peso"] = max((o.get("peso", 1) for o in p.get("origenes", [])), default=1)
+        p["vista"] = str(p.get("tmdb")) in vistas_tmdb
+    # las vistas en Letterboxd que ya no vienen de ninguna fuente se quedan, marcadas
     for k, p in datos["peliculas"].items():
-        slug = p.get("letterboxd")
-        if k not in nuevas and slug and lb["peliculas"].get(slug, {}).get("vista"):
-            p["vista"] = True
-            p["origenes"] = []
+        if k not in nuevas and str(p.get("tmdb")) in vistas_tmdb:
+            p["vista"], p["origenes"], p["peso"] = True, [], 0
             nuevas[k] = p
     datos["peliculas"] = dict(sorted(nuevas.items(), key=lambda kv: (kv[1].get("titulo") or "")))
     datos["resumen"] = {
         "seguidas": len(nuevas),
+        "vistas": sum(1 for p in nuevas.values() if p.get("vista")),
         "en_cines": sum(1 for p in nuevas.values() if p.get("en_cines")),
         "en_prime": sum(1 for p in nuevas.values() if p.get("prime")),
         "copia_digital": sum(1 for p in nuevas.values() if p.get("copia_digital")),
-        "descartadas": len(descartes),
+        "fuera": sum(1 for d in descartes if d[3] == "fuera"),
+        "sin_plataformas": sum(1 for d in descartes if d[3] == "sin_plataformas"),
     }
     cambio = guardar_json(ARCHIVO, datos)
     escribir_descartadas(descartes)

@@ -1,0 +1,8662 @@
+{
+ "festivales": {
+  "Cannes 2026": {
+   "festival": "Cannes",
+   "anio": 2026,
+   "pagina": "2026 Cannes Film Festival",
+   "competicion": [
+    {
+     "titulo": "All of a Sudden",
+     "titulo_original": "Soudain / 急に具合が悪くなる",
+     "directores": [
+      "Ryusuke Hamaguchi"
+     ]
+    },
+    {
+     "titulo": "Another Day",
+     "titulo_original": "Garance",
+     "directores": [
+      "Jeanne Herry"
+     ]
+    },
+    {
+     "titulo": "The Beloved",
+     "titulo_original": "El ser querido",
+     "directores": [
+      "Rodrigo Sorogoyen"
+     ]
+    },
+    {
+     "titulo": "The Birthday Party",
+     "titulo_original": "Histoires de la Nuit",
+     "directores": [
+      "Léa Mysius"
+     ]
+    },
+    {
+     "titulo": "Bitter Christmas",
+     "titulo_original": "Amarga Navidad",
+     "directores": [
+      "Pedro Almodóvar"
+     ]
+    },
+    {
+     "titulo": "La bola negra",
+     "titulo_original": "La bola negra",
+     "directores": [
+      "Javier Calvo",
+      "Javier Ambrossi"
+     ]
+    },
+    {
+     "titulo": "Coward",
+     "titulo_original": "Coward",
+     "directores": [
+      "Lukas Dhont"
+     ]
+    },
+    {
+     "titulo": "The Dreamed Adventure",
+     "titulo_original": "Das Geträumte Abenteuer",
+     "directores": [
+      "Valeska Grisebach"
+     ]
+    },
+    {
+     "titulo": "Fatherland",
+     "titulo_original": "Vaterland",
+     "directores": [
+      "Paweł Pawlikowski"
+     ]
+    },
+    {
+     "titulo": "Fjord",
+     "titulo_original": "Fjord",
+     "directores": [
+      "Cristian Mungiu"
+     ]
+    },
+    {
+     "titulo": "Gentle Monster",
+     "titulo_original": "Gentle Monster",
+     "directores": [
+      "Marie Kreutzer"
+     ]
+    },
+    {
+     "titulo": "Hope",
+     "titulo_original": "호프",
+     "directores": [
+      "Na Hong-jin"
+     ]
+    },
+    {
+     "titulo": "The Man I Love",
+     "titulo_original": "The Man I Love",
+     "directores": [
+      "Ira Sachs"
+     ]
+    },
+    {
+     "titulo": "A Man of His Time",
+     "titulo_original": "Notre Salut",
+     "directores": [
+      "Emmanuel Marre"
+     ]
+    },
+    {
+     "titulo": "Minotaur",
+     "titulo_original": "Минотавр",
+     "directores": [
+      "Andrey Zvyagintsev"
+     ]
+    },
+    {
+     "titulo": "Moulin",
+     "titulo_original": "Moulin",
+     "directores": [
+      "László Nemes"
+     ]
+    },
+    {
+     "titulo": "Nagi Notes",
+     "titulo_original": "ナギダイアリー",
+     "directores": [
+      "Koji Fukada"
+     ]
+    },
+    {
+     "titulo": "Paper Tiger",
+     "titulo_original": "Paper Tiger",
+     "directores": [
+      "James Gray"
+     ]
+    },
+    {
+     "titulo": "Parallel Tales",
+     "titulo_original": "Histoires Parallèles",
+     "directores": [
+      "Asghar Farhadi"
+     ]
+    },
+    {
+     "titulo": "Sheep in the Box",
+     "titulo_original": "箱の中の羊",
+     "directores": [
+      "Hirokazu Kore-eda"
+     ]
+    },
+    {
+     "titulo": "The Unknown",
+     "titulo_original": "L'Inconnue",
+     "directores": [
+      "Arthur Harari"
+     ]
+    },
+    {
+     "titulo": "A Woman's Life",
+     "titulo_original": "La Vie d'une Femme",
+     "directores": [
+      "Charline Bourgeois-Tacquet"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Palme d'Or",
+     "titulo": "Fjord",
+     "gordo": true
+    },
+    {
+     "premio": "Grand Prix",
+     "titulo": "Minotaur",
+     "gordo": false
+    },
+    {
+     "premio": "Jury Prize",
+     "titulo": "The Dreamed Adventure",
+     "gordo": false
+    },
+    {
+     "premio": "Best Director",
+     "titulo": "La bola negra",
+     "gordo": false
+    },
+    {
+     "premio": "Best Director",
+     "titulo": "Fatherland",
+     "gordo": false
+    },
+    {
+     "premio": "Best Actress",
+     "titulo": "All of a Sudden",
+     "gordo": false
+    },
+    {
+     "premio": "Best Actor",
+     "titulo": "Coward",
+     "gordo": false
+    },
+    {
+     "premio": "Best Screenplay",
+     "titulo": "A Man of His Time",
+     "gordo": false
+    }
+   ]
+  },
+  "Cannes 2025": {
+   "festival": "Cannes",
+   "anio": 2025,
+   "pagina": "2025 Cannes Film Festival",
+   "competicion": [
+    {
+     "titulo": "Alpha",
+     "titulo_original": "Alpha",
+     "directores": [
+      "Julia Ducournau"
+     ]
+    },
+    {
+     "titulo": "Case 137",
+     "titulo_original": "Dossier 137",
+     "directores": [
+      "Dominik Moll"
+     ]
+    },
+    {
+     "titulo": "Die My Love",
+     "titulo_original": "Die My Love",
+     "directores": [
+      "Lynne Ramsay"
+     ]
+    },
+    {
+     "titulo": "Eagles of the Republic",
+     "titulo_original": "Eagles of the Republic",
+     "directores": [
+      "Tarik Saleh"
+     ]
+    },
+    {
+     "titulo": "Eddington",
+     "titulo_original": "Eddington",
+     "directores": [
+      "Ari Aster"
+     ]
+    },
+    {
+     "titulo": "Fuori",
+     "titulo_original": "Fuori",
+     "directores": [
+      "Mario Martone"
+     ]
+    },
+    {
+     "titulo": "The History of Sound",
+     "titulo_original": "The History of Sound",
+     "directores": [
+      "Oliver Hermanus"
+     ]
+    },
+    {
+     "titulo": "It Was Just an Accident",
+     "titulo_original": "یک تصادف ساده",
+     "directores": [
+      "Jafar Panahi"
+     ]
+    },
+    {
+     "titulo": "The Little Sister",
+     "titulo_original": "La Petite Dernière",
+     "directores": [
+      "Hafsia Herzi"
+     ]
+    },
+    {
+     "titulo": "The Mastermind",
+     "titulo_original": "The Mastermind",
+     "directores": [
+      "Kelly Reichardt"
+     ]
+    },
+    {
+     "titulo": "Nouvelle Vague",
+     "titulo_original": "Nouvelle Vague",
+     "directores": [
+      "Richard Linklater"
+     ]
+    },
+    {
+     "titulo": "The Phoenician Scheme",
+     "titulo_original": "The Phoenician Scheme",
+     "directores": [
+      "Wes Anderson"
+     ]
+    },
+    {
+     "titulo": "Renoir",
+     "titulo_original": "ルノワール",
+     "directores": [
+      "Chie Hayakawa"
+     ]
+    },
+    {
+     "titulo": "Resurrection",
+     "titulo_original": "狂野时代",
+     "directores": [
+      "Bi Gan"
+     ]
+    },
+    {
+     "titulo": "Romería",
+     "titulo_original": "Romería",
+     "directores": [
+      "Carla Simón"
+     ]
+    },
+    {
+     "titulo": "The Secret Agent",
+     "titulo_original": "O Agente Secreto",
+     "directores": [
+      "Kleber Mendonça Filho"
+     ]
+    },
+    {
+     "titulo": "Sentimental Value",
+     "titulo_original": "Affeksjonsverdi",
+     "directores": [
+      "Joachim Trier"
+     ]
+    },
+    {
+     "titulo": "Sirāt",
+     "titulo_original": "Sirāt",
+     "directores": [
+      "Oliver Laxe"
+     ]
+    },
+    {
+     "titulo": "Sound of Falling",
+     "titulo_original": "In die Sonne schauen",
+     "directores": [
+      "Mascha Schilinski"
+     ]
+    },
+    {
+     "titulo": "Two Prosecutors",
+     "titulo_original": "Два прокурора",
+     "directores": [
+      "Sergei Loznitsa"
+     ]
+    },
+    {
+     "titulo": "Woman and Child",
+     "titulo_original": "زن و بچه",
+     "directores": [
+      "Saeed Roustayi"
+     ]
+    },
+    {
+     "titulo": "Young Mothers",
+     "titulo_original": "Jeunes mères",
+     "directores": [
+      "Jean-Pierre",
+      "Luc Dardenne"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Palme d'Or",
+     "titulo": "It Was Just an Accident",
+     "gordo": true
+    },
+    {
+     "premio": "Grand Prix",
+     "titulo": "Sentimental Value",
+     "gordo": false
+    },
+    {
+     "premio": "Jury Prize",
+     "titulo": "Sirāt",
+     "gordo": false
+    },
+    {
+     "premio": "Jury Prize",
+     "titulo": "Sound of Falling",
+     "gordo": false
+    },
+    {
+     "premio": "Best Director",
+     "titulo": "The Secret Agent",
+     "gordo": false
+    },
+    {
+     "premio": "Best Actress",
+     "titulo": "The Little Sister",
+     "gordo": false
+    },
+    {
+     "premio": "Best Actor",
+     "titulo": "The Secret Agent",
+     "gordo": false
+    },
+    {
+     "premio": "Best Screenplay",
+     "titulo": "Young Mothers",
+     "gordo": false
+    },
+    {
+     "premio": "Prix Spécial",
+     "titulo": "Resurrection",
+     "gordo": false
+    }
+   ]
+  },
+  "Venecia 2026": {
+   "festival": "Venecia",
+   "anio": 2026,
+   "pagina": "83rd Venice International Film Festival",
+   "competicion": [
+    {
+     "titulo": "Back to Buenos Aires",
+     "titulo_original": "Ritorno a Buenos Aires",
+     "directores": [
+      "Marco Bechis"
+     ]
+    },
+    {
+     "titulo": "A Bit of Light",
+     "titulo_original": "کمی نور",
+     "directores": [
+      "Ali Asgari"
+     ]
+    },
+    {
+     "titulo": "Bucking Fastard",
+     "titulo_original": "Bucking Fastard",
+     "directores": [
+      "Werner Herzog"
+     ]
+    },
+    {
+     "titulo": "Bunker",
+     "titulo_original": "Bunker",
+     "directores": [
+      "Florian Zeller"
+     ]
+    },
+    {
+     "titulo": "Company",
+     "titulo_original": "Company",
+     "directores": [
+      "Casey Affleck"
+     ]
+    },
+    {
+     "titulo": "DAU",
+     "titulo_original": "DAU",
+     "directores": [
+      "Ilya Khrzhanovsky"
+     ]
+    },
+    {
+     "titulo": "The Echo Chamber",
+     "titulo_original": "The Echo Chamber",
+     "directores": [
+      "Andrea Pallaoro"
+     ]
+    },
+    {
+     "titulo": "The Fire Within You",
+     "titulo_original": "Il fuoco che ti porti dentro",
+     "directores": [
+      "Edoardo De Angelis"
+     ]
+    },
+    {
+     "titulo": "A Good Little Soldier",
+     "titulo_original": "Un bon petit soldat",
+     "directores": [
+      "Stéphane Brizé"
+     ]
+    },
+    {
+     "titulo": "Ink",
+     "titulo_original": "Ink",
+     "directores": [
+      "Danny Boyle"
+     ]
+    },
+    {
+     "titulo": "It Will Happen Tonight",
+     "titulo_original": "Succederà questa notte",
+     "directores": [
+      "Nanni Moretti"
+     ]
+    },
+    {
+     "titulo": "Look Back",
+     "titulo_original": "ルックバック",
+     "directores": [
+      "Hirokazu Kore-eda"
+     ]
+    },
+    {
+     "titulo": "Mr. Nelson, Did You Kill People?",
+     "titulo_original": "ネルソンさん、あなたは人を殺しましたか？",
+     "directores": [
+      "Shinya Tsukamoto"
+     ]
+    },
+    {
+     "titulo": "NAZA",
+     "titulo_original": "NAZA",
+     "directores": [
+      "Yuval Abraham",
+      "Rachel Szor"
+     ]
+    },
+    {
+     "titulo": "One Minute to Midnight",
+     "titulo_original": "Un peu avant minuit",
+     "directores": [
+      "Nicolas Pariser"
+     ]
+    },
+    {
+     "titulo": "A Place to Heal",
+     "titulo_original": "15/18",
+     "directores": [
+      "Cédric Kahn"
+     ]
+    },
+    {
+     "titulo": "Possible Love",
+     "titulo_original": "가능한 사랑",
+     "directores": [
+      "Lee Chang-dong"
+     ]
+    },
+    {
+     "titulo": "Primetime",
+     "titulo_original": "Primetime",
+     "directores": [
+      "Lance Oppenheim"
+     ]
+    },
+    {
+     "titulo": "The Spiral",
+     "titulo_original": "L'estranea",
+     "directores": [
+      "Paolo Strippoli"
+     ]
+    },
+    {
+     "titulo": "Wild Horse Nine",
+     "titulo_original": "Wild Horse Nine",
+     "directores": [
+      "Martin McDonagh"
+     ]
+    },
+    {
+     "titulo": "Woman Unknown",
+     "titulo_original": "Kvinde, ukendt",
+     "directores": [
+      "May el-Toukhy"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Golden Lion",
+     "titulo": "Woman Unknown",
+     "gordo": true
+    },
+    {
+     "premio": "Grand Jury Prize",
+     "titulo": "Possible Love",
+     "gordo": false
+    },
+    {
+     "premio": "Special Jury Prize",
+     "titulo": "NAZA",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Lion",
+     "titulo": "DAU",
+     "gordo": false
+    },
+    {
+     "premio": "Volpi Cup for Best Actress",
+     "titulo": "Woman Unknown",
+     "gordo": false
+    },
+    {
+     "premio": "Volpi Cup for Best Actor",
+     "titulo": "Wild Horse Nine",
+     "gordo": false
+    },
+    {
+     "premio": "Best Screenplay",
+     "titulo": "A Good Little Soldier",
+     "gordo": false
+    },
+    {
+     "premio": "Marcello Mastroianni Award",
+     "titulo": "A Place to Heal",
+     "gordo": false
+    }
+   ]
+  },
+  "Venecia 2025": {
+   "festival": "Venecia",
+   "anio": 2025,
+   "pagina": "82nd Venice International Film Festival",
+   "competicion": [
+    {
+     "titulo": "At Work",
+     "titulo_original": "À pied d'œuvre",
+     "directores": [
+      "Valérie Donzelli"
+     ]
+    },
+    {
+     "titulo": "Below the Clouds",
+     "titulo_original": "Sotto le nuvole",
+     "directores": [
+      "Gianfranco Rosi"
+     ]
+    },
+    {
+     "titulo": "Bravo Bene!",
+     "titulo_original": "Un film fatto per Bene",
+     "directores": [
+      "Franco Maresco"
+     ]
+    },
+    {
+     "titulo": "Bugonia",
+     "titulo_original": "Bugonia",
+     "directores": [
+      "Yorgos Lanthimos"
+     ]
+    },
+    {
+     "titulo": "Duse",
+     "titulo_original": "Duse",
+     "directores": [
+      "Pietro Marcello"
+     ]
+    },
+    {
+     "titulo": "Elisa",
+     "titulo_original": "Elisa — Io la volevo uccidere",
+     "directores": [
+      "Leonardo Di Costanzo"
+     ]
+    },
+    {
+     "titulo": "Father Mother Sister Brother",
+     "titulo_original": "Father Mother Sister Brother",
+     "directores": [
+      "Jim Jarmusch"
+     ]
+    },
+    {
+     "titulo": "Frankenstein",
+     "titulo_original": "Frankenstein",
+     "directores": [
+      "Guillermo del Toro"
+     ]
+    },
+    {
+     "titulo": "Girl",
+     "titulo_original": "女孩",
+     "directores": [
+      "Shu Qi"
+     ]
+    },
+    {
+     "titulo": "La grazia",
+     "titulo_original": "La grazia",
+     "directores": [
+      "Paolo Sorrentino"
+     ]
+    },
+    {
+     "titulo": "A House of Dynamite",
+     "titulo_original": "A House of Dynamite",
+     "directores": [
+      "Kathryn Bigelow"
+     ]
+    },
+    {
+     "titulo": "Jay Kelly",
+     "titulo_original": "Jay Kelly",
+     "directores": [
+      "Noah Baumbach"
+     ]
+    },
+    {
+     "titulo": "No Other Choice",
+     "titulo_original": "어쩔수가없다",
+     "directores": [
+      "Park Chan-wook"
+     ]
+    },
+    {
+     "titulo": "Orphan",
+     "titulo_original": "Árva",
+     "directores": [
+      "László Nemes"
+     ]
+    },
+    {
+     "titulo": "Silent Friend",
+     "titulo_original": "Stille Freundin",
+     "directores": [
+      "Ildikó Enyedi"
+     ]
+    },
+    {
+     "titulo": "The Smashing Machine",
+     "titulo_original": "The Smashing Machine",
+     "directores": [
+      "Benny Safdie"
+     ]
+    },
+    {
+     "titulo": "The Stranger",
+     "titulo_original": "L'Étranger",
+     "directores": [
+      "François Ozon"
+     ]
+    },
+    {
+     "titulo": "The Sun Rises on Us All",
+     "titulo_original": "日掛中天",
+     "directores": [
+      "Cai Shangjun"
+     ]
+    },
+    {
+     "titulo": "The Testament of Ann Lee",
+     "titulo_original": "The Testament of Ann Lee",
+     "directores": [
+      "Mona Fastvold"
+     ]
+    },
+    {
+     "titulo": "The Voice of Hind Rajab",
+     "titulo_original": "صوت هند رجب",
+     "directores": [
+      "Kaouther Ben Hania"
+     ]
+    },
+    {
+     "titulo": "The Wizard of the Kremlin",
+     "titulo_original": "Le mage du Kremlin",
+     "directores": [
+      "Olivier Assayas"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Golden Lion",
+     "titulo": "Father Mother Sister Brother",
+     "gordo": true
+    },
+    {
+     "premio": "Grand Jury Prize",
+     "titulo": "The Voice of Hind Rajab",
+     "gordo": false
+    },
+    {
+     "premio": "Special Jury Prize",
+     "titulo": "Below the Clouds",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Lion",
+     "titulo": "The Smashing Machine",
+     "gordo": false
+    },
+    {
+     "premio": "Volpi Cup for Best Actress",
+     "titulo": "The Sun Rises on Us All",
+     "gordo": false
+    },
+    {
+     "premio": "Volpi Cup for Best Actor",
+     "titulo": "La grazia",
+     "gordo": false
+    },
+    {
+     "premio": "Best Screenplay",
+     "titulo": "At Work",
+     "gordo": false
+    },
+    {
+     "premio": "Marcello Mastroianni Award",
+     "titulo": "Silent Friend",
+     "gordo": false
+    }
+   ]
+  },
+  "Berlín 2026": {
+   "festival": "Berlín",
+   "anio": 2026,
+   "pagina": "76th Berlin International Film Festival",
+   "competicion": [
+    {
+     "titulo": "At the Sea",
+     "titulo_original": "At the Sea",
+     "directores": [
+      "Kornél Mundruczó"
+     ]
+    },
+    {
+     "titulo": "Dao",
+     "titulo_original": "Dao",
+     "directores": [
+      "Alain Gomis"
+     ]
+    },
+    {
+     "titulo": "Dust",
+     "titulo_original": "Dust",
+     "directores": [
+      "Anke Blondé"
+     ]
+    },
+    {
+     "titulo": "Everybody Digs Bill Evans",
+     "titulo_original": "Everybody Digs Bill Evans",
+     "directores": [
+      "Grant Gee"
+     ]
+    },
+    {
+     "titulo": "Home Stories",
+     "titulo_original": "Etwas ganz Besonderes",
+     "directores": [
+      "Eva Trobisch"
+     ]
+    },
+    {
+     "titulo": "In a Whisper",
+     "titulo_original": "À voix basse",
+     "directores": [
+      "Leyla Bouzid"
+     ]
+    },
+    {
+     "titulo": "Josephine",
+     "titulo_original": "Josephine",
+     "directores": [
+      "Beth de Araújo"
+     ]
+    },
+    {
+     "titulo": "The Loneliest Man in Town",
+     "titulo_original": "Wiener Blues – The Loneliest Man in Town",
+     "directores": [
+      "Tizza Covi",
+      "Rainer Frimmel"
+     ]
+    },
+    {
+     "titulo": "Flies",
+     "titulo_original": "Moscas",
+     "directores": [
+      "Fernando Eimbcke"
+     ]
+    },
+    {
+     "titulo": "My Wife Cries",
+     "titulo_original": "Meine Frau weint",
+     "directores": [
+      "Angela Schanelec"
+     ]
+    },
+    {
+     "titulo": "A New Dawn",
+     "titulo_original": "花緑青が明ける日に",
+     "directores": [
+      "Yoshitoshi Shinomiya"
+     ]
+    },
+    {
+     "titulo": "Nightborn",
+     "titulo_original": "Yön Lapsi",
+     "directores": [
+      "Hanna Bergholm"
+     ]
+    },
+    {
+     "titulo": "Nina Roza",
+     "titulo_original": "Nina Roza",
+     "directores": [
+      "Geneviève Dulude-De Celles"
+     ]
+    },
+    {
+     "titulo": "Queen at Sea",
+     "titulo_original": "Queen at Sea",
+     "directores": [
+      "Lance Hammer"
+     ]
+    },
+    {
+     "titulo": "Rose",
+     "titulo_original": "Rose",
+     "directores": [
+      "Markus Schleinzer"
+     ]
+    },
+    {
+     "titulo": "Rosebush Pruning",
+     "titulo_original": "Rosebush Pruning",
+     "directores": [
+      "Karim Aïnouz"
+     ]
+    },
+    {
+     "titulo": "Soumsoum, the Night of the Stars",
+     "titulo_original": "Soumsoum, la nuit des astres",
+     "directores": [
+      "Mahamat-Saleh Haroun"
+     ]
+    },
+    {
+     "titulo": "Salvation",
+     "titulo_original": "Kurtuluş",
+     "directores": [
+      "Emin Alper"
+     ]
+    },
+    {
+     "titulo": "Yellow Letters",
+     "titulo_original": "Gelbe Briefe",
+     "directores": [
+      "İlker Çatak"
+     ]
+    },
+    {
+     "titulo": "We Are All Strangers",
+     "titulo_original": "我们不是陌生人",
+     "directores": [
+      "Anthony Chen"
+     ]
+    },
+    {
+     "titulo": "Wolfram",
+     "titulo_original": "Wolfram",
+     "directores": [
+      "Warwick Thornton"
+     ]
+    },
+    {
+     "titulo": "Yo (Love Is a Rebellious Bird)",
+     "titulo_original": "Yo (Love Is a Rebellious Bird)",
+     "directores": [
+      "Anna Fitch",
+      "Banker White"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Golden Bear",
+     "titulo": "Yellow Letters",
+     "gordo": true
+    },
+    {
+     "premio": "Silver Bear Grand Jury Prize",
+     "titulo": "Salvation",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear Jury Prize",
+     "titulo": "Queen at Sea",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Director",
+     "titulo": "Everybody Digs Bill Evans",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Leading Performance",
+     "titulo": "Rose",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Supporting Performance",
+     "titulo": "Queen at Sea",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Supporting Performance",
+     "titulo": "Queen at Sea",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Screenplay",
+     "titulo": "Nina Roza",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Outstanding Artistic Contribution",
+     "titulo": "Yo (Love Is a Rebellious Bird)",
+     "gordo": false
+    }
+   ]
+  },
+  "Berlín 2025": {
+   "festival": "Berlín",
+   "anio": 2025,
+   "pagina": "75th Berlin International Film Festival",
+   "competicion": [
+    {
+     "titulo": "Ari",
+     "titulo_original": "Ari",
+     "directores": [
+      "Léonor Serraille"
+     ]
+    },
+    {
+     "titulo": "Blue Moon",
+     "titulo_original": "Blue Moon",
+     "directores": [
+      "Richard Linklater"
+     ]
+    },
+    {
+     "titulo": "The Blue Trail",
+     "titulo_original": "O Último Azul",
+     "directores": [
+      "Gabriel Mascaro"
+     ]
+    },
+    {
+     "titulo": "Dreams",
+     "titulo_original": "Dreams",
+     "directores": [
+      "Michel Franco"
+     ]
+    },
+    {
+     "titulo": "Dreams (Sex Love)",
+     "titulo_original": "Drømmer",
+     "directores": [
+      "Dag Johan Haugerud"
+     ]
+    },
+    {
+     "titulo": "Girls on Wire",
+     "titulo_original": "想飞的女孩",
+     "directores": [
+      "Vivian Qu"
+     ]
+    },
+    {
+     "titulo": "Hot Milk",
+     "titulo_original": "Hot Milk",
+     "directores": [
+      "Rebecca Lenkiewicz"
+     ]
+    },
+    {
+     "titulo": "The Ice Tower",
+     "titulo_original": "La Tour de Glace",
+     "directores": [
+      "Lucile Hadžihalilović"
+     ]
+    },
+    {
+     "titulo": "If I Had Legs I'd Kick You",
+     "titulo_original": "If I Had Legs I'd Kick You",
+     "directores": [
+      "Mary Bronstein"
+     ]
+    },
+    {
+     "titulo": "Kontinental '25",
+     "titulo_original": "Kontinental '25",
+     "directores": [
+      "Radu Jude"
+     ]
+    },
+    {
+     "titulo": "Living the Land",
+     "titulo_original": "生息之地",
+     "directores": [
+      "Huo Meng"
+     ]
+    },
+    {
+     "titulo": "The Message",
+     "titulo_original": "El mensaje",
+     "directores": [
+      "Iván Fund"
+     ]
+    },
+    {
+     "titulo": "Mother's Baby",
+     "titulo_original": "Mother's Baby",
+     "directores": [
+      "Johanna Moder"
+     ]
+    },
+    {
+     "titulo": "Reflection in a Dead Diamond",
+     "titulo_original": "Reflet dans un diamant mort",
+     "directores": [
+      "Kateryna Gornostai |Hélène Cattet",
+      "Bruno Forzani"
+     ]
+    },
+    {
+     "titulo": "The Safe House",
+     "titulo_original": "La cache",
+     "directores": [
+      "Lionel Baier"
+     ]
+    },
+    {
+     "titulo": "Timestamp",
+     "titulo_original": "Стрічка часу",
+     "directores": [
+      "Kateryna Gornostai"
+     ]
+    },
+    {
+     "titulo": "What Marielle Knows",
+     "titulo_original": "Was Marielle weiß",
+     "directores": [
+      "Frédéric Hambalek"
+     ]
+    },
+    {
+     "titulo": "What Does That Nature Say to You",
+     "titulo_original": "그 자연이 네게 뭐라고 하니",
+     "directores": [
+      "Hong Sang-soo"
+     ]
+    },
+    {
+     "titulo": "Yunan",
+     "titulo_original": "يونان",
+     "directores": [
+      "Ameer Fakher Eldin"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Golden Bear",
+     "titulo": "Dreams (Sex Love)",
+     "gordo": true
+    },
+    {
+     "premio": "Silver Bear Grand Jury Prize",
+     "titulo": "The Blue Trail",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear Jury Prize",
+     "titulo": "The Message",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Director",
+     "titulo": "Living the Land",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Leading Performance",
+     "titulo": "If I Had Legs I'd Kick You",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Supporting Performance",
+     "titulo": "Blue Moon",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Best Screenplay",
+     "titulo": "Kontinental '25",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Bear for Outstanding Artistic Contribution",
+     "titulo": "The Ice Tower",
+     "gordo": false
+    }
+   ]
+  },
+  "San Sebastián 2026": {
+   "festival": "San Sebastián",
+   "anio": 2026,
+   "pagina": "74th San Sebastián International Film Festival",
+   "competicion": [
+    {
+     "titulo": "5 More Minutes",
+     "titulo_original": "5 minutos más",
+     "directores": [
+      "Javier Ruiz Caldera"
+     ]
+    },
+    {
+     "titulo": "The Bad Father",
+     "titulo_original": "El mal padre",
+     "directores": [
+      "Roberto Bueso"
+     ]
+    },
+    {
+     "titulo": "Border",
+     "titulo_original": "边境",
+     "directores": [
+      "Ah Biao"
+     ]
+    },
+    {
+     "titulo": "Brace Your Heart",
+     "titulo_original": "Garrat du váimmu",
+     "directores": [
+      "Amanda Kernell"
+     ]
+    },
+    {
+     "titulo": "The Debut",
+     "titulo_original": "The Debut",
+     "directores": [
+      "Jesse Eisenberg"
+     ]
+    },
+    {
+     "titulo": "Ghost Song",
+     "titulo_original": "Geister",
+     "directores": [
+      "Fatih Akin"
+     ]
+    },
+    {
+     "titulo": "Glaxo",
+     "titulo_original": "Glaxo",
+     "directores": [
+      "Benjamín Naishtat"
+     ]
+    },
+    {
+     "titulo": "Growth of the Soil",
+     "titulo_original": "Markens Grøde",
+     "directores": [
+      "Hans Petter Moland"
+     ]
+    },
+    {
+     "titulo": "In My Father's Room",
+     "titulo_original": "無用の人",
+     "directores": [
+      "Maha Harada"
+     ]
+    },
+    {
+     "titulo": "Krux",
+     "titulo_original": "Krux",
+     "directores": [
+      "Tony Vahl"
+     ]
+    },
+    {
+     "titulo": "Milo",
+     "titulo_original": "7:40 ce matin-là",
+     "directores": [
+      "Nicole Garcia"
+     ]
+    },
+    {
+     "titulo": "Les Misérables",
+     "titulo_original": "Les Misérables",
+     "directores": [
+      "Fred Cavayé"
+     ]
+    },
+    {
+     "titulo": "My Sad Dead",
+     "titulo_original": "Mis muertos tristes",
+     "directores": [
+      "Pablo Larraín"
+     ]
+    },
+    {
+     "titulo": "On Behalf of My Son",
+     "titulo_original": "Vicentina pede disculpas",
+     "directores": [
+      "Gabriel Martins"
+     ]
+    },
+    {
+     "titulo": "Saints",
+     "titulo_original": "Sants",
+     "directores": [
+      "Mikel Gurrea"
+     ]
+    },
+    {
+     "titulo": "Tender Loving Care",
+     "titulo_original": "Tender Loving Care",
+     "directores": [
+      "Mike Leigh"
+     ]
+    },
+    {
+     "titulo": "What Remains",
+     "titulo_original": "Artakalan",
+     "directores": [
+      "Yeşim Ustaoğlu"
+     ]
+    },
+    {
+     "titulo": "The Castle",
+     "titulo_original": "El castillo",
+     "directores": [
+      "Elena Martín Gimeno",
+      "Sandra Romero"
+     ]
+    },
+    {
+     "titulo": "Le Faux Soir",
+     "titulo_original": "Le Faux Soir",
+     "directores": [
+      "Michaël R. Roskam"
+     ]
+    },
+    {
+     "titulo": "Heart of the Beast",
+     "titulo_original": "Heart of the Beast",
+     "directores": [
+      "David Ayer"
+     ]
+    },
+    {
+     "titulo": "Bajañí",
+     "titulo_original": "Bajañí",
+     "directores": [
+      "Fernando Trueba"
+     ]
+    },
+    {
+     "titulo": "Beyond Society",
+     "titulo_original": "Más allá de la sociedad",
+     "directores": [
+      "Carlos Torres"
+     ]
+    },
+    {
+     "titulo": "The Harvester",
+     "titulo_original": "Sacamantecas",
+     "directores": [
+      "David Pérez Sañudo"
+     ]
+    },
+    {
+     "titulo": "The Last Goodbye",
+     "titulo_original": "Azken agurra",
+     "directores": [
+      "Koldo Almandoz"
+     ]
+    },
+    {
+     "titulo": "Pray for Us",
+     "titulo_original": "Ruega por nosotras",
+     "directores": [
+      "Daniel Monzón"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Golden Shell for Best Film",
+     "titulo": "Tender Loving Care",
+     "gordo": true
+    },
+    {
+     "premio": "Special Jury Prize",
+     "titulo": "Border",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Director",
+     "titulo": "Brace Your Heart",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Leading Performance",
+     "titulo": "Tender Loving Care",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Leading Performance",
+     "titulo": "Growth of the Soil",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Supporting Performance",
+     "titulo": "5 More Minutes",
+     "gordo": false
+    },
+    {
+     "premio": "Jury Prize for Best Cinematography",
+     "titulo": "Growth of the Soil",
+     "gordo": false
+    },
+    {
+     "premio": "Jury Prize for Best Screenplay",
+     "titulo": "Tender Loving Care",
+     "gordo": false
+    }
+   ]
+  },
+  "San Sebastián 2025": {
+   "festival": "San Sebastián",
+   "anio": 2025,
+   "pagina": "73rd San Sebastián International Film Festival",
+   "competicion": [
+    {
+     "titulo": "27 Nights",
+     "titulo_original": "27 noches",
+     "directores": [
+      "Daniel Hendler"
+     ]
+    },
+    {
+     "titulo": "Ballad of a Small Player",
+     "titulo_original": "Ballad of a Small Player",
+     "directores": [
+      "Edward Berger"
+     ]
+    },
+    {
+     "titulo": "Belén",
+     "titulo_original": "Belén",
+     "directores": [
+      "Dolores Fonzi"
+     ]
+    },
+    {
+     "titulo": "Couture",
+     "titulo_original": "Couture",
+     "directores": [
+      "Alice Winocour"
+     ]
+    },
+    {
+     "titulo": "The Currents",
+     "titulo_original": "Las corrientes",
+     "directores": [
+      "Milagros Mumenthaler"
+     ]
+    },
+    {
+     "titulo": "The Fence",
+     "titulo_original": "Le Cri des Gardes",
+     "directores": [
+      "Claire Denis"
+     ]
+    },
+    {
+     "titulo": "Franz",
+     "titulo_original": "Franz",
+     "directores": [
+      "Agnieszka Holland"
+     ]
+    },
+    {
+     "titulo": "Good Valley Stories",
+     "titulo_original": "Historias del buen valle",
+     "directores": [
+      "José Luis Guerin"
+     ]
+    },
+    {
+     "titulo": "Her Heart Beats in Its Cage",
+     "titulo_original": "监狱来的妈妈",
+     "directores": [
+      "Xiaoyu Qin"
+     ]
+    },
+    {
+     "titulo": "Maspalomas",
+     "titulo_original": "Maspalomas",
+     "directores": [
+      "Jose Mari Goenaga",
+      "Aitor Arregi"
+     ]
+    },
+    {
+     "titulo": "Nuremberg",
+     "titulo_original": "Nuremberg",
+     "directores": [
+      "James Vanderbilt"
+     ]
+    },
+    {
+     "titulo": "SAI: disaster",
+     "titulo_original": "災 劇場版",
+     "directores": [
+      "Kentaro Hirase",
+      "Yutaro Seki"
+     ]
+    },
+    {
+     "titulo": "Six Days in Spring",
+     "titulo_original": "Six jours ce printemps-là",
+     "directores": [
+      "Joachim Lafosse"
+     ]
+    },
+    {
+     "titulo": "Sundays",
+     "titulo_original": "Los domingos",
+     "directores": [
+      "Alauda Ruiz de Azúa"
+     ]
+    },
+    {
+     "titulo": "Los Tigres",
+     "titulo_original": "Los Tigres",
+     "directores": [
+      "Alberto Rodríguez"
+     ]
+    },
+    {
+     "titulo": "Two Pianos",
+     "titulo_original": "Deux pianos",
+     "directores": [
+      "Arnaud Desplechin"
+     ]
+    },
+    {
+     "titulo": "Ungrateful Beings",
+     "titulo_original": "Nevděčné bytosti",
+     "directores": [
+      "Olmo Omerzu"
+     ]
+    }
+   ],
+   "premios": [
+    {
+     "premio": "Golden Shell",
+     "titulo": "Sundays",
+     "gordo": true
+    },
+    {
+     "premio": "Special Jury Prize",
+     "titulo": "Good Valley Stories",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Director",
+     "titulo": "Six Days in Spring",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Leading Performance",
+     "titulo": "Her Heart Beats in Its Cage",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Leading Performance",
+     "titulo": "Maspalomas",
+     "gordo": false
+    },
+    {
+     "premio": "Silver Shell for Best Supporting Performance",
+     "titulo": "Belén",
+     "gordo": false
+    },
+    {
+     "premio": "Jury Prize for Best Cinematography",
+     "titulo": "Los Tigres",
+     "gordo": false
+    },
+    {
+     "premio": "Jury Prize for Best Screenplay",
+     "titulo": "Six Days in Spring",
+     "gordo": false
+    }
+   ]
+  }
+ },
+ "premios": {
+  "Óscar 2026": {
+   "premio": "Óscar",
+   "anio": 2026,
+   "pagina": "98th Academy Awards",
+   "categoria": "Best Picture",
+   "peliculas": [
+    {
+     "titulo": "One Battle After Another",
+     "ganadora": true
+    },
+    {
+     "titulo": "Bugonia",
+     "ganadora": false
+    },
+    {
+     "titulo": "F1",
+     "ganadora": false
+    },
+    {
+     "titulo": "Frankenstein",
+     "ganadora": false
+    },
+    {
+     "titulo": "Hamnet",
+     "ganadora": false
+    },
+    {
+     "titulo": "Marty Supreme",
+     "ganadora": false
+    },
+    {
+     "titulo": "The Secret Agent",
+     "ganadora": false
+    },
+    {
+     "titulo": "Sentimental Value",
+     "ganadora": false
+    },
+    {
+     "titulo": "Sinners",
+     "ganadora": false
+    },
+    {
+     "titulo": "Train Dreams",
+     "ganadora": false
+    }
+   ]
+  },
+  "Óscar 2025": {
+   "premio": "Óscar",
+   "anio": 2025,
+   "pagina": "97th Academy Awards",
+   "categoria": "Best Picture",
+   "peliculas": [
+    {
+     "titulo": "Anora",
+     "ganadora": true
+    },
+    {
+     "titulo": "The Brutalist",
+     "ganadora": false
+    },
+    {
+     "titulo": "A Complete Unknown",
+     "ganadora": false
+    },
+    {
+     "titulo": "Conclave",
+     "ganadora": false
+    },
+    {
+     "titulo": "Dune: Part Two",
+     "ganadora": false
+    },
+    {
+     "titulo": "Emilia Pérez",
+     "ganadora": false
+    },
+    {
+     "titulo": "I'm Still Here",
+     "ganadora": false
+    },
+    {
+     "titulo": "Nickel Boys",
+     "ganadora": false
+    },
+    {
+     "titulo": "The Substance",
+     "ganadora": false
+    },
+    {
+     "titulo": "Wicked",
+     "ganadora": false
+    }
+   ]
+  },
+  "Goya 2026": {
+   "premio": "Goya",
+   "anio": 2026,
+   "pagina": "40th Goya Awards",
+   "categoria": "Best Film",
+   "peliculas": [
+    {
+     "titulo": "Sundays",
+     "ganadora": true
+    },
+    {
+     "titulo": "The Dinner",
+     "ganadora": false
+    },
+    {
+     "titulo": "Maspalomas",
+     "ganadora": false
+    },
+    {
+     "titulo": "Sirāt",
+     "ganadora": false
+    },
+    {
+     "titulo": "Deaf",
+     "ganadora": false
+    }
+   ]
+  },
+  "Goya 2025": {
+   "premio": "Goya",
+   "anio": 2025,
+   "pagina": "39th Goya Awards",
+   "categoria": "Best Film",
+   "peliculas": [
+    {
+     "titulo": "The 47",
+     "ganadora": true
+    },
+    {
+     "titulo": "Undercover",
+     "ganadora": true
+    },
+    {
+     "titulo": "A House on Fire",
+     "ganadora": false
+    },
+    {
+     "titulo": "The Blue Star",
+     "ganadora": false
+    },
+    {
+     "titulo": "Saturn Return",
+     "ganadora": false
+    }
+   ]
+  }
+ },
+ "listas": {
+  "Sight and Sound: mejores de 2026": {
+   "url": "https://letterboxd.com/sightsoundmag/list/sight-and-sounds-best-films-of-2026/",
+   "peliculas": [
+    {
+     "slug": "fatherland-2026",
+     "titulo": "Fatherland",
+     "anio": 2026,
+     "puesto": 1
+    },
+    {
+     "slug": "all-of-a-sudden-2026",
+     "titulo": "All of a Sudden",
+     "anio": 2026,
+     "puesto": 2
+    },
+    {
+     "slug": "you-can-see-everything",
+     "titulo": "You Can See Everything",
+     "anio": 2026,
+     "puesto": 3
+    },
+    {
+     "slug": "la-gradiva",
+     "titulo": "La Gradiva",
+     "anio": 2026,
+     "puesto": 4
+    },
+    {
+     "slug": "possible-love",
+     "titulo": "Possible Love",
+     "anio": 2026,
+     "puesto": 5
+    },
+    {
+     "slug": "naza",
+     "titulo": "NAZA",
+     "anio": 2026,
+     "puesto": 6
+    },
+    {
+     "slug": "tender-loving-care-2026",
+     "titulo": "Tender Loving Care",
+     "anio": 2026,
+     "puesto": 7
+    },
+    {
+     "slug": "teenage-sex-and-death-at-camp-miasma",
+     "titulo": "Teenage Sex and Death at Camp Miasma",
+     "anio": 2026,
+     "puesto": 8
+    },
+    {
+     "slug": "the-invite-2026",
+     "titulo": "The Invite",
+     "anio": 2026,
+     "puesto": 9
+    },
+    {
+     "slug": "la-bola-negra",
+     "titulo": "La Bola Negra",
+     "anio": 2026,
+     "puesto": 10
+    },
+    {
+     "slug": "everytime",
+     "titulo": "Everytime",
+     "anio": 2026,
+     "puesto": 11
+    },
+    {
+     "slug": "once-upon-a-time-in-harlem",
+     "titulo": "Once Upon a Time in Harlem",
+     "anio": 2026,
+     "puesto": 12
+    },
+    {
+     "slug": "blue-heron",
+     "titulo": "Blue Heron",
+     "anio": 2025,
+     "puesto": 13
+    },
+    {
+     "slug": "obsession-2025",
+     "titulo": "Obsession",
+     "anio": 2025,
+     "puesto": 14
+    },
+    {
+     "slug": "the-odyssey-2026",
+     "titulo": "The Odyssey",
+     "anio": 2026,
+     "puesto": 15
+    },
+    {
+     "slug": "minotaur-2026",
+     "titulo": "Minotaur",
+     "anio": 2026,
+     "puesto": 16
+    },
+    {
+     "slug": "the-dreamed-adventure",
+     "titulo": "The Dreamed Adventure",
+     "anio": 2026,
+     "puesto": 17
+    },
+    {
+     "slug": "backrooms-2026",
+     "titulo": "Backrooms",
+     "anio": 2026,
+     "puesto": 18
+    },
+    {
+     "slug": "coyote-vs-acme",
+     "titulo": "Coyote vs. Acme",
+     "anio": 2026,
+     "puesto": 19
+    },
+    {
+     "slug": "chronovisor",
+     "titulo": "Chronovisor",
+     "anio": 2026,
+     "puesto": 20
+    },
+    {
+     "slug": "rose-of-nevada",
+     "titulo": "Rose of Nevada",
+     "anio": 2025,
+     "puesto": 21
+    },
+    {
+     "slug": "digger-2026",
+     "titulo": "Digger",
+     "anio": 2026,
+     "puesto": 22
+    },
+    {
+     "slug": "the-secret-agent-2025",
+     "titulo": "The Secret Agent",
+     "anio": 2025,
+     "puesto": 23
+    },
+    {
+     "slug": "dao-2026",
+     "titulo": "Dao",
+     "anio": 2026,
+     "puesto": 24
+    },
+    {
+     "slug": "i-see-buildings-fall-like-lightning",
+     "titulo": "I See Buildings Fall Like Lightning",
+     "anio": 2026,
+     "puesto": 25
+    },
+    {
+     "slug": "paper-tiger-2026",
+     "titulo": "Paper Tiger",
+     "anio": 2026,
+     "puesto": 26
+    },
+    {
+     "slug": "queen-at-sea",
+     "titulo": "Queen at Sea",
+     "anio": 2026,
+     "puesto": 27
+    },
+    {
+     "slug": "the-unknown-2026",
+     "titulo": "The Unknown",
+     "anio": 2026,
+     "puesto": 28
+    },
+    {
+     "slug": "my-undesirable-friends-part-ii-exile",
+     "titulo": "My Undesirable Friends: Part II - Exile",
+     "anio": 2026,
+     "puesto": 29
+    },
+    {
+     "slug": "everybody-digs-bill-evans",
+     "titulo": "Everybody Digs Bill Evans",
+     "anio": 2026,
+     "puesto": 30
+    },
+    {
+     "slug": "nirvanna-the-band-the-show-the-movie",
+     "titulo": "Nirvanna the Band the Show the Movie",
+     "anio": 2025,
+     "puesto": 31
+    },
+    {
+     "slug": "a-day-in-the-life-of-jo-chapter-phaedra",
+     "titulo": "A Day in the Life of Jo: Chapter Phaedra",
+     "anio": 2026,
+     "puesto": 32
+    },
+    {
+     "slug": "28-years-later-the-bone-temple",
+     "titulo": "28 Years Later: The Bone Temple",
+     "anio": 2026,
+     "puesto": 33
+    },
+    {
+     "slug": "castration-movie-chapter-iiiii-junior-ghosts",
+     "titulo": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
+     "anio": 2026,
+     "puesto": 34
+    },
+    {
+     "slug": "the-beloved-2026",
+     "titulo": "The Beloved",
+     "anio": 2026,
+     "puesto": 35
+    },
+    {
+     "slug": "life-of-jorge-luis-borges",
+     "titulo": "Life of Jorge Luis Borges",
+     "anio": 2026,
+     "puesto": 36
+    },
+    {
+     "slug": "club-kid",
+     "titulo": "Club Kid",
+     "anio": 2026,
+     "puesto": 37
+    },
+    {
+     "slug": "disclosure-day",
+     "titulo": "Disclosure Day",
+     "anio": 2026,
+     "puesto": 38
+    },
+    {
+     "slug": "project-hail-mary",
+     "titulo": "Project Hail Mary",
+     "anio": 2026,
+     "puesto": 39
+    },
+    {
+     "slug": "resident-evil-2026",
+     "titulo": "Resident Evil",
+     "anio": 2026,
+     "puesto": 40
+    },
+    {
+     "slug": "two-prosecutors",
+     "titulo": "Two Prosecutors",
+     "anio": 2025,
+     "puesto": 41
+    },
+    {
+     "slug": "wild-horse-nine",
+     "titulo": "Wild Horse Nine",
+     "anio": 2026,
+     "puesto": 42
+    },
+    {
+     "slug": "wildwood-2026",
+     "titulo": "Wildwood",
+     "anio": 2026,
+     "puesto": 43
+    },
+    {
+     "slug": "the-drama",
+     "titulo": "The Drama",
+     "anio": 2026,
+     "puesto": 44
+    },
+    {
+     "slug": "the-christophers",
+     "titulo": "The Christophers",
+     "anio": 2025,
+     "puesto": 45
+    },
+    {
+     "slug": "i-love-boosters",
+     "titulo": "I Love Boosters",
+     "anio": 2026,
+     "puesto": 46
+    },
+    {
+     "slug": "my-wife-cries",
+     "titulo": "My Wife Cries",
+     "anio": 2026,
+     "puesto": 47
+    },
+    {
+     "slug": "clarissa-2026",
+     "titulo": "Clarissa",
+     "anio": 2026,
+     "puesto": 48
+    },
+    {
+     "slug": "the-diary-of-a-chambermaid-2026",
+     "titulo": "The Diary of a Chambermaid",
+     "anio": 2026,
+     "puesto": 49
+    },
+    {
+     "slug": "rose-2026",
+     "titulo": "Rose",
+     "anio": 2026,
+     "puesto": 50
+    }
+   ]
+  },
+  "Sight and Sound: mejores de 2025": {
+   "url": "https://letterboxd.com/bfi/list/sight-and-sounds-50-best-films-of-2025/",
+   "peliculas": [
+    {
+     "slug": "one-battle-after-another",
+     "titulo": "One Battle After Another",
+     "anio": 2025,
+     "puesto": 1
+    },
+    {
+     "slug": "sinners-2025",
+     "titulo": "Sinners",
+     "anio": 2025,
+     "puesto": 2
+    },
+    {
+     "slug": "the-mastermind-2025",
+     "titulo": "The Mastermind",
+     "anio": 2025,
+     "puesto": 3
+    },
+    {
+     "slug": "sirat-2025",
+     "titulo": "Sirāt",
+     "anio": 2025,
+     "puesto": 4
+    },
+    {
+     "slug": "the-secret-agent-2025",
+     "titulo": "The Secret Agent",
+     "anio": 2025,
+     "puesto": 5
+    },
+    {
+     "slug": "it-was-just-an-accident",
+     "titulo": "It Was Just an Accident",
+     "anio": 2025,
+     "puesto": 6
+    },
+    {
+     "slug": "sorry-baby-2025",
+     "titulo": "Sorry, Baby",
+     "anio": 2025,
+     "puesto": 7
+    },
+    {
+     "slug": "weapons-2025",
+     "titulo": "Weapons",
+     "anio": 2025,
+     "puesto": 8
+    },
+    {
+     "slug": "dry-leaf",
+     "titulo": "Dry Leaf",
+     "anio": 2025,
+     "puesto": 9
+    },
+    {
+     "slug": "resurrection-2025",
+     "titulo": "Resurrection",
+     "anio": 2025,
+     "puesto": 10
+    },
+    {
+     "slug": "sentimental-value-2025",
+     "titulo": "Sentimental Value",
+     "anio": 2025,
+     "puesto": 11
+    },
+    {
+     "slug": "sound-of-falling",
+     "titulo": "Sound of Falling",
+     "anio": 2025,
+     "puesto": 12
+    },
+    {
+     "slug": "kontinental-25",
+     "titulo": "Kontinental '25",
+     "anio": 2025,
+     "puesto": 13
+    },
+    {
+     "slug": "misericordia-2024",
+     "titulo": "Misericordia",
+     "anio": 2024,
+     "puesto": 14
+    },
+    {
+     "slug": "no-other-choice-2025",
+     "titulo": "No Other Choice",
+     "anio": 2025,
+     "puesto": 15
+    },
+    {
+     "slug": "pillion-2025",
+     "titulo": "Pillion",
+     "anio": 2025,
+     "puesto": 16
+    },
+    {
+     "slug": "blue-heron",
+     "titulo": "Blue Heron",
+     "anio": 2025,
+     "puesto": 17
+    },
+    {
+     "slug": "the-ice-tower",
+     "titulo": "The Ice Tower",
+     "anio": 2025,
+     "puesto": 18
+    },
+    {
+     "slug": "the-voice-of-hind-rajab",
+     "titulo": "The Voice of Hind Rajab",
+     "anio": 2025,
+     "puesto": 19
+    },
+    {
+     "slug": "blue-moon-2025",
+     "titulo": "Blue Moon",
+     "anio": 2025,
+     "puesto": 20
+    },
+    {
+     "slug": "a-house-of-dynamite",
+     "titulo": "A House of Dynamite",
+     "anio": 2025,
+     "puesto": 21
+    },
+    {
+     "slug": "rose-of-nevada",
+     "titulo": "Rose of Nevada",
+     "anio": 2025,
+     "puesto": 22
+    },
+    {
+     "slug": "afternoons-of-solitude",
+     "titulo": "Afternoons of Solitude",
+     "anio": 2024,
+     "puesto": 23
+    },
+    {
+     "slug": "april-2024-1",
+     "titulo": "April",
+     "anio": 2024,
+     "puesto": 24
+    },
+    {
+     "slug": "eddington",
+     "titulo": "Eddington",
+     "anio": 2025,
+     "puesto": 25
+    },
+    {
+     "slug": "if-i-had-legs-id-kick-you",
+     "titulo": "If I Had Legs I'd Kick You",
+     "anio": 2025,
+     "puesto": 26
+    },
+    {
+     "slug": "the-love-that-remains",
+     "titulo": "The Love That Remains",
+     "anio": 2025,
+     "puesto": 27
+    },
+    {
+     "slug": "nouvelle-vague-2025",
+     "titulo": "Nouvelle Vague",
+     "anio": 2025,
+     "puesto": 28
+    },
+    {
+     "slug": "black-bag-2025",
+     "titulo": "Black Bag",
+     "anio": 2025,
+     "puesto": 29
+    },
+    {
+     "slug": "cloud-2024",
+     "titulo": "Cloud",
+     "anio": 2024,
+     "puesto": 30
+    },
+    {
+     "slug": "father-mother-sister-brother",
+     "titulo": "Father Mother Sister Brother",
+     "anio": 2025,
+     "puesto": 31
+    },
+    {
+     "slug": "my-fathers-shadow-2025",
+     "titulo": "My Father's Shadow",
+     "anio": 2025,
+     "puesto": 32
+    },
+    {
+     "slug": "on-falling-2024-1",
+     "titulo": "On Falling",
+     "anio": 2024,
+     "puesto": 33
+    },
+    {
+     "slug": "remake-2025",
+     "titulo": "Remake",
+     "anio": 2025,
+     "puesto": 34
+    },
+    {
+     "slug": "the-shrouds",
+     "titulo": "The Shrouds",
+     "anio": 2024,
+     "puesto": 35
+    },
+    {
+     "slug": "silent-friend",
+     "titulo": "Silent Friend",
+     "anio": 2025,
+     "puesto": 36
+    },
+    {
+     "slug": "souleymanes-story",
+     "titulo": "Souleymane's Story",
+     "anio": 2024,
+     "puesto": 37
+    },
+    {
+     "slug": "28-years-later",
+     "titulo": "28 Years Later",
+     "anio": 2025,
+     "puesto": 38
+    },
+    {
+     "slug": "cover-up-2025",
+     "titulo": "Cover-Up",
+     "anio": 2025,
+     "puesto": 39
+    },
+    {
+     "slug": "die-my-love",
+     "titulo": "Die My Love",
+     "anio": 2025,
+     "puesto": 40
+    },
+    {
+     "slug": "hamnet",
+     "titulo": "Hamnet",
+     "anio": 2025,
+     "puesto": 41
+    },
+    {
+     "slug": "hard-truths-2024",
+     "titulo": "Hard Truths",
+     "anio": 2024,
+     "puesto": 42
+    },
+    {
+     "slug": "highest-2-lowest",
+     "titulo": "Highest 2 Lowest",
+     "anio": 2025,
+     "puesto": 43
+    },
+    {
+     "slug": "our-land-2025-1",
+     "titulo": "Our Land",
+     "anio": 2025,
+     "puesto": 44
+    },
+    {
+     "slug": "miroirs-no-3",
+     "titulo": "Miroirs No. 3",
+     "anio": 2025,
+     "puesto": 45
+    },
+    {
+     "slug": "nickel-boys",
+     "titulo": "Nickel Boys",
+     "anio": 2024,
+     "puesto": 46
+    },
+    {
+     "slug": "dreams-2024-5",
+     "titulo": "Dreams",
+     "anio": 2024,
+     "puesto": 47
+    },
+    {
+     "slug": "the-phoenician-scheme",
+     "titulo": "The Phoenician Scheme",
+     "anio": 2025,
+     "puesto": 48
+    },
+    {
+     "slug": "what-does-that-nature-say-to-you",
+     "titulo": "What Does That Nature Say to You",
+     "anio": 2025,
+     "puesto": 49
+    },
+    {
+     "slug": "with-hasan-in-gaza",
+     "titulo": "With Hasan in Gaza",
+     "anio": 2025,
+     "puesto": 50
+    }
+   ]
+  },
+  "Cahiers du cinéma: top 10 de 2026": {
+   "url": "https://letterboxd.com/renaud/list/cahiers-du-cinema-top-10-2026-extended/",
+   "peliculas": [
+    {
+     "slug": "a-man-of-his-time",
+     "titulo": "A Man of His Time",
+     "anio": 2026,
+     "puesto": 1
+    },
+    {
+     "slug": "dao-2026",
+     "titulo": "Dao",
+     "anio": 2026,
+     "puesto": 2
+    },
+    {
+     "slug": "la-gradiva",
+     "titulo": "La Gradiva",
+     "anio": 2026,
+     "puesto": 3
+    },
+    {
+     "slug": "the-mastermind-2025",
+     "titulo": "The Mastermind",
+     "anio": 2025,
+     "puesto": 4
+    },
+    {
+     "slug": "ella-mccay",
+     "titulo": "Ella McCay",
+     "anio": 2025,
+     "puesto": 5
+    },
+    {
+     "slug": "marie-madeleine",
+     "titulo": "Marie Madeleine",
+     "anio": 2026,
+     "puesto": 6
+    },
+    {
+     "slug": "all-of-a-sudden-2026",
+     "titulo": "All of a Sudden",
+     "anio": 2026,
+     "puesto": 7
+    },
+    {
+     "slug": "the-unknown-2026",
+     "titulo": "The Unknown",
+     "anio": 2026,
+     "puesto": 8
+    },
+    {
+     "slug": "hope-2026",
+     "titulo": "Hope",
+     "anio": 2026,
+     "puesto": 9
+    },
+    {
+     "slug": "thanks-for-coming-2026",
+     "titulo": "Thanks for Coming",
+     "anio": 2026,
+     "puesto": 10
+    }
+   ]
+  },
+  "Cahiers du cinéma: top 10 de 2025": {
+   "url": "https://letterboxd.com/les_cahiers/list/cahiers-du-cinema-top-10-l-2025/",
+   "peliculas": [
+    {
+     "slug": "afternoons-of-solitude",
+     "titulo": "Afternoons of Solitude",
+     "anio": 2024,
+     "puesto": 1
+    },
+    {
+     "slug": "one-battle-after-another",
+     "titulo": "One Battle After Another",
+     "anio": 2025,
+     "puesto": 2
+    },
+    {
+     "slug": "yes-2025",
+     "titulo": "Yes",
+     "anio": 2025,
+     "puesto": 3
+    },
+    {
+     "slug": "the-secret-agent-2025",
+     "titulo": "The Secret Agent",
+     "anio": 2025,
+     "puesto": 4
+    },
+    {
+     "slug": "i-only-rest-in-the-storm",
+     "titulo": "I Only Rest in the Storm",
+     "anio": 2025,
+     "puesto": 5
+    },
+    {
+     "slug": "laventura",
+     "titulo": "L'Aventura",
+     "anio": 2025,
+     "puesto": 6
+    },
+    {
+     "slug": "7-walks-with-mark-brown",
+     "titulo": "7 Walks with Mark Brown",
+     "anio": 2024,
+     "puesto": 7
+    },
+    {
+     "slug": "nouvelle-vague-2025",
+     "titulo": "Nouvelle Vague",
+     "anio": 2025,
+     "puesto": 8
+    },
+    {
+     "slug": "drifting-laurent",
+     "titulo": "Drifting Laurent",
+     "anio": 2025,
+     "puesto": 9
+    },
+    {
+     "slug": "miroirs-no-3",
+     "titulo": "Miroirs No. 3",
+     "anio": 2025,
+     "puesto": 10
+    }
+   ]
+  }
+ },
+ "fichas": {
+  "fatherland-2026": {
+   "tmdb": 1437696,
+   "imdb": "tt37304295",
+   "directores": [
+    "Paweł Pawlikowski"
+   ],
+   "serie": null
+  },
+  "all-of-a-sudden-2026": {
+   "tmdb": 1476614,
+   "imdb": "tt36834996",
+   "directores": [
+    "Ryusuke Hamaguchi"
+   ],
+   "serie": null
+  },
+  "you-can-see-everything": {
+   "tmdb": 1765072,
+   "imdb": "tt45368240",
+   "directores": [
+    "Nathan Fielder",
+    "Lance Oppenheim"
+   ],
+   "serie": null
+  },
+  "la-gradiva": {
+   "tmdb": 1154730,
+   "imdb": "tt36107185",
+   "directores": [
+    "Marine Atlan"
+   ],
+   "serie": null
+  },
+  "possible-love": {
+   "tmdb": 1483525,
+   "imdb": "tt37803364",
+   "directores": [
+    "Lee Chang-dong"
+   ],
+   "serie": null
+  },
+  "naza": {
+   "tmdb": 1755291,
+   "imdb": "tt44766123",
+   "directores": [
+    "Yuval Abraham",
+    "Rachel Szor"
+   ],
+   "serie": null
+  },
+  "tender-loving-care-2026": {
+   "tmdb": 1370191,
+   "imdb": "tt35638092",
+   "directores": [
+    "Mike Leigh"
+   ],
+   "serie": null
+  },
+  "teenage-sex-and-death-at-camp-miasma": {
+   "tmdb": 1240889,
+   "imdb": "tt35298123",
+   "directores": [
+    "Jane Schoenbrun"
+   ],
+   "serie": null
+  },
+  "the-invite-2026": {
+   "tmdb": 950028,
+   "imdb": "tt14173636",
+   "directores": [
+    "Olivia Wilde"
+   ],
+   "serie": null
+  },
+  "la-bola-negra": {
+   "tmdb": 1422041,
+   "imdb": "tt35511966",
+   "directores": [
+    "Javier Ambrossi",
+    "Javier Calvo"
+   ],
+   "serie": null
+  },
+  "everytime": {
+   "tmdb": 1655419,
+   "imdb": "tt41592057",
+   "directores": [
+    "Sandra Wollner"
+   ],
+   "serie": null
+  },
+  "once-upon-a-time-in-harlem": {
+   "tmdb": 1596300,
+   "imdb": "tt39163347",
+   "directores": [
+    "David Greaves",
+    "William Greaves"
+   ],
+   "serie": null
+  },
+  "blue-heron": {
+   "tmdb": 1184941,
+   "imdb": "tt32252801",
+   "directores": [
+    "Sophy Romvari"
+   ],
+   "serie": null
+  },
+  "obsession-2025": {
+   "tmdb": 1339713,
+   "imdb": "tt37287335",
+   "directores": [
+    "Curry Barker"
+   ],
+   "serie": null
+  },
+  "the-odyssey-2026": {
+   "tmdb": 1368337,
+   "imdb": "tt33764258",
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "serie": null
+  },
+  "minotaur-2026": {
+   "tmdb": 848700,
+   "imdb": "tt37118301",
+   "directores": [
+    "Andrey Zvyagintsev"
+   ],
+   "serie": null
+  },
+  "the-dreamed-adventure": {
+   "tmdb": 1013822,
+   "imdb": "tt21188986",
+   "directores": [
+    "Valeska Grisebach"
+   ],
+   "serie": null
+  },
+  "backrooms-2026": {
+   "tmdb": 1083381,
+   "imdb": "tt26657236",
+   "directores": [
+    "Kane Parsons"
+   ],
+   "serie": null
+  },
+  "coyote-vs-acme": {
+   "tmdb": 1204680,
+   "imdb": "tt1756855",
+   "directores": [
+    "Dave Green"
+   ],
+   "serie": null
+  },
+  "chronovisor": {
+   "tmdb": 1599181,
+   "imdb": "tt39196981",
+   "directores": [
+    "Kevin Walker",
+    "Jack Auen"
+   ],
+   "serie": null
+  },
+  "rose-of-nevada": {
+   "tmdb": 1399525,
+   "imdb": "tt35674521",
+   "directores": [
+    "Mark Jenkin"
+   ],
+   "serie": null
+  },
+  "digger-2026": {
+   "tmdb": 1248832,
+   "imdb": "tt31450459",
+   "directores": [
+    "Alejandro G. Iñárritu"
+   ],
+   "serie": null
+  },
+  "the-secret-agent-2025": {
+   "tmdb": 1220564,
+   "imdb": "tt27847051",
+   "directores": [
+    "Kleber Mendonça Filho"
+   ],
+   "serie": null
+  },
+  "dao-2026": {
+   "tmdb": 1135582,
+   "imdb": "tt32358921",
+   "directores": [
+    "Alain Gomis"
+   ],
+   "serie": null
+  },
+  "i-see-buildings-fall-like-lightning": {
+   "tmdb": 1455247,
+   "imdb": "tt38991615",
+   "directores": [
+    "Clio Barnard"
+   ],
+   "serie": null
+  },
+  "paper-tiger-2026": {
+   "tmdb": 1381273,
+   "imdb": "tt34385689",
+   "directores": [
+    "James Gray"
+   ],
+   "serie": null
+  },
+  "queen-at-sea": {
+   "tmdb": 1021848,
+   "imdb": "tt27541205",
+   "directores": [
+    "Lance Hammer"
+   ],
+   "serie": null
+  },
+  "the-unknown-2026": {
+   "tmdb": 1182935,
+   "imdb": "tt32359586",
+   "directores": [
+    "Arthur Harari"
+   ],
+   "serie": null
+  },
+  "my-undesirable-friends-part-ii-exile": {
+   "tmdb": 1594307,
+   "imdb": "tt39317981",
+   "directores": [
+    "Julia Loktev"
+   ],
+   "serie": null
+  },
+  "everybody-digs-bill-evans": {
+   "tmdb": 1378791,
+   "imdb": "tt34347792",
+   "directores": [
+    "Grant Gee"
+   ],
+   "serie": null
+  },
+  "nirvanna-the-band-the-show-the-movie": {
+   "tmdb": 1154538,
+   "imdb": "tt35522483",
+   "directores": [
+    "Matt Johnson"
+   ],
+   "serie": null
+  },
+  "a-day-in-the-life-of-jo-chapter-phaedra": {
+   "tmdb": 1510542,
+   "imdb": "tt43704171",
+   "directores": [
+    "Jacqueline Lentzou"
+   ],
+   "serie": null
+  },
+  "28-years-later-the-bone-temple": {
+   "tmdb": 1272837,
+   "imdb": "tt32141377",
+   "directores": [
+    "Nia DaCosta"
+   ],
+   "serie": null
+  },
+  "castration-movie-chapter-iiiii-junior-ghosts": {
+   "tmdb": 1636410,
+   "imdb": "tt40123429",
+   "directores": [
+    "Louise Weard"
+   ],
+   "serie": null
+  },
+  "the-beloved-2026": {
+   "tmdb": 1074074,
+   "imdb": "tt33451014",
+   "directores": [
+    "Rodrigo Sorogoyen"
+   ],
+   "serie": null
+  },
+  "life-of-jorge-luis-borges": {
+   "tmdb": 1736494,
+   "imdb": "tt43704443",
+   "directores": [
+    "Mariano Llinás"
+   ],
+   "serie": null
+  },
+  "club-kid": {
+   "tmdb": 1585239,
+   "imdb": "tt38058097",
+   "directores": [
+    "Jordan Firstman"
+   ],
+   "serie": null
+  },
+  "disclosure-day": {
+   "tmdb": 1275779,
+   "imdb": "tt15047880",
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "serie": null
+  },
+  "project-hail-mary": {
+   "tmdb": 687163,
+   "imdb": "tt12042730",
+   "directores": [
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "serie": null
+  },
+  "resident-evil-2026": {
+   "tmdb": 1423191,
+   "imdb": "tt35538033",
+   "directores": [
+    "Zach Cregger"
+   ],
+   "serie": null
+  },
+  "two-prosecutors": {
+   "tmdb": 1257406,
+   "imdb": "tt35521200",
+   "directores": [
+    "Sergei Loznitsa"
+   ],
+   "serie": null
+  },
+  "wild-horse-nine": {
+   "tmdb": 891621,
+   "imdb": "tt15799564",
+   "directores": [
+    "Martin McDonagh"
+   ],
+   "serie": null
+  },
+  "wildwood-2026": {
+   "tmdb": 791523,
+   "imdb": "tt2056785",
+   "directores": [
+    "Travis Knight"
+   ],
+   "serie": null
+  },
+  "the-drama": {
+   "tmdb": 1325734,
+   "imdb": "tt33071426",
+   "directores": [
+    "Kristoffer Borgli"
+   ],
+   "serie": null
+  },
+  "the-christophers": {
+   "tmdb": 1400357,
+   "imdb": "tt34966562",
+   "directores": [
+    "Steven Soderbergh"
+   ],
+   "serie": null
+  },
+  "i-love-boosters": {
+   "tmdb": 1227877,
+   "imdb": "tt30827810",
+   "directores": [
+    "Boots Riley"
+   ],
+   "serie": null
+  },
+  "my-wife-cries": {
+   "tmdb": 1152312,
+   "imdb": "tt34934816",
+   "directores": [
+    "Angela Schanelec"
+   ],
+   "serie": null
+  },
+  "clarissa-2026": {
+   "tmdb": 1630464,
+   "imdb": "tt33335610",
+   "directores": [
+    "Chuko Esiri",
+    "Arie Esiri"
+   ],
+   "serie": null
+  },
+  "the-diary-of-a-chambermaid-2026": {
+   "tmdb": 1472813,
+   "imdb": "tt38785098",
+   "directores": [
+    "Radu Jude"
+   ],
+   "serie": null
+  },
+  "rose-2026": {
+   "tmdb": 1176962,
+   "imdb": "tt25399154",
+   "directores": [
+    "Markus Schleinzer"
+   ],
+   "serie": null
+  },
+  "one-battle-after-another": {
+   "tmdb": 1054867,
+   "imdb": "tt30144839",
+   "directores": [
+    "Paul Thomas Anderson"
+   ],
+   "serie": null
+  },
+  "sinners-2025": {
+   "tmdb": 1233413,
+   "imdb": "tt31193180",
+   "directores": [
+    "Ryan Coogler"
+   ],
+   "serie": null
+  },
+  "the-mastermind-2025": {
+   "tmdb": 1352624,
+   "imdb": "tt33455099",
+   "directores": [
+    "Kelly Reichardt"
+   ],
+   "serie": null
+  },
+  "sirat-2025": {
+   "tmdb": 1151272,
+   "imdb": "tt32298285",
+   "directores": [
+    "Oliver Laxe"
+   ],
+   "serie": null
+  },
+  "it-was-just-an-accident": {
+   "tmdb": 1456349,
+   "imdb": "tt36491653",
+   "directores": [
+    "Jafar Panahi"
+   ],
+   "serie": null
+  },
+  "sorry-baby-2025": {
+   "tmdb": 1205515,
+   "imdb": "tt32843349",
+   "directores": [
+    "Eva Victor"
+   ],
+   "serie": null
+  },
+  "weapons-2025": {
+   "tmdb": 1078605,
+   "imdb": "tt26581740",
+   "directores": [
+    "Zach Cregger"
+   ],
+   "serie": null
+  },
+  "dry-leaf": {
+   "tmdb": 1057888,
+   "imdb": "tt37537636",
+   "directores": [
+    "Alexandre Koberidze"
+   ],
+   "serie": null
+  },
+  "resurrection-2025": {
+   "tmdb": 878608,
+   "imdb": "tt29002950",
+   "directores": [
+    "Bi Gan"
+   ],
+   "serie": null
+  },
+  "sentimental-value-2025": {
+   "tmdb": 1124566,
+   "imdb": "tt27714581",
+   "directores": [
+    "Joachim Trier"
+   ],
+   "serie": null
+  },
+  "sound-of-falling": {
+   "tmdb": 1221061,
+   "imdb": "tt28690468",
+   "directores": [
+    "Mascha Schilinski"
+   ],
+   "serie": null
+  },
+  "kontinental-25": {
+   "tmdb": 1410189,
+   "imdb": "tt35492581",
+   "directores": [
+    "Radu Jude"
+   ],
+   "serie": null
+  },
+  "misericordia-2024": {
+   "tmdb": 1063574,
+   "imdb": "tt32085997",
+   "directores": [
+    "Alain Guiraudie"
+   ],
+   "serie": null
+  },
+  "no-other-choice-2025": {
+   "tmdb": 639988,
+   "imdb": "tt1527793",
+   "directores": [
+    "Park Chan-wook"
+   ],
+   "serie": null
+  },
+  "pillion-2025": {
+   "tmdb": 1287141,
+   "imdb": "tt32321317",
+   "directores": [
+    "Harry Lighton"
+   ],
+   "serie": null
+  },
+  "the-ice-tower": {
+   "tmdb": 1143440,
+   "imdb": "tt28171985",
+   "directores": [
+    "Lucile Hadžihalilović"
+   ],
+   "serie": null
+  },
+  "the-voice-of-hind-rajab": {
+   "tmdb": 1480382,
+   "imdb": "tt36943034",
+   "directores": [
+    "Kaouther Ben Hania"
+   ],
+   "serie": null
+  },
+  "blue-moon-2025": {
+   "tmdb": 1299655,
+   "imdb": "tt32536315",
+   "directores": [
+    "Richard Linklater"
+   ],
+   "serie": null
+  },
+  "a-house-of-dynamite": {
+   "tmdb": 1290159,
+   "imdb": "tt32376165",
+   "directores": [
+    "Kathryn Bigelow"
+   ],
+   "serie": null
+  },
+  "afternoons-of-solitude": {
+   "tmdb": 975324,
+   "imdb": "tt26245982",
+   "directores": [
+    "Albert Serra"
+   ],
+   "serie": null
+  },
+  "april-2024-1": {
+   "tmdb": 1064021,
+   "imdb": "tt31350080",
+   "directores": [
+    "Dea Kulumbegashvili"
+   ],
+   "serie": null
+  },
+  "eddington": {
+   "tmdb": 648878,
+   "imdb": "tt31176520",
+   "directores": [
+    "Ari Aster"
+   ],
+   "serie": null
+  },
+  "if-i-had-legs-id-kick-you": {
+   "tmdb": 1160360,
+   "imdb": "tt18382850",
+   "directores": [
+    "Mary Bronstein"
+   ],
+   "serie": null
+  },
+  "the-love-that-remains": {
+   "tmdb": 1258509,
+   "imdb": "tt33381401",
+   "directores": [
+    "Hlynur Pálmason"
+   ],
+   "serie": null
+  },
+  "nouvelle-vague-2025": {
+   "tmdb": 1254808,
+   "imdb": "tt31688586",
+   "directores": [
+    "Richard Linklater"
+   ],
+   "serie": null
+  },
+  "black-bag-2025": {
+   "tmdb": 1233575,
+   "imdb": "tt30988739",
+   "directores": [
+    "Steven Soderbergh"
+   ],
+   "serie": null
+  },
+  "cloud-2024": {
+   "tmdb": 1244244,
+   "imdb": "tt32828123",
+   "directores": [
+    "Kiyoshi Kurosawa"
+   ],
+   "serie": null
+  },
+  "father-mother-sister-brother": {
+   "tmdb": 1159206,
+   "imdb": "tt31189315",
+   "directores": [
+    "Jim Jarmusch"
+   ],
+   "serie": null
+  },
+  "my-fathers-shadow-2025": {
+   "tmdb": 1432605,
+   "imdb": "tt35695538",
+   "directores": [
+    "Akinola Davies Jr."
+   ],
+   "serie": null
+  },
+  "on-falling-2024-1": {
+   "tmdb": 1225624,
+   "imdb": "tt30766504",
+   "directores": [
+    "Laura Carreira"
+   ],
+   "serie": null
+  },
+  "remake-2025": {
+   "tmdb": 1329909,
+   "imdb": "tt37660544",
+   "directores": [
+    "Ross McElwee"
+   ],
+   "serie": null
+  },
+  "the-shrouds": {
+   "tmdb": 970947,
+   "imdb": "tt20212786",
+   "directores": [
+    "David Cronenberg"
+   ],
+   "serie": null
+  },
+  "silent-friend": {
+   "tmdb": 1168719,
+   "imdb": "tt27811632",
+   "directores": [
+    "Ildikó Enyedi"
+   ],
+   "serie": null
+  },
+  "souleymanes-story": {
+   "tmdb": 1158996,
+   "imdb": "tt32086046",
+   "directores": [
+    "Boris Lojkine"
+   ],
+   "serie": null
+  },
+  "28-years-later": {
+   "tmdb": 1100988,
+   "imdb": "tt10548174",
+   "directores": [
+    "Danny Boyle"
+   ],
+   "serie": null
+  },
+  "cover-up-2025": {
+   "tmdb": 1516391,
+   "imdb": "tt37660887",
+   "directores": [
+    "Laura Poitras",
+    "Mark Obenhaus"
+   ],
+   "serie": null
+  },
+  "die-my-love": {
+   "tmdb": 1033148,
+   "imdb": "tt9362736",
+   "directores": [
+    "Lynne Ramsay"
+   ],
+   "serie": null
+  },
+  "hamnet": {
+   "tmdb": 858024,
+   "imdb": "tt14905854",
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "serie": null
+  },
+  "hard-truths-2024": {
+   "tmdb": 1013154,
+   "imdb": "tt11891850",
+   "directores": [
+    "Mike Leigh"
+   ],
+   "serie": null
+  },
+  "highest-2-lowest": {
+   "tmdb": 1242434,
+   "imdb": "tt31194612",
+   "directores": [
+    "Spike Lee"
+   ],
+   "serie": null
+  },
+  "our-land-2025-1": {
+   "tmdb": 661603,
+   "imdb": "tt9859510",
+   "directores": [
+    "Lucrecia Martel"
+   ],
+   "serie": null
+  },
+  "miroirs-no-3": {
+   "tmdb": 1178602,
+   "imdb": "tt32247943",
+   "directores": [
+    "Christian Petzold"
+   ],
+   "serie": null
+  },
+  "nickel-boys": {
+   "tmdb": 1028196,
+   "imdb": "tt23055660",
+   "directores": [
+    "RaMell Ross"
+   ],
+   "serie": null
+  },
+  "dreams-2024-5": {
+   "tmdb": 1228682,
+   "imdb": "tt30810787",
+   "directores": [
+    "Dag Johan Haugerud"
+   ],
+   "serie": null
+  },
+  "the-phoenician-scheme": {
+   "tmdb": 1137350,
+   "imdb": "tt30840798",
+   "directores": [
+    "Wes Anderson"
+   ],
+   "serie": null
+  },
+  "what-does-that-nature-say-to-you": {
+   "tmdb": 1418849,
+   "imdb": "tt35499025",
+   "directores": [
+    "Hong Sang-soo"
+   ],
+   "serie": null
+  },
+  "with-hasan-in-gaza": {
+   "tmdb": 1510306,
+   "imdb": "tt37538502",
+   "directores": [
+    "Kamal Aljafari"
+   ],
+   "serie": null
+  },
+  "a-man-of-his-time": {
+   "tmdb": 1318864,
+   "imdb": "tt41593304",
+   "directores": [
+    "Emmanuel Marre"
+   ],
+   "serie": null
+  },
+  "ella-mccay": {
+   "tmdb": 1206008,
+   "imdb": "tt30096221",
+   "directores": [
+    "James L. Brooks"
+   ],
+   "serie": null
+  },
+  "marie-madeleine": {
+   "tmdb": 1660660,
+   "imdb": "tt42007280",
+   "directores": [
+    "Gessica Généus"
+   ],
+   "serie": null
+  },
+  "hope-2026": {
+   "tmdb": 1058424,
+   "imdb": "tt27369017",
+   "directores": [
+    "Na Hong-jin"
+   ],
+   "serie": null
+  },
+  "thanks-for-coming-2026": {
+   "tmdb": 1670563,
+   "imdb": "tt41829928",
+   "directores": [
+    "Alain Cavalier"
+   ],
+   "serie": null
+  },
+  "yes-2025": {
+   "tmdb": 1149614,
+   "imdb": "tt36667493",
+   "directores": [
+    "Nadav Lapid"
+   ],
+   "serie": null
+  },
+  "i-only-rest-in-the-storm": {
+   "tmdb": 1103551,
+   "imdb": "tt36642485",
+   "directores": [
+    "Pedro Pinho"
+   ],
+   "serie": null
+  },
+  "laventura": {
+   "tmdb": 1317616,
+   "imdb": "tt36594601",
+   "directores": [
+    "Sophie Letourneur"
+   ],
+   "serie": null
+  },
+  "7-walks-with-mark-brown": {
+   "tmdb": 1301218,
+   "imdb": "tt32874925",
+   "directores": [
+    "Vincent Barré",
+    "Pierre Creton"
+   ],
+   "serie": null
+  },
+  "drifting-laurent": {
+   "tmdb": 1383289,
+   "imdb": "tt36885668",
+   "directores": [
+    "Anton Balekdjian",
+    "Léo Couture",
+    "Mattéo Eustachon"
+   ],
+   "serie": null
+  }
+ },
+ "seguimiento": {
+  "all-of-a-sudden-2026": {
+   "titulo_letterboxd": "All of a Sudden",
+   "titulos_alt": [
+    "Soudain / 急に具合が悪くなる"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Ryusuke Hamaguchi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Best Actress",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 2",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 7",
+     "peso": 3
+    }
+   ]
+  },
+  "another-day-2026": {
+   "titulo_letterboxd": "Another Day",
+   "titulos_alt": [
+    "Garance"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Jeanne Herry"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-beloved-2026": {
+   "titulo_letterboxd": "The Beloved",
+   "titulos_alt": [
+    "El ser querido"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Rodrigo Sorogoyen"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 35",
+     "peso": 3
+    }
+   ]
+  },
+  "the-birthday-party-2026": {
+   "titulo_letterboxd": "The Birthday Party",
+   "titulos_alt": [
+    "Histoires de la Nuit"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Léa Mysius"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "bitter-christmas-2026": {
+   "titulo_letterboxd": "Bitter Christmas",
+   "titulos_alt": [
+    "Amarga Navidad"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Pedro Almodóvar"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "la-bola-negra-2026": {
+   "titulo_letterboxd": "La bola negra",
+   "titulos_alt": [
+    "La bola negra"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Javier Calvo",
+    "Javier Ambrossi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Best Director",
+     "peso": 4
+    }
+   ]
+  },
+  "coward-2026": {
+   "titulo_letterboxd": "Coward",
+   "titulos_alt": [
+    "Coward"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Lukas Dhont"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Best Actor",
+     "peso": 4
+    }
+   ]
+  },
+  "the-dreamed-adventure-2026": {
+   "titulo_letterboxd": "The Dreamed Adventure",
+   "titulos_alt": [
+    "Das Geträumte Abenteuer"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Valeska Grisebach"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "fatherland-2026": {
+   "titulo_letterboxd": "Fatherland",
+   "titulos_alt": [
+    "Vaterland"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Paweł Pawlikowski"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Best Director",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 1",
+     "peso": 3
+    }
+   ]
+  },
+  "fjord-2026": {
+   "titulo_letterboxd": "Fjord",
+   "titulos_alt": [
+    "Fjord"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Cristian Mungiu"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Palme d'Or",
+     "peso": 5
+    }
+   ]
+  },
+  "gentle-monster-2026": {
+   "titulo_letterboxd": "Gentle Monster",
+   "titulos_alt": [
+    "Gentle Monster"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Marie Kreutzer"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "hope-2026": {
+   "titulo_letterboxd": "Hope",
+   "titulos_alt": [
+    "호프"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Na Hong-jin"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 9",
+     "peso": 3
+    }
+   ]
+  },
+  "the-man-i-love-2026": {
+   "titulo_letterboxd": "The Man I Love",
+   "titulos_alt": [
+    "The Man I Love"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Ira Sachs"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "a-man-of-his-time-2026": {
+   "titulo_letterboxd": "A Man of His Time",
+   "titulos_alt": [
+    "Notre Salut"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Emmanuel Marre"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Best Screenplay",
+     "peso": 4
+    }
+   ]
+  },
+  "minotaur-2026": {
+   "titulo_letterboxd": "Minotaur",
+   "titulos_alt": [
+    "Минотавр"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Andrey Zvyagintsev"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Grand Prix",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 16",
+     "peso": 3
+    }
+   ]
+  },
+  "moulin-2026": {
+   "titulo_letterboxd": "Moulin",
+   "titulos_alt": [
+    "Moulin"
+   ],
+   "anio": 2026,
+   "directores": [
+    "László Nemes"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "nagi-notes-2026": {
+   "titulo_letterboxd": "Nagi Notes",
+   "titulos_alt": [
+    "ナギダイアリー"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Koji Fukada"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "paper-tiger-2026": {
+   "titulo_letterboxd": "Paper Tiger",
+   "titulos_alt": [
+    "Paper Tiger"
+   ],
+   "anio": 2026,
+   "directores": [
+    "James Gray"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 26",
+     "peso": 3
+    }
+   ]
+  },
+  "parallel-tales-2026": {
+   "titulo_letterboxd": "Parallel Tales",
+   "titulos_alt": [
+    "Histoires Parallèles"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Asghar Farhadi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "sheep-in-the-box-2026": {
+   "titulo_letterboxd": "Sheep in the Box",
+   "titulos_alt": [
+    "箱の中の羊"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Hirokazu Kore-eda"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-unknown-2026": {
+   "titulo_letterboxd": "The Unknown",
+   "titulos_alt": [
+    "L'Inconnue"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Arthur Harari"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 28",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 8",
+     "peso": 3
+    }
+   ]
+  },
+  "a-woman-s-life-2026": {
+   "titulo_letterboxd": "A Woman's Life",
+   "titulos_alt": [
+    "La Vie d'une Femme"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Charline Bourgeois-Tacquet"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "alpha-2025": {
+   "titulo_letterboxd": "Alpha",
+   "titulos_alt": [
+    "Alpha"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Julia Ducournau"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "case-137-2025": {
+   "titulo_letterboxd": "Case 137",
+   "titulos_alt": [
+    "Dossier 137"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Dominik Moll"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "die-my-love-2025": {
+   "titulo_letterboxd": "Die My Love",
+   "titulos_alt": [
+    "Die My Love"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Lynne Ramsay"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "eagles-of-the-republic-2025": {
+   "titulo_letterboxd": "Eagles of the Republic",
+   "titulos_alt": [
+    "Eagles of the Republic"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Tarik Saleh"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "eddington-2025": {
+   "titulo_letterboxd": "Eddington",
+   "titulos_alt": [
+    "Eddington"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Ari Aster"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "fuori-2025": {
+   "titulo_letterboxd": "Fuori",
+   "titulos_alt": [
+    "Fuori"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Mario Martone"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-history-of-sound-2025": {
+   "titulo_letterboxd": "The History of Sound",
+   "titulos_alt": [
+    "The History of Sound"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Oliver Hermanus"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "it-was-just-an-accident-2025": {
+   "titulo_letterboxd": "It Was Just an Accident",
+   "titulos_alt": [
+    "یک تصادف ساده"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Jafar Panahi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Palme d'Or",
+     "peso": 5
+    }
+   ]
+  },
+  "the-little-sister-2025": {
+   "titulo_letterboxd": "The Little Sister",
+   "titulos_alt": [
+    "La Petite Dernière"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Hafsia Herzi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Best Actress",
+     "peso": 4
+    }
+   ]
+  },
+  "the-mastermind-2025": {
+   "titulo_letterboxd": "The Mastermind",
+   "titulos_alt": [
+    "The Mastermind"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kelly Reichardt"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 3",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 4",
+     "peso": 3
+    }
+   ]
+  },
+  "nouvelle-vague-2025": {
+   "titulo_letterboxd": "Nouvelle Vague",
+   "titulos_alt": [
+    "Nouvelle Vague"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Richard Linklater"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 28",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 8",
+     "peso": 3
+    }
+   ]
+  },
+  "the-phoenician-scheme-2025": {
+   "titulo_letterboxd": "The Phoenician Scheme",
+   "titulos_alt": [
+    "The Phoenician Scheme"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Wes Anderson"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "renoir-2025": {
+   "titulo_letterboxd": "Renoir",
+   "titulos_alt": [
+    "ルノワール"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Chie Hayakawa"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "resurrection-2025": {
+   "titulo_letterboxd": "Resurrection",
+   "titulos_alt": [
+    "狂野时代"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Bi Gan"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Prix Spécial",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 10",
+     "peso": 3
+    }
+   ]
+  },
+  "romeria-2025": {
+   "titulo_letterboxd": "Romería",
+   "titulos_alt": [
+    "Romería"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Carla Simón"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-secret-agent-2025": {
+   "titulo_letterboxd": "The Secret Agent",
+   "titulos_alt": [
+    "O Agente Secreto"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kleber Mendonça Filho"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Best Actor",
+     "peso": 4
+    },
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 23",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 5",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 4",
+     "peso": 3
+    }
+   ]
+  },
+  "sentimental-value-2025": {
+   "titulo_letterboxd": "Sentimental Value",
+   "titulos_alt": [
+    "Affeksjonsverdi"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Joachim Trier"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Grand Prix",
+     "peso": 4
+    },
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 11",
+     "peso": 3
+    }
+   ]
+  },
+  "sirat-2025": {
+   "titulo_letterboxd": "Sirāt",
+   "titulos_alt": [
+    "Sirāt"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Oliver Laxe"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Jury Prize",
+     "peso": 4
+    },
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 4",
+     "peso": 3
+    }
+   ]
+  },
+  "sound-of-falling-2025": {
+   "titulo_letterboxd": "Sound of Falling",
+   "titulos_alt": [
+    "In die Sonne schauen"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Mascha Schilinski"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "two-prosecutors-2025": {
+   "titulo_letterboxd": "Two Prosecutors",
+   "titulos_alt": [
+    "Два прокурора"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Sergei Loznitsa"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "woman-and-child-2025": {
+   "titulo_letterboxd": "Woman and Child",
+   "titulos_alt": [
+    "زن و بچه"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Saeed Roustayi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "young-mothers-2025": {
+   "titulo_letterboxd": "Young Mothers",
+   "titulos_alt": [
+    "Jeunes mères"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Jean-Pierre",
+    "Luc Dardenne"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2025",
+     "detalle": "Best Screenplay",
+     "peso": 4
+    }
+   ]
+  },
+  "back-to-buenos-aires-2026": {
+   "titulo_letterboxd": "Back to Buenos Aires",
+   "titulos_alt": [
+    "Ritorno a Buenos Aires"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Marco Bechis"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "a-bit-of-light-2026": {
+   "titulo_letterboxd": "A Bit of Light",
+   "titulos_alt": [
+    "کمی نور"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Ali Asgari"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "bucking-fastard-2026": {
+   "titulo_letterboxd": "Bucking Fastard",
+   "titulos_alt": [
+    "Bucking Fastard"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Werner Herzog"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "bunker-2026": {
+   "titulo_letterboxd": "Bunker",
+   "titulos_alt": [
+    "Bunker"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Florian Zeller"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "company-2026": {
+   "titulo_letterboxd": "Company",
+   "titulos_alt": [
+    "Company"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Casey Affleck"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "dau-2026": {
+   "titulo_letterboxd": "DAU",
+   "titulos_alt": [
+    "DAU"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Ilya Khrzhanovsky"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Silver Lion",
+     "peso": 4
+    }
+   ]
+  },
+  "the-echo-chamber-2026": {
+   "titulo_letterboxd": "The Echo Chamber",
+   "titulos_alt": [
+    "The Echo Chamber"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Andrea Pallaoro"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-fire-within-you-2026": {
+   "titulo_letterboxd": "The Fire Within You",
+   "titulos_alt": [
+    "Il fuoco che ti porti dentro"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Edoardo De Angelis"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "a-good-little-soldier-2026": {
+   "titulo_letterboxd": "A Good Little Soldier",
+   "titulos_alt": [
+    "Un bon petit soldat"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Stéphane Brizé"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Best Screenplay",
+     "peso": 4
+    }
+   ]
+  },
+  "ink-2026": {
+   "titulo_letterboxd": "Ink",
+   "titulos_alt": [
+    "Ink"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Danny Boyle"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "it-will-happen-tonight-2026": {
+   "titulo_letterboxd": "It Will Happen Tonight",
+   "titulos_alt": [
+    "Succederà questa notte"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Nanni Moretti"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "look-back-2026": {
+   "titulo_letterboxd": "Look Back",
+   "titulos_alt": [
+    "ルックバック"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Hirokazu Kore-eda"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "mr-nelson-did-you-kill-people-2026": {
+   "titulo_letterboxd": "Mr. Nelson, Did You Kill People?",
+   "titulos_alt": [
+    "ネルソンさん、あなたは人を殺しましたか？"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Shinya Tsukamoto"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "naza-2026": {
+   "titulo_letterboxd": "NAZA",
+   "titulos_alt": [
+    "NAZA"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Yuval Abraham",
+    "Rachel Szor"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Special Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "one-minute-to-midnight-2026": {
+   "titulo_letterboxd": "One Minute to Midnight",
+   "titulos_alt": [
+    "Un peu avant minuit"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Nicolas Pariser"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "a-place-to-heal-2026": {
+   "titulo_letterboxd": "A Place to Heal",
+   "titulos_alt": [
+    "15/18"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Cédric Kahn"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Marcello Mastroianni Award",
+     "peso": 4
+    }
+   ]
+  },
+  "possible-love-2026": {
+   "titulo_letterboxd": "Possible Love",
+   "titulos_alt": [
+    "가능한 사랑"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Lee Chang-dong"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Grand Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "primetime-2026": {
+   "titulo_letterboxd": "Primetime",
+   "titulos_alt": [
+    "Primetime"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Lance Oppenheim"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-spiral-2026": {
+   "titulo_letterboxd": "The Spiral",
+   "titulos_alt": [
+    "L'estranea"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Paolo Strippoli"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "wild-horse-nine-2026": {
+   "titulo_letterboxd": "Wild Horse Nine",
+   "titulos_alt": [
+    "Wild Horse Nine"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Martin McDonagh"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Volpi Cup for Best Actor",
+     "peso": 4
+    }
+   ]
+  },
+  "woman-unknown-2026": {
+   "titulo_letterboxd": "Woman Unknown",
+   "titulos_alt": [
+    "Kvinde, ukendt"
+   ],
+   "anio": 2026,
+   "directores": [
+    "May el-Toukhy"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2026",
+     "detalle": "Volpi Cup for Best Actress",
+     "peso": 4
+    }
+   ]
+  },
+  "at-work-2025": {
+   "titulo_letterboxd": "At Work",
+   "titulos_alt": [
+    "À pied d'œuvre"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Valérie Donzelli"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Best Screenplay",
+     "peso": 4
+    }
+   ]
+  },
+  "below-the-clouds-2025": {
+   "titulo_letterboxd": "Below the Clouds",
+   "titulos_alt": [
+    "Sotto le nuvole"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Gianfranco Rosi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Special Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "bravo-bene-2025": {
+   "titulo_letterboxd": "Bravo Bene!",
+   "titulos_alt": [
+    "Un film fatto per Bene"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Franco Maresco"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "bugonia-2025": {
+   "titulo_letterboxd": "Bugonia",
+   "titulos_alt": [
+    "Bugonia"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Yorgos Lanthimos"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "duse-2025": {
+   "titulo_letterboxd": "Duse",
+   "titulos_alt": [
+    "Duse"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Pietro Marcello"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "elisa-2025": {
+   "titulo_letterboxd": "Elisa",
+   "titulos_alt": [
+    "Elisa — Io la volevo uccidere"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Leonardo Di Costanzo"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "father-mother-sister-brother-2025": {
+   "titulo_letterboxd": "Father Mother Sister Brother",
+   "titulos_alt": [
+    "Father Mother Sister Brother"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Jim Jarmusch"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Golden Lion",
+     "peso": 5
+    }
+   ]
+  },
+  "frankenstein-2025": {
+   "titulo_letterboxd": "Frankenstein",
+   "titulos_alt": [
+    "Frankenstein"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Guillermo del Toro"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "girl-2025": {
+   "titulo_letterboxd": "Girl",
+   "titulos_alt": [
+    "女孩"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Shu Qi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "la-grazia-2025": {
+   "titulo_letterboxd": "La grazia",
+   "titulos_alt": [
+    "La grazia"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Paolo Sorrentino"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Volpi Cup for Best Actor",
+     "peso": 4
+    }
+   ]
+  },
+  "a-house-of-dynamite-2025": {
+   "titulo_letterboxd": "A House of Dynamite",
+   "titulos_alt": [
+    "A House of Dynamite"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kathryn Bigelow"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "jay-kelly-2025": {
+   "titulo_letterboxd": "Jay Kelly",
+   "titulos_alt": [
+    "Jay Kelly"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Noah Baumbach"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "no-other-choice-2025": {
+   "titulo_letterboxd": "No Other Choice",
+   "titulos_alt": [
+    "어쩔수가없다"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Park Chan-wook"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 15",
+     "peso": 3
+    }
+   ]
+  },
+  "orphan-2025": {
+   "titulo_letterboxd": "Orphan",
+   "titulos_alt": [
+    "Árva"
+   ],
+   "anio": 2025,
+   "directores": [
+    "László Nemes"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "silent-friend-2025": {
+   "titulo_letterboxd": "Silent Friend",
+   "titulos_alt": [
+    "Stille Freundin"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Ildikó Enyedi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Marcello Mastroianni Award",
+     "peso": 4
+    }
+   ]
+  },
+  "the-smashing-machine-2025": {
+   "titulo_letterboxd": "The Smashing Machine",
+   "titulos_alt": [
+    "The Smashing Machine"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Benny Safdie"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Silver Lion",
+     "peso": 4
+    }
+   ]
+  },
+  "the-stranger-2025": {
+   "titulo_letterboxd": "The Stranger",
+   "titulos_alt": [
+    "L'Étranger"
+   ],
+   "anio": 2025,
+   "directores": [
+    "François Ozon"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-sun-rises-on-us-all-2025": {
+   "titulo_letterboxd": "The Sun Rises on Us All",
+   "titulos_alt": [
+    "日掛中天"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Cai Shangjun"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Volpi Cup for Best Actress",
+     "peso": 4
+    }
+   ]
+  },
+  "the-testament-of-ann-lee-2025": {
+   "titulo_letterboxd": "The Testament of Ann Lee",
+   "titulos_alt": [
+    "The Testament of Ann Lee"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Mona Fastvold"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-voice-of-hind-rajab-2025": {
+   "titulo_letterboxd": "The Voice of Hind Rajab",
+   "titulos_alt": [
+    "صوت هند رجب"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kaouther Ben Hania"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Grand Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "the-wizard-of-the-kremlin-2025": {
+   "titulo_letterboxd": "The Wizard of the Kremlin",
+   "titulos_alt": [
+    "Le mage du Kremlin"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Olivier Assayas"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "at-the-sea-2026": {
+   "titulo_letterboxd": "At the Sea",
+   "titulos_alt": [
+    "At the Sea"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Kornél Mundruczó"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "dao-2026": {
+   "titulo_letterboxd": "Dao",
+   "titulos_alt": [
+    "Dao"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Alain Gomis"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 24",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 2",
+     "peso": 3
+    }
+   ]
+  },
+  "dust-2026": {
+   "titulo_letterboxd": "Dust",
+   "titulos_alt": [
+    "Dust"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Anke Blondé"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "everybody-digs-bill-evans-2026": {
+   "titulo_letterboxd": "Everybody Digs Bill Evans",
+   "titulos_alt": [
+    "Everybody Digs Bill Evans"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Grant Gee"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Silver Bear for Best Director",
+     "peso": 4
+    }
+   ]
+  },
+  "home-stories-2026": {
+   "titulo_letterboxd": "Home Stories",
+   "titulos_alt": [
+    "Etwas ganz Besonderes"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Eva Trobisch"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "in-a-whisper-2026": {
+   "titulo_letterboxd": "In a Whisper",
+   "titulos_alt": [
+    "À voix basse"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Leyla Bouzid"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "josephine-2026": {
+   "titulo_letterboxd": "Josephine",
+   "titulos_alt": [
+    "Josephine"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Beth de Araújo"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-loneliest-man-in-town-2026": {
+   "titulo_letterboxd": "The Loneliest Man in Town",
+   "titulos_alt": [
+    "Wiener Blues – The Loneliest Man in Town"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Tizza Covi",
+    "Rainer Frimmel"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "flies-2026": {
+   "titulo_letterboxd": "Flies",
+   "titulos_alt": [
+    "Moscas"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Fernando Eimbcke"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "my-wife-cries-2026": {
+   "titulo_letterboxd": "My Wife Cries",
+   "titulos_alt": [
+    "Meine Frau weint"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Angela Schanelec"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "a-new-dawn-2026": {
+   "titulo_letterboxd": "A New Dawn",
+   "titulos_alt": [
+    "花緑青が明ける日に"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Yoshitoshi Shinomiya"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "nightborn-2026": {
+   "titulo_letterboxd": "Nightborn",
+   "titulos_alt": [
+    "Yön Lapsi"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Hanna Bergholm"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "nina-roza-2026": {
+   "titulo_letterboxd": "Nina Roza",
+   "titulos_alt": [
+    "Nina Roza"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Geneviève Dulude-De Celles"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Silver Bear for Best Screenplay",
+     "peso": 4
+    }
+   ]
+  },
+  "queen-at-sea-2026": {
+   "titulo_letterboxd": "Queen at Sea",
+   "titulos_alt": [
+    "Queen at Sea"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Lance Hammer"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Silver Bear for Best Supporting Performance",
+     "peso": 4
+    }
+   ]
+  },
+  "rose-2026": {
+   "titulo_letterboxd": "Rose",
+   "titulos_alt": [
+    "Rose"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Markus Schleinzer"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Silver Bear for Best Leading Performance",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 50",
+     "peso": 3
+    }
+   ]
+  },
+  "rosebush-pruning-2026": {
+   "titulo_letterboxd": "Rosebush Pruning",
+   "titulos_alt": [
+    "Rosebush Pruning"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Karim Aïnouz"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "soumsoum-the-night-of-the-stars-2026": {
+   "titulo_letterboxd": "Soumsoum, the Night of the Stars",
+   "titulos_alt": [
+    "Soumsoum, la nuit des astres"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Mahamat-Saleh Haroun"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "salvation-2026": {
+   "titulo_letterboxd": "Salvation",
+   "titulos_alt": [
+    "Kurtuluş"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Emin Alper"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Silver Bear Grand Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "yellow-letters-2026": {
+   "titulo_letterboxd": "Yellow Letters",
+   "titulos_alt": [
+    "Gelbe Briefe"
+   ],
+   "anio": 2026,
+   "directores": [
+    "İlker Çatak"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Golden Bear",
+     "peso": 5
+    }
+   ]
+  },
+  "we-are-all-strangers-2026": {
+   "titulo_letterboxd": "We Are All Strangers",
+   "titulos_alt": [
+    "我们不是陌生人"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Anthony Chen"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "wolfram-2026": {
+   "titulo_letterboxd": "Wolfram",
+   "titulos_alt": [
+    "Wolfram"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Warwick Thornton"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "yo-love-is-a-rebellious-bird-2026": {
+   "titulo_letterboxd": "Yo (Love Is a Rebellious Bird)",
+   "titulos_alt": [
+    "Yo (Love Is a Rebellious Bird)"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Anna Fitch",
+    "Banker White"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Silver Bear for Outstanding Artistic Contribution",
+     "peso": 4
+    }
+   ]
+  },
+  "ari-2025": {
+   "titulo_letterboxd": "Ari",
+   "titulos_alt": [
+    "Ari"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Léonor Serraille"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "blue-moon-2025": {
+   "titulo_letterboxd": "Blue Moon",
+   "titulos_alt": [
+    "Blue Moon"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Richard Linklater"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Silver Bear for Best Supporting Performance",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 20",
+     "peso": 3
+    }
+   ]
+  },
+  "the-blue-trail-2025": {
+   "titulo_letterboxd": "The Blue Trail",
+   "titulos_alt": [
+    "O Último Azul"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Gabriel Mascaro"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Silver Bear Grand Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "dreams-2025": {
+   "titulo_letterboxd": "Dreams",
+   "titulos_alt": [
+    "Dreams"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Michel Franco"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "dreams-sex-love-2025": {
+   "titulo_letterboxd": "Dreams (Sex Love)",
+   "titulos_alt": [
+    "Drømmer"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Dag Johan Haugerud"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Golden Bear",
+     "peso": 5
+    }
+   ]
+  },
+  "girls-on-wire-2025": {
+   "titulo_letterboxd": "Girls on Wire",
+   "titulos_alt": [
+    "想飞的女孩"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Vivian Qu"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "hot-milk-2025": {
+   "titulo_letterboxd": "Hot Milk",
+   "titulos_alt": [
+    "Hot Milk"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Rebecca Lenkiewicz"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-ice-tower-2025": {
+   "titulo_letterboxd": "The Ice Tower",
+   "titulos_alt": [
+    "La Tour de Glace"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Lucile Hadžihalilović"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Silver Bear for Outstanding Artistic Contribution",
+     "peso": 4
+    }
+   ]
+  },
+  "if-i-had-legs-i-d-kick-you-2025": {
+   "titulo_letterboxd": "If I Had Legs I'd Kick You",
+   "titulos_alt": [
+    "If I Had Legs I'd Kick You"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Mary Bronstein"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Silver Bear for Best Leading Performance",
+     "peso": 4
+    }
+   ]
+  },
+  "kontinental-25-2025": {
+   "titulo_letterboxd": "Kontinental '25",
+   "titulos_alt": [
+    "Kontinental '25"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Radu Jude"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Silver Bear for Best Screenplay",
+     "peso": 4
+    }
+   ]
+  },
+  "living-the-land-2025": {
+   "titulo_letterboxd": "Living the Land",
+   "titulos_alt": [
+    "生息之地"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Huo Meng"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Silver Bear for Best Director",
+     "peso": 4
+    }
+   ]
+  },
+  "the-message-2025": {
+   "titulo_letterboxd": "The Message",
+   "titulos_alt": [
+    "El mensaje"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Iván Fund"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Silver Bear Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "mother-s-baby-2025": {
+   "titulo_letterboxd": "Mother's Baby",
+   "titulos_alt": [
+    "Mother's Baby"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Johanna Moder"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "reflection-in-a-dead-diamond-2025": {
+   "titulo_letterboxd": "Reflection in a Dead Diamond",
+   "titulos_alt": [
+    "Reflet dans un diamant mort"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kateryna Gornostai |Hélène Cattet",
+    "Bruno Forzani"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-safe-house-2025": {
+   "titulo_letterboxd": "The Safe House",
+   "titulos_alt": [
+    "La cache"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Lionel Baier"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "timestamp-2025": {
+   "titulo_letterboxd": "Timestamp",
+   "titulos_alt": [
+    "Стрічка часу"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kateryna Gornostai"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "what-marielle-knows-2025": {
+   "titulo_letterboxd": "What Marielle Knows",
+   "titulos_alt": [
+    "Was Marielle weiß"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Frédéric Hambalek"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "what-does-that-nature-say-to-you-2025": {
+   "titulo_letterboxd": "What Does That Nature Say to You",
+   "titulos_alt": [
+    "그 자연이 네게 뭐라고 하니"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Hong Sang-soo"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "yunan-2025": {
+   "titulo_letterboxd": "Yunan",
+   "titulos_alt": [
+    "يونان"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Ameer Fakher Eldin"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "5-more-minutes-2026": {
+   "titulo_letterboxd": "5 More Minutes",
+   "titulos_alt": [
+    "5 minutos más"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Javier Ruiz Caldera"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Silver Shell for Best Supporting Performance",
+     "peso": 4
+    }
+   ]
+  },
+  "the-bad-father-2026": {
+   "titulo_letterboxd": "The Bad Father",
+   "titulos_alt": [
+    "El mal padre"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Roberto Bueso"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "border-2026": {
+   "titulo_letterboxd": "Border",
+   "titulos_alt": [
+    "边境"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Ah Biao"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Special Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "brace-your-heart-2026": {
+   "titulo_letterboxd": "Brace Your Heart",
+   "titulos_alt": [
+    "Garrat du váimmu"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Amanda Kernell"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Silver Shell for Best Director",
+     "peso": 4
+    }
+   ]
+  },
+  "the-debut-2026": {
+   "titulo_letterboxd": "The Debut",
+   "titulos_alt": [
+    "The Debut"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Jesse Eisenberg"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "ghost-song-2026": {
+   "titulo_letterboxd": "Ghost Song",
+   "titulos_alt": [
+    "Geister"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Fatih Akin"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "glaxo-2026": {
+   "titulo_letterboxd": "Glaxo",
+   "titulos_alt": [
+    "Glaxo"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Benjamín Naishtat"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "growth-of-the-soil-2026": {
+   "titulo_letterboxd": "Growth of the Soil",
+   "titulos_alt": [
+    "Markens Grøde"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Hans Petter Moland"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Jury Prize for Best Cinematography",
+     "peso": 4
+    }
+   ]
+  },
+  "in-my-father-s-room-2026": {
+   "titulo_letterboxd": "In My Father's Room",
+   "titulos_alt": [
+    "無用の人"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Maha Harada"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "krux-2026": {
+   "titulo_letterboxd": "Krux",
+   "titulos_alt": [
+    "Krux"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Tony Vahl"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "milo-2026": {
+   "titulo_letterboxd": "Milo",
+   "titulos_alt": [
+    "7:40 ce matin-là"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Nicole Garcia"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "les-miserables-2026": {
+   "titulo_letterboxd": "Les Misérables",
+   "titulos_alt": [
+    "Les Misérables"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Fred Cavayé"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "my-sad-dead-2026": {
+   "titulo_letterboxd": "My Sad Dead",
+   "titulos_alt": [
+    "Mis muertos tristes"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Pablo Larraín"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "on-behalf-of-my-son-2026": {
+   "titulo_letterboxd": "On Behalf of My Son",
+   "titulos_alt": [
+    "Vicentina pede disculpas"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Gabriel Martins"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "saints-2026": {
+   "titulo_letterboxd": "Saints",
+   "titulos_alt": [
+    "Sants"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Mikel Gurrea"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "tender-loving-care-2026": {
+   "titulo_letterboxd": "Tender Loving Care",
+   "titulos_alt": [
+    "Tender Loving Care"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Mike Leigh"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Jury Prize for Best Screenplay",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 7",
+     "peso": 3
+    }
+   ]
+  },
+  "what-remains-2026": {
+   "titulo_letterboxd": "What Remains",
+   "titulos_alt": [
+    "Artakalan"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Yeşim Ustaoğlu"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-castle-2026": {
+   "titulo_letterboxd": "The Castle",
+   "titulos_alt": [
+    "El castillo"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Elena Martín Gimeno",
+    "Sandra Romero"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "le-faux-soir-2026": {
+   "titulo_letterboxd": "Le Faux Soir",
+   "titulos_alt": [
+    "Le Faux Soir"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Michaël R. Roskam"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "heart-of-the-beast-2026": {
+   "titulo_letterboxd": "Heart of the Beast",
+   "titulos_alt": [
+    "Heart of the Beast"
+   ],
+   "anio": 2026,
+   "directores": [
+    "David Ayer"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "bajani-2026": {
+   "titulo_letterboxd": "Bajañí",
+   "titulos_alt": [
+    "Bajañí"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Fernando Trueba"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "beyond-society-2026": {
+   "titulo_letterboxd": "Beyond Society",
+   "titulos_alt": [
+    "Más allá de la sociedad"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Carlos Torres"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-harvester-2026": {
+   "titulo_letterboxd": "The Harvester",
+   "titulos_alt": [
+    "Sacamantecas"
+   ],
+   "anio": 2026,
+   "directores": [
+    "David Pérez Sañudo"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-last-goodbye-2026": {
+   "titulo_letterboxd": "The Last Goodbye",
+   "titulos_alt": [
+    "Azken agurra"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Koldo Almandoz"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "pray-for-us-2026": {
+   "titulo_letterboxd": "Pray for Us",
+   "titulos_alt": [
+    "Ruega por nosotras"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Daniel Monzón"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "27-nights-2025": {
+   "titulo_letterboxd": "27 Nights",
+   "titulos_alt": [
+    "27 noches"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Daniel Hendler"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "ballad-of-a-small-player-2025": {
+   "titulo_letterboxd": "Ballad of a Small Player",
+   "titulos_alt": [
+    "Ballad of a Small Player"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Edward Berger"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "belen-2025": {
+   "titulo_letterboxd": "Belén",
+   "titulos_alt": [
+    "Belén"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Dolores Fonzi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Silver Shell for Best Supporting Performance",
+     "peso": 4
+    }
+   ]
+  },
+  "couture-2025": {
+   "titulo_letterboxd": "Couture",
+   "titulos_alt": [
+    "Couture"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Alice Winocour"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-currents-2025": {
+   "titulo_letterboxd": "The Currents",
+   "titulos_alt": [
+    "Las corrientes"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Milagros Mumenthaler"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "the-fence-2025": {
+   "titulo_letterboxd": "The Fence",
+   "titulos_alt": [
+    "Le Cri des Gardes"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Claire Denis"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "franz-2025": {
+   "titulo_letterboxd": "Franz",
+   "titulos_alt": [
+    "Franz"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Agnieszka Holland"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "good-valley-stories-2025": {
+   "titulo_letterboxd": "Good Valley Stories",
+   "titulos_alt": [
+    "Historias del buen valle"
+   ],
+   "anio": 2025,
+   "directores": [
+    "José Luis Guerin"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Special Jury Prize",
+     "peso": 4
+    }
+   ]
+  },
+  "her-heart-beats-in-its-cage-2025": {
+   "titulo_letterboxd": "Her Heart Beats in Its Cage",
+   "titulos_alt": [
+    "监狱来的妈妈"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Xiaoyu Qin"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Silver Shell for Best Leading Performance",
+     "peso": 4
+    }
+   ]
+  },
+  "maspalomas-2025": {
+   "titulo_letterboxd": "Maspalomas",
+   "titulos_alt": [
+    "Maspalomas"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Jose Mari Goenaga",
+    "Aitor Arregi"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Silver Shell for Best Leading Performance",
+     "peso": 4
+    },
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "nuremberg-2025": {
+   "titulo_letterboxd": "Nuremberg",
+   "titulos_alt": [
+    "Nuremberg"
+   ],
+   "anio": 2025,
+   "directores": [
+    "James Vanderbilt"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "sai-disaster-2025": {
+   "titulo_letterboxd": "SAI: disaster",
+   "titulos_alt": [
+    "災 劇場版"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kentaro Hirase",
+    "Yutaro Seki"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "six-days-in-spring-2025": {
+   "titulo_letterboxd": "Six Days in Spring",
+   "titulos_alt": [
+    "Six jours ce printemps-là"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Joachim Lafosse"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Jury Prize for Best Screenplay",
+     "peso": 4
+    }
+   ]
+  },
+  "sundays-2025": {
+   "titulo_letterboxd": "Sundays",
+   "titulos_alt": [
+    "Los domingos"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Alauda Ruiz de Azúa"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Golden Shell",
+     "peso": 5
+    },
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2026",
+     "detalle": "Ganadora: mejor película",
+     "peso": 5
+    }
+   ]
+  },
+  "los-tigres-2025": {
+   "titulo_letterboxd": "Los Tigres",
+   "titulos_alt": [
+    "Los Tigres"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Alberto Rodríguez"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Jury Prize for Best Cinematography",
+     "peso": 4
+    }
+   ]
+  },
+  "two-pianos-2025": {
+   "titulo_letterboxd": "Two Pianos",
+   "titulos_alt": [
+    "Deux pianos"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Arnaud Desplechin"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "ungrateful-beings-2025": {
+   "titulo_letterboxd": "Ungrateful Beings",
+   "titulos_alt": [
+    "Nevděčné bytosti"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Olmo Omerzu"
+   ],
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ]
+  },
+  "one-battle-after-another-2025": {
+   "titulo_letterboxd": "One Battle After Another",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Ganadora: mejor película",
+     "peso": 5
+    }
+   ]
+  },
+  "f1-2025": {
+   "titulo_letterboxd": "F1",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "hamnet-2025": {
+   "titulo_letterboxd": "Hamnet",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "marty-supreme-2025": {
+   "titulo_letterboxd": "Marty Supreme",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "sinners-2025": {
+   "titulo_letterboxd": "Sinners",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 2",
+     "peso": 3
+    }
+   ]
+  },
+  "train-dreams-2025": {
+   "titulo_letterboxd": "Train Dreams",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "anora-2024": {
+   "titulo_letterboxd": "Anora",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Ganadora: mejor película",
+     "peso": 5
+    }
+   ]
+  },
+  "the-brutalist-2024": {
+   "titulo_letterboxd": "The Brutalist",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "a-complete-unknown-2024": {
+   "titulo_letterboxd": "A Complete Unknown",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "conclave-2024": {
+   "titulo_letterboxd": "Conclave",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "dune-part-two-2024": {
+   "titulo_letterboxd": "Dune: Part Two",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "emilia-perez-2024": {
+   "titulo_letterboxd": "Emilia Pérez",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "i-m-still-here-2024": {
+   "titulo_letterboxd": "I'm Still Here",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "nickel-boys-2024": {
+   "titulo_letterboxd": "Nickel Boys",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "the-substance-2024": {
+   "titulo_letterboxd": "The Substance",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "wicked-2024": {
+   "titulo_letterboxd": "Wicked",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Óscar 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "the-dinner-2025": {
+   "titulo_letterboxd": "The Dinner",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "deaf-2025": {
+   "titulo_letterboxd": "Deaf",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "the-47-2024": {
+   "titulo_letterboxd": "The 47",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2025",
+     "detalle": "Ganadora: mejor película",
+     "peso": 5
+    }
+   ]
+  },
+  "undercover-2024": {
+   "titulo_letterboxd": "Undercover",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2025",
+     "detalle": "Ganadora: mejor película",
+     "peso": 5
+    }
+   ]
+  },
+  "a-house-on-fire-2024": {
+   "titulo_letterboxd": "A House on Fire",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "the-blue-star-2024": {
+   "titulo_letterboxd": "The Blue Star",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "saturn-return-2024": {
+   "titulo_letterboxd": "Saturn Return",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2025",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ]
+  },
+  "you-can-see-everything": {
+   "titulo_letterboxd": "You Can See Everything",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Nathan Fielder",
+    "Lance Oppenheim"
+   ],
+   "tmdb": 1765072,
+   "imdb": "tt45368240",
+   "letterboxd": "you-can-see-everything",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 3",
+     "peso": 3
+    }
+   ]
+  },
+  "la-gradiva": {
+   "titulo_letterboxd": "La Gradiva",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Marine Atlan"
+   ],
+   "tmdb": 1154730,
+   "imdb": "tt36107185",
+   "letterboxd": "la-gradiva",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 4",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 3",
+     "peso": 3
+    }
+   ]
+  },
+  "possible-love": {
+   "titulo_letterboxd": "Possible Love",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Lee Chang-dong"
+   ],
+   "tmdb": 1483525,
+   "imdb": "tt37803364",
+   "letterboxd": "possible-love",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 5",
+     "peso": 3
+    }
+   ]
+  },
+  "naza": {
+   "titulo_letterboxd": "NAZA",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Yuval Abraham",
+    "Rachel Szor"
+   ],
+   "tmdb": 1755291,
+   "imdb": "tt44766123",
+   "letterboxd": "naza",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 6",
+     "peso": 3
+    }
+   ]
+  },
+  "teenage-sex-and-death-at-camp-miasma": {
+   "titulo_letterboxd": "Teenage Sex and Death at Camp Miasma",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Jane Schoenbrun"
+   ],
+   "tmdb": 1240889,
+   "imdb": "tt35298123",
+   "letterboxd": "teenage-sex-and-death-at-camp-miasma",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 8",
+     "peso": 3
+    }
+   ]
+  },
+  "the-invite-2026": {
+   "titulo_letterboxd": "The Invite",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Olivia Wilde"
+   ],
+   "tmdb": 950028,
+   "imdb": "tt14173636",
+   "letterboxd": "the-invite-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 9",
+     "peso": 3
+    }
+   ]
+  },
+  "la-bola-negra": {
+   "titulo_letterboxd": "La Bola Negra",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Javier Ambrossi",
+    "Javier Calvo"
+   ],
+   "tmdb": 1422041,
+   "imdb": "tt35511966",
+   "letterboxd": "la-bola-negra",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 10",
+     "peso": 3
+    }
+   ]
+  },
+  "everytime": {
+   "titulo_letterboxd": "Everytime",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Sandra Wollner"
+   ],
+   "tmdb": 1655419,
+   "imdb": "tt41592057",
+   "letterboxd": "everytime",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 11",
+     "peso": 3
+    }
+   ]
+  },
+  "once-upon-a-time-in-harlem": {
+   "titulo_letterboxd": "Once Upon a Time in Harlem",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "David Greaves",
+    "William Greaves"
+   ],
+   "tmdb": 1596300,
+   "imdb": "tt39163347",
+   "letterboxd": "once-upon-a-time-in-harlem",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 12",
+     "peso": 3
+    }
+   ]
+  },
+  "blue-heron": {
+   "titulo_letterboxd": "Blue Heron",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Sophy Romvari"
+   ],
+   "tmdb": 1184941,
+   "imdb": "tt32252801",
+   "letterboxd": "blue-heron",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 13",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 17",
+     "peso": 3
+    }
+   ]
+  },
+  "obsession-2025": {
+   "titulo_letterboxd": "Obsession",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Curry Barker"
+   ],
+   "tmdb": 1339713,
+   "imdb": "tt37287335",
+   "letterboxd": "obsession-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 14",
+     "peso": 3
+    }
+   ]
+  },
+  "the-odyssey-2026": {
+   "titulo_letterboxd": "The Odyssey",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "tmdb": 1368337,
+   "imdb": "tt33764258",
+   "letterboxd": "the-odyssey-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 15",
+     "peso": 3
+    }
+   ]
+  },
+  "the-dreamed-adventure": {
+   "titulo_letterboxd": "The Dreamed Adventure",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Valeska Grisebach"
+   ],
+   "tmdb": 1013822,
+   "imdb": "tt21188986",
+   "letterboxd": "the-dreamed-adventure",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 17",
+     "peso": 3
+    }
+   ]
+  },
+  "backrooms-2026": {
+   "titulo_letterboxd": "Backrooms",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Kane Parsons"
+   ],
+   "tmdb": 1083381,
+   "imdb": "tt26657236",
+   "letterboxd": "backrooms-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 18",
+     "peso": 3
+    }
+   ]
+  },
+  "coyote-vs-acme": {
+   "titulo_letterboxd": "Coyote vs. Acme",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Dave Green"
+   ],
+   "tmdb": 1204680,
+   "imdb": "tt1756855",
+   "letterboxd": "coyote-vs-acme",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 19",
+     "peso": 3
+    }
+   ]
+  },
+  "chronovisor": {
+   "titulo_letterboxd": "Chronovisor",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Kevin Walker",
+    "Jack Auen"
+   ],
+   "tmdb": 1599181,
+   "imdb": "tt39196981",
+   "letterboxd": "chronovisor",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 20",
+     "peso": 3
+    }
+   ]
+  },
+  "rose-of-nevada": {
+   "titulo_letterboxd": "Rose of Nevada",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Mark Jenkin"
+   ],
+   "tmdb": 1399525,
+   "imdb": "tt35674521",
+   "letterboxd": "rose-of-nevada",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 21",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 22",
+     "peso": 3
+    }
+   ]
+  },
+  "digger-2026": {
+   "titulo_letterboxd": "Digger",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Alejandro G. Iñárritu"
+   ],
+   "tmdb": 1248832,
+   "imdb": "tt31450459",
+   "letterboxd": "digger-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 22",
+     "peso": 3
+    }
+   ]
+  },
+  "i-see-buildings-fall-like-lightning": {
+   "titulo_letterboxd": "I See Buildings Fall Like Lightning",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Clio Barnard"
+   ],
+   "tmdb": 1455247,
+   "imdb": "tt38991615",
+   "letterboxd": "i-see-buildings-fall-like-lightning",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 25",
+     "peso": 3
+    }
+   ]
+  },
+  "queen-at-sea": {
+   "titulo_letterboxd": "Queen at Sea",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Lance Hammer"
+   ],
+   "tmdb": 1021848,
+   "imdb": "tt27541205",
+   "letterboxd": "queen-at-sea",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 27",
+     "peso": 3
+    }
+   ]
+  },
+  "my-undesirable-friends-part-ii-exile": {
+   "titulo_letterboxd": "My Undesirable Friends: Part II - Exile",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Julia Loktev"
+   ],
+   "tmdb": 1594307,
+   "imdb": "tt39317981",
+   "letterboxd": "my-undesirable-friends-part-ii-exile",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 29",
+     "peso": 3
+    }
+   ]
+  },
+  "everybody-digs-bill-evans": {
+   "titulo_letterboxd": "Everybody Digs Bill Evans",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Grant Gee"
+   ],
+   "tmdb": 1378791,
+   "imdb": "tt34347792",
+   "letterboxd": "everybody-digs-bill-evans",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 30",
+     "peso": 3
+    }
+   ]
+  },
+  "nirvanna-the-band-the-show-the-movie": {
+   "titulo_letterboxd": "Nirvanna the Band the Show the Movie",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Matt Johnson"
+   ],
+   "tmdb": 1154538,
+   "imdb": "tt35522483",
+   "letterboxd": "nirvanna-the-band-the-show-the-movie",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 31",
+     "peso": 3
+    }
+   ]
+  },
+  "a-day-in-the-life-of-jo-chapter-phaedra": {
+   "titulo_letterboxd": "A Day in the Life of Jo: Chapter Phaedra",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Jacqueline Lentzou"
+   ],
+   "tmdb": 1510542,
+   "imdb": "tt43704171",
+   "letterboxd": "a-day-in-the-life-of-jo-chapter-phaedra",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 32",
+     "peso": 3
+    }
+   ]
+  },
+  "28-years-later-the-bone-temple": {
+   "titulo_letterboxd": "28 Years Later: The Bone Temple",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Nia DaCosta"
+   ],
+   "tmdb": 1272837,
+   "imdb": "tt32141377",
+   "letterboxd": "28-years-later-the-bone-temple",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 33",
+     "peso": 3
+    }
+   ]
+  },
+  "castration-movie-chapter-iiiii-junior-ghosts": {
+   "titulo_letterboxd": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Louise Weard"
+   ],
+   "tmdb": 1636410,
+   "imdb": "tt40123429",
+   "letterboxd": "castration-movie-chapter-iiiii-junior-ghosts",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 34",
+     "peso": 3
+    }
+   ]
+  },
+  "life-of-jorge-luis-borges": {
+   "titulo_letterboxd": "Life of Jorge Luis Borges",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Mariano Llinás"
+   ],
+   "tmdb": 1736494,
+   "imdb": "tt43704443",
+   "letterboxd": "life-of-jorge-luis-borges",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 36",
+     "peso": 3
+    }
+   ]
+  },
+  "club-kid": {
+   "titulo_letterboxd": "Club Kid",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Jordan Firstman"
+   ],
+   "tmdb": 1585239,
+   "imdb": "tt38058097",
+   "letterboxd": "club-kid",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 37",
+     "peso": 3
+    }
+   ]
+  },
+  "disclosure-day": {
+   "titulo_letterboxd": "Disclosure Day",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "tmdb": 1275779,
+   "imdb": "tt15047880",
+   "letterboxd": "disclosure-day",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 38",
+     "peso": 3
+    }
+   ]
+  },
+  "project-hail-mary": {
+   "titulo_letterboxd": "Project Hail Mary",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "tmdb": 687163,
+   "imdb": "tt12042730",
+   "letterboxd": "project-hail-mary",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 39",
+     "peso": 3
+    }
+   ]
+  },
+  "resident-evil-2026": {
+   "titulo_letterboxd": "Resident Evil",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Zach Cregger"
+   ],
+   "tmdb": 1423191,
+   "imdb": "tt35538033",
+   "letterboxd": "resident-evil-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 40",
+     "peso": 3
+    }
+   ]
+  },
+  "two-prosecutors": {
+   "titulo_letterboxd": "Two Prosecutors",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Sergei Loznitsa"
+   ],
+   "tmdb": 1257406,
+   "imdb": "tt35521200",
+   "letterboxd": "two-prosecutors",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 41",
+     "peso": 3
+    }
+   ]
+  },
+  "wild-horse-nine": {
+   "titulo_letterboxd": "Wild Horse Nine",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Martin McDonagh"
+   ],
+   "tmdb": 891621,
+   "imdb": "tt15799564",
+   "letterboxd": "wild-horse-nine",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 42",
+     "peso": 3
+    }
+   ]
+  },
+  "wildwood-2026": {
+   "titulo_letterboxd": "Wildwood",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Travis Knight"
+   ],
+   "tmdb": 791523,
+   "imdb": "tt2056785",
+   "letterboxd": "wildwood-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 43",
+     "peso": 3
+    }
+   ]
+  },
+  "the-drama": {
+   "titulo_letterboxd": "The Drama",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Kristoffer Borgli"
+   ],
+   "tmdb": 1325734,
+   "imdb": "tt33071426",
+   "letterboxd": "the-drama",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 44",
+     "peso": 3
+    }
+   ]
+  },
+  "the-christophers": {
+   "titulo_letterboxd": "The Christophers",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Steven Soderbergh"
+   ],
+   "tmdb": 1400357,
+   "imdb": "tt34966562",
+   "letterboxd": "the-christophers",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 45",
+     "peso": 3
+    }
+   ]
+  },
+  "i-love-boosters": {
+   "titulo_letterboxd": "I Love Boosters",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Boots Riley"
+   ],
+   "tmdb": 1227877,
+   "imdb": "tt30827810",
+   "letterboxd": "i-love-boosters",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 46",
+     "peso": 3
+    }
+   ]
+  },
+  "my-wife-cries": {
+   "titulo_letterboxd": "My Wife Cries",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Angela Schanelec"
+   ],
+   "tmdb": 1152312,
+   "imdb": "tt34934816",
+   "letterboxd": "my-wife-cries",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 47",
+     "peso": 3
+    }
+   ]
+  },
+  "clarissa-2026": {
+   "titulo_letterboxd": "Clarissa",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Chuko Esiri",
+    "Arie Esiri"
+   ],
+   "tmdb": 1630464,
+   "imdb": "tt33335610",
+   "letterboxd": "clarissa-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 48",
+     "peso": 3
+    }
+   ]
+  },
+  "the-diary-of-a-chambermaid-2026": {
+   "titulo_letterboxd": "The Diary of a Chambermaid",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Radu Jude"
+   ],
+   "tmdb": 1472813,
+   "imdb": "tt38785098",
+   "letterboxd": "the-diary-of-a-chambermaid-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 49",
+     "peso": 3
+    }
+   ]
+  },
+  "one-battle-after-another": {
+   "titulo_letterboxd": "One Battle After Another",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Paul Thomas Anderson"
+   ],
+   "tmdb": 1054867,
+   "imdb": "tt30144839",
+   "letterboxd": "one-battle-after-another",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 1",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 2",
+     "peso": 3
+    }
+   ]
+  },
+  "it-was-just-an-accident": {
+   "titulo_letterboxd": "It Was Just an Accident",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Jafar Panahi"
+   ],
+   "tmdb": 1456349,
+   "imdb": "tt36491653",
+   "letterboxd": "it-was-just-an-accident",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 6",
+     "peso": 3
+    }
+   ]
+  },
+  "sorry-baby-2025": {
+   "titulo_letterboxd": "Sorry, Baby",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Eva Victor"
+   ],
+   "tmdb": 1205515,
+   "imdb": "tt32843349",
+   "letterboxd": "sorry-baby-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 7",
+     "peso": 3
+    }
+   ]
+  },
+  "weapons-2025": {
+   "titulo_letterboxd": "Weapons",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Zach Cregger"
+   ],
+   "tmdb": 1078605,
+   "imdb": "tt26581740",
+   "letterboxd": "weapons-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 8",
+     "peso": 3
+    }
+   ]
+  },
+  "dry-leaf": {
+   "titulo_letterboxd": "Dry Leaf",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Alexandre Koberidze"
+   ],
+   "tmdb": 1057888,
+   "imdb": "tt37537636",
+   "letterboxd": "dry-leaf",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 9",
+     "peso": 3
+    }
+   ]
+  },
+  "sound-of-falling": {
+   "titulo_letterboxd": "Sound of Falling",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Mascha Schilinski"
+   ],
+   "tmdb": 1221061,
+   "imdb": "tt28690468",
+   "letterboxd": "sound-of-falling",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 12",
+     "peso": 3
+    }
+   ]
+  },
+  "kontinental-25": {
+   "titulo_letterboxd": "Kontinental '25",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Radu Jude"
+   ],
+   "tmdb": 1410189,
+   "imdb": "tt35492581",
+   "letterboxd": "kontinental-25",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 13",
+     "peso": 3
+    }
+   ]
+  },
+  "misericordia-2024": {
+   "titulo_letterboxd": "Misericordia",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Alain Guiraudie"
+   ],
+   "tmdb": 1063574,
+   "imdb": "tt32085997",
+   "letterboxd": "misericordia-2024",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 14",
+     "peso": 3
+    }
+   ]
+  },
+  "pillion-2025": {
+   "titulo_letterboxd": "Pillion",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Harry Lighton"
+   ],
+   "tmdb": 1287141,
+   "imdb": "tt32321317",
+   "letterboxd": "pillion-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 16",
+     "peso": 3
+    }
+   ]
+  },
+  "the-ice-tower": {
+   "titulo_letterboxd": "The Ice Tower",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Lucile Hadžihalilović"
+   ],
+   "tmdb": 1143440,
+   "imdb": "tt28171985",
+   "letterboxd": "the-ice-tower",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 18",
+     "peso": 3
+    }
+   ]
+  },
+  "the-voice-of-hind-rajab": {
+   "titulo_letterboxd": "The Voice of Hind Rajab",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Kaouther Ben Hania"
+   ],
+   "tmdb": 1480382,
+   "imdb": "tt36943034",
+   "letterboxd": "the-voice-of-hind-rajab",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 19",
+     "peso": 3
+    }
+   ]
+  },
+  "a-house-of-dynamite": {
+   "titulo_letterboxd": "A House of Dynamite",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Kathryn Bigelow"
+   ],
+   "tmdb": 1290159,
+   "imdb": "tt32376165",
+   "letterboxd": "a-house-of-dynamite",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 21",
+     "peso": 3
+    }
+   ]
+  },
+  "afternoons-of-solitude": {
+   "titulo_letterboxd": "Afternoons of Solitude",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Albert Serra"
+   ],
+   "tmdb": 975324,
+   "imdb": "tt26245982",
+   "letterboxd": "afternoons-of-solitude",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 23",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 1",
+     "peso": 3
+    }
+   ]
+  },
+  "april-2024-1": {
+   "titulo_letterboxd": "April",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Dea Kulumbegashvili"
+   ],
+   "tmdb": 1064021,
+   "imdb": "tt31350080",
+   "letterboxd": "april-2024-1",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 24",
+     "peso": 3
+    }
+   ]
+  },
+  "eddington": {
+   "titulo_letterboxd": "Eddington",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Ari Aster"
+   ],
+   "tmdb": 648878,
+   "imdb": "tt31176520",
+   "letterboxd": "eddington",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 25",
+     "peso": 3
+    }
+   ]
+  },
+  "if-i-had-legs-id-kick-you": {
+   "titulo_letterboxd": "If I Had Legs I'd Kick You",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Mary Bronstein"
+   ],
+   "tmdb": 1160360,
+   "imdb": "tt18382850",
+   "letterboxd": "if-i-had-legs-id-kick-you",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 26",
+     "peso": 3
+    }
+   ]
+  },
+  "the-love-that-remains": {
+   "titulo_letterboxd": "The Love That Remains",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Hlynur Pálmason"
+   ],
+   "tmdb": 1258509,
+   "imdb": "tt33381401",
+   "letterboxd": "the-love-that-remains",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 27",
+     "peso": 3
+    }
+   ]
+  },
+  "black-bag-2025": {
+   "titulo_letterboxd": "Black Bag",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Steven Soderbergh"
+   ],
+   "tmdb": 1233575,
+   "imdb": "tt30988739",
+   "letterboxd": "black-bag-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 29",
+     "peso": 3
+    }
+   ]
+  },
+  "cloud-2024": {
+   "titulo_letterboxd": "Cloud",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Kiyoshi Kurosawa"
+   ],
+   "tmdb": 1244244,
+   "imdb": "tt32828123",
+   "letterboxd": "cloud-2024",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 30",
+     "peso": 3
+    }
+   ]
+  },
+  "father-mother-sister-brother": {
+   "titulo_letterboxd": "Father Mother Sister Brother",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Jim Jarmusch"
+   ],
+   "tmdb": 1159206,
+   "imdb": "tt31189315",
+   "letterboxd": "father-mother-sister-brother",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 31",
+     "peso": 3
+    }
+   ]
+  },
+  "my-fathers-shadow-2025": {
+   "titulo_letterboxd": "My Father's Shadow",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Akinola Davies Jr."
+   ],
+   "tmdb": 1432605,
+   "imdb": "tt35695538",
+   "letterboxd": "my-fathers-shadow-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 32",
+     "peso": 3
+    }
+   ]
+  },
+  "on-falling-2024-1": {
+   "titulo_letterboxd": "On Falling",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Laura Carreira"
+   ],
+   "tmdb": 1225624,
+   "imdb": "tt30766504",
+   "letterboxd": "on-falling-2024-1",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 33",
+     "peso": 3
+    }
+   ]
+  },
+  "remake-2025": {
+   "titulo_letterboxd": "Remake",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Ross McElwee"
+   ],
+   "tmdb": 1329909,
+   "imdb": "tt37660544",
+   "letterboxd": "remake-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 34",
+     "peso": 3
+    }
+   ]
+  },
+  "the-shrouds": {
+   "titulo_letterboxd": "The Shrouds",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "David Cronenberg"
+   ],
+   "tmdb": 970947,
+   "imdb": "tt20212786",
+   "letterboxd": "the-shrouds",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 35",
+     "peso": 3
+    }
+   ]
+  },
+  "silent-friend": {
+   "titulo_letterboxd": "Silent Friend",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Ildikó Enyedi"
+   ],
+   "tmdb": 1168719,
+   "imdb": "tt27811632",
+   "letterboxd": "silent-friend",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 36",
+     "peso": 3
+    }
+   ]
+  },
+  "souleymanes-story": {
+   "titulo_letterboxd": "Souleymane's Story",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Boris Lojkine"
+   ],
+   "tmdb": 1158996,
+   "imdb": "tt32086046",
+   "letterboxd": "souleymanes-story",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 37",
+     "peso": 3
+    }
+   ]
+  },
+  "28-years-later": {
+   "titulo_letterboxd": "28 Years Later",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Danny Boyle"
+   ],
+   "tmdb": 1100988,
+   "imdb": "tt10548174",
+   "letterboxd": "28-years-later",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 38",
+     "peso": 3
+    }
+   ]
+  },
+  "cover-up-2025": {
+   "titulo_letterboxd": "Cover-Up",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Laura Poitras",
+    "Mark Obenhaus"
+   ],
+   "tmdb": 1516391,
+   "imdb": "tt37660887",
+   "letterboxd": "cover-up-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 39",
+     "peso": 3
+    }
+   ]
+  },
+  "die-my-love": {
+   "titulo_letterboxd": "Die My Love",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Lynne Ramsay"
+   ],
+   "tmdb": 1033148,
+   "imdb": "tt9362736",
+   "letterboxd": "die-my-love",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 40",
+     "peso": 3
+    }
+   ]
+  },
+  "hamnet": {
+   "titulo_letterboxd": "Hamnet",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "tmdb": 858024,
+   "imdb": "tt14905854",
+   "letterboxd": "hamnet",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 41",
+     "peso": 3
+    }
+   ]
+  },
+  "hard-truths-2024": {
+   "titulo_letterboxd": "Hard Truths",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Mike Leigh"
+   ],
+   "tmdb": 1013154,
+   "imdb": "tt11891850",
+   "letterboxd": "hard-truths-2024",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 42",
+     "peso": 3
+    }
+   ]
+  },
+  "highest-2-lowest": {
+   "titulo_letterboxd": "Highest 2 Lowest",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Spike Lee"
+   ],
+   "tmdb": 1242434,
+   "imdb": "tt31194612",
+   "letterboxd": "highest-2-lowest",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 43",
+     "peso": 3
+    }
+   ]
+  },
+  "our-land-2025-1": {
+   "titulo_letterboxd": "Our Land",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Lucrecia Martel"
+   ],
+   "tmdb": 661603,
+   "imdb": "tt9859510",
+   "letterboxd": "our-land-2025-1",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 44",
+     "peso": 3
+    }
+   ]
+  },
+  "miroirs-no-3": {
+   "titulo_letterboxd": "Miroirs No. 3",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Christian Petzold"
+   ],
+   "tmdb": 1178602,
+   "imdb": "tt32247943",
+   "letterboxd": "miroirs-no-3",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 45",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 10",
+     "peso": 3
+    }
+   ]
+  },
+  "nickel-boys": {
+   "titulo_letterboxd": "Nickel Boys",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "RaMell Ross"
+   ],
+   "tmdb": 1028196,
+   "imdb": "tt23055660",
+   "letterboxd": "nickel-boys",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 46",
+     "peso": 3
+    }
+   ]
+  },
+  "dreams-2024-5": {
+   "titulo_letterboxd": "Dreams",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Dag Johan Haugerud"
+   ],
+   "tmdb": 1228682,
+   "imdb": "tt30810787",
+   "letterboxd": "dreams-2024-5",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 47",
+     "peso": 3
+    }
+   ]
+  },
+  "the-phoenician-scheme": {
+   "titulo_letterboxd": "The Phoenician Scheme",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Wes Anderson"
+   ],
+   "tmdb": 1137350,
+   "imdb": "tt30840798",
+   "letterboxd": "the-phoenician-scheme",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 48",
+     "peso": 3
+    }
+   ]
+  },
+  "what-does-that-nature-say-to-you": {
+   "titulo_letterboxd": "What Does That Nature Say to You",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Hong Sang-soo"
+   ],
+   "tmdb": 1418849,
+   "imdb": "tt35499025",
+   "letterboxd": "what-does-that-nature-say-to-you",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 49",
+     "peso": 3
+    }
+   ]
+  },
+  "with-hasan-in-gaza": {
+   "titulo_letterboxd": "With Hasan in Gaza",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Kamal Aljafari"
+   ],
+   "tmdb": 1510306,
+   "imdb": "tt37538502",
+   "letterboxd": "with-hasan-in-gaza",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2025",
+     "detalle": "Puesto 50",
+     "peso": 3
+    }
+   ]
+  },
+  "a-man-of-his-time": {
+   "titulo_letterboxd": "A Man of His Time",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Emmanuel Marre"
+   ],
+   "tmdb": 1318864,
+   "imdb": "tt41593304",
+   "letterboxd": "a-man-of-his-time",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 1",
+     "peso": 3
+    }
+   ]
+  },
+  "ella-mccay": {
+   "titulo_letterboxd": "Ella McCay",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "James L. Brooks"
+   ],
+   "tmdb": 1206008,
+   "imdb": "tt30096221",
+   "letterboxd": "ella-mccay",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 5",
+     "peso": 3
+    }
+   ]
+  },
+  "marie-madeleine": {
+   "titulo_letterboxd": "Marie Madeleine",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Gessica Généus"
+   ],
+   "tmdb": 1660660,
+   "imdb": "tt42007280",
+   "letterboxd": "marie-madeleine",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 6",
+     "peso": 3
+    }
+   ]
+  },
+  "thanks-for-coming-2026": {
+   "titulo_letterboxd": "Thanks for Coming",
+   "titulos_alt": [],
+   "anio": 2026,
+   "directores": [
+    "Alain Cavalier"
+   ],
+   "tmdb": 1670563,
+   "imdb": "tt41829928",
+   "letterboxd": "thanks-for-coming-2026",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 10",
+     "peso": 3
+    }
+   ]
+  },
+  "yes-2025": {
+   "titulo_letterboxd": "Yes",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Nadav Lapid"
+   ],
+   "tmdb": 1149614,
+   "imdb": "tt36667493",
+   "letterboxd": "yes-2025",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 3",
+     "peso": 3
+    }
+   ]
+  },
+  "i-only-rest-in-the-storm": {
+   "titulo_letterboxd": "I Only Rest in the Storm",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Pedro Pinho"
+   ],
+   "tmdb": 1103551,
+   "imdb": "tt36642485",
+   "letterboxd": "i-only-rest-in-the-storm",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 5",
+     "peso": 3
+    }
+   ]
+  },
+  "laventura": {
+   "titulo_letterboxd": "L'Aventura",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Sophie Letourneur"
+   ],
+   "tmdb": 1317616,
+   "imdb": "tt36594601",
+   "letterboxd": "laventura",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 6",
+     "peso": 3
+    }
+   ]
+  },
+  "7-walks-with-mark-brown": {
+   "titulo_letterboxd": "7 Walks with Mark Brown",
+   "titulos_alt": [],
+   "anio": 2024,
+   "directores": [
+    "Vincent Barré",
+    "Pierre Creton"
+   ],
+   "tmdb": 1301218,
+   "imdb": "tt32874925",
+   "letterboxd": "7-walks-with-mark-brown",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 7",
+     "peso": 3
+    }
+   ]
+  },
+  "drifting-laurent": {
+   "titulo_letterboxd": "Drifting Laurent",
+   "titulos_alt": [],
+   "anio": 2025,
+   "directores": [
+    "Anton Balekdjian",
+    "Léo Couture",
+    "Mattéo Eustachon"
+   ],
+   "tmdb": 1383289,
+   "imdb": "tt36885668",
+   "letterboxd": "drifting-laurent",
+   "origenes": [
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2025",
+     "detalle": "Puesto 9",
+     "peso": 3
+    }
+   ]
+  }
+ },
+ "resumen": {
+  "festivales": 8,
+  "premios": 4,
+  "listas": 4,
+  "peliculas": 280
+ },
+ "actualizado": "2026-12-15T20:25:42+00:00"
+}

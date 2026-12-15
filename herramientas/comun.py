@@ -18,12 +18,12 @@ class Bloqueado(Exception):
     """La web ha respondido 403/429: no se insiste, se busca otra fuente."""
 
 
-def descargar(url, espera=1.0, intentos=2):
+def descargar(url, espera=1.0, intentos=2, ua=UA):
     """Descarga texto. Si la web bloquea (403/429) lanza Bloqueado sin reintentar."""
     ultimo = None
     for i in range(intentos):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(url, headers={"User-Agent": ua})
             with urllib.request.urlopen(req, timeout=30) as r:
                 texto = r.read().decode("utf-8", errors="replace")
             time.sleep(espera)
