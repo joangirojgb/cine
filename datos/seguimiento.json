@@ -3585,6 +3585,115 @@
    "peso": 3,
    "vista": false
   },
+  "829": {
+   "titulo_letterboxd": "Chinatown",
+   "anio": 1974,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "fuente": "manual",
+     "peso": 1,
+     "nota": "prueba de entrada"
+    }
+   ],
+   "claves": [
+    "manual-chinatown-1974"
+   ],
+   "tmdb": 829,
+   "imdb": "tt0071315",
+   "titulo": "Chinatown",
+   "titulo_original": "Chinatown",
+   "anio_tmdb": 1974,
+   "directores": [
+    "Roman Polanski"
+   ],
+   "reparto": [
+    "Jack Nicholson",
+    "Faye Dunaway",
+    "John Huston",
+    "Perry Lopez",
+    "Burt Young",
+    "John Hillerman",
+    "Darrell Zwerling",
+    "Roman Polanski"
+   ],
+   "sinopsis": "Los Ángeles, 1937. El detective Gittes, especializado en divorcios, recibe la visita de la esposa de Mulwray, el jefe del Servicio de Aguas de la ciudad, que sospecha que su marido la engaña. Al mismo tiempo, Gittes descubre que los agricultores acusan a Mulwray de corrupción por su negativa a construir un pantano que paliaría la sequía que sufren. Poco después, el escándalo salta a la prensa, pero la cosa se complica cuando una mujer se presenta en el despacho de Gittes con una sorprendente revelación.",
+   "duracion": 130,
+   "generos": [
+    "Crimen",
+    "Misterio",
+    "Suspense"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/1wO2OmUCWButQyVPGWQEZn5twca.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/pyvkujOZ5qvY2NlQVC71flfgVWE.jpg",
+   "nota_tmdb": 7.91,
+   "votos_tmdb": 4559,
+   "estreno_es": {
+    "cines": "1974-12-16"
+   },
+   "digital_mundo": "2000-10-10",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm109939",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/chinatown",
+   "titulo_jw": "Chinatown",
+   "anio_jw": 1974,
+   "sinopsis_jw": "Los Ángeles, 1937. El detective Gittes, especializado en divorcios, recibe la visita de la esposa de Mulwray, el jefe del Servicio de Aguas de la ciudad, que sospecha que su marido la engaña. Al mismo tiempo, Gittes descubre que los agricultores acusan a Mulwray de corrupción por su negativa a construir un pantano que paliaría la sequía que sufren. Poco después, el escándalo salta a la prensa, pero la cosa se complica cuando una mujer se presenta en el despacho de Gittes con una sorprendente revelación.",
+   "duracion_jw": 131,
+   "poster_jw": "https://images.justwatch.com/poster/202436136/s592/chinatown.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/244647506/s1440/chinatown.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/chinatown"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV002834960000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.40a9f66e-1a49-ce7a-47e7-2b9db94ff87d"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/chinatown/umc.cmc.2fu6smvsot08y0ebs5gatspfb?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A424976850"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/chinatown"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0071315",
+   "poster": "https://images.justwatch.com/poster/202436136/s592/chinatown.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/244647506/s1440/chinatown.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1599181": {
    "letterboxd": "chronovisor",
    "titulo_letterboxd": "Chronovisor",
@@ -25817,15 +25926,15 @@
   }
  },
  "resumen": {
-  "seguidas": 295,
+  "seguidas": 296,
   "vistas": 8,
   "en_cines": 36,
   "en_prime": 20,
-  "copia_digital": 203,
+  "copia_digital": 204,
   "fuera": 18,
   "sin_plataformas": 73
  },
- "actualizado": "2026-12-15T23:45:47+00:00",
+ "actualizado": "2026-12-15T23:54:22+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
