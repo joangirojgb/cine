@@ -89,7 +89,8 @@ def pelicula(datos, slug):
         "titulo": None, "anio": None, "url": f"{BASE}/film/{slug}/",
         "vista": False, "nota": None, "fecha": None, "en_watchlist": False,
     })
-    p["serie"] = slug in SERIES_A_MANO
+    # una vez marcada como serie (a mano o por la ficha) se queda marcada
+    p["serie"] = bool(p.get("serie")) or slug in SERIES_A_MANO
     return p
 
 
