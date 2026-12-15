@@ -313,6 +313,101 @@
    "digital_mundo": "1990-03-28",
    "tmdb_leido": "2026-12-15"
   },
+  "14537": {
+   "letterboxd": "harakiri",
+   "titulo_letterboxd": "Harakiri",
+   "anio": 1962,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    }
+   ],
+   "tmdb": 14537,
+   "imdb": "tt0056058",
+   "titulo": "Harakiri",
+   "titulo_original": "切腹",
+   "anio_tmdb": 1962,
+   "directores": [
+    "小林正樹"
+   ],
+   "reparto": [
+    "Tatsuya Nakadai",
+    "石濱朗",
+    "岩下志麻",
+    "丹波哲郎",
+    "三島雅夫",
+    "中谷一郎",
+    "佐藤慶",
+    "稲葉義男"
+   ],
+   "sinopsis": "Un samurái pide permiso para practicarse el Seppuku (o Harakiri), ceremonia durante la cual se quitará la vida abriéndose el estómago al tiempo que otro samurái lo decapitará. Solicita también poder contar la historia que le ha llevado a tomar tan trágica decisión.",
+   "duracion": 133,
+   "generos": [
+    "Acción",
+    "Drama",
+    "Historia"
+   ],
+   "paises": [
+    "JP"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
+   "nota_tmdb": 8.478,
+   "votos_tmdb": 1364,
+   "estreno_es": {
+    "cines": "1965-11-09"
+   },
+   "digital_mundo": "2008-09-15",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm10087",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/harakiri",
+   "titulo_jw": "Harakiri",
+   "anio_jw": 1962,
+   "sinopsis_jw": "Un samurái pide permiso para practicarse el Seppuku (o Harakiri), ceremonia durante la cual se quitará la vida abriéndose el estómago al tiempo que otro samurái lo decapitará. Solicita también poder contar la historia que le ha llevado a tomar tan trágica decisión.",
+   "duracion_jw": 135,
+   "poster_jw": null,
+   "fondo_jw": null,
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f75dc995-6a26-49c9-aac4-ab2f04ffbd17",
+   "otras_plataformas": [
+    {
+     "plataforma": "Acontra Plus",
+     "url": "https://ver.acontraplus.com/content/Drama/harakiri"
+    },
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/harakiri"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Acontra Plus",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://ver.acontraplus.com/content/Drama/harakiri"
+    },
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f75dc995-6a26-49c9-aac4-ab2f04ffbd17"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0056058",
+   "poster": "https://image.tmdb.org/t/p/w500/6Cw2LJzt6jRALHystjzWazeB4Pg.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/5UOJ8wYxblPNE9KIdzbGCUC7gti.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ]
+  },
   "1233413": {
    "letterboxd": "sinners-2025",
    "titulo_letterboxd": "Sinners",
@@ -1112,11 +1207,11 @@
   }
  },
  "resumen": {
-  "seguidas": 11,
+  "seguidas": 12,
   "en_cines": 0,
-  "en_prime": 4,
-  "copia_digital": 11,
-  "descartadas": 1
+  "en_prime": 5,
+  "copia_digital": 12,
+  "descartadas": 0
  },
- "actualizado": "2026-12-15T20:08:44+00:00"
+ "actualizado": "2026-12-15T20:09:37+00:00"
 }
