@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       solo:
-        description: "Rehacer solo esta película (id de TMDB); vacío = lo normal"
+        description: "Rehacer solo estas películas (ids de TMDB separados por comas); vacío = lo normal"
         required: false
         default: ""
 

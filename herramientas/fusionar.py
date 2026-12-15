@@ -56,6 +56,7 @@ def reglas(ctx):
     if valor >= NOTA_ALTA or gordo:
         return list(ESTADOS), "nota alta" if valor >= NOTA_ALTA else "premio gordo"
     return ESTADOS[1:], "nota media (Imprescindible pide nota alta o premio gordo)"
+CONTRASTE = r"\b(aunque|pero|sin embargo|no obstante|si bien|en cambio|mientras|frente a|choca|menos)\b"
 
 
 # ---------------------------------------------------------------- comprobaciones
@@ -160,10 +161,15 @@ def validar(r, ctx):
     if raras:
         return None, f"señales de encaje inventadas: {raras}"
     apoyo = sorted({p for s in usadas for p in senales[s]["peliculas"]})
-    # cuántas películas apoyan el encaje: si lo dice, que cuadre
-    m = re.search(r"(\d+)\s+películas?", encaje)
-    if m and int(m.group(1)) not in {senales[s]["n"] for s in usadas} | {len(apoyo)}:
-        return None, f"el encaje dice {m.group(1)} películas y se apoya en {len(apoyo)}"
+    # cuántas películas apoyan el encaje: cada número entero que diga debe ser un recuento real
+    cuentas = {senales[s]["n"] for s in usadas} | {len(apoyo)}
+    for n in re.findall(r"\d+", re.sub(r"\d+[.,]\d+", "", encaje)):
+        if int(n) not in cuentas:
+            return None, f"el encaje dice {n} películas y sus gustos citados son {sorted(cuentas)}"
+    # si cita gustos a favor y en contra, el texto debe contrastarlos (no vender un «en contra» como apoyo)
+    difs = [senales[s]["diferencia"] for s in usadas]
+    if any(x > 0.1 for x in difs) and any(x < -0.1 for x in difs) and not re.search(CONTRASTE, encaje.lower()):
+        return None, "cita como apoyo un gusto que Joan puntúa por debajo de su media"
     sentido = "sin datos"
     if usadas:
         difs = [senales[s]["diferencia"] for s in usadas]

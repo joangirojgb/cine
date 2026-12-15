@@ -13,7 +13,7 @@ Un veredicto nunca es definitivo: si cambian los datos que lo sostienen (nota,
 premios, SensaCine o los estados que permiten las reglas) se revisa.
 
 Uso:  python herramientas/veredictos.py            (lo normal, en el workflow)
-      python herramientas/veredictos.py --solo ID  (rehacer una sola película)
+      python herramientas/veredictos.py --solo ID[,ID…]  (rehacer solo esas películas)
       python herramientas/veredictos.py --prueba   (sin Gemini: enseña qué haría)
 """
 import gzip
@@ -41,6 +41,11 @@ GENEROS = {"Drama": "Drama", "Crimen": "Crime", "Suspense": "Thriller", "Misteri
            "Música": "Music", "Documental": "Documentary", "Western": "Western"}
 PAISES = {"US": "USA", "GB": "UK", "DE": "Germany", "FR": "France", "ES": "Spain",
           "IT": "Italy", "JP": "Japan", "KR": "South Korea", "CA": "Canada", "BE": "Belgium"}
+# para escribir: el perfil guarda los nombres en inglés
+EN_ES = {**{v: k for k, v in GENEROS.items()},
+         "USA": "Estados Unidos", "UK": "Reino Unido", "Germany": "Alemania", "France": "Francia",
+         "Spain": "España", "Italy": "Italia", "Japan": "Japón", "South Korea": "Corea del Sur",
+         "Canada": "Canadá", "Belgium": "Bélgica"}
 
 
 def num(v):
@@ -113,7 +118,7 @@ def senales_pelicula(p, perfil):
         for i, t in enumerate(tabla):
             if t["nombre"] in valores and t.get("sentido") != "en la media":
                 s[f"{pref}{i}"] = {
-                    "texto": (f"{etiqueta} {t['nombre']}: Joan da {num(t['media'])} de media en "
+                    "texto": (f"{etiqueta} {EN_ES.get(t['nombre'], t['nombre'])}: Joan da {num(t['media'])} de media en "
                               f"{t['n']} películas ({'+' if t['diferencia'] > 0 else ''}{num(t['diferencia'])} "
                               f"sobre su media {num(perfil['media'])})"),
                     "n": t["n"], "diferencia": t["diferencia"], "peliculas": t["peliculas"]}
@@ -219,10 +224,11 @@ Para cada película devuelve:
   votos, premio, festival, director, lo que dijo SensaCine, de qué trata). Prohibido: decir dónde
   verla (cines, plataformas), comparar con otras películas del lote, frases de relleno o de
   trabajo («según los datos», «veredicto», «no hay información»). No inventes ni redondees cifras
-  que no estén en los datos.
+  que no estén en los datos. Nombres de premios en español (Oso de Oro, León de Oro, Palma de Oro…).
 - encaje: 1 frase, en segunda persona («te…»), de por qué encaja o no con Joan, diciendo en
   cuántas películas suyas se apoya (usa esos números tal cual; si citas varios gustos, da el
-  número de cada uno, nunca los sumes). Si nada aplica, dilo sin inventar.
+  número de cada uno, nunca los sumes). Un gusto con diferencia negativa NO es un apoyo a
+  favor: si lo citas, preséntalo como contra («aunque…»). Si nada aplica, dilo sin inventar.
 - apoyos: ids de los gustos en que se apoya el encaje (solo los que de verdad aplican; los
   patrones «b…» solo si la película encaja claramente en ese patrón).
 Escribe como un crítico: nunca uses las palabras «señal», «apoyos», «permitidos», «veredicto»
@@ -276,7 +282,7 @@ def pedir(gem, lote, perfil, base):
 def main():
     args = sys.argv[1:]
     prueba = "--prueba" in args
-    solo = args[args.index("--solo") + 1] if "--solo" in args else None
+    solo = args[args.index("--solo") + 1].split(",") if "--solo" in args else None
 
     seg = leer_json("seguimiento.json", {"peliculas": {}})["peliculas"]
     lbx = leer_json("letterboxd.json", {"peliculas": {}})["peliculas"]
@@ -287,9 +293,10 @@ def main():
 
     activas = {pid: p for pid, p in seg.items() if not p.get("vista")}
     if solo:
-        if solo not in seg:
-            sys.exit(f"No existe la película {solo} en seguimiento.json")
-        activas = {solo: seg[solo]}
+        faltan = [i for i in solo if i not in seg]
+        if faltan:
+            sys.exit(f"No existen en seguimiento.json: {', '.join(faltan)}")
+        activas = {i: seg[i] for i in solo}
     try:
         imdb = notas_imdb({p["imdb"] for p in activas.values() if p.get("imdb")})
         print(f"- Notas de IMDb: {len(imdb)} de {len(activas)}")
@@ -304,7 +311,7 @@ def main():
         r = datos.get("rechazados", {}).get(pid, {})
         if r.get("veces", 0) >= fusionar.MAX_RECHAZOS and not solo:
             continue  # rechazada 3 veces: espera a que alguien la mire
-        if not v or v["estado"] not in ctx["permitidos"]:
+        if solo or not v or v["estado"] not in ctx["permitidos"]:
             nuevas.append(pid)
         elif v.get("firma") != ctx["firma"]:
             revisar.append(pid)
