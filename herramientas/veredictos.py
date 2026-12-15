@@ -225,11 +225,11 @@ Para cada película devuelve:
   verla (cines, plataformas), comparar con otras películas del lote, frases de relleno o de
   trabajo («según los datos», «veredicto», «no hay información»). No inventes ni redondees cifras
   que no estén en los datos. Nombres de premios en español (Oso de Oro, León de Oro, Palma de Oro…).
-- encaje: 1 frase, en segunda persona («te…»), de por qué encaja o no con Joan, diciendo en
+- encaje: 1 frase (máximo 300 caracteres), en segunda persona («te…»), de por qué encaja o no con Joan, diciendo en
   cuántas películas suyas se apoya (usa esos números tal cual; si citas varios gustos, da el
   número de cada uno, nunca los sumes). Un gusto con diferencia negativa NO es un apoyo a
   favor: si lo citas, preséntalo como contra («aunque…»). Si nada aplica, dilo sin inventar.
-- apoyos: ids de los gustos en que se apoya el encaje (solo los que de verdad aplican; los
+- apoyos: ids de TODOS los gustos que cita el encaje, a favor y en contra (y ninguno más; los
   patrones «b…» solo si la película encaja claramente en ese patrón).
 Escribe como un crítico: nunca uses las palabras «señal», «apoyos», «permitidos», «veredicto»
 ni hables de «los datos».

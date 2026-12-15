@@ -150,8 +150,8 @@ def validar(r, ctx):
         return None, f"resumen: {mal}"
 
     encaje = re.sub(r"\s+", " ", (r.get("encaje") or "")).strip()
-    if not encaje or len(frases(encaje)) > 2 or len(encaje) > 300:
-        return None, "encaje vacío o demasiado largo"
+    if not encaje or len(frases(encaje)) > 2 or len(encaje) > 350:
+        return None, f"encaje vacío o demasiado largo ({len(frases(encaje))} frases, {len(encaje)} caracteres)"
     mal = prohibida(encaje) or numeros_cuadran(encaje, conocidos)
     if mal:
         return None, f"encaje: {mal}"
