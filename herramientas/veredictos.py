@@ -187,7 +187,7 @@ def contexto(pid, p, imdb, lbx, perfil, critico, base):
 
 
 def prioridad(p):
-    """Premios/festivales/crítico/estrenos primero; lo antiguo de la watchlist al final."""
+    """Watchlist manual primero; luego premios/festivales/crítico/estrenos; lo antiguo de la watchlist al final."""
     hoy = date.today()
     pt = 10 * p.get("peso", 1)
     cines = (p.get("estreno_es") or {}).get("cines")
@@ -201,6 +201,8 @@ def prioridad(p):
     pt += 15 if reciente else 0
     pt += 8 if any(o["tipo"] == "critico" for o in p["origenes"]) else 0
     pt += min(4, max(0, ((p.get("anio_tmdb") or p.get("anio") or 1990) - 1990) / 9))
+    # las de la watchlist manual van las primeras de la cola
+    pt += 1000 if any(o.get("fuente") == "manual" for o in p["origenes"]) else 0
     return pt
 
 

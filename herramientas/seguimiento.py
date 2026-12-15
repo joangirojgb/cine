@@ -307,6 +307,28 @@ def candidatas(correcciones):
             "imdb": p.get("imdb"), "serie": p.get("serie") or slug in series,
             "origenes": [{"tipo": "watchlist", "peso": 1}],
         }
+    # Watchlist manual (fuentes/watchlist-manual.json): entra como watchlist sin pasar por Letterboxd.
+    vistas_lb = {(normalizar(p.get("titulo")), p.get("anio")) for p in lb["peliculas"].values() if p.get("vista")}
+    por_titulo = {(normalizar(c.get("titulo_letterboxd")), c.get("anio")): k for k, c in salida.items()}
+    manuales = []
+    ruta = os.path.join(RAIZ, "fuentes", "watchlist-manual.json")
+    for e in (json.load(open(ruta, encoding="utf-8")) if os.path.exists(ruta) else []):
+        titulo, anio = (e.get("titulo") or "").strip(), e.get("anio")
+        if not titulo:
+            continue
+        origen = {"tipo": "watchlist", "fuente": "manual", "peso": 1}
+        if e.get("nota"):
+            origen["nota"] = e["nota"]
+        clave = f"manual-{normalizar(titulo).replace(' ', '-')}-{anio or 'sin-anio'}"
+        cand = {"titulo_letterboxd": titulo, "anio": anio, "directores": [], "origenes": [origen], "manual": True}
+        if (normalizar(titulo), anio) in vistas_lb:
+            manuales.append((clave, cand, "ya vista en Letterboxd: no entra en la watchlist manual"))
+            continue
+        k = por_titulo.get((normalizar(titulo), anio))
+        if k:  # ya está en la watchlist de Letterboxd: una sola ficha, orígenes juntos
+            salida[k]["origenes"].append(origen)
+        else:
+            salida[clave] = cand
     for archivo in ("critico.json", "fuentes.json"):
         extra = leer_json(archivo, {}).get("seguimiento", {})
         for clave, p in extra.items():
@@ -316,7 +338,7 @@ def candidatas(correcciones):
             c["origenes"] = c["origenes"] + p.get("origenes", [])
             if clave in series or str(c.get("tmdb")) in series:
                 c["serie"] = True
-    return salida, lb
+    return salida, lb, manuales
 
 
 def buscar_tmdb(tmdb, cand):
@@ -495,9 +517,11 @@ def main():
     for k, p in datos["peliculas"].items():
         for c in p.get("claves") or [p.get("letterboxd") or k]:
             previas[c] = (k, p)
-    cands, lb = candidatas(correcciones)
+    cands, lb, manuales = candidatas(correcciones)
     vistas_tmdb = {str(p["tmdb"]) for p in lb["peliculas"].values() if p.get("vista") and p.get("tmdb")}
     nuevas, descartes = {}, []
+    for clave, cand, motivo in manuales:
+        descartes.append((clave, cand, motivo, "fuera"))
     bloqueado = False
     print(f"- Películas a seguir: {len(cands)}")
     for clave, cand in cands.items():
@@ -518,6 +542,10 @@ def main():
                 fallo(datos, id_fallo, e)
                 p = anterior
         if not p:
+            continue
+        # una manual que resulta ser una película ya vista no entra
+        if cand.get("manual") and len(cand["origenes"]) == 1 and str(p.get("tmdb")) in vistas_tmdb:
+            descartes.append((clave, cand, "ya vista en Letterboxd: no entra en la watchlist manual", "fuera"))
             continue
         k = str(p.get("tmdb") or clave_ant or clave)
         nuevas[k] = fusionar(nuevas[k], p) if k in nuevas else p
