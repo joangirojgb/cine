@@ -547,6 +547,114 @@
    "peso": 3,
    "vista": false
   },
+  "27958": {
+   "titulo_letterboxd": "Cruising",
+   "anio": 1980,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "uvkDYA1BvVA",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "cruising-1980"
+   ],
+   "tmdb": 27958,
+   "imdb": "tt0080569",
+   "titulo": "A la caza",
+   "titulo_original": "Cruising",
+   "anio_tmdb": 1980,
+   "directores": [
+    "William Friedkin"
+   ],
+   "reparto": [
+    "Al Pacino",
+    "Paul Sorvino",
+    "Karen Allen",
+    "Richard Cox",
+    "Don Scardino",
+    "Joe Spinell",
+    "Jay Acovone",
+    "Gene Davis"
+   ],
+   "sinopsis": "Un policía se ve obligado a infiltrarse en los ambientes gays más sórdidos de Nueva York para atrapar a un asesino de homosexuales.",
+   "duracion": 102,
+   "generos": [
+    "Crimen",
+    "Misterio",
+    "Suspense"
+   ],
+   "paises": [
+    "US",
+    "DE"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/3k3EXk62w39xEnLmmn1a5wnRcP3.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/6Dm3hMRAFJqMS9wGkCY14XbZFrm.jpg",
+   "nota_tmdb": 6.598,
+   "votos_tmdb": 682,
+   "estreno_es": {
+    "cines": "1980-08-14"
+   },
+   "digital_mundo": "1985-01-01",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm92100",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/a-la-caza",
+   "titulo_jw": "A la caza",
+   "anio_jw": 1980,
+   "sinopsis_jw": "Un policía se ve obligado a infiltrarse en los ambientes gays más sórdidos de Nueva York para atrapar a un asesino de homosexuales.",
+   "duracion_jw": 102,
+   "poster_jw": "https://images.justwatch.com/poster/306625242/s592/a-la-caza.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/264055304/s1440/a-la-caza.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/a-la-caza"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.80a9f78e-9a7e-538a-60c0-6cf4c57cc35a"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/a-la-caza/umc.cmc.7038mouzhba8aodq55skbxqng?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A635167363"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/a-la-caza"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0080569",
+   "poster": "https://images.justwatch.com/poster/306625242/s592/a-la-caza.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/264055304/s1440/a-la-caza.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1240889": {
    "letterboxd": "teenage-sex-and-death-at-camp-miasma",
    "titulo_letterboxd": "Teenage Sex and Death at Camp Miasma",
@@ -707,6 +815,117 @@
    "peso": 2,
    "vista": false
   },
+  "348": {
+   "titulo_letterboxd": "Alien",
+   "anio": 1979,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "alien-1979"
+   ],
+   "tmdb": 348,
+   "imdb": "tt0078748",
+   "titulo": "Alien: El octavo pasajero",
+   "titulo_original": "Alien",
+   "anio_tmdb": 1979,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "reparto": [
+    "Tom Skerritt",
+    "Sigourney Weaver",
+    "Veronica Cartwright",
+    "Harry Dean Stanton",
+    "John Hurt",
+    "Ian Holm",
+    "Yaphet Kotto",
+    "Bolaji Badejo"
+   ],
+   "sinopsis": "De regreso a la Tierra, la nave de carga Nostromo interrumpe su viaje y despierta a sus siete tripulantes. El ordenador central, MADRE, ha detectado la misteriosa transmisión de una forma de vida desconocida, procedente de un planeta cercano aparentemente deshabitado. La nave se dirige entonces al extraño planeta para investigar el origen de la comunicación.",
+   "duracion": 117,
+   "generos": [
+    "Terror",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "US",
+    "GB"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/pZ9cAe5FxexJjpCaeiETbXzz3Fs.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+   "nota_tmdb": 8.177,
+   "votos_tmdb": 17320,
+   "estreno_es": {
+    "cines": "1979-09-24"
+   },
+   "digital_mundo": "1999-06-01",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm72398",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/alien-el-octavo-pasajero",
+   "titulo_jw": "Alien: El octavo pasajero",
+   "anio_jw": 1979,
+   "sinopsis_jw": "De regreso a la Tierra, la nave de carga Nostromo interrumpe su viaje y despierta a sus siete tripulantes. El ordenador central, MADRE, ha detectado la misteriosa transmisión de una forma de vida desconocida, procedente de un planeta cercano aparentemente deshabitado. La nave se dirige entonces al extraño planeta para investigar el origen de la comunicación.",
+   "duracion_jw": 117,
+   "poster_jw": "https://images.justwatch.com/poster/9890794/s592/alien-el-octavo-pasajero.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8543867/s1440/alien-el-octavo-pasajero.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-27389b6b-bf27-45a6-afdf-cef0fe723cff"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=622258&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6aa9f7a3-011e-77e1-5089-bd36198cd713"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/alien/umc.cmc.419tta0vmcu3xnec7v6u44rzs?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A401059816"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/alien-el-octavo-pasajero-version-del-director"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0078748",
+   "poster": "https://images.justwatch.com/poster/9890794/s592/alien-el-octavo-pasajero.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8543867/s1440/alien-el-octavo-pasajero.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1284460": {
    "titulo_letterboxd": "Alpha",
    "anio": 2025,
@@ -815,6 +1034,73 @@
     "digital"
    ],
    "peso": 2,
+   "vista": false
+  },
+  "13430": {
+   "titulo_letterboxd": "Always san-chōme no yūhi",
+   "anio": 2005,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "always-san-chome-no-yuhi-2005"
+   ],
+   "tmdb": 13430,
+   "imdb": "tt0488870",
+   "titulo": "Always: Sunset on Third Street",
+   "titulo_original": "ALWAYS 三丁目の夕日",
+   "anio_tmdb": 2005,
+   "directores": [
+    "Takashi Yamazaki"
+   ],
+   "reparto": [
+    "吉岡秀隆",
+    "堤真一",
+    "Koyuki",
+    "Maki Horikita",
+    "薬師丸ひろ子",
+    "Tomokazu Miura",
+    "もたいまさこ",
+    "益岡徹"
+   ],
+   "sinopsis": "Dejando su hogar de provincias, la adolescente Mutsuko llega a Tokyo en tren para trabajar en una importante compañía de automóviles, pero se encuentra con que es contratada en un pequeño taller regentado por Norifumi Suzuki. El temperamento irritable de Suzuki se mantiene más o menos controlado por los instintos maternales de su esposa, Tomoe, y su joven hijo Ippei crea un vínculo inmediato con Mutsuko como si fuera su hermana mayor. El taller Suzuki está prácticamente a la sombra de la Torre Tokyo según se va levantando sobre el horizonte durante su construcción en 1958.",
+   "duracion": 133,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "paises": [
+    "JP"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/yA4UEPUYJwE6UdKzHqD4LiSqkny.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/fqbIvcxYqKmIBbzfqatBbuwHrqz.jpg",
+   "nota_tmdb": 7.7,
+   "votos_tmdb": 54,
+   "estreno_es": {},
+   "digital_mundo": "2007-11-20",
+   "tmdb_leido": "2026-12-15",
+   "sin_justwatch": "JustWatch no la encuentra",
+   "prime": null,
+   "cines_jw": false,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0488870",
+   "poster": "https://image.tmdb.org/t/p/w500/yA4UEPUYJwE6UdKzHqD4LiSqkny.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/fqbIvcxYqKmIBbzfqatBbuwHrqz.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1088548": {
@@ -1114,6 +1400,221 @@
    "peso": 5,
    "vista": false
   },
+  "640146": {
+   "titulo_letterboxd": "Ant-Man and the Wasp: Quantumania",
+   "anio": 2023,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "negativo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "ant-man-and-the-wasp-quantumania-2023"
+   ],
+   "tmdb": 640146,
+   "imdb": "tt10954600",
+   "titulo": "Ant-Man y la Avispa: Quantumanía",
+   "titulo_original": "Ant-Man and the Wasp: Quantumania",
+   "anio_tmdb": 2023,
+   "directores": [
+    "Peyton Reed"
+   ],
+   "reparto": [
+    "Paul Rudd",
+    "Evangeline Lilly",
+    "Michael Douglas",
+    "Michelle Pfeiffer",
+    "Jonathan Majors",
+    "Kathryn Newton",
+    "Corey Stoll",
+    "Bill Murray"
+   ],
+   "sinopsis": "La pareja de superhéroes Scott Lang y Hope van Dyne regresa para continuar sus aventuras como Ant-Man y la Avispa. Los dos, junto a los padres de Hope, Hank Pym y Janet van Dyne y la hija de Scott, Cassie Lang, se dedican a explorar el Mundo Cuántico, interactuando con nuevas y extrañas criaturas y embarcándose en una aventura que les llevará más allá de los límites de lo que creían posible.",
+   "duracion": 125,
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/lKHy0ntGPdQeFwvNq8gK1D0anEr.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/m8JTwHFwX7I7JY5fPe4SjqejWag.jpg",
+   "nota_tmdb": 6.2,
+   "votos_tmdb": 6371,
+   "estreno_es": {
+    "cines": "2023-02-17",
+    "digital": "2023-05-17"
+   },
+   "digital_mundo": "2023-04-18",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1031694",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/ant-man-3",
+   "titulo_jw": "Ant-Man y la Avispa: Quantumanía",
+   "anio_jw": 2023,
+   "sinopsis_jw": "La pareja de superhéroes Scott Lang y Hope van Dyne regresa para continuar sus aventuras como Ant-Man y la Avispa. Los dos, junto a los padres de Hope, Hank Pym y Janet van Dyne y la hija de Scott, Cassie Lang, se dedican a explorar el Mundo Cuántico, interactuando con nuevas y extrañas criaturas y embarcándose en una aventura que les llevará más allá de los límites de lo que creían posible.",
+   "duracion_jw": 125,
+   "poster_jw": "https://images.justwatch.com/poster/305308766/s592/ant-man-3.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/305015619/s1440/ant-man-3.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-eb1453f3-48aa-4af0-85f5-8ca4916c7415"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d61aac59-6d21-4ce4-a13c-d542968124d7"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/ant-man-y-la-avispa-quantumania/umc.cmc.64gkwz80kz6wdkia7ihkg5h7h?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1679465516"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/ant-man-y-la-avispa-quantumania"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt10954600",
+   "poster": "https://images.justwatch.com/poster/305308766/s592/ant-man-3.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/305015619/s1440/ant-man-3.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "28": {
+   "titulo_letterboxd": "Apocalypse Now",
+   "anio": 1976,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "apocalypse-now-1976"
+   ],
+   "tmdb": 28,
+   "imdb": "tt0078788",
+   "titulo": "Apocalypse Now",
+   "titulo_original": "Apocalypse Now",
+   "anio_tmdb": 1979,
+   "directores": [
+    "Francis Ford Coppola"
+   ],
+   "reparto": [
+    "Martin Sheen",
+    "Marlon Brando",
+    "Frederic Forrest",
+    "Albert Hall",
+    "Laurence Fishburne",
+    "Sam Bottoms",
+    "Robert Duvall",
+    "G.D. Spradlin"
+   ],
+   "sinopsis": "Durante la guerra de Vietnam, al joven Capitán Willard, un oficial de los servicios de inteligencia del ejército estadounidense, se le ha encomendado entrar en Camboya con la peligrosa misión de eliminar a Kurtz, un coronel renegado que se ha vuelto loco. El capitán deberá ir navegar por el río hasta el corazón de la selva, donde parece ser que Kurtz reina como un buda despótico sobre los miembros de la tribu Montagnard, que le adoran como a un dios.",
+   "duracion": 147,
+   "generos": [
+    "Drama",
+    "Bélica"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/zJXRrkJTlcb5x87v4VWN1zZX0Xk.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/49fzLedFVKgGgFChLMuulDJBY1c.jpg",
+   "nota_tmdb": 8.254,
+   "votos_tmdb": 9666,
+   "estreno_es": {
+    "cines": "1979-11-07"
+   },
+   "digital_mundo": "1994-01-24",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm67754",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/apocalypse-now",
+   "titulo_jw": "Apocalypse Now",
+   "anio_jw": 1979,
+   "sinopsis_jw": "Durante la guerra de Vietnam, al joven Capitán Willard, un oficial de los servicios de inteligencia del ejército estadounidense, se le ha encomendado entrar en Camboya con la peligrosa misión de eliminar a Kurtz, un coronel renegado que se ha vuelto loco. El capitán deberá ir navegar por el río hasta el corazón de la selva, donde parece ser que Kurtz reina como un buda despótico sobre los miembros de la tribu Montagnard, que le adoran como a un dios.",
+   "duracion_jw": 153,
+   "poster_jw": "https://images.justwatch.com/poster/331666107/s592/apocalypse-now.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/338706592/s1440/apocalypse-now.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.11a4b8d8-1668-4e0b-b9cf-92084aa5ebe6",
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/apocalypse-now"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a0b45a88-922d-a37e-239b-9d2a4d8d1737"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/apocalypse-now/umc.cmc.34p6g8esi62ncametagl3s7ao?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1490653525"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/apocalypse-now"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0078788",
+   "poster": "https://images.justwatch.com/poster/331666107/s592/apocalypse-now.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/338706592/s1440/apocalypse-now.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1064021": {
    "letterboxd": "april-2024-1",
    "titulo_letterboxd": "April",
@@ -1258,6 +1759,185 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/p4p3WUaZACG7NDJpjsQbBl2XkUN.jpg",
    "donde": [],
    "peso": 2,
+   "vista": false
+  },
+  "1492198": {
+   "titulo_letterboxd": "Artificial",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "AaG5TArrW_E",
+     "fecha": "2026-12-09",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "artificial-2026"
+   ],
+   "tmdb": 1492198,
+   "imdb": "tt37171180",
+   "titulo": "Artificial",
+   "titulo_original": "Artificial",
+   "anio_tmdb": 2026,
+   "directores": [
+    "Luca Guadagnino"
+   ],
+   "reparto": [
+    "Andrew Garfield",
+    "Юра Борисов",
+    "Jason Schwartzman",
+    "Cooper Koch",
+    "Cooper Hoffman",
+    "Monica Barbaro",
+    "Billie Lourd",
+    "Zosia Mamet"
+   ],
+   "sinopsis": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes, la cual transformó radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
+   "duracion": 140,
+   "generos": [
+    "Historia",
+    "Drama",
+    "Comedia"
+   ],
+   "paises": [
+    "IT",
+    "GB",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+   "nota_tmdb": 5.0,
+   "votos_tmdb": 2,
+   "estreno_es": {
+    "cines": "2027-02-12"
+   },
+   "digital_mundo": null,
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm2885200",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/artificial",
+   "titulo_jw": "Artificial",
+   "anio_jw": 2026,
+   "sinopsis_jw": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes, la cual transformó radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
+   "duracion_jw": 141,
+   "poster_jw": "https://images.justwatch.com/poster/357574461/s592/artificial.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/357720235/s1440/artificial.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": "2027-02-12",
+   "copia_digital": false,
+   "stremio": null,
+   "poster": "https://images.justwatch.com/poster/357574461/s592/artificial.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/357720235/s1440/artificial.jpg",
+   "donde": [],
+   "peso": 3,
+   "vista": false
+  },
+  "9447": {
+   "titulo_letterboxd": "Babe, Pig in the City",
+   "anio": 1998,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "babe-pig-in-the-city-1998"
+   ],
+   "tmdb": 9447,
+   "imdb": "tt0120595",
+   "titulo": "Babe 2: El cerdito en la ciudad",
+   "titulo_original": "Babe: Pig in the City",
+   "anio_tmdb": 1998,
+   "directores": [
+    "George Miller"
+   ],
+   "reparto": [
+    "Magda Szubanski",
+    "James Cromwell",
+    "Mary Stein",
+    "Mickey Rooney",
+    "E. G. Daily",
+    "Danny Mann",
+    "Glenne Headly",
+    "Steven Wright"
+   ],
+   "sinopsis": "Después de la gran victoria obtenida por el cerdito Babe en el concurso de pastoreo, su dueño, el granjero Arthur Hoggett, rechaza todas las ofertas que le hacen por Babe. Desgraciadamente, a causa de un accidente provocado por Babe, Arthur debe guardar cama, y su mujer Esme tendrá que ponerse al frente de la granja. Sin embargo, a pesar de sus esfuerzos, no consigue pagar las deudas que ha contraído con el banco. La única solución consiste en ir a la ciudad con Babe para participar en un concurso de mascotas que puede proporcionarle el dinero necesario para saldar sus cuentas con el banco.",
+   "duracion": 97,
+   "generos": [
+    "Familia",
+    "Aventura",
+    "Comedia",
+    "Drama"
+   ],
+   "paises": [
+    "AU",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/rAajjfi6QxJubrIVD9lNV6KU3oV.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/73Zd7StP4Ln0hSCwmqhCaZomYWB.jpg",
+   "nota_tmdb": 5.699,
+   "votos_tmdb": 1390,
+   "estreno_es": {},
+   "digital_mundo": "1999-11-25",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm60143",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/babe-pig-in-the-city",
+   "titulo_jw": "Babe 2: El cerdito en la ciudad",
+   "anio_jw": 1998,
+   "sinopsis_jw": "Después de la gran victoria obtenida por el cerdito Babe en el concurso de pastoreo, su dueño, el granjero Arthur Hoggett, rechaza todas las ofertas que le hacen por Babe. Desgraciadamente, a causa de un accidente provocado por Babe, Arthur debe guardar cama, y su mujer Esme tendrá que ponerse al frente de la granja. Sin embargo, a pesar de sus esfuerzos, no consigue pagar las deudas que ha contraído con el banco. La única solución consiste en ir a la ciudad con Babe para participar en un concurso de mascotas que puede proporcionarle el dinero necesario para saldar sus cuentas con el banco.",
+   "duracion_jw": 97,
+   "poster_jw": "https://images.justwatch.com/poster/101452628/s592/babe-pig-in-the-city.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/336269200/s1440/babe-pig-in-the-city.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.aaa9f784-f4a5-c04d-3e7c-f941998f4412"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/babe-2-el-cerdito-en-la-ciudad/umc.cmc.2eb2tpp5ojf3s34m85p8gbn2r?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A570594352"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/babe-2-el-cerdito-en-la-ciudad"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0120595",
+   "poster": "https://images.justwatch.com/poster/101452628/s592/babe-pig-in-the-city.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/336269200/s1440/babe-pig-in-the-city.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 3,
    "vista": false
   },
   "1083381": {
@@ -1420,6 +2100,130 @@
    "peso": 2,
    "vista": false
   },
+  "346698": {
+   "titulo_letterboxd": "Barbie",
+   "anio": 2023,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "barbie-2023"
+   ],
+   "tmdb": 346698,
+   "imdb": "tt1517268",
+   "titulo": "Barbie",
+   "titulo_original": "Barbie",
+   "anio_tmdb": 2023,
+   "directores": [
+    "Greta Gerwig"
+   ],
+   "reparto": [
+    "Margot Robbie",
+    "Ryan Gosling",
+    "America Ferrera",
+    "Ariana Greenblatt",
+    "Issa Rae",
+    "Kate McKinnon",
+    "Alexandra Shipp",
+    "Emma Mackey"
+   ],
+   "sinopsis": "Barbie vive en Barbieland donde todo es ideal y lleno de música y color. Un buen día decide conocer el mundo real. Cuando el CEO de Mattel se entere, tratará de evitarlo a toda costa y devolver a Barbie a una caja.",
+   "duracion": 114,
+   "generos": [
+    "Comedia",
+    "Aventura",
+    "Fantasía"
+   ],
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/fNtqD4BTFj0Bgo9lyoAtmNFzxHN.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+   "nota_tmdb": 6.9,
+   "votos_tmdb": 11988,
+   "estreno_es": {
+    "cines": "2023-07-20"
+   },
+   "digital_mundo": "2023-09-12",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm244331",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/barbie-2023",
+   "titulo_jw": "Barbie",
+   "anio_jw": 2023,
+   "sinopsis_jw": "Barbie vive en Barbieland donde todo es ideal y lleno de música y color. Un buen día decide conocer el mundo real. Cuando el CEO de Mattel se entere, tratará de evitarlo a toda costa y devolver a Barbie a una caja.",
+   "duracion_jw": 114,
+   "poster_jw": "https://images.justwatch.com/poster/306421131/s592/barbie-2023.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/306404416/s1440/barbie-2023.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "HBO Max",
+     "url": "https://play.hbomax.com/show/8f264e31-0dbe-4f05-a144-03c83021d831?utm_source=universal_search"
+    },
+    {
+     "plataforma": "HBO Max Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6df2098-e99f-4b4a-b7b2-f6860887df66"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=3082419&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/80157969"
+    },
+    {
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/80157969"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.17f2bd91-afd8-4ae8-8dbc-9c49066e771c"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/barbie/umc.cmc.3u6lep5fj0lq4f4lvvrntr9rh?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1692915162"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/barbie"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1517268",
+   "poster": "https://images.justwatch.com/poster/306421131/s592/barbie-2023.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/306404416/s1440/barbie-2023.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1301844": {
    "titulo_letterboxd": "Belén",
    "anio": 2025,
@@ -1555,6 +2359,328 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/njAKIRAbuteJmFR4Spi4eZreIpF.jpg",
    "donde": [],
    "peso": 3,
+   "vista": false
+  },
+  "284054": {
+   "titulo_letterboxd": "Black Panther",
+   "anio": 2018,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "black-panther-2018"
+   ],
+   "tmdb": 284054,
+   "imdb": "tt1825683",
+   "titulo": "Black Panther",
+   "titulo_original": "Black Panther",
+   "anio_tmdb": 2018,
+   "directores": [
+    "Ryan Coogler"
+   ],
+   "reparto": [
+    "Chadwick Boseman",
+    "Michael B. Jordan",
+    "Lupita Nyong'o",
+    "Danai Gurira",
+    "Martin Freeman",
+    "Daniel Kaluuya",
+    "Letitia Wright",
+    "Winston Duke"
+   ],
+   "sinopsis": "Después de los acontecimientos de \"Capitán América: Civil War\", T'Challa vuelve a casa, la nación aislada y muy avanzada tecnológicamente de Wakanda, para ser proclamado Rey. Pero la reaparición de un viejo enemigo pone a prueba el temple de T'Challa como Rey y Black Panther ya que se ve arrastrado a un conflicto que pone en peligro todo el destino de Wakanda y del mundo.",
+   "duracion": 134,
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/lAPzezdc5E6DFnttJwCWXZ9A9C6.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+   "nota_tmdb": 7.357,
+   "votos_tmdb": 24415,
+   "estreno_es": {
+    "cines": "2018-02-16"
+   },
+   "digital_mundo": "2018-02-14",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm418",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/black-panther",
+   "titulo_jw": "Pantera negra",
+   "anio_jw": 2018,
+   "sinopsis_jw": "Después de los acontecimientos de \"Capitán América: Civil War\", T'Challa vuelve a casa, la nación aislada y muy avanzada tecnológicamente de Wakanda, para ser proclamado Rey. Pero la reaparición de un viejo enemigo pone a prueba el temple de T'Challa como Rey y Black Panther ya que se ve arrastrado a un conflicto que pone en peligro todo el destino de Wakanda y del mundo.",
+   "duracion_jw": 134,
+   "poster_jw": "https://images.justwatch.com/poster/164730844/s592/black-panther.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/14131422/s1440/black-panther.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-8904b1b5-da2c-4ff1-b389-dc81825559fd"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08b68101-3f1c-2658-0676-c9c1600c880c"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/black-panther/umc.cmc.53u1tdqk891nlpuvdh8ne00pb?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1342077359"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/black-panther"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1825683",
+   "poster": "https://images.justwatch.com/poster/164730844/s592/black-panther.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/14131422/s1440/black-panther.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "78": {
+   "titulo_letterboxd": "Blade Runner",
+   "anio": 1982,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "atWFQ7hrd48",
+     "fecha": "2026-11-23",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "blade-runner-1982"
+   ],
+   "tmdb": 78,
+   "imdb": "tt0083658",
+   "titulo": "Blade Runner",
+   "titulo_original": "Blade Runner",
+   "anio_tmdb": 1982,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "reparto": [
+    "Harrison Ford",
+    "Rutger Hauer",
+    "Sean Young",
+    "Edward James Olmos",
+    "M. Emmet Walsh",
+    "Daryl Hannah",
+    "William Sanderson",
+    "Brion James"
+   ],
+   "sinopsis": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
+   "duracion": 117,
+   "generos": [
+    "Ciencia ficción",
+    "Drama",
+    "Suspense"
+   ],
+   "paises": [
+    "US",
+    "HK",
+    "GB"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+   "nota_tmdb": 7.935,
+   "votos_tmdb": 15825,
+   "estreno_es": {
+    "cines": "1982-08-21",
+    "fisico": "1992-12-29"
+   },
+   "digital_mundo": "1984-09-07",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm40461",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/blade-runner",
+   "titulo_jw": "Blade Runner",
+   "anio_jw": 1982,
+   "sinopsis_jw": "A principios del siglo XXI, la Tyrell Corporation desarrolló un nuevo tipo de robot llamado Nexus, un ser virtualmente idéntico al hombre y conocido como Replicante.  Los Replicantes Nexus-6 eran superiores en fuerza y agilidad, y al menos iguales en inteligencia, a los ingenieros de genética que los crearon.  En el espacio exterior, los Replicantes fueron usados como trabajadores esclavos en la arriesgada exploración y colonización de otros planetas.  Después de la sangrienta rebelión de un equipo de combate de Nexus-6 en una colonia sideral, los Replicantes fueron declarados proscritos en la Tierra bajo pena de muerte.  Brigadas de policías especiales, con el nombre de Unidades de Blade Runners, tenían órdenes de tirar a matar al ver a cualquier Replicante invasor.  A esto no se le llamó ejecución, se le llamó retiro.",
+   "duracion_jw": 118,
+   "poster_jw": "https://images.justwatch.com/poster/125661949/s592/blade-runner.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/317943229/s1440/blade-runner.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f73a-f078-b2ed-17d1-91d6ab15b397",
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/blade-runner"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.98a9f73a-f078-b2ed-17d1-91d6ab15b397"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/blade-runner"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0083658",
+   "poster": "https://images.justwatch.com/poster/125661949/s592/blade-runner.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/317943229/s1440/blade-runner.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "335984": {
+   "titulo_letterboxd": "Blade Runner 2049",
+   "anio": 2017,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "atWFQ7hrd48",
+     "fecha": "2026-11-23",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    },
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "blade-runner-2049-2017"
+   ],
+   "tmdb": 335984,
+   "imdb": "tt1856101",
+   "titulo": "Blade Runner 2049",
+   "titulo_original": "Blade Runner 2049",
+   "anio_tmdb": 2017,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Ryan Gosling",
+    "Harrison Ford",
+    "Ana de Armas",
+    "Dave Bautista",
+    "Robin Wright",
+    "Sylvia Hoeks",
+    "Mackenzie Davis",
+    "Jared Leto"
+   ],
+   "sinopsis": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
+   "duracion": 164,
+   "generos": [
+    "Ciencia ficción",
+    "Drama"
+   ],
+   "paises": [
+    "CA",
+    "GB",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/gNdLJU9TxrpGx4dkZidjys3fyy0.jpg",
+   "nota_tmdb": 7.617,
+   "votos_tmdb": 16239,
+   "estreno_es": {
+    "cines": "2017-10-06"
+   },
+   "digital_mundo": "2017-12-26",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm239091",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/blade-runner-2049",
+   "titulo_jw": "Blade Runner 2049",
+   "anio_jw": 2017,
+   "sinopsis_jw": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
+   "duracion_jw": 164,
+   "poster_jw": "https://images.justwatch.com/poster/129662494/s592/blade-runner-2049.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/20320762/s1440/blade-runner-2049.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c5d0912f-4e6c-46f0-9f52-bdf1f17e2841",
+   "otras_plataformas": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c5d0912f-4e6c-46f0-9f52-bdf1f17e2841"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/blade-runner-2049/umc.cmc.6i5xn1k0lcpoj80xsfmqmthy1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1287369934"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/blade-runner-2049"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1856101",
+   "poster": "https://images.justwatch.com/poster/129662494/s592/blade-runner-2049.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/20320762/s1440/blade-runner-2049.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1184941": {
@@ -2028,6 +3154,113 @@
    "peso": 2,
    "vista": false
   },
+  "1771": {
+   "titulo_letterboxd": "Captain America: The First Avenger",
+   "anio": 2011,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "captain-america-the-first-avenger-2011"
+   ],
+   "tmdb": 1771,
+   "imdb": "tt0458339",
+   "titulo": "Capitán América: El primer vengador",
+   "titulo_original": "Captain America: The First Avenger",
+   "anio_tmdb": 2011,
+   "directores": [
+    "Joe Johnston"
+   ],
+   "reparto": [
+    "Chris Evans",
+    "Hayley Atwell",
+    "Sebastian Stan",
+    "Tommy Lee Jones",
+    "Hugo Weaving",
+    "Dominic Cooper",
+    "Richard Armitage",
+    "Stanley Tucci"
+   ],
+   "sinopsis": "Nacido durante la Gran Depresión, Steve Rogers creció como un chico enclenque en una familia pobre. Horrorizado por las noticias que llegaban de Europa sobre los nazis, decidió enrolarse en el ejército; sin embargo, debido a su precaria salud, fue rechazado una y otra vez. Enternecido por sus súplicas, el general Chester Phillips le ofrece la oportunidad de tomar parte en un experimento especial: la Operación Renacimiento. Tras meses de preparación y entrenamiento recibe su primera misión como Capitán América. Armado con un escudo indestructible y su inteligencia para la batalla, el Capitán América emprende la guerra contra el mal, como centinela de la libertad y como líder de los Vengadores.",
+   "duracion": 124,
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/82ucHZ4ioVGiweT1XMl1mUZaodq.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/yFuKvT4Vm3sKHdFY4eG6I4ldAnn.jpg",
+   "nota_tmdb": 7.014,
+   "votos_tmdb": 23681,
+   "estreno_es": {
+    "cines": "2011-08-05"
+   },
+   "digital_mundo": "2011-07-27",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm162906",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/capitan-america-el-primer-vengador",
+   "titulo_jw": "Capitán América: El primer vengador",
+   "anio_jw": 2011,
+   "sinopsis_jw": "Nacido durante la Gran Depresión, Steve Rogers creció como un chico enclenque en una familia pobre. Horrorizado por las noticias que llegaban de Europa sobre los nazis, decidió enrolarse en el ejército; sin embargo, debido a su precaria salud, fue rechazado una y otra vez. Enternecido por sus súplicas, el general Chester Phillips le ofrece la oportunidad de tomar parte en un experimento especial: la Operación Renacimiento. Tras meses de preparación y entrenamiento recibe su primera misión como Capitán América. Armado con un escudo indestructible y su inteligencia para la batalla, el Capitán América emprende la guerra contra el mal, como centinela de la libertad y como líder de los Vengadores.",
+   "duracion_jw": 124,
+   "poster_jw": "https://images.justwatch.com/poster/247592212/s592/capitan-america-el-primer-vengador.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/198981995/s1440/capitan-america-el-primer-vengador.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-8e68c43a-117c-4f4d-b217-0db106a1a614"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.54ba2afc-b5cb-240c-b7cd-905d4ac1daf2"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/capitan-america-el-primer-vengador/umc.cmc.621ts42h8b35wrzkmdlqiozsw?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A775713996"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/capitan-america-el-primer-vengador--2"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0458339",
+   "poster": "https://images.justwatch.com/poster/247592212/s592/capitan-america-el-primer-vengador.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/198981995/s1440/capitan-america-el-primer-vengador.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1315657": {
    "titulo_letterboxd": "Yellow Letters",
    "anio": 2026,
@@ -2099,6 +3332,112 @@
    "fondo": "https://images.justwatch.com/backdrop/341015248/s1440/yellow-letters.jpg",
    "donde": [],
    "peso": 5,
+   "vista": false
+  },
+  "289": {
+   "titulo_letterboxd": "Casablanca",
+   "anio": 1942,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "casablanca-1942"
+   ],
+   "tmdb": 289,
+   "imdb": "tt0034583",
+   "titulo": "Casablanca",
+   "titulo_original": "Casablanca",
+   "anio_tmdb": 1943,
+   "directores": [
+    "Michael Curtiz"
+   ],
+   "reparto": [
+    "Humphrey Bogart",
+    "Ingrid Bergman",
+    "Paul Henreid",
+    "Claude Rains",
+    "Conrad Veidt",
+    "Sydney Greenstreet",
+    "Peter Lorre",
+    "S.Z. Sakall"
+   ],
+   "sinopsis": "Durante la Segunda Guerra Mundial, Casablanca era una ciudad a la que llegaban huyendo del nazismo gentes de todas partes: llegar era fácil, pero salir era casi imposible, especialmente si el nombre del fugitivo figuraba en las listas de la Gestapo. En esta ocasión el principal objetivo de la policía secreta alemana es el líder checo y héroe de la resistencia Victor Laszlo, cuya única esperanza es Rick Blaine, propietario del 'Rick’s Café' y antiguo amante de su mujer, Ilsa. Cuando Ilsa se ofrece a quedarse a cambio de un visado para sacar a Laszlo del país, Rick deberá elegir entre su propia felicidad o el idealismo que rigió su vida en el pasado.",
+   "duracion": 102,
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/a7EjycGNSYw6QqJqDooD9eQGZ4r.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/87wqeMeUeMRLjsE1IWNKJcPlpuC.jpg",
+   "nota_tmdb": 8.144,
+   "votos_tmdb": 6411,
+   "estreno_es": {
+    "cines": "1946-12-19"
+   },
+   "digital_mundo": "1989-01-01",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm77588",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/casablanca",
+   "titulo_jw": "Casablanca",
+   "anio_jw": 1943,
+   "sinopsis_jw": "Durante la Segunda Guerra Mundial, Casablanca era una ciudad a la que llegaban huyendo del nazismo gentes de todas partes: llegar era fácil, pero salir era casi imposible, especialmente si el nombre del fugitivo figuraba en las listas de la Gestapo. En esta ocasión el principal objetivo de la policía secreta alemana es el líder checo y héroe de la resistencia Victor Laszlo, cuya única esperanza es Rick Blaine, propietario del 'Rick’s Café' y antiguo amante de su mujer, Ilsa. Cuando Ilsa se ofrece a quedarse a cambio de un visado para sacar a Laszlo del país, Rick deberá elegir entre su propia felicidad o el idealismo que rigió su vida en el pasado.",
+   "duracion_jw": 102,
+   "poster_jw": "https://images.justwatch.com/poster/331360765/s592/casablanca.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8742877/s1440/casablanca.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/casablanca"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6e46deb-31db-496e-ad4b-36c3279188cd"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/casablanca/umc.cmc.6i7o1550iyqet6xexqniqyp4k?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A582668909"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/casablanca"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0034583",
+   "poster": "https://images.justwatch.com/poster/331360765/s592/casablanca.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8742877/s1440/casablanca.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1294698": {
@@ -2553,10 +3892,17 @@
    "vista": false
   },
   "1585239": {
-   "letterboxd": "club-kid",
    "titulo_letterboxd": "Club Kid",
    "anio": 2026,
    "origenes": [
+    {
+     "tipo": "critico",
+     "video": "uvkDYA1BvVA",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    },
     {
      "tipo": "lista",
      "fuente": "Sight and Sound: mejores de 2026",
@@ -2565,7 +3911,8 @@
     }
    ],
    "claves": [
-    "club-kid"
+    "club-kid",
+    "club-kid-2026"
    ],
    "tmdb": 1585239,
    "imdb": "tt38058097",
@@ -2624,6 +3971,7 @@
    "donde": [
     "cines"
    ],
+   "letterboxd": "club-kid",
    "peso": 3,
    "vista": false
   },
@@ -3599,6 +4947,118 @@
    "vista": false,
    "letterboxd": "all-of-a-sudden-2026"
   },
+  "533535": {
+   "titulo_letterboxd": "Deadpool & Wolverine",
+   "anio": 2024,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "deadpool-wolverine-2024"
+   ],
+   "tmdb": 533535,
+   "imdb": "tt6263850",
+   "titulo": "Deadpool y Lobezno",
+   "titulo_original": "Deadpool & Wolverine",
+   "anio_tmdb": 2024,
+   "directores": [
+    "Shawn Levy"
+   ],
+   "reparto": [
+    "Ryan Reynolds",
+    "Hugh Jackman",
+    "Emma Corrin",
+    "Matthew Macfadyen",
+    "Dafne Keen",
+    "Jon Favreau",
+    "Morena Baccarin",
+    "Rob Delaney"
+   ],
+   "sinopsis": "Un apático Wade Wilson se afana en la vida civil tras dejar atrás sus días como Deadpool, un mercenario moralmente flexible. Pero cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe volver a vestirse a regañadientes con un Lobezno aún más reacio a ayudar.",
+   "duracion": 128,
+   "generos": [
+    "Acción",
+    "Comedia",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/9TFSqghEHrlBMRR63yTx80Orxva.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/by8z9Fe8y7p4jo2YlW2SZDnptyT.jpg",
+   "nota_tmdb": 7.58,
+   "votos_tmdb": 10024,
+   "estreno_es": {
+    "cines": "2024-07-25",
+    "digital": "2024-11-12"
+   },
+   "digital_mundo": "2024-10-01",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm843068",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/deadpool-y-lobezno",
+   "titulo_jw": "Deadpool y Lobezno",
+   "anio_jw": 2024,
+   "sinopsis_jw": "Un apático Wade Wilson se afana en la vida civil tras dejar atrás sus días como Deadpool, un mercenario moralmente flexible. Pero cuando su mundo natal se enfrenta a una amenaza existencial, Wade debe volver a vestirse a regañadientes con un Lobezno aún más reacio a ayudar.",
+   "duracion_jw": 128,
+   "poster_jw": "https://images.justwatch.com/poster/316334862/s592/deadpool-y-lobezno.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/321241775/s1440/deadpool-y-lobezno.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV018996120000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.23706ed8-6289-4820-839f-a03c8cd9a2d0"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/deadpool-y-lobezno/umc.cmc.4yuxbneekp3cxnpahxz05qdjz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1767038054"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/deadpool-y-lobezno"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt6263850",
+   "poster": "https://images.justwatch.com/poster/316334862/s592/deadpool-y-lobezno.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/321241775/s1440/deadpool-y-lobezno.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1242434": {
    "letterboxd": "highest-2-lowest",
    "titulo_letterboxd": "Highest 2 Lowest",
@@ -4290,10 +5750,152 @@
    "peso": 2,
    "vista": false
   },
+  "438631": {
+   "titulo_letterboxd": "Dune",
+   "anio": 2020,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "dune-2020"
+   ],
+   "tmdb": 438631,
+   "imdb": "tt1160419",
+   "titulo": "Dune",
+   "titulo_original": "Dune",
+   "anio_tmdb": 2021,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Rebecca Ferguson",
+    "Oscar Isaac",
+    "Jason Momoa",
+    "Stellan Skarsgård",
+    "Stephen McKinley Henderson",
+    "Josh Brolin",
+    "Javier Bardem"
+   ],
+   "sinopsis": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+   "duracion": 155,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/zRKQW58MBEY078AxkHxEJzUskCl.jpg",
+   "nota_tmdb": 7.788,
+   "votos_tmdb": 16261,
+   "estreno_es": {
+    "cines": "2021-09-17",
+    "digital": "2022-02-17"
+   },
+   "digital_mundo": "2021-10-21",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm305113",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/dune-2021",
+   "titulo_jw": "Dune",
+   "anio_jw": 2021,
+   "sinopsis_jw": "En un lejano futuro, la galaxia conocida es gobernada mediante un sistema feudal de casas nobles bajo el mandato del Emperador. Las alianzas y la política giran entorno a un pequeño planeta, Dune,  del que extrae la 'especia melange', la materia prima que permite los viajes espaciales. La Casa Atreides, bajo el mandato del Duque Leto Atreides recibe el encargo de custodiar el planeta, relevando en la encomienda a sus históricos enemigos, los Harkonnen. Paul Atreides, hijo del duque, se verá atrapado en las intrigas políticas mientras descubre el destino que le deparan los desiertos de Dune.",
+   "duracion_jw": 155,
+   "poster_jw": "https://images.justwatch.com/poster/357103082/s592/dune-2021.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/176313583/s1440/dune-2021.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8025548-3908-4562-8896-8fffd945cfb6",
+   "otras_plataformas": [
+    {
+     "plataforma": "HBO Max",
+     "url": "https://play.hbomax.com/show/e7dc7b3a-a494-4ef1-8107-f4308aa6bbf7?utm_source=universal_search"
+    },
+    {
+     "plataforma": "HBO Max Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8025548-3908-4562-8896-8fffd945cfb6"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=1804682&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV012396930000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "compra",
+      "alquiler"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8025548-3908-4562-8896-8fffd945cfb6"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/dune/umc.cmc.2l7qj9p33t3jww1roxi8cgiw5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1585877256"
+    },
+    {
+     "plataforma": "Filmin Plus",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://www.filmin.es/pelicula/dune-parte-1"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/dune-2021"
+    }
+   ],
+   "cines_jw": true,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1160419",
+   "poster": "https://images.justwatch.com/poster/357103082/s592/dune-2021.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/176313583/s1440/dune-2021.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
+   "vista": true
+  },
   "693134": {
    "titulo_letterboxd": "Dune: Part Two",
-   "anio": 2024,
    "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    },
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    },
     {
      "tipo": "premio",
      "fuente": "Óscar 2025",
@@ -4302,7 +5904,8 @@
     }
    ],
    "claves": [
-    "dune-part-two-2024"
+    "dune-part-two-2024",
+    "dune-part-two-x"
    ],
    "tmdb": 693134,
    "imdb": "tt15239678",
@@ -4404,8 +6007,92 @@
     "prime",
     "digital"
    ],
+   "letterboxd": null,
    "peso": 3,
    "vista": true
+  },
+  "1170608": {
+   "titulo_letterboxd": "Dune: Part Three",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    },
+    {
+     "tipo": "critico",
+     "video": "DP2f0kNIwKE",
+     "fecha": "2026-12-10",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "dune-part-three-2026"
+   ],
+   "tmdb": 1170608,
+   "imdb": "tt31378509",
+   "titulo": "Dune: Parte tres",
+   "titulo_original": "Dune: Part Three",
+   "anio_tmdb": 2026,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Jason Momoa",
+    "Florence Pugh",
+    "Rebecca Ferguson",
+    "Isaach de Bankolé",
+    "Charlotte Rampling",
+    "Anya Taylor-Joy"
+   ],
+   "sinopsis": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+   "duracion": 150,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "paises": [
+    "US",
+    "AE"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/uj4EuGmFNAc4CHBVEtRZ04MXzka.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+   "nota_tmdb": 5.917,
+   "votos_tmdb": 42,
+   "estreno_es": {
+    "cines": "2026-12-18"
+   },
+   "digital_mundo": null,
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1482645",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/dune-part-three",
+   "titulo_jw": "Dune: Parte tres",
+   "anio_jw": 2026,
+   "sinopsis_jw": "Como emperador, Paul Atreides se enfrenta a las consecuencias de su ascenso al poder, mientras conspiraciones políticas y una guerra santa que abarca toda la galaxia amenazan el futuro que solo él puede prever.",
+   "duracion_jw": 151,
+   "poster_jw": "https://images.justwatch.com/poster/347338887/s592/dune-part-three.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/358564615/s1440/dune-part-three.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "cines_jw": true,
+   "en_cines": false,
+   "proximamente_cines": "2026-12-18",
+   "copia_digital": false,
+   "stremio": null,
+   "poster": "https://images.justwatch.com/poster/347338887/s592/dune-part-three.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/358564615/s1440/dune-part-three.jpg",
+   "donde": [],
+   "peso": 3,
+   "vista": false
   },
   "1001375": {
    "titulo_letterboxd": "Dust",
@@ -5142,6 +6829,87 @@
    "peso": 3,
    "vista": false
   },
+  "8319": {
+   "titulo_letterboxd": "Chapter 27",
+   "anio": 2007,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "wuEK3iSyO7k",
+     "fecha": "2026-11-15",
+     "tono": "negativo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "chapter-27-2007"
+   ],
+   "tmdb": 8319,
+   "imdb": "tt0488988",
+   "titulo": "El asesinato de John Lennon",
+   "titulo_original": "Chapter 27",
+   "anio_tmdb": 2007,
+   "directores": [
+    "Jarrett Schaefer"
+   ],
+   "reparto": [
+    "Jared Leto",
+    "Lindsay Lohan",
+    "Judah Friedlander",
+    "Ursula Abbott",
+    "Mark Lindsay Chapman",
+    "Mariko Takai",
+    "Michael Sirow",
+    "Kate Higgins"
+   ],
+   "sinopsis": "A finales de septiembre de 1980 Mark Chapman, cuyos transtornos mentales le convierten en una persona absolutamente inestable, llega a Nueva York con la idea de asesinar a John Lennon... \"Chapter 27\" es un polémico filme, estrenado en Cannes, acusado por fans de The Beatles de ensalzar la figura del asesino de Lennon.",
+   "duracion": 84,
+   "generos": [
+    "Drama",
+    "Crimen"
+   ],
+   "paises": [
+    "US",
+    "CA"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/zRY7sTUlA2QRddAWblyJU6y394L.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/6TCkbdywBFuTSmih31awDSCCHss.jpg",
+   "nota_tmdb": 5.456,
+   "votos_tmdb": 284,
+   "estreno_es": {},
+   "digital_mundo": "2007-03-22",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm77986",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/el-asesinato-de-john-lennon",
+   "titulo_jw": "El asesinato de John Lennon",
+   "anio_jw": 2007,
+   "sinopsis_jw": "A finales de septiembre de 1980 Mark Chapman, cuyos transtornos mentales le convierten en una persona absolutamente inestable, llega a Nueva York con la idea de asesinar a John Lennon... \"Chapter 27\" es un polémico filme, estrenado en Cannes, acusado por fans de The Beatles de ensalzar la figura del asesino de Lennon.",
+   "duracion_jw": 84,
+   "poster_jw": "https://images.justwatch.com/poster/253203958/s592/el-asesinato-de-john-lennon.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8827586/s1440/el-asesinato-de-john-lennon.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b340f0-191c-4d86-9aa6-c640364bd7fd",
+   "otras_plataformas": [
+    {
+     "plataforma": "Rakuten TV",
+     "url": "https://www.rakuten.tv/es/movies/el-asesinato-de-john-lennon"
+    }
+   ],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0488988",
+   "poster": "https://images.justwatch.com/poster/253203958/s592/el-asesinato-de-john-lennon.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8827586/s1440/el-asesinato-de-john-lennon.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "207": {
    "letterboxd": "dead-poets-society",
    "titulo_letterboxd": "Dead Poets Society",
@@ -5552,6 +7320,226 @@
    "peso": 3,
    "vista": false
   },
+  "489": {
+   "titulo_letterboxd": "Good Will Hunting",
+   "anio": 1997,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "FcVZD6NrcVk",
+     "fecha": "2026-11-11",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "good-will-hunting-1997"
+   ],
+   "tmdb": 489,
+   "imdb": "tt0119217",
+   "titulo": "El indomable Will Hunting",
+   "titulo_original": "Good Will Hunting",
+   "anio_tmdb": 1997,
+   "directores": [
+    "Gus Van Sant"
+   ],
+   "reparto": [
+    "Matt Damon",
+    "Robin Williams",
+    "Ben Affleck",
+    "Stellan Skarsgård",
+    "Minnie Driver",
+    "Casey Affleck",
+    "Cole Hauser",
+    "Vik Sahay"
+   ],
+   "sinopsis": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+   "duracion": 126,
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/4Yy63A10sPQZ9kd2kWj13S4WUkn.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+   "nota_tmdb": 8.171,
+   "votos_tmdb": 14764,
+   "estreno_es": {
+    "cines": "1998-03-06"
+   },
+   "digital_mundo": "1998-12-08",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm191716",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/el-indomable-will-hunting",
+   "titulo_jw": "El indomable Will Hunting",
+   "anio_jw": 1997,
+   "sinopsis_jw": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
+   "duracion_jw": 127,
+   "poster_jw": "https://images.justwatch.com/poster/309073311/s592/el-indomable-will-hunting.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/327369524/s1440/el-indomable-will-hunting.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=344266&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/17405997"
+    },
+    {
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/17405997"
+    },
+    {
+     "plataforma": "Sky Showtime Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4"
+    },
+    {
+     "plataforma": "SkyShowtime",
+     "url": "https://www.skyshowtime.com/es/stream/movies/el-indomable-will-hunting/d15fc5a0-09d3-3fe6-98ee-e8d14700934b"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.412fa607-dde3-4bd7-91c2-c3fe10af9de4"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/el-indomable-will-hunting/umc.cmc.ljmzio5szpnhca4ydns8f99q?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1540147950"
+    },
+    {
+     "plataforma": "JustWatch TV Store",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://tv.justwatch.com/view/film/225018"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/el-indomable-will-hunting"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0119217",
+   "poster": "https://images.justwatch.com/poster/309073311/s592/el-indomable-will-hunting.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/327369524/s1440/el-indomable-will-hunting.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 3,
+   "vista": true
+  },
+  "24961": {
+   "titulo_letterboxd": "The Wiz",
+   "anio": 1978,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "the-wiz-1978"
+   ],
+   "tmdb": 24961,
+   "imdb": "tt0078504",
+   "titulo": "El mago",
+   "titulo_original": "The Wiz",
+   "anio_tmdb": 1978,
+   "directores": [
+    "Sidney Lumet"
+   ],
+   "reparto": [
+    "Diana Ross",
+    "Michael Jackson",
+    "Nipsey Russell",
+    "Ted Ross",
+    "Mabel King",
+    "Theresa Merritt",
+    "Thelma Carpenter",
+    "Lena Horne"
+   ],
+   "sinopsis": "En esta versión pop de 'El mago de Oz', Dorothy es una joven muy tímida que trabaja en Harlem como profesora de guardería. Mientras busca a su perro Toto, que se ha perdido durante una ventisca, se ve transportada a un mundo maravilloso siguiendo un camino de baldosas amarillas.",
+   "duracion": 138,
+   "generos": [
+    "Fantasía",
+    "Familia",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/xXRgbXIHxtxTcTwb7ts69jiAceQ.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/4CILG3fepXV2niGGp8XIJHDDOHZ.jpg",
+   "nota_tmdb": 6.3,
+   "votos_tmdb": 345,
+   "estreno_es": {},
+   "digital_mundo": "2004-07-01",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm13117",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/the-wiz",
+   "titulo_jw": "El mago",
+   "anio_jw": 1978,
+   "sinopsis_jw": "En esta versión pop de 'El mago de Oz', Dorothy es una joven muy tímida que trabaja en Harlem como profesora de guardería. Mientras busca a su perro Toto, que se ha perdido durante una ventisca, se ve transportada a un mundo maravilloso siguiendo un camino de baldosas amarillas.",
+   "duracion_jw": 134,
+   "poster_jw": "https://images.justwatch.com/poster/242255463/s592/the-wiz.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/322372925/s1440/the-wiz.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.90a9f76e-10cd-76c3-8551-15a5ea944fe3"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/el-mago/umc.cmc.428w4kdt0jlbg2f8rcr3o24af?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A763428350"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0078504",
+   "poster": "https://images.justwatch.com/poster/242255463/s592/the-wiz.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/322372925/s1440/the-wiz.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1291659": {
    "titulo_letterboxd": "The Wizard of the Kremlin",
    "anio": 2025,
@@ -5809,6 +7797,115 @@
     "digital"
    ],
    "peso": 4,
+   "vista": false
+  },
+  "1281331": {
+   "titulo_letterboxd": "The Social Reckoning",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "AaG5TArrW_E",
+     "fecha": "2026-12-09",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "the-social-reckoning-2026"
+   ],
+   "tmdb": 1281331,
+   "imdb": "tt37510326",
+   "titulo": "El precio de la red",
+   "titulo_original": "The Social Reckoning",
+   "anio_tmdb": 2026,
+   "directores": [
+    "Aaron Sorkin"
+   ],
+   "reparto": [
+    "Mikey Madison",
+    "Jeremy Allen White",
+    "Jeremy Strong",
+    "Betty Gilpin",
+    "Wunmi Mosaku",
+    "Billy Magnussen",
+    "Bill Burr",
+    "Gbenga Akinnagbe"
+   ],
+   "sinopsis": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
+   "duracion": 113,
+   "generos": [
+    "Drama",
+    "Suspense"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/6OOJvaYJnXNEVnbZAJBHcMqbY3q.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ycqTwRV7jUxjMospXxKTVS74nft.jpg",
+   "nota_tmdb": 6.743,
+   "votos_tmdb": 303,
+   "estreno_es": {
+    "cines": "2026-10-09"
+   },
+   "digital_mundo": "2026-11-24",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1866265",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/the-social-reckoning",
+   "titulo_jw": "El precio de la red",
+   "anio_jw": 2026,
+   "sinopsis_jw": "Explora las prácticas internas de Facebook, la difusión de información falsa, el impacto en la salud mental de los adolescentes y la conexión con los eventos del 6 de enero en el Capitolio.",
+   "duracion_jw": 113,
+   "poster_jw": "https://images.justwatch.com/poster/358133827/s592/the-social-reckoning.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/346348392/s1440/the-social-reckoning.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.997b49dc-7534-4153-891f-a93659e454dc"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/el-precio-de-la-red/umc.cmc.3uu9iew3x8nwhhhukira0m44b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6817542115"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://wl.movistarplus.es/ficha/?id=4423604&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/el-precio-de-la-red"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": true,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt37510326",
+   "poster": "https://images.justwatch.com/poster/358133827/s592/the-social-reckoning.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/346348392/s1440/the-social-reckoning.jpg",
+   "donde": [
+    "cines",
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1074074": {
@@ -6284,6 +8381,89 @@
    "peso": 2,
    "vista": false
   },
+  "1807": {
+   "titulo_letterboxd": "Elephant",
+   "anio": 2003,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "FcVZD6NrcVk",
+     "fecha": "2026-11-11",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "elephant-2003"
+   ],
+   "tmdb": 1807,
+   "imdb": "tt0363589",
+   "titulo": "Elephant",
+   "titulo_original": "Elephant",
+   "anio_tmdb": 2003,
+   "directores": [
+    "Gus Van Sant"
+   ],
+   "reparto": [
+    "Alex Frost",
+    "Eric Deulen",
+    "John Robinson",
+    "Elias McConnell",
+    "Jordan Taylor",
+    "Carrie Finklea",
+    "Nicole George",
+    "Brittany Mountain"
+   ],
+   "sinopsis": "Recreación de la matanza perpetrada por dos adolescentes en el instituto Columbine. Es un día cualquiera de otoño, y todos los estudiantes hacen su vida rutinaria: Eli, camino de clase, convence a una pareja de rockeros para hacerles unas fotos. Nate termina su entrenamiento de fútbol y queda con su novia Carrie para comer. John deja las llaves del coche de su padre en la conserjería del instituto para que las recoja su hermano. Pero ese día no será como los demás...",
+   "duracion": 81,
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/nDony6FyytrekJ3ev9iC29kwhbh.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/n9irXcigQGlcub5JJ6RV1EdDW1J.jpg",
+   "nota_tmdb": 6.997,
+   "votos_tmdb": 2224,
+   "estreno_es": {},
+   "digital_mundo": "2003-10-10",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm140855",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/elephant",
+   "titulo_jw": "Elephant",
+   "anio_jw": 2003,
+   "sinopsis_jw": "Recreación de la matanza perpetrada por dos adolescentes en el instituto Columbine. Es un día cualquiera de otoño, y todos los estudiantes hacen su vida rutinaria: Eli, camino de clase, convence a una pareja de rockeros para hacerles unas fotos. Nate termina su entrenamiento de fútbol y queda con su novia Carrie para comer. John deja las llaves del coche de su padre en la conserjería del instituto para que las recoja su hermano. Pero ese día no será como los demás...",
+   "duracion_jw": 81,
+   "poster_jw": "https://images.justwatch.com/poster/240797855/s592/elephant.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/332278995/s1440/elephant.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "HBO Max",
+     "url": "https://play.hbomax.com/show/b3dcd495-6c4f-402e-be87-7b8a1add3d01?utm_source=universal_search"
+    },
+    {
+     "plataforma": "HBO Max Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7ffe4666-892f-4e41-ab99-03f8c1d720c7"
+    }
+   ],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0363589",
+   "poster": "https://images.justwatch.com/poster/240797855/s592/elephant.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/332278995/s1440/elephant.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1438959": {
    "titulo_letterboxd": "Elisa",
    "anio": 2025,
@@ -6451,6 +8631,72 @@
     "digital"
    ],
    "peso": 3,
+   "vista": false
+  },
+  "40047": {
+   "titulo_letterboxd": "Elvis",
+   "anio": 1979,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "elvis-1979"
+   ],
+   "tmdb": 40047,
+   "imdb": "tt0079103",
+   "titulo": "Elvis",
+   "titulo_original": "Elvis",
+   "anio_tmdb": 1979,
+   "directores": [
+    "John Carpenter"
+   ],
+   "reparto": [
+    "Kurt Russell",
+    "Shelley Winters",
+    "Bing Russell",
+    "Robert Gray",
+    "Pat Hingle",
+    "Season Hubley",
+    "Melody Anderson",
+    "Ed Begley Jr."
+   ],
+   "sinopsis": "El Rey, Elvis Presley, va a reaparecer en Las Vegas... Antes del concierto, en un hotel de ciudad, a Elvis le vuelven recuerdos de su pasado, de su rebelde juventud, de sus primeros días en Menphis, su escalada a la fama y a la fortuna y, sobre todo, recuerda a su verdadero amor, Priscilla.",
+   "duracion": 168,
+   "generos": [
+    "Película de TV",
+    "Música",
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/fYsrWZrLZMH9duwXPtaoheunUz4.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/iru06HSbB0IxGJHrhjI7vnChhw5.jpg",
+   "nota_tmdb": 6.856,
+   "votos_tmdb": 146,
+   "estreno_es": {},
+   "digital_mundo": null,
+   "tmdb_leido": "2026-12-15",
+   "sin_justwatch": "JustWatch no la encuentra",
+   "prime": null,
+   "cines_jw": false,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": false,
+   "stremio": null,
+   "poster": "https://image.tmdb.org/t/p/w500/fYsrWZrLZMH9duwXPtaoheunUz4.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/iru06HSbB0IxGJHrhjI7vnChhw5.jpg",
+   "donde": [],
+   "peso": 1,
    "vista": false
   },
   "974950": {
@@ -6740,6 +8986,97 @@
    "peso": 2,
    "vista": false
   },
+  "10390": {
+   "titulo_letterboxd": "For the Love of the Game",
+   "anio": 1999,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "for-the-love-of-the-game-1999"
+   ],
+   "tmdb": 10390,
+   "imdb": "tt0126916",
+   "titulo": "Entre el amor y el juego",
+   "titulo_original": "For Love of the Game",
+   "anio_tmdb": 1999,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "reparto": [
+    "Kevin Costner",
+    "Kelly Preston",
+    "John C. Reilly",
+    "Jena Malone",
+    "Brian Cox",
+    "J.K. Simmons",
+    "Vin Scully",
+    "Steve Lyons"
+   ],
+   "sinopsis": "Billy Chapel es una estrella del béisbol que ha jugado en los Tigres de Detroit durante veinte años. Cuando menos se lo espera, el club le anuncia sus planes de traspasarlo a otro equipo. Por si esto fuera poco, su mujer está punto de abandonarlo.",
+   "duracion": 137,
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/1nFfe4zfekpRnjZnxukGhB2rbMh.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/jYg7oXQUB3yW6WHYVXn5ltXfcpa.jpg",
+   "nota_tmdb": 6.391,
+   "votos_tmdb": 503,
+   "estreno_es": {},
+   "digital_mundo": "2000-01-29",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm57593",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/for-love-of-the-game",
+   "titulo_jw": "Entre el amor y el juego",
+   "anio_jw": 1999,
+   "sinopsis_jw": "Billy Chapel es una estrella del béisbol que ha jugado en los Tigres de Detroit durante veinte años. Cuando menos se lo espera, el club le anuncia sus planes de traspasarlo a otro equipo. Por si esto fuera poco, su mujer está punto de abandonarlo.",
+   "duracion_jw": 138,
+   "poster_jw": "https://images.justwatch.com/poster/139467250/s592/for-love-of-the-game.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/298239505/s1440/for-love-of-the-game.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ea9f6d3-5f84-69c8-e383-771b7cf9632b"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/entre-el-amor-y-el-juego/umc.cmc.4limwp8lesrlmjto4h6iax40o?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A937979367"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0126916",
+   "poster": "https://images.justwatch.com/poster/139467250/s592/for-love-of-the-game.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/298239505/s1440/for-love-of-the-game.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1178602": {
    "letterboxd": "miroirs-no-3",
    "titulo_letterboxd": "Miroirs No. 3",
@@ -6822,6 +9159,178 @@
     "digital"
    ],
    "peso": 3,
+   "vista": false
+  },
+  "45941": {
+   "titulo_letterboxd": "Sånt händer inte här",
+   "anio": 1950,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "sant-hander-inte-har-1950"
+   ],
+   "tmdb": 45941,
+   "imdb": "tt0043019",
+   "titulo": "Esto no puede ocurrir aquí",
+   "titulo_original": "Sånt händer inte här",
+   "anio_tmdb": 1950,
+   "directores": [
+    "Ingmar Bergman"
+   ],
+   "reparto": [
+    "Signe Hasso",
+    "Alf Kjellin",
+    "Ulf Palme",
+    "Gösta Cederlund",
+    "Yngve Nordwall",
+    "Stig Olin",
+    "Ragnar Klange",
+    "Hugo Bolander"
+   ],
+   "sinopsis": "Liquidanzia, imaginario país vecino de Suecia, sufre una sangrienta dictadura, razón por la cual Suecia se convierte en destino de refugiados, pero también de los espías que intentan capturarlos. Entre esos refugiados está Vera (Signe Hasso), que espera la llegada de sus padres de un momento a otro, si es que logran escapar; por otra parte, creyendo que su marido, un espía de la dictadura (Ulf Palme), estaba muerto, Vera había estado saliendo con un detective de la policía sueca (Alf Kjellin).",
+   "duracion": 84,
+   "generos": [
+    "Misterio",
+    "Suspense"
+   ],
+   "paises": [
+    "SE"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/eeaLshpofGyoHixX6YbTMG5ZaIh.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/rcvClvL4bYtwWVbBMQXNxnAq6z2.jpg",
+   "nota_tmdb": 5.3,
+   "votos_tmdb": 21,
+   "estreno_es": {},
+   "digital_mundo": null,
+   "tmdb_leido": "2026-12-15",
+   "sin_justwatch": "JustWatch no la encuentra",
+   "prime": null,
+   "cines_jw": false,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": false,
+   "stremio": null,
+   "poster": "https://image.tmdb.org/t/p/w500/eeaLshpofGyoHixX6YbTMG5ZaIh.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/rcvClvL4bYtwWVbBMQXNxnAq6z2.jpg",
+   "donde": [],
+   "peso": 1,
+   "vista": false
+  },
+  "524434": {
+   "titulo_letterboxd": "Eternals",
+   "anio": 2021,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "eternals-2021"
+   ],
+   "tmdb": 524434,
+   "imdb": "tt9032400",
+   "titulo": "Eternals",
+   "titulo_original": "Eternals",
+   "anio_tmdb": 2021,
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "reparto": [
+    "Gemma Chan",
+    "Richard Madden",
+    "Angelina Jolie",
+    "Salma Hayek Pinault",
+    "Kumail Nanjiani",
+    "Lia McHugh",
+    "Brian Tyree Henry",
+    "Lauren Ridloff"
+   ],
+   "sinopsis": "Hace millones de años, los seres cósmicos conocidos como los Celestiales comenzaron a experimentar genéticamente con los humanos. Su intención era crear individuos superpoderosos que hicieran únicamente el bien, pero algo salió mal y aparecieron los Desviantes, destruyendo y creando el caos a su paso. Ambas razas se han enfrentado en una eterna lucha de poder a lo largo de la historia. En medio de esta guerra, Ikaris y Sersi tratarán de vivir su propia historia de amor.",
+   "duracion": 156,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/TpJj8nJrdRV6x7FgX0drjy8R8W.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
+   "nota_tmdb": 6.731,
+   "votos_tmdb": 9684,
+   "estreno_es": {
+    "cines": "2021-11-05"
+   },
+   "digital_mundo": "2022-01-12",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm439804",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/eternals",
+   "titulo_jw": "Eternals",
+   "anio_jw": 2021,
+   "sinopsis_jw": "Hace millones de años, los seres cósmicos conocidos como los Celestiales comenzaron a experimentar genéticamente con los humanos. Su intención era crear individuos superpoderosos que hicieran únicamente el bien, pero algo salió mal y aparecieron los Desviantes, destruyendo y creando el caos a su paso. Ambas razas se han enfrentado en una eterna lucha de poder a lo largo de la historia. En medio de esta guerra, Ikaris y Sersi tratarán de vivir su propia historia de amor.",
+   "duracion_jw": 156,
+   "poster_jw": "https://images.justwatch.com/poster/300541900/s592/eternals.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/259258795/s1440/eternals.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-b042efa2-6650-48fd-bf35-ea285a5a5649"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.27a10a1b-a429-4b49-b687-f19951e3f8d2"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/eternals/umc.cmc.7gst8rnk6n9w3ac567v4mm687?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1601856662"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/eternals"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt9032400",
+   "poster": "https://images.justwatch.com/poster/300541900/s592/eternals.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/259258795/s1440/eternals.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1299061": {
@@ -7713,6 +10222,385 @@
    "peso": 2,
    "vista": false
   },
+  "940721": {
+   "titulo_letterboxd": "Gojira -1.0",
+   "anio": 2023,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SeGkJXJWBt8",
+     "fecha": "2026-11-01",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    },
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "gojira-1-0-2023",
+    "gojira-mainasu-wan-2023"
+   ],
+   "tmdb": 940721,
+   "imdb": "tt23289160",
+   "titulo": "Godzilla Minus One",
+   "titulo_original": "ゴジラ-1.0",
+   "anio_tmdb": 2023,
+   "directores": [
+    "Takashi Yamazaki"
+   ],
+   "reparto": [
+    "Ryunosuke Kamiki",
+    "Minami Hamabe",
+    "山田裕貴",
+    "Munetaka Aoki",
+    "吉岡秀隆",
+    "Sakura Ando",
+    "Kuranosuke Sasaki",
+    "永谷咲笑"
+   ],
+   "sinopsis": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
+   "duracion": 125,
+   "generos": [
+    "Ciencia ficción",
+    "Terror",
+    "Acción"
+   ],
+   "paises": [
+    "JP"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/q35kdC8ci9Fm2gVQazJdsohtGpD.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/vlmiJOeDMbiyaJCAjFPtlkDcOEv.jpg",
+   "nota_tmdb": 7.634,
+   "votos_tmdb": 3828,
+   "estreno_es": {
+    "cines": "2023-12-15",
+    "digital": "2024-06-01"
+   },
+   "digital_mundo": "2024-05-01",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1394285",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/godzilla-minus-one",
+   "titulo_jw": "Godzilla Minus One",
+   "anio_jw": 2023,
+   "sinopsis_jw": "En el Japón de la posguerra, Godzilla trae una nueva devastación a un paisaje ya abrasado. Sin intervención militar ni ayuda gubernamental a la vista, los supervivientes deben unirse frente a la desesperación y luchar contra un horror implacable.",
+   "duracion_jw": 125,
+   "poster_jw": "https://images.justwatch.com/poster/311260247/s592/godzilla-minus-one.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/310007943/s1440/godzilla-minus-one.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/81767635"
+    },
+    {
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/81767635"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/godzilla-minus-one/umc.cmc.qzounrdxwxn2hx4ttma0rjj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1795438831"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt23289160",
+   "poster": "https://images.justwatch.com/poster/311260247/s592/godzilla-minus-one.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/310007943/s1440/godzilla-minus-one.jpg",
+   "donde": [
+    "digital"
+   ],
+   "letterboxd": null,
+   "peso": 3,
+   "vista": false
+  },
+  "15766": {
+   "titulo_letterboxd": "San Daikaijū Chikyū Saidai no Kessen",
+   "anio": 1964,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "san-daikaiju-chikyu-saidai-no-kessen-1964"
+   ],
+   "tmdb": 15766,
+   "imdb": "tt0058544",
+   "titulo": "Godzilla contra Ghidorah, el dragón de tres cabezas",
+   "titulo_original": "三大怪獣　地球最大の決戦",
+   "anio_tmdb": 1964,
+   "directores": [
+    "Ishiro Honda"
+   ],
+   "reparto": [
+    "夏木陽介",
+    "星由里子",
+    "小泉博",
+    "志村喬",
+    "伊藤エミ",
+    "伊藤ユミ",
+    "若林映子",
+    "伊藤久哉"
+   ],
+   "sinopsis": "Tres monstruos (Mothra, Godzilla y Rodan) se alían para salvar al Japón (y al mundo entero, occidental y no occidental) de la destrucción a la que se ve amenazado por el terrible monstruo de tres cabezas Ghidorah.",
+   "duracion": 93,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Fantasía"
+   ],
+   "paises": [
+    "JP"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/1F0kJHPbNpGuS6cx5ZYWPy0AEjm.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/aQHjAx6PisDlolT4bM4bHqLP1uJ.jpg",
+   "nota_tmdb": 7.0,
+   "votos_tmdb": 317,
+   "estreno_es": {},
+   "digital_mundo": "2001-12-21",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm180597",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/godzilla-contra-ghidorah-el-dragon-de-tres-cabezas",
+   "titulo_jw": "Godzilla contra Ghidorah, el dragón de tres cabezas",
+   "anio_jw": 1964,
+   "sinopsis_jw": "Tres monstruos (Mothra, Godzilla y Rodan) se alían para salvar al Japón (y al mundo entero, occidental y no occidental) de la destrucción a la que se ve amenazado por el terrible monstruo de tres cabezas Ghidorah.",
+   "duracion_jw": 93,
+   "poster_jw": "https://images.justwatch.com/poster/324534091/s592/godzilla-contra-ghidorah-el-dragon-de-tres-cabezas.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/317918228/s1440/godzilla-contra-ghidorah-el-dragon-de-tres-cabezas.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0058544",
+   "poster": "https://images.justwatch.com/poster/324534091/s592/godzilla-contra-ghidorah-el-dragon-de-tres-cabezas.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/317918228/s1440/godzilla-contra-ghidorah-el-dragon-de-tres-cabezas.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "1678": {
+   "titulo_letterboxd": "Gojira",
+   "anio": 1954,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "gojira-1954"
+   ],
+   "tmdb": 1678,
+   "imdb": "tt0047034",
+   "titulo": "Godzilla. Japón bajo el terror del monstruo",
+   "titulo_original": "ゴジラ",
+   "anio_tmdb": 1954,
+   "directores": [
+    "Ishiro Honda"
+   ],
+   "reparto": [
+    "志村喬",
+    "宝田明",
+    "河内桃子",
+    "平田昭彦",
+    "村上冬樹",
+    "堺 左千夫",
+    "小川虎之助",
+    "山本廉"
+   ],
+   "sinopsis": "Las misteriosas destrucciones de barcos en el Pacífico provocan el pánico. Los nativos de una isla afirman que el culpable es una criatura legendaria, Godzilla, un lagarto mutante convertido en un gigantesco monstruo a causa de unas radiaciones atómicas. Godzilla se dispone a atacar las principales ciudades del Japón.",
+   "duracion": 96,
+   "generos": [
+    "Suspense",
+    "Terror",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "JP"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/mu4KeHb8GOjKbZGIeE4C5dXBx9B.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ub1sIbdSrokPZawY2ljExXZov2j.jpg",
+   "nota_tmdb": 7.634,
+   "votos_tmdb": 1231,
+   "estreno_es": {
+    "cines": "1956-11-05",
+    "fisico": "1998-03-01"
+   },
+   "digital_mundo": "1985-06-26",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm18047",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/godzilla-japon-bajo-el-terror-del-monstruo",
+   "titulo_jw": "Godzilla. Japón bajo el terror del monstruo",
+   "anio_jw": 1954,
+   "sinopsis_jw": "Las misteriosas destrucciones de barcos en el Pacífico provocan el pánico. Los nativos de una isla afirman que el culpable es una criatura legendaria, Godzilla, un lagarto mutante convertido en un gigantesco monstruo a causa de unas radiaciones atómicas. Godzilla se dispone a atacar las principales ciudades del Japón.",
+   "duracion_jw": 96,
+   "poster_jw": "https://images.justwatch.com/poster/8671479/s592/godzilla-japon-bajo-el-terror-del-monstruo.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/206844701/s1440/godzilla-japon-bajo-el-terror-del-monstruo.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/japon-bajo-el-terror-del-monstruo"
+    },
+    {
+     "plataforma": "MUBI",
+     "url": "https://mubi.com/films/godzilla"
+    },
+    {
+     "plataforma": "MUBI Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f8f5ace9-9b41-4a72-8bce-b844b318148e"
+    }
+   ],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0047034",
+   "poster": "https://images.justwatch.com/poster/8671479/s592/godzilla-japon-bajo-el-terror-del-monstruo.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/206844701/s1440/godzilla-japon-bajo-el-terror-del-monstruo.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "118340": {
+   "titulo_letterboxd": "Guardians of the Galaxy",
+   "anio": 2014,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "guardians-of-the-galaxy-2014"
+   ],
+   "tmdb": 118340,
+   "imdb": "tt2015381",
+   "titulo": "Guardianes de la galaxia",
+   "titulo_original": "Guardians of the Galaxy",
+   "anio_tmdb": 2014,
+   "directores": [
+    "James Gunn"
+   ],
+   "reparto": [
+    "Chris Pratt",
+    "Zoe Saldaña",
+    "Dave Bautista",
+    "Vin Diesel",
+    "Bradley Cooper",
+    "Lee Pace",
+    "Michael Rooker",
+    "Karen Gillan"
+   ],
+   "sinopsis": "El temerario aventurero Peter Quill es objeto de un implacable cazarrecompensas después de robar una misteriosa esfera codiciada por Ronan, un poderoso villano cuya ambición amenaza todo el universo. Para poder escapar del incansable Ronan, Quill se ve obligado a pactar una complicada tregua con un cuarteto de disparatados inadaptados: Rocket, un mapache armado con un rifle, Groot, un humanoide con forma de árbol, la letal y enigmática Gamora y el vengativo Drax the Destroyer. Pero cuando Quill descubre el verdadero poder de la esfera, deberá hacer todo lo posible para derrotar a sus extravagantes rivales en un intento desesperado de salvar el destino de la galaxia.",
+   "duracion": 121,
+   "generos": [
+    "Acción",
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/lGR9yjcPctrIxNrnGBiXlEbM6nT.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/uLtVbjvS1O7gXL8lUOwsFOH4man.jpg",
+   "nota_tmdb": 7.906,
+   "votos_tmdb": 30845,
+   "estreno_es": {
+    "cines": "2014-08-14"
+   },
+   "digital_mundo": "2014-11-24",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm140097",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/guardianes-de-la-galaxia",
+   "titulo_jw": "Guardianes de la galaxia",
+   "anio_jw": 2014,
+   "sinopsis_jw": "El temerario aventurero Peter Quill es objeto de un implacable cazarrecompensas después de robar una misteriosa esfera codiciada por Ronan, un poderoso villano cuya ambición amenaza todo el universo. Para poder escapar del incansable Ronan, Quill se ve obligado a pactar una complicada tregua con un cuarteto de disparatados inadaptados: Rocket, un mapache armado con un rifle, Groot, un humanoide con forma de árbol, la letal y enigmática Gamora y el vengativo Drax the Destroyer. Pero cuando Quill descubre el verdadero poder de la esfera, deberá hacer todo lo posible para derrotar a sus extravagantes rivales en un intento desesperado de salvar el destino de la galaxia.",
+   "duracion_jw": 122,
+   "poster_jw": "https://images.justwatch.com/poster/176631459/s592/guardianes-de-la-galaxia.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/321239691/s1440/guardianes-de-la-galaxia.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-c9ee959b-7249-4a4c-9708-9ffd1ddb00f1"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cea9f7ad-a767-ef1d-c9c3-85add3cb98e5"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/guardianes-de-la-galaxia/umc.cmc.71igdwen6ko2dlhwaw12vbdh?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A900226030"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/guardianes-de-la-galaxia"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt2015381",
+   "poster": "https://images.justwatch.com/poster/176631459/s592/guardianes-de-la-galaxia.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/321239691/s1440/guardianes-de-la-galaxia.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "858024": {
    "titulo_letterboxd": "Hamnet",
    "anio": 2025,
@@ -8380,6 +11268,109 @@
    "peso": 3,
    "vista": false,
    "letterboxd": "hope-2026"
+  },
+  "1927": {
+   "titulo_letterboxd": "Hulk",
+   "anio": 2003,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "hulk-2003"
+   ],
+   "tmdb": 1927,
+   "imdb": "tt0286716",
+   "titulo": "Hulk",
+   "titulo_original": "Hulk",
+   "anio_tmdb": 2003,
+   "directores": [
+    "Ang Lee"
+   ],
+   "reparto": [
+    "Eric Bana",
+    "Jennifer Connelly",
+    "Sam Elliott",
+    "Josh Lucas",
+    "Nick Nolte",
+    "Paul Kersey",
+    "Todd Tesen",
+    "Cara Buono"
+   ],
+   "sinopsis": "Bruce Banner un brillante investigador en el campo de la tecnología genética, oculta un pasado doloroso que lo ha dejado estigmatizado. Su antigua novia, la investigadora Betty Ross (Jennifer Connelly), que perdió la paciencia esperando que recuperara la estabilidad emocional, fue testigo de un grave accidente sufrido por Banner en el laboratorio: debido a una explosión el cuerpo del científico absorbió una dosis letal de rayos gamma; desde entonces, Banner empezó a sentir en su interior la presencia de un ente peligroso y, a la vez, oscuramente atractivo. Mientras tanto, Hulk, una criatura salvaje y prodigiosamente fuerte aparece esporádicamente, dejando tras de sí una estela de destrucción. Se trata de una situación de emergencia que exige la intervención del ejército, encabezado por el padre de Betty, el general \"Thunderbolt\" Ross. Betty es la única que sospecha que Bruce tiene algo que ver con Hulk.",
+   "duracion": 133,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Drama",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/iXZq1LvlsmR9PMryzcGmOt9vuZe.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/8vQBXqDbb30qNpBcNYwTesSg75.jpg",
+   "nota_tmdb": 5.601,
+   "votos_tmdb": 6621,
+   "estreno_es": {
+    "cines": "2003-07-04"
+   },
+   "digital_mundo": "2003-08-29",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm136651",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/hulk",
+   "titulo_jw": "Hulk",
+   "anio_jw": 2003,
+   "sinopsis_jw": "Bruce Banner un brillante investigador en el campo de la tecnología genética, oculta un pasado doloroso que lo ha dejado estigmatizado. Su antigua novia, la investigadora Betty Ross (Jennifer Connelly), que perdió la paciencia esperando que recuperara la estabilidad emocional, fue testigo de un grave accidente sufrido por Banner en el laboratorio: debido a una explosión el cuerpo del científico absorbió una dosis letal de rayos gamma; desde entonces, Banner empezó a sentir en su interior la presencia de un ente peligroso y, a la vez, oscuramente atractivo. Mientras tanto, Hulk, una criatura salvaje y prodigiosamente fuerte aparece esporádicamente, dejando tras de sí una estela de destrucción. Se trata de una situación de emergencia que exige la intervención del ejército, encabezado por el padre de Betty, el general \"Thunderbolt\" Ross. Betty es la única que sospecha que Bruce tiene algo que ver con Hulk.",
+   "duracion_jw": 138,
+   "poster_jw": "https://images.justwatch.com/poster/303014606/s592/hulk.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/301579550/s1440/hulk.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6ca9f661-efba-d80f-901e-d485fd0b2b47"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/hulk/umc.cmc.1y5ec0xz39yto3i4kp8w6mx9a?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A388452130"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/hulk"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0286716",
+   "poster": "https://images.justwatch.com/poster/303014606/s592/hulk.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/301579550/s1440/hulk.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
   },
   "1227877": {
    "letterboxd": "i-love-boosters",
@@ -10244,6 +13235,233 @@
    "peso": 3,
    "vista": true
   },
+  "329865": {
+   "titulo_letterboxd": "Arrival",
+   "anio": 2016,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    },
+    {
+     "tipo": "critico",
+     "video": "DP2f0kNIwKE",
+     "fecha": "2026-12-10",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "arrival-2016"
+   ],
+   "tmdb": 329865,
+   "imdb": "tt2543164",
+   "titulo": "La llegada",
+   "titulo_original": "Arrival",
+   "anio_tmdb": 2016,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Amy Adams",
+    "Jeremy Renner",
+    "Forest Whitaker",
+    "Michael Stuhlbarg",
+    "Mark O'Brien",
+    "Tzi Ma",
+    "Abigail Pniowsky",
+    "Julia Scarlett Dan"
+   ],
+   "sinopsis": "Unas misteriosas naves espaciales aterrizan por todo el mundo. Un equipo, liderado por la lingüista Louise Banks, intenta descifrar el motivo de su visita. A medida que la humanidad se tambalea al borde de la guerra, Louise y su equipo luchan contra el tiempo, llegando a poner en peligro su vida y, muy posiblemente, la del resto de la humanidad.",
+   "duracion": 116,
+   "generos": [
+    "Drama",
+    "Ciencia ficción",
+    "Misterio"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/tbVITeytclB4JKx2LxxasrCCmZx.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+   "nota_tmdb": 7.639,
+   "votos_tmdb": 20384,
+   "estreno_es": {
+    "cines": "2016-11-18"
+   },
+   "digital_mundo": "2017-02-14",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm205861",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/la-llegada",
+   "titulo_jw": "La llegada",
+   "anio_jw": 2016,
+   "sinopsis_jw": "Unas misteriosas naves espaciales aterrizan por todo el mundo. Un equipo, liderado por la lingüista Louise Banks, intenta descifrar el motivo de su visita. A medida que la humanidad se tambalea al borde de la guerra, Louise y su equipo luchan contra el tiempo, llegando a poner en peligro su vida y, muy posiblemente, la del resto de la humanidad.",
+   "duracion_jw": 116,
+   "poster_jw": "https://images.justwatch.com/poster/151896712/s592/la-llegada.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/2767670/s1440/la-llegada.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=1363365&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=1363365&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4674a1b7-e1f6-4b18-a463-88f41059d107"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/la-llegada/umc.cmc.20sgkdxqbvucopzt913joa0gr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1174618339"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/la-llegada"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt2543164",
+   "poster": "https://images.justwatch.com/poster/151896712/s592/la-llegada.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/2767670/s1440/la-llegada.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": true
+  },
+  "37799": {
+   "titulo_letterboxd": "The Social Network",
+   "anio": 2010,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "AaG5TArrW_E",
+     "fecha": "2026-12-09",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "the-social-network-2010"
+   ],
+   "tmdb": 37799,
+   "imdb": "tt1285016",
+   "titulo": "La red social",
+   "titulo_original": "The Social Network",
+   "anio_tmdb": 2010,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [
+    "Jesse Eisenberg",
+    "Andrew Garfield",
+    "Armie Hammer",
+    "Justin Timberlake",
+    "Rooney Mara",
+    "Max Minghella",
+    "Brenda Song",
+    "Josh Pence"
+   ],
+   "sinopsis": "Mark Zuckerberg, alumno de Harvard y genio de la programación, se sienta a su ordenador y con empeño y entusiasmo comienza a desarrollar una nueva idea. En un furor de blogging y programación, lo que comenzó en la habitación de su colegio mayor pronto se convirtió en una red social global y una revolución en la comunicación. Seis años y 500 millones de amigos después, Mark Zuckerberg es el billonario más joven de la historia. Pero para este emprendedor, el éxito ha supuesto complicaciones personales y legales...",
+   "duracion": 121,
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/2GtDmIdxkJ5NZG97yhJQtM8Wn1H.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/1PXwh3nJzgRkkYnqfWInJNypeL4.jpg",
+   "nota_tmdb": 7.382,
+   "votos_tmdb": 13912,
+   "estreno_es": {
+    "cines": "2010-10-15"
+   },
+   "digital_mundo": "2010-11-25",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm86803",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/la-red-social",
+   "titulo_jw": "La red social",
+   "anio_jw": 2010,
+   "sinopsis_jw": "Mark Zuckerberg, alumno de Harvard y genio de la programación, se sienta a su ordenador y con empeño y entusiasmo comienza a desarrollar una nueva idea. En un furor de blogging y programación, lo que comenzó en la habitación de su colegio mayor pronto se convirtió en una red social global y una revolución en la comunicación. Seis años y 500 millones de amigos después, Mark Zuckerberg es el billonario más joven de la historia. Pero para este emprendedor, el éxito ha supuesto complicaciones personales y legales...",
+   "duracion_jw": 121,
+   "poster_jw": "https://images.justwatch.com/poster/76984530/s592/la-red-social.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/184180/s1440/la-red-social.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=906183&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=906183&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bca9f7a2-28a5-0078-5aa9-a7e7e3286e37"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/la-red-social/umc.cmc.36jj4rzu3eh9jk7uhicvr4vhb?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A533733281"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/la-red-social"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1285016",
+   "poster": "https://images.justwatch.com/poster/76984530/s592/la-red-social.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/184180/s1440/la-red-social.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1103551": {
    "letterboxd": "i-only-rest-in-the-storm",
    "titulo_letterboxd": "I Only Rest in the Storm",
@@ -11080,6 +14298,83 @@
    "peso": 2,
    "vista": false
   },
+  "1457866": {
+   "titulo_letterboxd": "The Further Mis-Adventures of Cliff Booth",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "o_N6sXw3DNs",
+     "fecha": "2026-11-20",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "the-further-mis-adventures-of-cliff-booth-2026"
+   ],
+   "tmdb": 1457866,
+   "imdb": "tt36408401",
+   "titulo": "Las nuevas desventuras de Cliff Booth",
+   "titulo_original": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+   "anio_tmdb": 2026,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [
+    "Brad Pitt",
+    "Elizabeth Debicki",
+    "Scott Caan",
+    "Yahya Abdul-Mateen II",
+    "Carla Gugino",
+    "Peter Weller",
+    "Matt Groove",
+    "JB Tadena"
+   ],
+   "sinopsis": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+   "duracion": 141,
+   "generos": [
+    "Suspense",
+    "Crimen",
+    "Comedia"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/40bbOEa0ISI1KQmQmy2zQ2DD0tD.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+   "nota_tmdb": 7.8,
+   "votos_tmdb": 55,
+   "estreno_es": {
+    "digital": "2026-12-23"
+   },
+   "digital_mundo": "2026-12-23",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1642807",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/the-adventures-of-cliff-booth",
+   "titulo_jw": "Las nuevas desventuras de Cliff Booth",
+   "anio_jw": 2026,
+   "sinopsis_jw": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+   "duracion_jw": 141,
+   "poster_jw": "https://images.justwatch.com/poster/357754367/s592/the-adventures-of-cliff-booth.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/333790585/s1440/the-adventures-of-cliff-booth.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "cines_jw": true,
+   "en_cines": true,
+   "proximamente_cines": null,
+   "copia_digital": false,
+   "stremio": null,
+   "poster": "https://images.justwatch.com/poster/357754367/s592/the-adventures-of-cliff-booth.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/333790585/s1440/the-adventures-of-cliff-booth.jpg",
+   "donde": [
+    "cines"
+   ],
+   "peso": 3,
+   "vista": false
+  },
   "1383289": {
    "letterboxd": "drifting-laurent",
    "titulo_letterboxd": "Drifting Laurent",
@@ -11345,6 +14640,114 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
    "donde": [],
    "peso": 2,
+   "vista": false
+  },
+  "617126": {
+   "titulo_letterboxd": "The Fantastic Four: First Steps",
+   "anio": 2025,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "7Ka5RHV29dQ",
+     "fecha": "2026-12-13",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "the-fantastic-four-first-steps-2025"
+   ],
+   "tmdb": 617126,
+   "imdb": "tt10676052",
+   "titulo": "Los Cuatro Fantásticos: Primeros pasos",
+   "titulo_original": "The Fantastic 4: First Steps",
+   "anio_tmdb": 2025,
+   "directores": [
+    "Matt Shakman"
+   ],
+   "reparto": [
+    "Pedro Pascal",
+    "Vanessa Kirby",
+    "Ebon Moss-Bachrach",
+    "Joseph Quinn",
+    "Ralph Ineson",
+    "Julia Garner",
+    "Paul Walter Hauser",
+    "Natasha Lyonne"
+   ],
+   "sinopsis": "Con un mundo retrofuturista inspirado en los años 60 como telón de fondo, la Primera Familia de Marvel deberá hacer frente a su mayor desafío hasta la fecha. Obligados a buscar el equilibrio entre su papel de héroes y sus fuertes vínculos familiares, tendrán que defender la Tierra de un hambriento dios espacial llamado Galactus y su intrigante heraldo, Estela Plateada.",
+   "duracion": 115,
+   "generos": [
+    "Ciencia ficción",
+    "Aventura",
+    "Acción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/ckfiXWGEMWrUP53cc6QyHijLlhl.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+   "nota_tmdb": 6.9,
+   "votos_tmdb": 4331,
+   "estreno_es": {
+    "cines": "2025-07-24",
+    "digital": "2025-11-05"
+   },
+   "digital_mundo": "2025-09-22",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm839627",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/los-4-fantasticos-2023",
+   "titulo_jw": "Los Cuatro Fantásticos: Primeros pasos",
+   "anio_jw": 2025,
+   "sinopsis_jw": "Con un mundo retrofuturista inspirado en los años 60 como telón de fondo, la Primera Familia de Marvel deberá hacer frente a su mayor desafío hasta la fecha. Obligados a buscar el equilibrio entre su papel de héroes y sus fuertes vínculos familiares, tendrán que defender la Tierra de un hambriento dios espacial llamado Galactus y su intrigante heraldo, Estela Plateada.",
+   "duracion_jw": 115,
+   "poster_jw": "https://images.justwatch.com/poster/330025048/s592/los-4-fantasticos-2023.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/333106648/s1440/los-4-fantasticos-2023.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-2142a7a9-4c49-438d-a492-296c4e08b714"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6e2b20c9-b8d9-484a-aa72-09ca50debbf6"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/los-4-fantasticos-primeros-pasos/umc.cmc.i8en6ccbtt7tcb61g7psc3zz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1835073622"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/los-4-fantasticos-primeros-pasos"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt10676052",
+   "poster": "https://images.justwatch.com/poster/330025048/s592/los-4-fantasticos-2023.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/333106648/s1440/los-4-fantasticos-2023.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1464374": {
@@ -13159,6 +16562,173 @@
    "peso": 3,
    "vista": false
   },
+  "11171": {
+   "titulo_letterboxd": "Mysterious Skin",
+   "anio": 2004,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "uvkDYA1BvVA",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "mysterious-skin-2004"
+   ],
+   "tmdb": 11171,
+   "imdb": "tt0370986",
+   "titulo": "Mysterious Skin (Oscura inocencia)",
+   "titulo_original": "Mysterious Skin",
+   "anio_tmdb": 2005,
+   "directores": [
+    "Gregg Araki"
+   ],
+   "reparto": [
+    "Joseph Gordon-Levitt",
+    "Brady Corbet",
+    "Michelle Trachtenberg",
+    "Jeffrey Licon",
+    "Mary Lynn Rajskub",
+    "Elisabeth Shue",
+    "Lisa Long",
+    "Bill Sage"
+   ],
+   "sinopsis": "En 1981, Brian tenía ocho años y estaba sentado en el banquillo durante un partido de la liga juvenil de béisbol. Cinco horas después despierta en el sótano de su casa con una hemorragia nasal y sin recuerdos. Brian moja la cama y tiene pesadillas, también inventa: fue abducido por extraterrestres. Y pasa el tiempo, Brian llega a la adolescencia, torpe, acomplejado y entregado a la causa OVNI, también Neil, su compañero de infancia, se ha hecho mayor. Neil es la antítesis de Brian, él es sexy, jugador estrella y experto en juegos con hombres adultos con los que nunca se compromete. Mientras Brian encuentra en Avalyn Friesen, una discapacitada obsesionada con sus experiencias en la tercera fase, la posibilidad de asumir sus experiencias inhibidas, Neil huye a nueva York a rozar el lado peligroso.",
+   "duracion": 99,
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "US",
+    "NL"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/55S6U4F9nZWoYxsUMu59uWSV4Q.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/fg7n4tQTPnUV5JLjlkI0daeLbbn.jpg",
+   "nota_tmdb": 7.713,
+   "votos_tmdb": 1428,
+   "estreno_es": {
+    "cines": "2007-01-26"
+   },
+   "digital_mundo": "2005-10-25",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm85368",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/mysterious-skin",
+   "titulo_jw": "Mysterious Skin (Oscura inocencia)",
+   "anio_jw": 2005,
+   "sinopsis_jw": "En 1981, Brian tenía ocho años y estaba sentado en el banquillo durante un partido de la liga juvenil de béisbol. Cinco horas después despierta en el sótano de su casa con una hemorragia nasal y sin recuerdos. Brian moja la cama y tiene pesadillas, también inventa: fue abducido por extraterrestres. Y pasa el tiempo, Brian llega a la adolescencia, torpe, acomplejado y entregado a la causa OVNI, también Neil, su compañero de infancia, se ha hecho mayor. Neil es la antítesis de Brian, él es sexy, jugador estrella y experto en juegos con hombres adultos con los que nunca se compromete. Mientras Brian encuentra en Avalyn Friesen, una discapacitada obsesionada con sus experiencias en la tercera fase, la posibilidad de asumir sus experiencias inhibidas, Neil huye a nueva York a rozar el lado peligroso.",
+   "duracion_jw": 105,
+   "poster_jw": "https://images.justwatch.com/poster/294108451/s592/mysterious-skin.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/342891753/s1440/mysterious-skin.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0370986",
+   "poster": "https://images.justwatch.com/poster/294108451/s592/mysterious-skin.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/342891753/s1440/mysterious-skin.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "26149": {
+   "titulo_letterboxd": "Music of the Heart",
+   "anio": 1999,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "music-of-the-heart-1999"
+   ],
+   "tmdb": 26149,
+   "imdb": "tt0166943",
+   "titulo": "Música del corazón",
+   "titulo_original": "Music of the Heart",
+   "anio_tmdb": 1999,
+   "directores": [
+    "Wes Craven"
+   ],
+   "reparto": [
+    "Meryl Streep",
+    "Aidan Quinn",
+    "Angela Bassett",
+    "Gloria Estefan",
+    "Cloris Leachman",
+    "Josh Pais",
+    "Jane Leeves",
+    "Kieran Culkin"
+   ],
+   "sinopsis": "Basada en una historia real, narra la vida de Roberta Guaspari, una violinista que dejó su carrera de músico profesional al casarse. Años después, a pesar de que su marido la abandonó a ella y a sus dos hijos, Roberta consigue rehacer su vida personal y profesional enseñando música a los niños pobres del East Harlem, un barrio de Nueva York. (FILMAFFINITY)",
+   "duracion": 124,
+   "generos": [
+    "Drama",
+    "Música"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/knbONQ6d24XtWpRv9Q9D2DyHogo.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/1RQj9GlPMU1iHoGVDal3G5NOQRF.jpg",
+   "nota_tmdb": 6.695,
+   "votos_tmdb": 239,
+   "estreno_es": {},
+   "digital_mundo": "2000-03-10",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm39381",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/musica-del-corazon",
+   "titulo_jw": "Música del corazón",
+   "anio_jw": 1999,
+   "sinopsis_jw": "Basada en una historia real, narra la vida de Roberta Guaspari, una violinista que dejó su carrera de músico profesional al casarse. Años después, a pesar de que su marido la abandonó a ella y a sus dos hijos, Roberta consigue rehacer su vida personal y profesional enseñando música a los niños pobres del East Harlem, un barrio de Nueva York. (FILMAFFINITY)",
+   "duracion_jw": 124,
+   "poster_jw": "https://images.justwatch.com/poster/335616517/s592/musica-del-corazon.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/306669548/s1440/musica-del-corazon.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e5616fe2-1ec1-464e-8a9c-d616e6fee688"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/musica-del-corazon"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0166943",
+   "poster": "https://images.justwatch.com/poster/335616517/s592/musica-del-corazon.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/306669548/s1440/musica-del-corazon.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1755291": {
    "titulo_letterboxd": "NAZA",
    "anio": 2026,
@@ -14801,6 +18371,89 @@
    "peso": 3,
    "vista": false
   },
+  "11335": {
+   "titulo_letterboxd": "Popeye",
+   "anio": 1980,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "popeye-1980"
+   ],
+   "tmdb": 11335,
+   "imdb": "tt0081353",
+   "titulo": "Popeye",
+   "titulo_original": "Popeye",
+   "anio_tmdb": 1980,
+   "directores": [
+    "Robert Altman"
+   ],
+   "reparto": [
+    "Robin Williams",
+    "Shelley Duvall",
+    "Ray Walston",
+    "Paul Dooley",
+    "Paul L. Smith",
+    "Richard Libertini",
+    "Donald Moffat",
+    "MacIntyre Dixon"
+   ],
+   "sinopsis": "Popeye es una película de acción estrenada en 1980, dirigida por Robert Altman y adaptada de las tiras cómicas Thimble Theatre de E. C. Segar. El guión de Jules Feiffer está basado en \"Thimble Theatre Starring Popeye the Sailor\", una reedición de 1971 en tapa dura de las tiras de Segar publicadas entre 1936 y 1937.",
+   "duracion": 114,
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Comedia",
+    "Familia"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/49zvTHMe0ndDOnvch7neMI8DRx4.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/Arb8ZOPXczej8DlMNSgELDFA2dP.jpg",
+   "nota_tmdb": 5.587,
+   "votos_tmdb": 767,
+   "estreno_es": {
+    "cines": "1981-12-18"
+   },
+   "digital_mundo": "2006-01-13",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm100964",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/popeye",
+   "titulo_jw": "Popeye",
+   "anio_jw": 1980,
+   "sinopsis_jw": "Popeye es una película de acción estrenada en 1980, dirigida por Robert Altman y adaptada de las tiras cómicas Thimble Theatre de E. C. Segar. El guión de Jules Feiffer está basado en \"Thimble Theatre Starring Popeye the Sailor\", una reedición de 1971 en tapa dura de las tiras de Segar publicadas entre 1936 y 1937.",
+   "duracion_jw": 114,
+   "poster_jw": "https://images.justwatch.com/poster/330145647/s592/popeye.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/319733875/s1440/popeye.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV002837230000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0081353",
+   "poster": "https://images.justwatch.com/poster/330145647/s592/popeye.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/319733875/s1440/popeye.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1430820": {
    "titulo_letterboxd": "At Work",
    "anio": 2025,
@@ -14877,6 +18530,102 @@
    "peso": 4,
    "vista": false
   },
+  "764": {
+   "titulo_letterboxd": "The Evil Dead",
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "the-evil-dead-x"
+   ],
+   "tmdb": 764,
+   "imdb": "tt0083907",
+   "titulo": "Posesión infernal",
+   "titulo_original": "The Evil Dead",
+   "anio_tmdb": 1983,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "reparto": [
+    "Bruce Campbell",
+    "Ellen Sandweiss",
+    "Richard DeManincor",
+    "Betsy Baker",
+    "Theresa Tilly",
+    "Philip A. Gillis",
+    "Dorothy Tapert",
+    "Cheryl Klam"
+   ],
+   "sinopsis": "Cinco chicos van a pasar el fin de semana a una cabaña perdida en un espeso bosque en las montañas de Tennessee. Una vez instalados, y cuando se encuentran cenando, la trampilla que da acceso al sótano se abre de golpe. Extrañados, deciden bajar a investigar. Allí encuentran un magnetófono, un extraño cuchillo ritual y un libro antiquísimo.",
+   "duracion": 86,
+   "generos": [
+    "Terror"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/vgQDogdqPrSk2zRdy2JESq2LGvy.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/qBayL198ACrAVX9ixzFPYtqvxQX.jpg",
+   "nota_tmdb": 7.258,
+   "votos_tmdb": 4881,
+   "estreno_es": {
+    "cines": "1983-12-21"
+   },
+   "digital_mundo": "1983-02-24",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm124924",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/posesion-infernal-1981",
+   "titulo_jw": "Posesión infernal",
+   "anio_jw": 1981,
+   "sinopsis_jw": "Cinco chicos van a pasar el fin de semana a una cabaña perdida en un espeso bosque en las montañas de Tennessee. Una vez instalados, y cuando se encuentran cenando, la trampilla que da acceso al sótano se abre de golpe. Extrañados, deciden bajar a investigar. Allí encuentran un magnetófono, un extraño cuchillo ritual y un libro antiquísimo.",
+   "duracion_jw": 85,
+   "poster_jw": "https://images.justwatch.com/poster/305388904/s592/posesion-infernal-1981.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/322118402/s1440/posesion-infernal-1981.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/posesion-infernal"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8a9f7aa-8f71-740b-26df-431fa53d51a3"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/posesion-infernal/umc.cmc.2zdhjrx2rwh7e0hu6a0iczqfq?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A605702287"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0083907",
+   "poster": "https://images.justwatch.com/poster/305388904/s592/posesion-infernal-1981.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/322118402/s1440/posesion-infernal-1981.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1375441": {
    "titulo_letterboxd": "Primetime",
    "anio": 2026,
@@ -14941,6 +18690,116 @@
     "digital"
    ],
    "peso": 2,
+   "vista": false
+  },
+  "146233": {
+   "titulo_letterboxd": "Prisoners",
+   "anio": 2013,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "prisoners-2013"
+   ],
+   "tmdb": 146233,
+   "imdb": "tt1392214",
+   "titulo": "Prisioneros",
+   "titulo_original": "Prisoners",
+   "anio_tmdb": 2013,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Hugh Jackman",
+    "Jake Gyllenhaal",
+    "Viola Davis",
+    "Maria Bello",
+    "Terrence Howard",
+    "Melissa Leo",
+    "Paul Dano",
+    "Dylan Minnette"
+   ],
+   "sinopsis": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+   "duracion": 153,
+   "generos": [
+    "Drama",
+    "Suspense",
+    "Crimen"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/i6CcmOvJxBFH3mfhCHa3Njtelix.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/3RFmTz5h2UuFWEV4oH00XICBR9y.jpg",
+   "nota_tmdb": 8.102,
+   "votos_tmdb": 13903,
+   "estreno_es": {
+    "cines": "2013-10-11"
+   },
+   "digital_mundo": "2014-01-16",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm166586",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/prisioneros",
+   "titulo_jw": "Prisioneros",
+   "anio_jw": 2013,
+   "sinopsis_jw": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
+   "duracion_jw": 153,
+   "poster_jw": "https://images.justwatch.com/poster/99687201/s592/prisioneros.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/9032891/s1440/prisioneros.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/prisioneros"
+    },
+    {
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/70273235"
+    },
+    {
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/70273235"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV005515300000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3aa9f76f-8377-5b2e-288c-39837a1c7c7e"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/prisioneros"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1392214",
+   "poster": "https://images.justwatch.com/poster/99687201/s592/prisioneros.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/9032891/s1440/prisioneros.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "687163": {
@@ -15056,10 +18915,17 @@
    "vista": false
   },
   "1765072": {
-   "letterboxd": "you-can-see-everything",
    "titulo_letterboxd": "You Can See Everything",
    "anio": 2026,
    "origenes": [
+    {
+     "tipo": "critico",
+     "video": "GRvIBN0YeEM",
+     "fecha": "2026-11-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    },
     {
      "tipo": "lista",
      "fuente": "Sight and Sound: mejores de 2026",
@@ -15068,7 +18934,8 @@
     }
    ],
    "claves": [
-    "you-can-see-everything"
+    "you-can-see-everything",
+    "you-can-see-everything-2026"
    ],
    "tmdb": 1765072,
    "imdb": "tt45368240",
@@ -15128,6 +18995,7 @@
     "cines",
     "digital"
    ],
+   "letterboxd": "you-can-see-everything",
    "peso": 3,
    "vista": false
   },
@@ -15753,6 +19621,112 @@
    "fondo": "https://image.tmdb.org/t/p/w1280/dvmsh2jUR1SkyLNWCaoQOI2y6uG.jpg",
    "donde": [],
    "peso": 2,
+   "vista": false
+  },
+  "1366": {
+   "titulo_letterboxd": "Rocky",
+   "anio": 1976,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "rocky-1976"
+   ],
+   "tmdb": 1366,
+   "imdb": "tt0075148",
+   "titulo": "Rocky",
+   "titulo_original": "Rocky",
+   "anio_tmdb": 1976,
+   "directores": [
+    "John G. Avildsen"
+   ],
+   "reparto": [
+    "Sylvester Stallone",
+    "Talia Shire",
+    "Burt Young",
+    "Carl Weathers",
+    "Burgess Meredith",
+    "Thayer David",
+    "Joe Spinell",
+    "Jimmy Gambina"
+   ],
+   "sinopsis": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
+   "duracion": 119,
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/yyoGappf3WxXRrHz23yNbH2MffI.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+   "nota_tmdb": 7.8,
+   "votos_tmdb": 9232,
+   "estreno_es": {
+    "cines": "1977-05-12"
+   },
+   "digital_mundo": "2007-01-24",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm82169",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/rocky",
+   "titulo_jw": "Rocky",
+   "anio_jw": 1976,
+   "sinopsis_jw": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
+   "duracion_jw": 119,
+   "poster_jw": "https://images.justwatch.com/poster/357729685/s592/rocky.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/315728701/s1440/rocky.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000481050000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/rocky/umc.cmc.s32qp1txtrpzqz861on1fjot?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A219214592"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/rocky"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0075148",
+   "poster": "https://images.justwatch.com/poster/357729685/s592/rocky.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/315728701/s1440/rocky.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1182861": {
@@ -16861,6 +20835,85 @@
    "peso": 4,
    "vista": false,
    "letterboxd": "sirat-2025"
+  },
+  "27470": {
+   "titulo_letterboxd": "Skidoo",
+   "anio": 1968,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "skidoo-1968"
+   ],
+   "tmdb": 27470,
+   "imdb": "tt0063612",
+   "titulo": "Skidoo",
+   "titulo_original": "Skidoo",
+   "anio_tmdb": 1968,
+   "directores": [
+    "Otto Preminger"
+   ],
+   "reparto": [
+    "Jackie Gleason",
+    "Carol Channing",
+    "Frankie Avalon",
+    "Fred Clark",
+    "Michael Constantine",
+    "Frank Gorshin",
+    "Peter Lawford",
+    "Burgess Meredith"
+   ],
+   "sinopsis": "A Tony Banks, un gángster retirado, lo contrata el conocido mafioso God, para que acabe con una banda rival liderada por 'Blue Chips' Packard. Como Banks se retrasa en la ejecución del trabajo, God se pone nervioso y secuestra a su hija Darlene y la encierra en su lujoso yate.",
+   "duracion": 97,
+   "generos": [
+    "Comedia",
+    "Crimen"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/9gLzrTg7Kmw7yH7YsUWdT61hAMW.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/wts6E7Ygv6xCQq0uMMLRX4YCrgq.jpg",
+   "nota_tmdb": 4.648,
+   "votos_tmdb": 27,
+   "estreno_es": {},
+   "digital_mundo": null,
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm11731",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/skidoo",
+   "titulo_jw": "Skidoo",
+   "anio_jw": 1968,
+   "sinopsis_jw": "A Tony Banks, un gángster retirado, lo contrata el conocido mafioso God, para que acabe con una banda rival liderada por 'Blue Chips' Packard. Como Banks se retrasa en la ejecución del trabajo, God se pone nervioso y secuestra a su hija Darlene y la encierra en su lujoso yate.",
+   "duracion_jw": 98,
+   "poster_jw": "https://images.justwatch.com/poster/265509846/s592/skidoo.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/11159356/s1440/skidoo.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Plex",
+     "url": "https://watch.plex.tv/movie/skidoo-1968?catalog=1&utm_content=5d776854eb5d26001f1e68c9&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1"
+    }
+   ],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0063612",
+   "poster": "https://images.justwatch.com/poster/265509846/s592/skidoo.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/11159356/s1440/skidoo.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
   },
   "1303613": {
    "titulo_letterboxd": "Deaf",
@@ -18481,6 +22534,341 @@
    "peso": 2,
    "vista": false
   },
+  "76338": {
+   "titulo_letterboxd": "Thor: The Dark World",
+   "anio": 2013,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "negativo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "thor-the-dark-world-2013"
+   ],
+   "tmdb": 76338,
+   "imdb": "tt1981115",
+   "titulo": "Thor: el mundo oscuro",
+   "titulo_original": "Thor: The Dark World",
+   "anio_tmdb": 2013,
+   "directores": [
+    "Alan Taylor"
+   ],
+   "reparto": [
+    "Chris Hemsworth",
+    "Natalie Portman",
+    "Tom Hiddleston",
+    "Christopher Eccleston",
+    "Anthony Hopkins",
+    "Jaimie Alexander",
+    "Zachary Levi",
+    "Ray Stevenson"
+   ],
+   "sinopsis": "Thor lucha por restablecer el orden en el cosmos, pero una antigua raza liderada por el vengativo Malekith regresa con el propósito de volver a sumir el universo en la oscuridad. Se trata de un villano con el que ni siquiera Odín y Asgard se atreven a enfrentarse; por esa razón, Thor tendrá que emprender un viaje muy peligroso, durante el cual se reunirá con Jane Foster y la obligará a sacrificarlo todo para salvar el mundo.",
+   "duracion": 112,
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Fantasía"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/gPAmH41VpK5UPaNhAiNJePzrL8z.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
+   "nota_tmdb": 6.503,
+   "votos_tmdb": 19118,
+   "estreno_es": {
+    "cines": "2013-10-31"
+   },
+   "digital_mundo": "2014-02-24",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm179159",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/thor-el-mundo-oscuro",
+   "titulo_jw": "Thor: el mundo oscuro",
+   "anio_jw": 2013,
+   "sinopsis_jw": "Thor lucha por restablecer el orden en el cosmos, pero una antigua raza liderada por el vengativo Malekith regresa con el propósito de volver a sumir el universo en la oscuridad. Se trata de un villano con el que ni siquiera Odín y Asgard se atreven a enfrentarse; por esa razón, Thor tendrá que emprender un viaje muy peligroso, durante el cual se reunirá con Jane Foster y la obligará a sacrificarlo todo para salvar el mundo.",
+   "duracion_jw": 112,
+   "poster_jw": "https://images.justwatch.com/poster/239838621/s592/thor-el-mundo-oscuro.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8662425/s1440/thor-el-mundo-oscuro.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-7c4f4e28-4152-4f64-90ec-8b7f682c33d4"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.64ba2be1-b4cb-c69c-bb25-2e50cecdbe5b"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/thor-el-mundo-oscuro/umc.cmc.4g07e0agi9p1c2puo15jz89zo?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A797296417"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/thor-el-mundo-oscuro"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1981115",
+   "poster": "https://images.justwatch.com/poster/239838621/s592/thor-el-mundo-oscuro.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8662425/s1440/thor-el-mundo-oscuro.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "986056": {
+   "titulo_letterboxd": "Thunderbolts*",
+   "anio": 2025,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "thunderbolts-2025"
+   ],
+   "tmdb": 986056,
+   "imdb": "tt20969586",
+   "titulo": "Thunderbolts*",
+   "titulo_original": "Thunderbolts*",
+   "anio_tmdb": 2025,
+   "directores": [
+    "Jake Schreier"
+   ],
+   "reparto": [
+    "Florence Pugh",
+    "Sebastian Stan",
+    "Julia Louis-Dreyfus",
+    "Lewis Pullman",
+    "David Harbour",
+    "Wyatt Russell",
+    "Hannah John-Kamen",
+    "Ольга Куриленко"
+   ],
+   "sinopsis": "Un grupo de supervillanos poco convencional es reclutado para hacer misiones para el gobierno: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de verse atrapados en una trampa mortal urdida por Valentina Allegra de Fontaine, estos marginados deben embarcarse en una peligrosa misión que les obligará a enfrentarse a los recovecos más oscuros de su pasado.",
+   "duracion": 127,
+   "generos": [
+    "Acción",
+    "Ciencia ficción",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/yDWU8YyFkPnlVY627QXPvct8bz9.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+   "nota_tmdb": 7.3,
+   "votos_tmdb": 4482,
+   "estreno_es": {
+    "cines": "2025-04-30"
+   },
+   "digital_mundo": "2025-06-30",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1238268",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/thunderbolts",
+   "titulo_jw": "Thunderbolts*",
+   "anio_jw": 2025,
+   "sinopsis_jw": "Marvel Studios reúne a un equipo poco convencional de antihéroes: Yelena Belova, Bucky Barnes, Red Guardian, Ghost, Taskmaster y John Walker. Después de encontrarse atrapados en una trampa mortal tendida por Valentina Allegra de Fontaine, estos marginados desilusionados deben embarcarse en una peligrosa misión que los obligará a confrontar los rincones más oscuros de sus pasados. ¿Se desgarrará este grupo disfuncional, o encontrarán redención y se unirán como algo mucho más antes de que sea demasiado tarde?",
+   "duracion_jw": 127,
+   "poster_jw": "https://images.justwatch.com/poster/329180045/s592/thunderbolts.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/329448376/s1440/thunderbolts.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-f51dce23-7d8f-490a-9f0c-be1b5432c2a9"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8cad28f5-b201-468a-b36c-aff7c4aa2705"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/thunderbolts/umc.cmc.67bgkyn0fzr8n7ngw0v4mi2df?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1818683431"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/thunderbolts"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt20969586",
+   "poster": "https://images.justwatch.com/poster/329180045/s592/thunderbolts.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/329448376/s1440/thunderbolts.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "545611": {
+   "titulo_letterboxd": "Everything Everywhere All at Once",
+   "anio": 2022,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "everything-everywhere-all-at-once-2022"
+   ],
+   "tmdb": 545611,
+   "imdb": "tt6710474",
+   "titulo": "Todo a la vez en todas partes",
+   "titulo_original": "Everything Everywhere All at Once",
+   "anio_tmdb": 2022,
+   "directores": [
+    "Daniel Scheinert",
+    "Daniel Kwan"
+   ],
+   "reparto": [
+    "Michelle Yeoh",
+    "Stephanie Hsu",
+    "Ke Huy Quan",
+    "James Hong",
+    "Jamie Lee Curtis",
+    "Tallie Medel",
+    "Jenny Slate",
+    "Harry Shum Jr."
+   ],
+   "sinopsis": "Cuando una ruptura interdimensional altera la realidad, Evelyn, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que sólo ella puede salvar el mundo. Perdida en los mundos infinitos del multiverso, esta heroína inesperada debe canalizar sus nuevos poderes para luchar contra los extraños y desconcertantes peligros del multiverso mientras el destino del mundo pende de un hilo.",
+   "duracion": 140,
+   "generos": [
+    "Acción",
+    "Aventura",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/9R1zEZJkIah6GuLwFZWsuygn552.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+   "nota_tmdb": 7.712,
+   "votos_tmdb": 8830,
+   "estreno_es": {
+    "cines": "2022-05-27"
+   },
+   "digital_mundo": "2022-06-06",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1137671",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/everything-everywhere-all-at-once",
+   "titulo_jw": "Todo a la vez en todas partes",
+   "anio_jw": 2022,
+   "sinopsis_jw": "Cuando una ruptura interdimensional altera la realidad, Evelyn, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que sólo ella puede salvar el mundo. Perdida en los mundos infinitos del multiverso, esta heroína inesperada debe canalizar sus nuevos poderes para luchar contra los extraños y desconcertantes peligros del multiverso mientras el destino del mundo pende de un hilo.",
+   "duracion_jw": 139,
+   "poster_jw": "https://images.justwatch.com/poster/302323310/s592/everything-everywhere-all-at-once.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/304622236/s1440/everything-everywhere-all-at-once.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.01d085f3-afb6-4f03-85af-5b1cfda8c93c",
+   "otras_plataformas": [
+    {
+     "plataforma": "HBO Max",
+     "url": "https://play.hbomax.com/show/68b16b1a-fee0-48b2-886f-39f51832725d?utm_source=universal_search"
+    },
+    {
+     "plataforma": "HBO Max Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.01d085f3-afb6-4f03-85af-5b1cfda8c93c"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=2063743&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "rtve",
+     "url": "https://www.rtve.es/play/videos/cine-internacional/todo-vez-todas-partes/16994723/"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.01d085f3-afb6-4f03-85af-5b1cfda8c93c"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/todo-a-la-vez-en-todas-partes/umc.cmc.5cxq4yswbsp3apykshwrcb890?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1632050825"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/todo-a-la-vez-en-todas-partes"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt6710474",
+   "poster": "https://images.justwatch.com/poster/302323310/s592/everything-everywhere-all-at-once.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/304622236/s1440/everything-everywhere-all-at-once.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
+   "vista": true
+  },
   "1378791": {
    "titulo_letterboxd": "Everybody Digs Bill Evans",
    "anio": 2026,
@@ -19740,6 +24128,196 @@
    "vista": false,
    "letterboxd": "sentimental-value-2025"
   },
+  "1003596": {
+   "titulo_letterboxd": "Avengers: Doomsday",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": true,
+     "peso": 2
+    }
+   ],
+   "claves": [
+    "avengers-doomsday-2026"
+   ],
+   "tmdb": 1003596,
+   "imdb": "tt21357150",
+   "titulo": "Vengadores: Doomsday",
+   "titulo_original": "Avengers: Doomsday",
+   "anio_tmdb": 2026,
+   "directores": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "reparto": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Chris Hemsworth",
+    "Pedro Pascal",
+    "Paul Rudd",
+    "Anthony Mackie",
+    "Florence Pugh",
+    "Vanessa Kirby"
+   ],
+   "sinopsis": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+   "duracion": 165,
+   "generos": [
+    "Ciencia ficción",
+    "Acción",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/7bQczUMnjz8iwxNP9YrmLkfI8od.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+   "nota_tmdb": 7.424,
+   "votos_tmdb": 46,
+   "estreno_es": {
+    "cines": "2026-12-17"
+   },
+   "digital_mundo": null,
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1238278",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/vengadores-la-dinastia-kang",
+   "titulo_jw": "Vengadores: Doomsday",
+   "anio_jw": 2026,
+   "sinopsis_jw": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
+   "duracion_jw": 152,
+   "poster_jw": "https://images.justwatch.com/poster/356407195/s592/vengadores-la-dinastia-kang.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/347550364/s1440/vengadores-la-dinastia-kang.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "cines_jw": true,
+   "en_cines": false,
+   "proximamente_cines": "2026-12-17",
+   "copia_digital": false,
+   "stremio": null,
+   "poster": "https://images.justwatch.com/poster/356407195/s592/vengadores-la-dinastia-kang.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/347550364/s1440/vengadores-la-dinastia-kang.jpg",
+   "donde": [],
+   "peso": 2,
+   "vista": false
+  },
+  "299534": {
+   "titulo_letterboxd": "Avengers: Endgame",
+   "anio": 2019,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "avengers-endgame-2019"
+   ],
+   "tmdb": 299534,
+   "imdb": "tt4154796",
+   "titulo": "Vengadores: Endgame",
+   "titulo_original": "Avengers: Endgame",
+   "anio_tmdb": 2019,
+   "directores": [
+    "Anthony Russo",
+    "Joe Russo"
+   ],
+   "reparto": [
+    "Robert Downey Jr.",
+    "Chris Evans",
+    "Mark Ruffalo",
+    "Chris Hemsworth",
+    "Scarlett Johansson",
+    "Jeremy Renner",
+    "Josh Brolin",
+    "Don Cheadle"
+   ],
+   "sinopsis": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
+   "duracion": 181,
+   "generos": [
+    "Aventura",
+    "Ciencia ficción",
+    "Acción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/br6krBFpaYmCSglLBWRuhui7tPc.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/7RyHsO4yDXtBv1zUU3mTpHeQ0d5.jpg",
+   "nota_tmdb": 8.246,
+   "votos_tmdb": 29717,
+   "estreno_es": {
+    "cines": "2019-04-25",
+    "digital": "2019-08-16",
+    "fisico": "2019-08-28"
+   },
+   "digital_mundo": "2019-07-30",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1855",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/vengadores-endgame",
+   "titulo_jw": "Vengadores: Endgame",
+   "anio_jw": 2019,
+   "sinopsis_jw": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
+   "duracion_jw": 182,
+   "poster_jw": "https://images.justwatch.com/poster/139509768/s592/vengadores-endgame.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/124348627/s1440/vengadores-endgame.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-b39aa962-be56-4b09-a536-98617031717f"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV011041560000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8b52476-383e-ee5b-230a-7f2fd14935a3"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/marvel-studios-vengadores-endgame/umc.cmc.4ao9tm6b6rz4sy7yj5v13ltf8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1459467748"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/vengadores-endgame"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt4154796",
+   "poster": "https://images.justwatch.com/poster/139509768/s592/vengadores-endgame.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/124348627/s1440/vengadores-endgame.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1455247": {
    "letterboxd": "i-see-buildings-fall-like-lightning",
    "titulo_letterboxd": "I See Buildings Fall Like Lightning",
@@ -20920,6 +25498,132 @@
    "peso": 2,
    "vista": false
   },
+  "1316092": {
+   "titulo_letterboxd": "Wuthering Heights",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "wuthering-heights-2026"
+   ],
+   "tmdb": 1316092,
+   "imdb": "tt32897959",
+   "titulo": "“Cumbres Borrascosas”",
+   "titulo_original": "“Wuthering Heights”",
+   "anio_tmdb": 2026,
+   "directores": [
+    "Emerald Fennell"
+   ],
+   "reparto": [
+    "Margot Robbie",
+    "Jacob Elordi",
+    "Hong Chau",
+    "Shazad Latif",
+    "Alison Oliver",
+    "Martin Clunes",
+    "Ewan Mitchell",
+    "Amy Morgan"
+   ],
+   "sinopsis": "Una apasionada y tumultuosa historia de amor con los páramos de Yorkshire como telón de fondo, que explora la intensa y destructiva relación entre Heathcliff y Catherine Earnshaw.",
+   "duracion": 136,
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "US",
+    "GB"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/afGUJcMBJloAUp9uC27MQiqkD7X.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg",
+   "nota_tmdb": 6.602,
+   "votos_tmdb": 1493,
+   "estreno_es": {
+    "cines": "2026-02-13"
+   },
+   "digital_mundo": "2026-03-30",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1572650",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/wuthering-heights-2026",
+   "titulo_jw": "“Cumbres Borrascosas”",
+   "anio_jw": 2026,
+   "sinopsis_jw": "Una apasionada y tumultuosa historia de amor con los páramos de Yorkshire como telón de fondo, que explora la intensa y destructiva relación entre Heathcliff y Catherine Earnshaw.",
+   "duracion_jw": 131,
+   "poster_jw": "https://images.justwatch.com/poster/335570517/s592/wuthering-heights-2026.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/338760977/s1440/wuthering-heights-2026.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "HBO Max",
+     "url": "https://play.hbomax.com/show/40dfd8d2-a8eb-42a4-aca1-7d44a9abf83f?utm_source=universal_search"
+    },
+    {
+     "plataforma": "HBO Max Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13"
+    },
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=4261526&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=4261526&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bcfdcd0-0738-465a-a24d-94f7af946b13"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/cumbres-borrascosas/umc.cmc.1oyq4d498nwaixjpt8g5hnoeg?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1871345950"
+    },
+    {
+     "plataforma": "Filmin Plus",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://www.filmin.es/pelicula/cumbres-borrascosas-2025"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/cumbres-borrascosas"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt32897959",
+   "poster": "https://images.justwatch.com/poster/335570517/s592/wuthering-heights-2026.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/338760977/s1440/wuthering-heights-2026.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1275332": {
    "titulo_letterboxd": "Girls on Wire",
    "anio": 2025,
@@ -21110,15 +25814,15 @@
   }
  },
  "resumen": {
-  "seguidas": 248,
-  "vistas": 4,
-  "en_cines": 34,
-  "en_prime": 13,
-  "copia_digital": 162,
+  "seguidas": 295,
+  "vistas": 8,
+  "en_cines": 36,
+  "en_prime": 20,
+  "copia_digital": 203,
   "fuera": 17,
-  "sin_plataformas": 70
+  "sin_plataformas": 73
  },
- "actualizado": "2026-12-15T21:03:49+00:00",
+ "actualizado": "2026-12-15T21:36:08+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",

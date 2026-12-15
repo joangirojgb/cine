@@ -33,6 +33,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **A Good Little Soldier** (2026) · Venecia 2026 · `a-good-little-soldier-2026` · JustWatch no la encuentra
 - **A Place to Heal** (2026) · Venecia 2026 · `a-place-to-heal-2026` · JustWatch no la encuentra
 - **All of a Sudden** (2026) · Cahiers du cinéma: top 10 de 2026, Cannes 2026, Sight and Sound: mejores de 2026 · `all-of-a-sudden-2026` · JustWatch no la encuentra
+- **Always san-chōme no yūhi** (2005) · critico · `always-san-chome-no-yuhi-2005` · JustWatch no la encuentra
 - **Another Day** (2026) · Cannes 2026 · `another-day-2026` · JustWatch no la encuentra
 - **Back to Buenos Aires** (2026) · Venecia 2026 · `back-to-buenos-aires-2026` · JustWatch no la encuentra
 - **Bajañí** (2026) · San Sebastián 2026 · `bajani-2026` · JustWatch no la encuentra
@@ -48,6 +49,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **Dry Leaf** (2025) · Sight and Sound: mejores de 2025 · `dry-leaf` · JustWatch no la encuentra
 - **Dust** (2026) · Berlín 2026 · `dust-2026` · JustWatch no la encuentra
 - **Elisa** (2025) · Venecia 2025 · `elisa-2025` · JustWatch no la encuentra
+- **Elvis** (1979) · critico · `elvis-1979` · JustWatch no la encuentra
 - **Everytime** (2026) · Sight and Sound: mejores de 2026 · `everytime` · JustWatch no la encuentra
 - **Ghost Song** (2026) · San Sebastián 2026 · `ghost-song-2026` · JustWatch no la encuentra
 - **Girl** (2025) · Venecia 2025 · `girl-2025` · JustWatch no la encuentra
@@ -75,6 +77,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **Remake** (2025) · Sight and Sound: mejores de 2025 · `remake-2025` · JustWatch no la encuentra
 - **SAI: disaster** (2025) · San Sebastián 2025 · `sai-disaster-2025` · JustWatch no la encuentra
 - **Salvation** (2026) · Berlín 2026 · `salvation-2026` · JustWatch no la encuentra
+- **Sånt händer inte här** (1950) · critico · `sant-hander-inte-har-1950` · JustWatch no la encuentra
 - **Saturn Return** (2024) · Goya 2025 · `saturn-return-2024` · JustWatch no la encuentra
 - **Soumsoum, the Night of the Stars** (2026) · Berlín 2026 · `soumsoum-the-night-of-the-stars-2026` · JustWatch no la encuentra
 - **Thanks for Coming** (2026) · Cahiers du cinéma: top 10 de 2026 · `thanks-for-coming-2026` · JustWatch no la encuentra
