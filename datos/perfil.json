@@ -1,0 +1,428 @@
+{
+ "media": 3.5,
+ "con_nota": 22,
+ "reglas": [
+  "No hay género vetado, pero no recomendar solo películas románticas.",
+  "Le gustan: thriller con giro, crimen y drama con fondo.",
+  "Se fía por igual de FilmAffinity, Letterboxd e IMDb.",
+  "Solo cuenta como patrón lo que se repite en 2+ películas con nota."
+ ],
+ "base": [
+  {
+   "nombre": "Drama histórico/social con peso moral",
+   "tipo": "gusta",
+   "peliculas": [
+    "schindlers-list",
+    "american-history-x",
+    "green-book",
+    "la-bola-negra"
+   ],
+   "n": 4,
+   "media": 4.38
+  },
+  {
+   "nombre": "Thriller/misterio con giro o tensión psicológica",
+   "tipo": "gusta",
+   "peliculas": [
+    "the-silence-of-the-lambs",
+    "shutter-island",
+    "inception",
+    "memento",
+    "exam",
+    "parasite-2019",
+    "the-autopsy-of-jane-doe",
+    "the-housemaid-2025"
+   ],
+   "n": 8,
+   "media": 4.06
+  },
+  {
+   "nombre": "Crimen/venganza estilizada",
+   "tipo": "gusta",
+   "peliculas": [
+    "kill-bill-vol-1",
+    "kill-bill-vol-2",
+    "inglourious-basterds",
+    "the-silence-of-the-lambs"
+   ],
+   "n": 4,
+   "media": 4.12
+  },
+  {
+   "nombre": "Ciencia ficción espectáculo/mundos grandes",
+   "tipo": "no_gusta",
+   "nota": "Inception es la excepción: funciona como thriller.",
+   "peliculas": [
+    "dune-2021",
+    "dune-part-two",
+    "everything-everywhere-all-at-once",
+    "good-luck-have-fun-dont-die",
+    "inception"
+   ],
+   "n": 5,
+   "media": 2.8
+  },
+  {
+   "nombre": "Terror",
+   "tipo": "mixto",
+   "nota": "Funciona el misterio claustrofóbico; no el susto plano ni la adaptación de videojuego.",
+   "peliculas": [
+    "the-autopsy-of-jane-doe",
+    "silent-hill"
+   ],
+   "n": 2,
+   "media": 2.75
+  }
+ ],
+ "calculado": {
+  "directores": [
+   {
+    "nombre": "Christopher Nolan",
+    "media": 4.0,
+    "n": 2,
+    "diferencia": 0.5,
+    "sentido": "encima",
+    "peliculas": [
+     "inception",
+     "memento"
+    ]
+   },
+   {
+    "nombre": "Quentin Tarantino",
+    "media": 3.83,
+    "n": 3,
+    "diferencia": 0.33,
+    "sentido": "encima",
+    "peliculas": [
+     "inglourious-basterds",
+     "kill-bill-vol-1",
+     "kill-bill-vol-2"
+    ]
+   },
+   {
+    "nombre": "Denis Villeneuve",
+    "media": 2.25,
+    "n": 2,
+    "diferencia": -1.25,
+    "sentido": "debajo",
+    "peliculas": [
+     "dune-2021",
+     "dune-part-two"
+    ]
+   }
+  ],
+  "generos": [
+   {
+    "nombre": "War",
+    "media": 4.33,
+    "n": 3,
+    "diferencia": 0.83,
+    "sentido": "encima",
+    "peliculas": [
+     "inglourious-basterds",
+     "la-bola-negra",
+     "schindlers-list"
+    ]
+   },
+   {
+    "nombre": "Crime",
+    "media": 4.3,
+    "n": 5,
+    "diferencia": 0.8,
+    "sentido": "encima",
+    "peliculas": [
+     "inception",
+     "kill-bill-vol-1",
+     "kill-bill-vol-2",
+     "shutter-island",
+     "the-silence-of-the-lambs"
+    ]
+   },
+   {
+    "nombre": "Drama",
+    "media": 4.25,
+    "n": 8,
+    "diferencia": 0.75,
+    "sentido": "encima",
+    "peliculas": [
+     "american-history-x",
+     "green-book",
+     "inglourious-basterds",
+     "la-bola-negra",
+     "parasite-2019",
+     "schindlers-list",
+     "the-invite-2026",
+     "the-silence-of-the-lambs"
+    ]
+   },
+   {
+    "nombre": "History",
+    "media": 4.25,
+    "n": 2,
+    "diferencia": 0.75,
+    "sentido": "encima",
+    "peliculas": [
+     "green-book",
+     "schindlers-list"
+    ]
+   },
+   {
+    "nombre": "Thriller",
+    "media": 3.94,
+    "n": 8,
+    "diferencia": 0.44,
+    "sentido": "encima",
+    "peliculas": [
+     "exam",
+     "inglourious-basterds",
+     "kill-bill-vol-2",
+     "memento",
+     "parasite-2019",
+     "shutter-island",
+     "the-housemaid-2025",
+     "the-silence-of-the-lambs"
+    ]
+   },
+   {
+    "nombre": "Horror",
+    "media": 3.5,
+    "n": 3,
+    "diferencia": 0.0,
+    "sentido": "en la media",
+    "peliculas": [
+     "silent-hill",
+     "the-autopsy-of-jane-doe",
+     "the-silence-of-the-lambs"
+    ]
+   },
+   {
+    "nombre": "Mystery",
+    "media": 3.42,
+    "n": 6,
+    "diferencia": -0.08,
+    "sentido": "en la media",
+    "peliculas": [
+     "exam",
+     "memento",
+     "shutter-island",
+     "silent-hill",
+     "the-autopsy-of-jane-doe",
+     "the-housemaid-2025"
+    ]
+   },
+   {
+    "nombre": "Action",
+    "media": 3.4,
+    "n": 5,
+    "diferencia": -0.1,
+    "sentido": "en la media",
+    "peliculas": [
+     "everything-everywhere-all-at-once",
+     "good-luck-have-fun-dont-die",
+     "inception",
+     "kill-bill-vol-1",
+     "kill-bill-vol-2"
+    ]
+   },
+   {
+    "nombre": "Comedy",
+    "media": 2.92,
+    "n": 6,
+    "diferencia": -0.58,
+    "sentido": "debajo",
+    "peliculas": [
+     "everything-everywhere-all-at-once",
+     "good-luck-have-fun-dont-die",
+     "green-book",
+     "meet-the-spartans",
+     "parasite-2019",
+     "the-invite-2026"
+    ]
+   },
+   {
+    "nombre": "Science Fiction",
+    "media": 2.8,
+    "n": 5,
+    "diferencia": -0.7,
+    "sentido": "debajo",
+    "peliculas": [
+     "dune-2021",
+     "dune-part-two",
+     "everything-everywhere-all-at-once",
+     "good-luck-have-fun-dont-die",
+     "inception"
+    ]
+   },
+   {
+    "nombre": "Adventure",
+    "media": 2.38,
+    "n": 4,
+    "diferencia": -1.12,
+    "sentido": "debajo",
+    "peliculas": [
+     "dune-2021",
+     "dune-part-two",
+     "everything-everywhere-all-at-once",
+     "good-luck-have-fun-dont-die"
+    ]
+   }
+  ],
+  "paises": [
+   {
+    "nombre": "UK",
+    "media": 4.17,
+    "n": 3,
+    "diferencia": 0.67,
+    "sentido": "encima",
+    "peliculas": [
+     "exam",
+     "inception",
+     "the-autopsy-of-jane-doe"
+    ]
+   },
+   {
+    "nombre": "USA",
+    "media": 3.5,
+    "n": 18,
+    "diferencia": 0.0,
+    "sentido": "en la media",
+    "peliculas": [
+     "american-history-x",
+     "dune-2021",
+     "dune-part-two",
+     "everything-everywhere-all-at-once",
+     "good-luck-have-fun-dont-die",
+     "green-book",
+     "inception",
+     "inglourious-basterds",
+     "kill-bill-vol-1",
+     "kill-bill-vol-2",
+     "meet-the-spartans",
+     "memento",
+     "schindlers-list",
+     "shutter-island",
+     "the-autopsy-of-jane-doe",
+     "the-housemaid-2025",
+     "the-invite-2026",
+     "the-silence-of-the-lambs"
+    ]
+   },
+   {
+    "nombre": "Germany",
+    "media": 3.25,
+    "n": 2,
+    "diferencia": -0.25,
+    "sentido": "debajo",
+    "peliculas": [
+     "good-luck-have-fun-dont-die",
+     "inglourious-basterds"
+    ]
+   },
+   {
+    "nombre": "France",
+    "media": 3.0,
+    "n": 2,
+    "diferencia": -0.5,
+    "sentido": "debajo",
+    "peliculas": [
+     "la-bola-negra",
+     "silent-hill"
+    ]
+   }
+  ],
+  "actores": [
+   {
+    "nombre": "Leonardo DiCaprio",
+    "media": 4.5,
+    "n": 2,
+    "diferencia": 1.0,
+    "sentido": "encima",
+    "peliculas": [
+     "inception",
+     "shutter-island"
+    ]
+   },
+   {
+    "nombre": "Ben Kingsley",
+    "media": 4.5,
+    "n": 2,
+    "diferencia": 1.0,
+    "sentido": "encima",
+    "peliculas": [
+     "schindlers-list",
+     "shutter-island"
+    ]
+   },
+   {
+    "nombre": "Edward Norton",
+    "media": 4.0,
+    "n": 2,
+    "diferencia": 0.5,
+    "sentido": "encima",
+    "peliculas": [
+     "american-history-x",
+     "the-invite-2026"
+    ]
+   },
+   {
+    "nombre": "Uma Thurman",
+    "media": 3.75,
+    "n": 2,
+    "diferencia": 0.25,
+    "sentido": "encima",
+    "peliculas": [
+     "kill-bill-vol-1",
+     "kill-bill-vol-2"
+    ]
+   },
+   {
+    "nombre": "Daryl Hannah",
+    "media": 3.75,
+    "n": 2,
+    "diferencia": 0.25,
+    "sentido": "encima",
+    "peliculas": [
+     "kill-bill-vol-1",
+     "kill-bill-vol-2"
+    ]
+   },
+   {
+    "nombre": "David Carradine",
+    "media": 3.75,
+    "n": 2,
+    "diferencia": 0.25,
+    "sentido": "encima",
+    "peliculas": [
+     "kill-bill-vol-1",
+     "kill-bill-vol-2"
+    ]
+   },
+   {
+    "nombre": "Timothée Chalamet",
+    "media": 2.25,
+    "n": 2,
+    "diferencia": -1.25,
+    "sentido": "debajo",
+    "peliculas": [
+     "dune-2021",
+     "dune-part-two"
+    ]
+   },
+   {
+    "nombre": "Rebecca Ferguson",
+    "media": 2.25,
+    "n": 2,
+    "diferencia": -1.25,
+    "sentido": "debajo",
+    "peliculas": [
+     "dune-2021",
+     "dune-part-two"
+    ]
+   }
+  ]
+ },
+ "cambios": [
+  "Primera versión del perfil."
+ ],
+ "actualizado": "2026-12-15T19:37:14+00:00"
+}

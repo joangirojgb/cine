@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.tmp
+.env
+# El encargo es solo para trabajar en local: no se publica
+fuentes/encargo-*.md

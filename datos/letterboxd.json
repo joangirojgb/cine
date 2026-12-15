@@ -1,0 +1,2725 @@
+{
+ "usuario": "xoanxi",
+ "peliculas": {
+  "american-history-x": {
+   "titulo": "American History X",
+   "anio": 1998,
+   "url": "https://letterboxd.com/film/american-history-x/",
+   "vista": true,
+   "nota": 4.5,
+   "fecha": "2026-09-01",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Tony Kaye"
+   ],
+   "reparto": [
+    "Edward Norton",
+    "Edward Furlong",
+    "Beverly D'Angelo",
+    "Jennifer Lien",
+    "Ethan Suplee",
+    "Fairuza Balk",
+    "Avery Brooks",
+    "Elliott Gould",
+    "Stacy Keach",
+    "William Russ"
+   ],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 119,
+   "media_letterboxd": 4.17,
+   "votos_letterboxd": 1047286,
+   "imdb": "tt0120586",
+   "tmdb": 73,
+   "ficha": "2026-12-15"
+  },
+  "american-psycho": {
+   "titulo": "American Psycho",
+   "anio": 2000,
+   "url": "https://letterboxd.com/film/american-psycho/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Mary Harron"
+   ],
+   "reparto": [
+    "Christian Bale",
+    "Justin Theroux",
+    "Josh Lucas",
+    "Bill Sage",
+    "Chloë Sevigny",
+    "Reese Witherspoon",
+    "Samantha Mathis",
+    "Matt Ross",
+    "Jared Leto",
+    "Willem Dafoe"
+   ],
+   "generos": [
+    "Crime",
+    "Drama",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "Canada",
+    "USA"
+   ],
+   "duracion": 102,
+   "media_letterboxd": 3.74,
+   "votos_letterboxd": 4409760,
+   "imdb": "tt0144084",
+   "tmdb": 1359,
+   "ficha": "2026-12-15"
+  },
+  "arrival-2016": {
+   "titulo": "Arrival",
+   "anio": 2016,
+   "url": "https://letterboxd.com/film/arrival-2016/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Amy Adams",
+    "Jeremy Renner",
+    "Forest Whitaker",
+    "Michael Stuhlbarg",
+    "Mark O'Brien",
+    "Tzi Ma",
+    "Abigail Pniowsky",
+    "Julia Scarlett Dan",
+    "Jadyn Malone",
+    "Frank Schorpion"
+   ],
+   "generos": [
+    "Mystery",
+    "Science Fiction",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 116,
+   "media_letterboxd": 4.14,
+   "votos_letterboxd": 2865984,
+   "imdb": "tt2543164",
+   "tmdb": 329865,
+   "ficha": "2026-12-15"
+  },
+  "attack-on-titan-the-final-chapters-special-1-2023": {
+   "titulo": "Attack on Titan The Final Chapters: Special 1",
+   "anio": 2023,
+   "url": "https://letterboxd.com/film/attack-on-titan-the-final-chapters-special-1-2023/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Jun Shishido",
+    "Yuichiro Hayashi"
+   ],
+   "reparto": [
+    "Yuki Kaji",
+    "Yui Ishikawa",
+    "Marina Inoue",
+    "Yu Shimamura",
+    "Kisho Taniyama",
+    "Hiro Shimono",
+    "Yoshimasa Hosoya",
+    "Romi Park",
+    "Hiroshi Kamiya",
+    "Daisuke Ono"
+   ],
+   "generos": [
+    "Animation"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "duracion": 61,
+   "media_letterboxd": 4.64,
+   "votos_letterboxd": 99978,
+   "imdb": "tt21357640",
+   "tmdb": 1200954,
+   "ficha": "2026-12-15"
+  },
+  "attack-on-titan-the-final-chapters-special-2": {
+   "titulo": "Attack on Titan The Final Chapters: Special 2",
+   "anio": 2023,
+   "url": "https://letterboxd.com/film/attack-on-titan-the-final-chapters-special-2/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Jun Shishido",
+    "Yuichiro Hayashi"
+   ],
+   "reparto": [
+    "Yuki Kaji",
+    "Yui Ishikawa",
+    "Hiroshi Kamiya",
+    "Yoshimasa Hosoya",
+    "Marina Inoue",
+    "Manami Numakura",
+    "Yu Shimamura",
+    "Kisho Taniyama",
+    "Hiro Shimono",
+    "Koji Hiwatari"
+   ],
+   "generos": [
+    "Animation"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "duracion": 85,
+   "media_letterboxd": 4.64,
+   "votos_letterboxd": 142031,
+   "imdb": "tt27048168",
+   "tmdb": 1201102,
+   "ficha": "2026-12-15"
+  },
+  "attack-on-titan-the-last-attack": {
+   "titulo": "Attack on Titan: THE LAST ATTACK",
+   "anio": 2024,
+   "url": "https://letterboxd.com/film/attack-on-titan-the-last-attack/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Yuichiro Hayashi"
+   ],
+   "reparto": [
+    "Yuki Kaji",
+    "Yui Ishikawa",
+    "Marina Inoue",
+    "Hiroshi Kamiya",
+    "Yu Shimamura",
+    "Romi Park",
+    "Yoshimasa Hosoya",
+    "Kisho Taniyama",
+    "Hiro Shimono",
+    "Koji Hiwatari"
+   ],
+   "generos": [
+    "Adventure",
+    "Drama",
+    "Animation",
+    "Action"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "duracion": 145,
+   "media_letterboxd": 4.69,
+   "votos_letterboxd": 241779,
+   "imdb": "tt33175825",
+   "tmdb": 1333100,
+   "ficha": "2026-12-15"
+  },
+  "dead-poets-society": {
+   "titulo": "Dead Poets Society",
+   "anio": 1989,
+   "url": "https://letterboxd.com/film/dead-poets-society/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Peter Weir"
+   ],
+   "reparto": [
+    "Robin Williams",
+    "Robert Sean Leonard",
+    "Ethan Hawke",
+    "Josh Charles",
+    "Gale Hansen",
+    "Dylan Kussman",
+    "Allelon Ruggiero",
+    "James Waterston",
+    "Norman Lloyd",
+    "Kurtwood Smith"
+   ],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 129,
+   "media_letterboxd": 4.36,
+   "votos_letterboxd": 4299686,
+   "imdb": "tt0097165",
+   "tmdb": 207,
+   "ficha": "2026-12-15"
+  },
+  "divergent": {
+   "titulo": "Divergent",
+   "anio": 2014,
+   "url": "https://letterboxd.com/film/divergent/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Neil Burger"
+   ],
+   "reparto": [
+    "Shailene Woodley",
+    "Theo James",
+    "Ashley Judd",
+    "Jai Courtney",
+    "Ray Stevenson",
+    "Zoë Kravitz",
+    "Miles Teller",
+    "Tony Goldwyn",
+    "Ansel Elgort",
+    "Maggie Q"
+   ],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 140,
+   "media_letterboxd": 3.13,
+   "votos_letterboxd": 1075528,
+   "imdb": "tt1840309",
+   "tmdb": 157350,
+   "ficha": "2026-12-15"
+  },
+  "django-unchained": {
+   "titulo": "Django Unchained",
+   "anio": 2012,
+   "url": "https://letterboxd.com/film/django-unchained/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [
+    "Jamie Foxx",
+    "Christoph Waltz",
+    "Leonardo DiCaprio",
+    "Kerry Washington",
+    "Samuel L. Jackson",
+    "Walton Goggins",
+    "Dennis Christopher",
+    "James Remar",
+    "David Steen",
+    "Dana Gourrier"
+   ],
+   "generos": [
+    "Drama",
+    "Western"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 165,
+   "media_letterboxd": 4.35,
+   "votos_letterboxd": 3666618,
+   "imdb": "tt1853728",
+   "tmdb": 68718,
+   "ficha": "2026-12-15"
+  },
+  "dune-2021": {
+   "titulo": "Dune",
+   "anio": 2021,
+   "url": "https://letterboxd.com/film/dune-2021/",
+   "vista": true,
+   "nota": 2.0,
+   "fecha": "2026-08-06",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Rebecca Ferguson",
+    "Oscar Isaac",
+    "Jason Momoa",
+    "Stellan Skarsgård",
+    "Stephen McKinley Henderson",
+    "Josh Brolin",
+    "Javier Bardem",
+    "Sharon Duncan-Brewster",
+    "Chang Chen"
+   ],
+   "generos": [
+    "Science Fiction",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 155,
+   "media_letterboxd": 3.9,
+   "votos_letterboxd": 4861290,
+   "imdb": "tt1160419",
+   "tmdb": 438631,
+   "ficha": "2026-12-15"
+  },
+  "dune-part-two": {
+   "titulo": "Dune: Part Two",
+   "anio": 2024,
+   "url": "https://letterboxd.com/film/dune-part-two/",
+   "vista": true,
+   "nota": 2.5,
+   "fecha": "2026-08-06",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "reparto": [
+    "Timothée Chalamet",
+    "Zendaya",
+    "Rebecca Ferguson",
+    "Javier Bardem",
+    "Josh Brolin",
+    "Austin Butler",
+    "Florence Pugh",
+    "Dave Bautista",
+    "Christopher Walken",
+    "Léa Seydoux"
+   ],
+   "generos": [
+    "Adventure",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 167,
+   "media_letterboxd": 4.38,
+   "votos_letterboxd": 3995033,
+   "imdb": "tt15239678",
+   "tmdb": 693134,
+   "ficha": "2026-12-15"
+  },
+  "everything-everywhere-all-at-once": {
+   "titulo": "Everything Everywhere All at Once",
+   "anio": 2022,
+   "url": "https://letterboxd.com/film/everything-everywhere-all-at-once/",
+   "vista": true,
+   "nota": 2.5,
+   "fecha": "2026-09-11",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Daniel Scheinert",
+    "Daniel Kwan"
+   ],
+   "reparto": [
+    "Michelle Yeoh",
+    "Stephanie Hsu",
+    "Ke Huy Quan",
+    "James Hong",
+    "Jamie Lee Curtis",
+    "Tallie Medel",
+    "Jenny Slate",
+    "Harry Shum Jr.",
+    "Biff Wiff",
+    "Sunita Mani"
+   ],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Comedy",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 140,
+   "media_letterboxd": 4.23,
+   "votos_letterboxd": 4280570,
+   "imdb": "tt6710474",
+   "tmdb": 545611,
+   "ficha": "2026-12-15"
+  },
+  "exam": {
+   "titulo": "Exam",
+   "anio": 2009,
+   "url": "https://letterboxd.com/film/exam/",
+   "vista": true,
+   "nota": 4.0,
+   "fecha": "2026-08-23",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Stuart Hazeldine"
+   ],
+   "reparto": [
+    "Luke Mably",
+    "Chukwudi Iwuji",
+    "Adar Beck",
+    "Jimi Mistry",
+    "Nathalie Cox",
+    "Pollyanna McIntosh",
+    "Gemma Chan",
+    "John Lloyd Fillingham",
+    "Colin Salmon",
+    "Chris Carey"
+   ],
+   "generos": [
+    "Thriller",
+    "Mystery"
+   ],
+   "paises": [
+    "UK"
+   ],
+   "duracion": 101,
+   "media_letterboxd": 2.85,
+   "votos_letterboxd": 94966,
+   "imdb": "tt1258197",
+   "tmdb": 29917,
+   "ficha": "2026-12-15"
+  },
+  "fear-and-loathing-in-las-vegas": {
+   "titulo": "Fear and Loathing in Las Vegas",
+   "anio": 1998,
+   "url": "https://letterboxd.com/film/fear-and-loathing-in-las-vegas/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Terry Gilliam"
+   ],
+   "reparto": [
+    "Johnny Depp",
+    "Benicio del Toro",
+    "Tobey Maguire",
+    "Michael Lee Gogin",
+    "Larry Cedar",
+    "Brian Le Baron",
+    "Katherine Helmond",
+    "Michael Warwick",
+    "Craig Bierko",
+    "Tyde Kierney"
+   ],
+   "generos": [
+    "Drama",
+    "Comedy",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 118,
+   "media_letterboxd": 3.76,
+   "votos_letterboxd": 477359,
+   "imdb": "tt0120669",
+   "tmdb": 1878,
+   "ficha": "2026-12-15"
+  },
+  "fight-club": {
+   "titulo": "Fight Club",
+   "anio": 1999,
+   "url": "https://letterboxd.com/film/fight-club/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-20",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [
+    "Edward Norton",
+    "Brad Pitt",
+    "Helena Bonham Carter",
+    "Meat Loaf",
+    "Jared Leto",
+    "Zach Grenier",
+    "Holt McCallany",
+    "Eion Bailey",
+    "Richmond Arquette",
+    "David Andrews"
+   ],
+   "generos": [
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "Germany",
+    "USA"
+   ],
+   "duracion": 139,
+   "media_letterboxd": 4.27,
+   "votos_letterboxd": 6454926,
+   "imdb": "tt0137523",
+   "tmdb": 550,
+   "ficha": "2026-12-15"
+  },
+  "forrest-gump": {
+   "titulo": "Forrest Gump",
+   "anio": 1994,
+   "url": "https://letterboxd.com/film/forrest-gump/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-20",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Robert Zemeckis"
+   ],
+   "reparto": [
+    "Tom Hanks",
+    "Robin Wright",
+    "Gary Sinise",
+    "Mykelti Williamson",
+    "Sally Field",
+    "Sam Anderson",
+    "Geoffrey Blake",
+    "Peter Dobson",
+    "Haley Joel Osment",
+    "Siobhan Fallon Hogan"
+   ],
+   "generos": [
+    "Drama",
+    "Romance",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 142,
+   "media_letterboxd": 4.19,
+   "votos_letterboxd": 4528232,
+   "imdb": "tt0109830",
+   "tmdb": 13,
+   "ficha": "2026-12-15"
+  },
+  "frankenstein-2025": {
+   "titulo": "Frankenstein",
+   "anio": 2025,
+   "url": "https://letterboxd.com/film/frankenstein-2025/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Guillermo del Toro"
+   ],
+   "reparto": [
+    "Oscar Isaac",
+    "Jacob Elordi",
+    "Christoph Waltz",
+    "Mia Goth",
+    "Felix Kammerer",
+    "Charles Dance",
+    "David Bradley",
+    "Lars Mikkelsen",
+    "Christian Convery",
+    "Nikolaj Lie Kaas"
+   ],
+   "generos": [
+    "Fantasy",
+    "Drama",
+    "Horror",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA",
+    "Canada"
+   ],
+   "duracion": 150,
+   "media_letterboxd": 3.83,
+   "votos_letterboxd": 2881742,
+   "imdb": "tt1312221",
+   "tmdb": 1062722,
+   "ficha": "2026-12-15"
+  },
+  "fullmetal-alchemist-brotherhood": {
+   "titulo": "Fullmetal Alchemist: Brotherhood",
+   "anio": 2009,
+   "url": "https://letterboxd.com/film/fullmetal-alchemist-brotherhood/",
+   "vista": true,
+   "nota": 5.0,
+   "fecha": "2026-08-30",
+   "en_watchlist": false,
+   "serie": true,
+   "directores": [
+    "Takahiro Ikezoe",
+    "Kiyomitsu Sato",
+    "Hiroshi Ikehata",
+    "Shuji Miyahara",
+    "Takayuki Tanaka",
+    "Shigeru Ueda",
+    "Hisatoshi Shimizu",
+    "Ikuro Sato",
+    "Yoshifumi Sueda"
+   ],
+   "reparto": [
+    "Romi Park",
+    "Rie Kugimiya",
+    "Shin-ichiro Miki",
+    "Fumiko Orikasa",
+    "Megumi Takamoto"
+   ],
+   "generos": [
+    "Animation",
+    "Drama"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "duracion": 1656,
+   "media_letterboxd": 4.7,
+   "votos_letterboxd": 213546,
+   "imdb": "tt1355642",
+   "tmdb": 31911,
+   "ficha": "2026-12-15"
+  },
+  "good-luck-have-fun-dont-die": {
+   "titulo": "Good Luck, Have Fun, Don't Die",
+   "anio": 2025,
+   "url": "https://letterboxd.com/film/good-luck-have-fun-dont-die/",
+   "vista": true,
+   "nota": 2.5,
+   "fecha": "2026-08-23",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Gore Verbinski"
+   ],
+   "reparto": [
+    "Sam Rockwell",
+    "Juno Temple",
+    "Haley Lu Richardson",
+    "Michael Peña",
+    "Zazie Beetz",
+    "Asim Chaudhry",
+    "Tom Taylor",
+    "Georgia Goodman",
+    "Daniel Barnett",
+    "Artie Wilkinson-Hunt"
+   ],
+   "generos": [
+    "Adventure",
+    "Action",
+    "Science Fiction",
+    "Comedy"
+   ],
+   "paises": [
+    "USA",
+    "Germany"
+   ],
+   "duracion": 134,
+   "media_letterboxd": 3.37,
+   "votos_letterboxd": 351157,
+   "imdb": "tt1341338",
+   "tmdb": 1119449,
+   "ficha": "2026-12-15"
+  },
+  "good-will-hunting": {
+   "titulo": "Good Will Hunting",
+   "anio": 1997,
+   "url": "https://letterboxd.com/film/good-will-hunting/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Gus Van Sant"
+   ],
+   "reparto": [
+    "Matt Damon",
+    "Robin Williams",
+    "Ben Affleck",
+    "Stellan Skarsgård",
+    "Minnie Driver",
+    "Casey Affleck",
+    "Cole Hauser",
+    "Vik Sahay",
+    "John Mighton",
+    "Rachel Majorowski"
+   ],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 127,
+   "media_letterboxd": 4.39,
+   "votos_letterboxd": 3854064,
+   "imdb": "tt0119217",
+   "tmdb": 489,
+   "ficha": "2026-12-15"
+  },
+  "goodfellas": {
+   "titulo": "GoodFellas",
+   "anio": 1990,
+   "url": "https://letterboxd.com/film/goodfellas/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [
+    "Robert De Niro",
+    "Ray Liotta",
+    "Joe Pesci",
+    "Lorraine Bracco",
+    "Paul Sorvino",
+    "Frank Sivero",
+    "Tony Darrow",
+    "Mike Starr",
+    "Frank Vincent",
+    "Chuck Low"
+   ],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 145,
+   "media_letterboxd": 4.46,
+   "votos_letterboxd": 2477226,
+   "imdb": "tt0099685",
+   "tmdb": 769,
+   "ficha": "2026-12-15"
+  },
+  "green-book": {
+   "titulo": "Green Book",
+   "anio": 2018,
+   "url": "https://letterboxd.com/film/green-book/",
+   "vista": true,
+   "nota": 4.0,
+   "fecha": "2026-08-30",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Peter Farrelly"
+   ],
+   "reparto": [
+    "Viggo Mortensen",
+    "Mahershala Ali",
+    "Linda Cardellini",
+    "Sebastian Maniscalco",
+    "Dimiter D. Marinov",
+    "Mike Hatton",
+    "P.J. Byrne",
+    "Joe Cortese",
+    "Mary Agnes Nixon",
+    "Von Lewis"
+   ],
+   "generos": [
+    "Drama",
+    "History",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 130,
+   "media_letterboxd": 3.91,
+   "votos_letterboxd": 1388941,
+   "imdb": "tt6966692",
+   "tmdb": 490132,
+   "ficha": "2026-12-15"
+  },
+  "hacksaw-ridge": {
+   "titulo": "Hacksaw Ridge",
+   "anio": 2016,
+   "url": "https://letterboxd.com/film/hacksaw-ridge/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Mel Gibson"
+   ],
+   "reparto": [
+    "Andrew Garfield",
+    "Sam Worthington",
+    "Vince Vaughn",
+    "Teresa Palmer",
+    "Luke Bracey",
+    "Hugo Weaving",
+    "Rachel Griffiths",
+    "Ryan Corr",
+    "Richard Roxburgh",
+    "Goran D. Kleut"
+   ],
+   "generos": [
+    "War",
+    "Drama",
+    "History"
+   ],
+   "paises": [
+    "Australia",
+    "UK",
+    "USA"
+   ],
+   "duracion": 139,
+   "media_letterboxd": 4.08,
+   "votos_letterboxd": 1316556,
+   "imdb": "tt2119532",
+   "tmdb": 324786,
+   "ficha": "2026-12-15"
+  },
+  "harakiri": {
+   "titulo": "Harakiri",
+   "anio": 1962,
+   "url": "https://letterboxd.com/film/harakiri/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Masaki Kobayashi"
+   ],
+   "reparto": [
+    "Tatsuya Nakadai",
+    "Akira Ishihama",
+    "Shima Iwashita",
+    "Tetsuro Tamba",
+    "Masao Mishima",
+    "Ichirō Nakatani",
+    "Kei Satō",
+    "Yoshio Inaba",
+    "Hisashi Igawa",
+    "Toru Takeuchi"
+   ],
+   "generos": [
+    "History",
+    "Drama",
+    "Action"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "duracion": 135,
+   "media_letterboxd": 4.68,
+   "votos_letterboxd": 287449,
+   "imdb": "tt0056058",
+   "tmdb": 14537,
+   "ficha": "2026-12-15"
+  },
+  "hunter-x-hunter-phantom-rouge": {
+   "titulo": "Hunter x Hunter: Phantom Rouge",
+   "anio": 2013,
+   "url": "https://letterboxd.com/film/hunter-x-hunter-phantom-rouge/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Yuzo Sato"
+   ],
+   "reparto": [
+    "Megumi Han",
+    "Mariya Ise",
+    "Miyuki Sawashiro",
+    "Keiji Fujiwara",
+    "Mamoru Miyano",
+    "Aya Hirano",
+    "Umika Kawashima",
+    "Daisuke Namikawa",
+    "Masaya Matsukaze",
+    "Kappei Yamaguchi"
+   ],
+   "generos": [
+    "Animation",
+    "Adventure",
+    "Fantasy",
+    "Action"
+   ],
+   "paises": [
+    "Japan"
+   ],
+   "duracion": 97,
+   "media_letterboxd": 3.66,
+   "votos_letterboxd": 37359,
+   "imdb": "tt2918988",
+   "tmdb": 211755,
+   "ficha": "2026-12-15"
+  },
+  "inception": {
+   "titulo": "Inception",
+   "anio": 2010,
+   "url": "https://letterboxd.com/film/inception/",
+   "vista": true,
+   "nota": 4.5,
+   "fecha": "2026-08-06",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [
+    "Leonardo DiCaprio",
+    "Joseph Gordon-Levitt",
+    "Ken Watanabe",
+    "Tom Hardy",
+    "Elliot Page",
+    "Dileep Rao",
+    "Cillian Murphy",
+    "Tom Berenger",
+    "Marion Cotillard",
+    "Pete Postlethwaite"
+   ],
+   "generos": [
+    "Action",
+    "Science Fiction",
+    "Crime"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "duracion": 148,
+   "media_letterboxd": 4.24,
+   "votos_letterboxd": 4695516,
+   "imdb": "tt1375666",
+   "tmdb": 27205,
+   "ficha": "2026-12-15"
+  },
+  "inglourious-basterds": {
+   "titulo": "Inglourious Basterds",
+   "anio": 2009,
+   "url": "https://letterboxd.com/film/inglourious-basterds/",
+   "vista": true,
+   "nota": 4.0,
+   "fecha": "2026-08-30",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [
+    "Brad Pitt",
+    "Mélanie Laurent",
+    "Christoph Waltz",
+    "Eli Roth",
+    "Michael Fassbender",
+    "Diane Kruger",
+    "Daniel Brühl",
+    "Til Schweiger",
+    "Gedeon Burkhard",
+    "Jacky Ido"
+   ],
+   "generos": [
+    "War",
+    "Drama",
+    "Thriller"
+   ],
+   "paises": [
+    "Germany",
+    "USA"
+   ],
+   "duracion": 153,
+   "media_letterboxd": 4.37,
+   "votos_letterboxd": 4154201,
+   "imdb": "tt0361748",
+   "tmdb": 16869,
+   "ficha": "2026-12-15"
+  },
+  "insurgent": {
+   "titulo": "Insurgent",
+   "anio": 2015,
+   "url": "https://letterboxd.com/film/insurgent/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Robert Schwentke"
+   ],
+   "reparto": [
+    "Shailene Woodley",
+    "Theo James",
+    "Miles Teller",
+    "Kate Winslet",
+    "Ansel Elgort",
+    "Zoë Kravitz",
+    "Jai Courtney",
+    "Ray Stevenson",
+    "Naomi Watts",
+    "Octavia Spencer"
+   ],
+   "generos": [
+    "Action",
+    "Science Fiction",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 119,
+   "media_letterboxd": 2.64,
+   "votos_letterboxd": 489073,
+   "imdb": "tt2908446",
+   "tmdb": 262500,
+   "ficha": "2026-12-15"
+  },
+  "it-2017": {
+   "titulo": "It",
+   "anio": 2017,
+   "url": "https://letterboxd.com/film/it-2017/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Andy Muschietti"
+   ],
+   "reparto": [
+    "Jaeden Martell",
+    "Sophia Lillis",
+    "Finn Wolfhard",
+    "Jeremy Ray Taylor",
+    "Jack Dylan Grazer",
+    "Chosen Jacobs",
+    "Wyatt Oleff",
+    "Bill Skarsgård",
+    "Nicholas Hamilton",
+    "Jake Sim"
+   ],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 135,
+   "media_letterboxd": 3.49,
+   "votos_letterboxd": 3282861,
+   "imdb": "tt1396484",
+   "tmdb": 346364,
+   "ficha": "2026-12-15"
+  },
+  "joker-2019": {
+   "titulo": "Joker",
+   "anio": 2019,
+   "url": "https://letterboxd.com/film/joker-2019/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Todd Phillips"
+   ],
+   "reparto": [
+    "Joaquin Phoenix",
+    "Robert De Niro",
+    "Zazie Beetz",
+    "Frances Conroy",
+    "Brett Cullen",
+    "Shea Whigham",
+    "Bill Camp",
+    "Glenn Fleshler",
+    "Leigh Gill",
+    "Josh Pais"
+   ],
+   "generos": [
+    "Drama",
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "Canada",
+    "USA"
+   ],
+   "duracion": 122,
+   "media_letterboxd": 3.85,
+   "votos_letterboxd": 5100950,
+   "imdb": "tt7286456",
+   "tmdb": 475557,
+   "ficha": "2026-12-15"
+  },
+  "kill-bill-vol-1": {
+   "titulo": "Kill Bill: Vol. 1",
+   "anio": 2003,
+   "url": "https://letterboxd.com/film/kill-bill-vol-1/",
+   "vista": true,
+   "nota": 4.0,
+   "fecha": "2026-07-19",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [
+    "Uma Thurman",
+    "Lucy Liu",
+    "Vivica A. Fox",
+    "Daryl Hannah",
+    "David Carradine",
+    "Michael Madsen",
+    "Julie Dreyfus",
+    "Chiaki Kuriyama",
+    "Sonny Chiba",
+    "Gordon Liu Chia-Hui"
+   ],
+   "generos": [
+    "Crime",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 111,
+   "media_letterboxd": 4.22,
+   "votos_letterboxd": 3760148,
+   "imdb": "tt0266697",
+   "tmdb": 24,
+   "ficha": "2026-12-15"
+  },
+  "kill-bill-vol-2": {
+   "titulo": "Kill Bill: Vol. 2",
+   "anio": 2004,
+   "url": "https://letterboxd.com/film/kill-bill-vol-2/",
+   "vista": true,
+   "nota": 3.5,
+   "fecha": "2026-07-19",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "reparto": [
+    "Uma Thurman",
+    "David Carradine",
+    "Daryl Hannah",
+    "Michael Madsen",
+    "Gordon Liu Chia-Hui",
+    "Michael Parks",
+    "Perla Haney-Jardine",
+    "Vivica A. Fox",
+    "Ambrosia Kelley",
+    "James Parks"
+   ],
+   "generos": [
+    "Thriller",
+    "Action",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 136,
+   "media_letterboxd": 4.11,
+   "votos_letterboxd": 2075335,
+   "imdb": "tt0378194",
+   "tmdb": 393,
+   "ficha": "2026-12-15"
+  },
+  "la-bola-negra": {
+   "titulo": "La Bola Negra",
+   "anio": 2026,
+   "url": "https://letterboxd.com/film/la-bola-negra/",
+   "vista": true,
+   "nota": 4.5,
+   "fecha": "2026-09-30",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Javier Ambrossi",
+    "Javier Calvo"
+   ],
+   "reparto": [
+    "Guitarricadelafuente",
+    "Miguel Bernardeau",
+    "Carlos González",
+    "Milo Quifes",
+    "Lola Dueñas",
+    "Penélope Cruz",
+    "Glenn Close",
+    "Julio Torres",
+    "Yenesi",
+    "Lorenzo Zurzolo"
+   ],
+   "generos": [
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "Spain",
+    "France"
+   ],
+   "duracion": 159,
+   "media_letterboxd": 4.45,
+   "votos_letterboxd": 493410,
+   "imdb": "tt35511966",
+   "tmdb": 1422041,
+   "ficha": "2026-12-15"
+  },
+  "meet-the-spartans": {
+   "titulo": "Meet the Spartans",
+   "anio": 2008,
+   "url": "https://letterboxd.com/film/meet-the-spartans/",
+   "vista": true,
+   "nota": 1.0,
+   "fecha": "2026-09-11",
+   "en_watchlist": false,
+   "serie": false,
+   "tmdb": 7278,
+   "directores": [
+    "Jason Friedberg",
+    "Aaron Seltzer"
+   ],
+   "reparto": [
+    "Travis Van Winkle",
+    "Sean Maguire",
+    "Carmen Electra",
+    "Ken Davitian",
+    "Kevin Sorbo",
+    "Diedrich Bader",
+    "Method Man",
+    "Ike Barinholtz",
+    "Lauren Walsh",
+    "Tiffany Haddish"
+   ],
+   "generos": [
+    "Fantasy",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 84,
+   "media_letterboxd": 1.52,
+   "votos_letterboxd": 61597,
+   "imdb": "tt1073498",
+   "ficha": "2026-12-15"
+  },
+  "memento": {
+   "titulo": "Memento",
+   "anio": 2000,
+   "url": "https://letterboxd.com/film/memento/",
+   "vista": true,
+   "nota": 3.5,
+   "fecha": "2026-08-30",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [
+    "Guy Pearce",
+    "Carrie-Anne Moss",
+    "Joe Pantoliano",
+    "Mark Boone Junior",
+    "Russ Fega",
+    "Jorja Fox",
+    "Stephen Tobolowsky",
+    "Harriet Sansom Harris",
+    "Thomas Lennon",
+    "Callum Keith Rennie"
+   ],
+   "generos": [
+    "Thriller",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 113,
+   "media_letterboxd": 4.18,
+   "votos_letterboxd": 2318290,
+   "imdb": "tt0209144",
+   "tmdb": 77,
+   "ficha": "2026-12-15"
+  },
+  "modern-times": {
+   "titulo": "Modern Times",
+   "anio": 1936,
+   "url": "https://letterboxd.com/film/modern-times/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Charlie Chaplin"
+   ],
+   "reparto": [
+    "Charlie Chaplin",
+    "Paulette Goddard",
+    "Henry Bergman",
+    "Tiny Sandford",
+    "Chester Conklin",
+    "Hank Mann",
+    "Stanley Blystone",
+    "Al Ernest Garcia",
+    "Richard Alexander",
+    "Cecil Reynolds"
+   ],
+   "generos": [
+    "Drama",
+    "Romance",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 87,
+   "media_letterboxd": 4.24,
+   "votos_letterboxd": 306608,
+   "imdb": "tt0027977",
+   "tmdb": 3082,
+   "ficha": "2026-12-15"
+  },
+  "oceans-eleven-2001": {
+   "titulo": "Ocean's Eleven",
+   "anio": 2001,
+   "url": "https://letterboxd.com/film/oceans-eleven-2001/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Steven Soderbergh"
+   ],
+   "reparto": [
+    "George Clooney",
+    "Brad Pitt",
+    "Andy Garcia",
+    "Matt Damon",
+    "Julia Roberts",
+    "Casey Affleck",
+    "Scott Caan",
+    "Don Cheadle",
+    "Elliott Gould",
+    "Eddie Jemison"
+   ],
+   "generos": [
+    "Thriller",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 116,
+   "media_letterboxd": 3.95,
+   "votos_letterboxd": 1652281,
+   "imdb": "tt0240772",
+   "tmdb": 161,
+   "ficha": "2026-12-15"
+  },
+  "oppenheimer-2023": {
+   "titulo": "Oppenheimer",
+   "anio": 2023,
+   "url": "https://letterboxd.com/film/oppenheimer-2023/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "reparto": [
+    "Cillian Murphy",
+    "Emily Blunt",
+    "Matt Damon",
+    "Robert Downey Jr.",
+    "Florence Pugh",
+    "Josh Hartnett",
+    "Casey Affleck",
+    "Rami Malek",
+    "Kenneth Branagh",
+    "Benny Safdie"
+   ],
+   "generos": [
+    "War",
+    "Drama",
+    "History"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "duracion": 181,
+   "media_letterboxd": 4.15,
+   "votos_letterboxd": 4841240,
+   "imdb": "tt15398776",
+   "tmdb": 872585,
+   "ficha": "2026-12-15"
+  },
+  "over-the-garden-wall-2014": {
+   "titulo": "Over the Garden Wall",
+   "anio": 2014,
+   "url": "https://letterboxd.com/film/over-the-garden-wall-2014/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": true,
+   "directores": [
+    "Nate Cash"
+   ],
+   "reparto": [
+    "Elijah Wood",
+    "Collin Dean"
+   ],
+   "generos": [
+    "Animation",
+    "Mystery",
+    "Family",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 109,
+   "media_letterboxd": 4.61,
+   "votos_letterboxd": 483072,
+   "imdb": "tt3718778",
+   "tmdb": 61617,
+   "ficha": "2026-12-15"
+  },
+  "parasite-2019": {
+   "titulo": "Parasite",
+   "anio": 2019,
+   "url": "https://letterboxd.com/film/parasite-2019/",
+   "vista": true,
+   "nota": 4.0,
+   "fecha": "2026-08-06",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Bong Joon Ho"
+   ],
+   "reparto": [
+    "Song Kang-ho",
+    "Lee Sun-kyun",
+    "Cho Yeo-jeong",
+    "Choi Woo-shik",
+    "Park So-dam",
+    "Lee Jung-eun",
+    "Jang Hye-jin",
+    "Park Myung-hoon",
+    "Jung Zi-so",
+    "Jung Hyeon-jun"
+   ],
+   "generos": [
+    "Thriller",
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "South Korea"
+   ],
+   "duracion": 133,
+   "media_letterboxd": 4.51,
+   "votos_letterboxd": 6123215,
+   "imdb": "tt6751668",
+   "tmdb": 496243,
+   "ficha": "2026-12-15"
+  },
+  "pearl-harbor": {
+   "titulo": "Pearl Harbor",
+   "anio": 2001,
+   "url": "https://letterboxd.com/film/pearl-harbor/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Michael Bay"
+   ],
+   "reparto": [
+    "Ben Affleck",
+    "Josh Hartnett",
+    "Kate Beckinsale",
+    "William Lee Scott",
+    "Greg Zola",
+    "Ewen Bremner",
+    "Alec Baldwin",
+    "Jaime King",
+    "Catherine Kellner",
+    "Jennifer Garner"
+   ],
+   "generos": [
+    "War",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 183,
+   "media_letterboxd": 3.07,
+   "votos_letterboxd": 271441,
+   "imdb": "tt0213149",
+   "tmdb": 676,
+   "ficha": "2026-12-15"
+  },
+  "poltergeist-2015": {
+   "titulo": "Poltergeist",
+   "anio": 2015,
+   "url": "https://letterboxd.com/film/poltergeist-2015/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Gil Kenan"
+   ],
+   "reparto": [
+    "Sam Rockwell",
+    "Rosemarie DeWitt",
+    "Saxon Sharbino",
+    "Kyle Catlett",
+    "Kennedi Clements",
+    "Jared Harris",
+    "Nicholas Braun",
+    "Jane Adams",
+    "Susan Heyward",
+    "Karen Ivany"
+   ],
+   "generos": [
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 93,
+   "media_letterboxd": 2.11,
+   "votos_letterboxd": 87590,
+   "imdb": "tt1029360",
+   "tmdb": 243688,
+   "ficha": "2026-12-15"
+  },
+  "scarface-1983": {
+   "titulo": "Scarface",
+   "anio": 1983,
+   "url": "https://letterboxd.com/film/scarface-1983/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Brian De Palma"
+   ],
+   "reparto": [
+    "Al Pacino",
+    "Steven Bauer",
+    "Michelle Pfeiffer",
+    "Mary Elizabeth Mastrantonio",
+    "Robert Loggia",
+    "Miriam Colon",
+    "F. Murray Abraham",
+    "Paul Shenar",
+    "Harris Yulin",
+    "Ángel Salazar"
+   ],
+   "generos": [
+    "Drama",
+    "Action",
+    "Crime"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 170,
+   "media_letterboxd": 4.16,
+   "votos_letterboxd": 1951029,
+   "imdb": "tt0086250",
+   "tmdb": 111,
+   "ficha": "2026-12-15"
+  },
+  "schindlers-list": {
+   "titulo": "Schindler's List",
+   "anio": 1993,
+   "url": "https://letterboxd.com/film/schindlers-list/",
+   "vista": true,
+   "nota": 4.5,
+   "fecha": "2026-08-06",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "reparto": [
+    "Liam Neeson",
+    "Ben Kingsley",
+    "Ralph Fiennes",
+    "Caroline Goodall",
+    "Jonathan Sagall",
+    "Embeth Davidtz",
+    "Małgorzata Gebel",
+    "Shmuel Levy",
+    "Mark Ivanir",
+    "Béatrice Macola"
+   ],
+   "generos": [
+    "History",
+    "Drama",
+    "War"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 195,
+   "media_letterboxd": 4.55,
+   "votos_letterboxd": 1594194,
+   "imdb": "tt0108052",
+   "tmdb": 424,
+   "ficha": "2026-12-15"
+  },
+  "se7en": {
+   "titulo": "Se7en",
+   "anio": 1995,
+   "url": "https://letterboxd.com/film/se7en/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "David Fincher"
+   ],
+   "reparto": [
+    "Morgan Freeman",
+    "Brad Pitt",
+    "Gwyneth Paltrow",
+    "Kevin Spacey",
+    "John Cassini",
+    "R. Lee Ermey",
+    "John C. McGinley",
+    "Peter Crombie",
+    "Reg E. Cathey",
+    "Daniel Zacapa"
+   ],
+   "generos": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 127,
+   "media_letterboxd": 4.39,
+   "votos_letterboxd": 4261212,
+   "imdb": "tt0114369",
+   "tmdb": 807,
+   "ficha": "2026-12-15"
+  },
+  "shutter-island": {
+   "titulo": "Shutter Island",
+   "anio": 2010,
+   "url": "https://letterboxd.com/film/shutter-island/",
+   "vista": true,
+   "nota": 4.5,
+   "fecha": "2026-08-06",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [
+    "Leonardo DiCaprio",
+    "Mark Ruffalo",
+    "Ben Kingsley",
+    "Max von Sydow",
+    "Michelle Williams",
+    "Emily Mortimer",
+    "Patricia Clarkson",
+    "Jackie Earle Haley",
+    "Ted Levine",
+    "John Carroll Lynch"
+   ],
+   "generos": [
+    "Mystery",
+    "Crime",
+    "Thriller"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 138,
+   "media_letterboxd": 4.21,
+   "votos_letterboxd": 4022959,
+   "imdb": "tt1130884",
+   "tmdb": 11324,
+   "ficha": "2026-12-15"
+  },
+  "silent-hill": {
+   "titulo": "Silent Hill",
+   "anio": 2006,
+   "url": "https://letterboxd.com/film/silent-hill/",
+   "vista": true,
+   "nota": 1.5,
+   "fecha": "2026-08-06",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Christophe Gans"
+   ],
+   "reparto": [
+    "Radha Mitchell",
+    "Sean Bean",
+    "Jodelle Ferland",
+    "Laurie Holden",
+    "Deborah Kara Unger",
+    "Kim Coates",
+    "Tanya Allen",
+    "Alice Krige",
+    "Nicky Guadagni",
+    "Maxine Dumont"
+   ],
+   "generos": [
+    "Mystery",
+    "Horror"
+   ],
+   "paises": [
+    "Canada",
+    "France",
+    "Japan"
+   ],
+   "duracion": 125,
+   "media_letterboxd": 3.11,
+   "votos_letterboxd": 390411,
+   "imdb": "tt0384537",
+   "tmdb": 588,
+   "ficha": "2026-12-15"
+  },
+  "sinners-2025": {
+   "titulo": "Sinners",
+   "anio": 2025,
+   "url": "https://letterboxd.com/film/sinners-2025/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Ryan Coogler"
+   ],
+   "reparto": [
+    "Michael B. Jordan",
+    "Hailee Steinfeld",
+    "Miles Caton",
+    "Jack O'Connell",
+    "Wunmi Mosaku",
+    "Jayme Lawson",
+    "Omar Benson Miller",
+    "Delroy Lindo",
+    "Li Jun Li",
+    "Yao"
+   ],
+   "generos": [
+    "Thriller",
+    "Action",
+    "Horror"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 138,
+   "media_letterboxd": 4.1,
+   "votos_letterboxd": 5189226,
+   "imdb": "tt31193180",
+   "tmdb": 1233413,
+   "ficha": "2026-12-15"
+  },
+  "taxi-driver": {
+   "titulo": "Taxi Driver",
+   "anio": 1976,
+   "url": "https://letterboxd.com/film/taxi-driver/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Martin Scorsese"
+   ],
+   "reparto": [
+    "Robert De Niro",
+    "Jodie Foster",
+    "Cybill Shepherd",
+    "Harvey Keitel",
+    "Peter Boyle",
+    "Leonard Harris",
+    "Albert Brooks",
+    "Diahnne Abbott",
+    "Frank Adu",
+    "Victor Argo"
+   ],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 114,
+   "media_letterboxd": 4.1,
+   "votos_letterboxd": 2688781,
+   "imdb": "tt0075314",
+   "tmdb": 103,
+   "ficha": "2026-12-15"
+  },
+  "the-autopsy-of-jane-doe": {
+   "titulo": "The Autopsy of Jane Doe",
+   "anio": 2016,
+   "url": "https://letterboxd.com/film/the-autopsy-of-jane-doe/",
+   "vista": true,
+   "nota": 4.0,
+   "fecha": "2026-09-09",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "André Øvredal"
+   ],
+   "reparto": [
+    "Emile Hirsch",
+    "Brian Cox",
+    "Ophelia Lovibond",
+    "Olwen Catherine Kelly",
+    "Michael McElhatton",
+    "Parker Sawyers",
+    "Jane Perry",
+    "Mark Phoenix",
+    "Mary Duddy"
+   ],
+   "generos": [
+    "Horror",
+    "Mystery"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "duracion": 86,
+   "media_letterboxd": 3.22,
+   "votos_letterboxd": 494590,
+   "imdb": "tt3289956",
+   "tmdb": 397243,
+   "ficha": "2026-12-15"
+  },
+  "the-devil-wears-prada": {
+   "titulo": "The Devil Wears Prada",
+   "anio": 2006,
+   "url": "https://letterboxd.com/film/the-devil-wears-prada/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "David Frankel"
+   ],
+   "reparto": [
+    "Meryl Streep",
+    "Anne Hathaway",
+    "Emily Blunt",
+    "Stanley Tucci",
+    "Simon Baker",
+    "Adrian Grenier",
+    "Tracie Thoms",
+    "Rich Sommer",
+    "Daniel Sunjata",
+    "David Marshall Grant"
+   ],
+   "generos": [
+    "Comedy",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 109,
+   "media_letterboxd": 3.82,
+   "votos_letterboxd": 3784048,
+   "imdb": "tt0458352",
+   "tmdb": 350,
+   "ficha": "2026-12-15"
+  },
+  "the-dictator-2012": {
+   "titulo": "The Dictator",
+   "anio": 2012,
+   "url": "https://letterboxd.com/film/the-dictator-2012/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Larry Charles"
+   ],
+   "reparto": [
+    "Sacha Baron Cohen",
+    "Ben Kingsley",
+    "Anna Faris",
+    "Jason Mantzoukas",
+    "Sayed Badreya",
+    "Adeel Akhtar",
+    "Aasif Mandvi",
+    "Rizwan Manji",
+    "Rocky Citron",
+    "Liam Campora"
+   ],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 83,
+   "media_letterboxd": 3.03,
+   "votos_letterboxd": 603008,
+   "imdb": "tt1645170",
+   "tmdb": 76493,
+   "ficha": "2026-12-15"
+  },
+  "the-godfather": {
+   "titulo": "The Godfather",
+   "anio": 1972,
+   "url": "https://letterboxd.com/film/the-godfather/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Francis Ford Coppola"
+   ],
+   "reparto": [
+    "Marlon Brando",
+    "Al Pacino",
+    "James Caan",
+    "Robert Duvall",
+    "Richard S. Castellano",
+    "Diane Keaton",
+    "Talia Shire",
+    "Gianni Russo",
+    "Sterling Hayden",
+    "John Marley"
+   ],
+   "generos": [
+    "Crime",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 175,
+   "media_letterboxd": 4.51,
+   "votos_letterboxd": 3101884,
+   "imdb": "tt0068646",
+   "tmdb": 238,
+   "ficha": "2026-12-15"
+  },
+  "the-great-dictator": {
+   "titulo": "The Great Dictator",
+   "anio": 1940,
+   "url": "https://letterboxd.com/film/the-great-dictator/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Charlie Chaplin"
+   ],
+   "reparto": [
+    "Charlie Chaplin",
+    "Paulette Goddard",
+    "Jack Oakie",
+    "Reginald Gardiner",
+    "Henry Daniell",
+    "Billy Gilbert",
+    "Grace Hayle",
+    "Carter DeHaven",
+    "Maurice Moscovitch",
+    "Emma Dunn"
+   ],
+   "generos": [
+    "Comedy",
+    "War"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 124,
+   "media_letterboxd": 4.33,
+   "votos_letterboxd": 213762,
+   "imdb": "tt0032553",
+   "tmdb": 914,
+   "ficha": "2026-12-15"
+  },
+  "the-hangover": {
+   "titulo": "The Hangover",
+   "anio": 2009,
+   "url": "https://letterboxd.com/film/the-hangover/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-20",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Todd Phillips"
+   ],
+   "reparto": [
+    "Bradley Cooper",
+    "Ed Helms",
+    "Zach Galifianakis",
+    "Justin Bartha",
+    "Heather Graham",
+    "Sasha Barrese",
+    "Jeffrey Tambor",
+    "Ken Jeong",
+    "Rachael Harris",
+    "Mike Tyson"
+   ],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 100,
+   "media_letterboxd": 3.78,
+   "votos_letterboxd": 2335434,
+   "imdb": "tt1119646",
+   "tmdb": 18785,
+   "ficha": "2026-12-15"
+  },
+  "the-hangover-part-ii": {
+   "titulo": "The Hangover Part II",
+   "anio": 2011,
+   "url": "https://letterboxd.com/film/the-hangover-part-ii/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-20",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Todd Phillips"
+   ],
+   "reparto": [
+    "Bradley Cooper",
+    "Ed Helms",
+    "Zach Galifianakis",
+    "Justin Bartha",
+    "Mason Lee",
+    "Ken Jeong",
+    "Paul Giamatti",
+    "Jeffrey Tambor",
+    "Jamie Chung",
+    "Sasha Barrese"
+   ],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 102,
+   "media_letterboxd": 3.21,
+   "votos_letterboxd": 1001363,
+   "imdb": "tt1411697",
+   "tmdb": 45243,
+   "ficha": "2026-12-15"
+  },
+  "the-hangover-part-iii": {
+   "titulo": "The Hangover Part III",
+   "anio": 2013,
+   "url": "https://letterboxd.com/film/the-hangover-part-iii/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-20",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Todd Phillips"
+   ],
+   "reparto": [
+    "Bradley Cooper",
+    "Ed Helms",
+    "Zach Galifianakis",
+    "Justin Bartha",
+    "Ken Jeong",
+    "John Goodman",
+    "Melissa McCarthy",
+    "Jeffrey Tambor",
+    "Heather Graham",
+    "Mike Epps"
+   ],
+   "generos": [
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 100,
+   "media_letterboxd": 2.82,
+   "votos_letterboxd": 672284,
+   "imdb": "tt1951261",
+   "tmdb": 109439,
+   "ficha": "2026-12-15"
+  },
+  "the-housemaid-2025": {
+   "titulo": "The Housemaid",
+   "anio": 2025,
+   "url": "https://letterboxd.com/film/the-housemaid-2025/",
+   "vista": true,
+   "nota": 3.0,
+   "fecha": "2026-09-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Paul Feig"
+   ],
+   "reparto": [
+    "Sydney Sweeney",
+    "Amanda Seyfried",
+    "Brandon Sklenar",
+    "Michele Morrone",
+    "Indiana Elle",
+    "Sarah Cooper",
+    "Elizabeth Perkins",
+    "Amanda Joy Erickson",
+    "Megan Ferguson",
+    "Ellen Tamaki"
+   ],
+   "generos": [
+    "Thriller",
+    "Mystery"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 131,
+   "media_letterboxd": 3.04,
+   "votos_letterboxd": 1903089,
+   "imdb": "tt27543632",
+   "tmdb": 1368166,
+   "ficha": "2026-12-15"
+  },
+  "the-hunger-games": {
+   "titulo": "The Hunger Games",
+   "anio": 2012,
+   "url": "https://letterboxd.com/film/the-hunger-games/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Gary Ross"
+   ],
+   "reparto": [
+    "Jennifer Lawrence",
+    "Josh Hutcherson",
+    "Woody Harrelson",
+    "Elizabeth Banks",
+    "Liam Hemsworth",
+    "Lenny Kravitz",
+    "Stanley Tucci",
+    "Donald Sutherland",
+    "Wes Bentley",
+    "Toby Jones"
+   ],
+   "generos": [
+    "Action",
+    "Science Fiction",
+    "Thriller",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 142,
+   "media_letterboxd": 3.86,
+   "votos_letterboxd": 4145321,
+   "imdb": "tt1392170",
+   "tmdb": 70160,
+   "ficha": "2026-12-15"
+  },
+  "the-intouchables": {
+   "titulo": "The Intouchables",
+   "anio": 2011,
+   "url": "https://letterboxd.com/film/the-intouchables/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Olivier Nakache",
+    "Éric Toledano"
+   ],
+   "reparto": [
+    "François Cluzet",
+    "Omar Sy",
+    "Anne Le Ny",
+    "Audrey Fleurot",
+    "Joséphine de Meaux",
+    "Clotilde Mollet",
+    "Alba Gaïa Bellugi",
+    "Cyril Mendy",
+    "Salimata Kamate",
+    "Absa Diatou Toure"
+   ],
+   "generos": [
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "France"
+   ],
+   "duracion": 113,
+   "media_letterboxd": 4.16,
+   "votos_letterboxd": 1090999,
+   "imdb": "tt1675434",
+   "tmdb": 77338,
+   "ficha": "2026-12-15"
+  },
+  "the-invite-2026": {
+   "titulo": "The Invite",
+   "anio": 2026,
+   "url": "https://letterboxd.com/film/the-invite-2026/",
+   "vista": true,
+   "nota": 3.5,
+   "fecha": "2026-10-20",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Olivia Wilde"
+   ],
+   "reparto": [
+    "Olivia Wilde",
+    "Seth Rogen",
+    "Penélope Cruz",
+    "Edward Norton"
+   ],
+   "generos": [
+    "Romance",
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 107,
+   "media_letterboxd": 3.9,
+   "votos_letterboxd": 1352930,
+   "imdb": "tt14173636",
+   "tmdb": 950028,
+   "ficha": "2026-12-15"
+  },
+  "the-maze-runner": {
+   "titulo": "The Maze Runner",
+   "anio": 2014,
+   "url": "https://letterboxd.com/film/the-maze-runner/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Wes Ball"
+   ],
+   "reparto": [
+    "Dylan O'Brien",
+    "Kaya Scodelario",
+    "Thomas Brodie-Sangster",
+    "Ki Hong Lee",
+    "Will Poulter",
+    "Aml Ameen",
+    "Patricia Clarkson",
+    "Blake Cooper",
+    "Dexter Darden",
+    "Jacob Latimore"
+   ],
+   "generos": [
+    "Science Fiction",
+    "Thriller",
+    "Action",
+    "Mystery"
+   ],
+   "paises": [
+    "USA",
+    "UK"
+   ],
+   "duracion": 113,
+   "media_letterboxd": 3.61,
+   "votos_letterboxd": 1939965,
+   "imdb": "tt1790864",
+   "tmdb": 198663,
+   "ficha": "2026-12-15"
+  },
+  "the-notebook": {
+   "titulo": "The Notebook",
+   "anio": 2004,
+   "url": "https://letterboxd.com/film/the-notebook/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Nick Cassavetes"
+   ],
+   "reparto": [
+    "Ryan Gosling",
+    "Rachel McAdams",
+    "Gena Rowlands",
+    "James Garner",
+    "Joan Allen",
+    "David Thornton",
+    "James Marsden",
+    "Kevin Connolly",
+    "Sam Shepard",
+    "Starletta DuPois"
+   ],
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 123,
+   "media_letterboxd": 3.89,
+   "votos_letterboxd": 3205421,
+   "imdb": "tt0332280",
+   "tmdb": 11036,
+   "ficha": "2026-12-15"
+  },
+  "the-orphanage": {
+   "titulo": "The Orphanage",
+   "anio": 2007,
+   "url": "https://letterboxd.com/film/the-orphanage/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "J. A. Bayona"
+   ],
+   "reparto": [
+    "Belén Rueda",
+    "Fernando Cayo",
+    "Roger Príncep",
+    "Mabel Rivera",
+    "Montserrat Carulla",
+    "Andrés Gertrúdix",
+    "Edgar Vivar",
+    "Óscar Casas",
+    "Mireia Renau",
+    "Georgina Avellaneda"
+   ],
+   "generos": [
+    "Thriller",
+    "Horror",
+    "Drama"
+   ],
+   "paises": [
+    "Spain"
+   ],
+   "duracion": 105,
+   "media_letterboxd": 3.65,
+   "votos_letterboxd": 174078,
+   "imdb": "tt0464141",
+   "tmdb": 6537,
+   "ficha": "2026-12-15"
+  },
+  "the-silence-of-the-lambs": {
+   "titulo": "The Silence of the Lambs",
+   "anio": 1991,
+   "url": "https://letterboxd.com/film/the-silence-of-the-lambs/",
+   "vista": true,
+   "nota": 5.0,
+   "fecha": "2026-09-11",
+   "en_watchlist": false,
+   "serie": false,
+   "tmdb": 274,
+   "directores": [
+    "Jonathan Demme"
+   ],
+   "reparto": [
+    "Jodie Foster",
+    "Anthony Hopkins",
+    "Scott Glenn",
+    "Ted Levine",
+    "Anthony Heald",
+    "Brooke Smith",
+    "Diane Baker",
+    "Kasi Lemmons",
+    "Frankie Faison",
+    "Tracey Walter"
+   ],
+   "generos": [
+    "Crime",
+    "Thriller",
+    "Horror",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 119,
+   "media_letterboxd": 4.34,
+   "votos_letterboxd": 3618549,
+   "imdb": "tt0102926",
+   "ficha": "2026-12-15"
+  },
+  "top-gun": {
+   "titulo": "Top Gun",
+   "anio": 1986,
+   "url": "https://letterboxd.com/film/top-gun/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-13",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Tony Scott"
+   ],
+   "reparto": [
+    "Tom Cruise",
+    "Kelly McGillis",
+    "Val Kilmer",
+    "Anthony Edwards",
+    "Tom Skerritt",
+    "Michael Ironside",
+    "John Stockwell",
+    "Barry Tubb",
+    "Rick Rossovich",
+    "Tim Robbins"
+   ],
+   "generos": [
+    "Action",
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 110,
+   "media_letterboxd": 3.55,
+   "votos_letterboxd": 1302508,
+   "imdb": "tt0092099",
+   "tmdb": 744,
+   "ficha": "2026-12-15"
+  },
+  "top-gun-maverick": {
+   "titulo": "Top Gun: Maverick",
+   "anio": 2022,
+   "url": "https://letterboxd.com/film/top-gun-maverick/",
+   "vista": true,
+   "nota": null,
+   "fecha": "2026-03-21",
+   "en_watchlist": false,
+   "serie": false,
+   "directores": [
+    "Joseph Kosinski"
+   ],
+   "reparto": [
+    "Tom Cruise",
+    "Miles Teller",
+    "Jennifer Connelly",
+    "Bashir Salahuddin",
+    "Jon Hamm",
+    "Charles Parnell",
+    "Monica Barbaro",
+    "Lewis Pullman",
+    "Jay Ellis",
+    "Danny Ramirez"
+   ],
+   "generos": [
+    "Action",
+    "Drama"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 131,
+   "media_letterboxd": 3.98,
+   "votos_letterboxd": 2507231,
+   "imdb": "tt1745960",
+   "tmdb": 361743,
+   "ficha": "2026-12-15"
+  },
+  "were-no-angels-1989": {
+   "titulo": "We're No Angels",
+   "anio": 1989,
+   "url": "https://letterboxd.com/film/were-no-angels-1989/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Neil Jordan"
+   ],
+   "reparto": [
+    "Robert De Niro",
+    "Sean Penn",
+    "Demi Moore",
+    "Hoyt Axton",
+    "Bruno Kirby",
+    "Ray McAnally",
+    "James Russo",
+    "Wallace Shawn",
+    "John C. Reilly",
+    "Jay Brazeau"
+   ],
+   "generos": [
+    "Crime",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 106,
+   "media_letterboxd": 3.03,
+   "votos_letterboxd": 12684,
+   "imdb": "tt0098625",
+   "tmdb": 5971,
+   "ficha": "2026-12-15"
+  }
+ },
+ "enlaces": {
+  "https://boxd.it/ptii": "fullmetal-alchemist-brotherhood",
+  "https://boxd.it/2aq2": "schindlers-list",
+  "https://boxd.it/hErk": "green-book",
+  "https://boxd.it/2bdo": "american-history-x",
+  "https://boxd.it/2aHW": "the-silence-of-the-lambs",
+  "https://boxd.it/70w": "kill-bill-vol-1",
+  "https://boxd.it/2au4": "kill-bill-vol-2",
+  "https://boxd.it/hTha": "parasite-2019",
+  "https://boxd.it/fA7G": "dune-2021",
+  "https://boxd.it/pUfA": "dune-part-two",
+  "https://boxd.it/1skk": "inception",
+  "https://boxd.it/jUk4": "everything-everywhere-all-at-once",
+  "https://boxd.it/1U82": "shutter-island",
+  "https://boxd.it/2a3C": "silent-hill",
+  "https://boxd.it/Glua": "good-luck-have-fun-dont-die",
+  "https://boxd.it/1mn8": "exam",
+  "https://boxd.it/1JzG": "inglourious-basterds",
+  "https://boxd.it/2bcK": "memento",
+  "https://boxd.it/dUu2": "the-autopsy-of-jane-doe",
+  "https://boxd.it/213S": "meet-the-spartans",
+  "https://boxd.it/QFEO": "the-housemaid-2025",
+  "https://boxd.it/SDaQ": "la-bola-negra",
+  "https://boxd.it/zRNY": "the-invite-2026",
+  "https://boxd.it/2DEW": "the-dictator-2012",
+  "https://boxd.it/2ahY": "good-will-hunting",
+  "https://boxd.it/29JC": "top-gun",
+  "https://boxd.it/1UNE": "the-notebook",
+  "https://boxd.it/JyZw": "attack-on-titan-the-final-chapters-special-2",
+  "https://boxd.it/eqFw": "over-the-garden-wall-2014",
+  "https://boxd.it/JyYy": "attack-on-titan-the-final-chapters-special-1-2023",
+  "https://boxd.it/PgDE": "attack-on-titan-the-last-attack",
+  "https://boxd.it/2b7g": "scarface-1983",
+  "https://boxd.it/Ecsg": "frankenstein-2025",
+  "https://boxd.it/2a9q": "fight-club",
+  "https://boxd.it/728": "forrest-gump",
+  "https://boxd.it/1GjK": "the-hangover",
+  "https://boxd.it/PZI": "the-hangover-part-ii",
+  "https://boxd.it/3GNY": "the-hangover-part-iii",
+  "https://boxd.it/25MC": "modern-times",
+  "https://boxd.it/29ic": "the-great-dictator",
+  "https://boxd.it/6jPI": "hunter-x-hunter-phantom-rouge",
+  "https://boxd.it/2FT0": "the-intouchables",
+  "https://boxd.it/h4cS": "joker-2019",
+  "https://boxd.it/4VT0": "divergent",
+  "https://boxd.it/7NNa": "insurgent",
+  "https://boxd.it/2uds": "the-hunger-games",
+  "https://boxd.it/5YPM": "the-maze-runner",
+  "https://boxd.it/2aNK": "the-godfather",
+  "https://boxd.it/azew": "hacksaw-ridge",
+  "https://boxd.it/29Q4": "pearl-harbor",
+  "https://boxd.it/cjr4": "top-gun-maverick",
+  "https://boxd.it/2bfE": "the-orphanage",
+  "https://boxd.it/79UK": "poltergeist-2015",
+  "https://boxd.it/aNGk": "arrival-2016",
+  "https://boxd.it/2awE": "the-devil-wears-prada",
+  "https://boxd.it/bC8e": "it-2017",
+  "https://boxd.it/gh2LWB": "meet-the-spartans",
+  "https://boxd.it/gh2NY5": "the-silence-of-the-lambs",
+  "https://boxd.it/2b8y": "taxi-driver",
+  "https://boxd.it/wUow": "oppenheimer-2023",
+  "https://boxd.it/28Vs": "american-psycho",
+  "https://boxd.it/29FA": "goodfellas",
+  "https://boxd.it/KQMM": "sinners-2025",
+  "https://boxd.it/2aSg": "dead-poets-society",
+  "https://boxd.it/2cCk": "django-unchained",
+  "https://boxd.it/1NTU": "harakiri",
+  "https://boxd.it/29zs": "se7en",
+  "https://boxd.it/2aZm": "oceans-eleven-2001",
+  "https://boxd.it/27Xs": "fear-and-loathing-in-las-vegas",
+  "https://boxd.it/22f6": "were-no-angels-1989"
+ },
+ "watchlist_web": [
+  "american-psycho",
+  "dead-poets-society",
+  "django-unchained",
+  "fear-and-loathing-in-las-vegas",
+  "goodfellas",
+  "harakiri",
+  "oceans-eleven-2001",
+  "oppenheimer-2023",
+  "se7en",
+  "sinners-2025",
+  "taxi-driver",
+  "were-no-angels-1989"
+ ],
+ "resumen": {
+  "vistas": 56,
+  "con_nota": 23,
+  "watchlist": 12,
+  "media": 3.57
+ },
+ "actualizado": "2026-12-15T19:46:57+00:00"
+}
