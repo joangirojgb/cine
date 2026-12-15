@@ -1,0 +1,478 @@
+"""Seguimiento -> datos/seguimiento.json y descartadas.md
+
+Qué películas se siguen: la watchlist de Letterboxd (y, desde la fase 3, las
+que traigan el crítico y los festivales: critico.json / fuentes.json).
+
+Para cada una:
+  - TMDB (API gratis, clave en el secreto TMDB_API_KEY): títulos en España,
+    director, sinopsis, duración, géneros, pósteres de reserva y fechas de
+    estreno por país (cines, digital, físico).
+  - JustWatch (sin clave): dónde verla en España: Prime Video (enlace https),
+    otras plataformas, alquiler/compra (= ya hay copia digital) y cines.
+
+Emparejamiento: título + año + director. Si el año de la otra fuente cae más
+de 2 años antes o más de 3 después, es otra película y no se empareja.
+Series fuera (decide TMDB + lista series_a_mano de correcciones.json).
+Cada película en su propio try; al tercer fallo seguido el script termina con
+código 3 una sola vez (falla el workflow y llega un correo).
+"""
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import date, datetime, timedelta, timezone
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from comun import RAIZ, UA, guardar_json, leer_json  # noqa: E402
+
+ARCHIVO = "seguimiento.json"
+PAIS = "ES"
+MAX_FALLOS = 3
+DIAS_EN_CINES = 150          # «en cines» = estrenada en España hace 5 meses o menos
+REFRESCO_TMDB_DIAS = 3
+JW_URL = "https://apis.justwatch.com/graphql"
+TMDB_URL = "https://api.themoviedb.org/3"
+TMDB_IMG = "https://image.tmdb.org/t/p/"
+JW_IMG = "https://images.justwatch.com"
+PRIME = {"amazonprimevideo", "amazonprimevideowithads"}
+HOY = datetime.now(timezone.utc).date()
+
+avisos = []
+
+
+class Bloqueado(Exception):
+    pass
+
+
+# ---------------------------------------------------------------- utilidades
+def normalizar(t):
+    t = unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+    t = t.replace("&", " and ")
+    t = re.sub(r"\b(the|a|an|el|la|los|las|le|les|il)\b", " ", t)
+    return re.sub(r"[^a-z0-9]+", "", t)
+
+
+def anio_valido(nuestro, suyo):
+    """Regla del encargo: como mucho 2 años antes o 3 después."""
+    if not nuestro or not suyo:
+        return True
+    return -2 <= suyo - nuestro <= 3
+
+
+def directores_coinciden(a, b):
+    if not a or not b:
+        return True  # sin datos no se puede descartar por director
+    na = {normalizar(x) for x in a}
+    nb = {normalizar(x) for x in b}
+    return bool(na & nb)
+
+
+def https(url):
+    if url and url.startswith("http://"):
+        return "https://" + url[len("http://"):]
+    return url
+
+
+def fallo(datos, clave, error):
+    errores = datos.setdefault("errores", {})
+    e = errores.setdefault(clave, {"veces": 0})
+    e["veces"] += 1
+    e["ultimo"] = str(error)[:200]
+    print(f"  ! {clave}: {e['ultimo']} (fallo {e['veces']})")
+    if e["veces"] >= MAX_FALLOS and not e.get("avisado"):
+        e["avisado"] = True
+        avisos.append(clave)
+
+
+def sin_fallo(datos, clave):
+    datos.get("errores", {}).pop(clave, None)
+
+
+# ---------------------------------------------------------------- TMDB
+class TMDB:
+    def __init__(self, clave):
+        self.clave = clave.strip() if clave else ""
+        self.activo = bool(self.clave)
+        self.bearer = self.clave.startswith("eyJ")  # token v4 de lectura
+
+    def get(self, ruta, **params):
+        if not self.bearer:
+            params["api_key"] = self.clave
+        url = f"{TMDB_URL}{ruta}?{urllib.parse.urlencode(params)}"
+        cab = {"User-Agent": UA, "Accept": "application/json"}
+        if self.bearer:
+            cab["Authorization"] = f"Bearer {self.clave}"
+        for intento in range(3):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=cab), timeout=30) as r:
+                    datos = json.load(r)
+                time.sleep(0.25)
+                return datos
+            except urllib.error.HTTPError as e:
+                # nunca se imprime la URL: lleva la clave
+                if e.code == 404:
+                    return None
+                if e.code in (401, 403):
+                    raise RuntimeError(f"TMDB rechaza la clave ({e.code}): revisa el secreto TMDB_API_KEY")
+                if e.code == 429:
+                    raise Bloqueado("TMDB 429: demasiadas peticiones")
+                error = f"TMDB HTTP {e.code} en {ruta}"
+            except Exception as e:
+                error = f"TMDB {type(e).__name__} en {ruta}"
+            time.sleep(3 * (intento + 1))
+        raise RuntimeError(error)
+
+    def pelicula(self, tmdb_id):
+        return self.get(f"/movie/{tmdb_id}", language="es-ES",
+                        append_to_response="release_dates,credits,external_ids")
+
+    def buscar(self, titulo, anio):
+        res = self.get("/search/movie", query=titulo, language="es-ES",
+                       **({"year": anio} if anio else {}))
+        return (res or {}).get("results", [])
+
+    def es_serie(self, titulo):
+        res = self.get("/search/tv", query=titulo) or {}
+        return res.get("results", [])
+
+
+def fechas(det):
+    """Fechas de estreno: España por tipo y la primera copia digital/física del mundo."""
+    es, digital_mundo = {}, None
+    for pais in (det.get("release_dates") or {}).get("results", []):
+        for r in pais.get("release_dates", []):
+            f = (r.get("release_date") or "")[:10]
+            if not f:
+                continue
+            t = r.get("type")
+            if t in (4, 5) and (not digital_mundo or f < digital_mundo):
+                digital_mundo = f
+            if pais.get("iso_3166_1") != PAIS:
+                continue
+            campo = {2: "cines", 3: "cines", 4: "digital", 5: "fisico"}.get(t)
+            if campo and (campo not in es or f < es[campo]):
+                es[campo] = f
+    return es, digital_mundo
+
+
+def datos_tmdb(det):
+    directores = [c["name"] for c in (det.get("credits") or {}).get("crew", [])
+                  if c.get("job") == "Director"]
+    es, digital_mundo = fechas(det)
+    anio = int(det["release_date"][:4]) if det.get("release_date") else None
+    return {
+        "tmdb": det["id"],
+        "imdb": (det.get("external_ids") or {}).get("imdb_id") or det.get("imdb_id"),
+        "titulo": det.get("title"),
+        "titulo_original": det.get("original_title"),
+        "anio_tmdb": anio,
+        "directores": directores,
+        "reparto": [c["name"] for c in (det.get("credits") or {}).get("cast", [])[:8]],
+        "sinopsis": det.get("overview") or None,
+        "duracion": det.get("runtime") or None,
+        "generos": [g["name"] for g in det.get("genres", [])],
+        "paises": [p["iso_3166_1"] for p in det.get("production_countries", [])],
+        "poster_tmdb": TMDB_IMG + "w500" + det["poster_path"] if det.get("poster_path") else None,
+        "fondo_tmdb": TMDB_IMG + "w1280" + det["backdrop_path"] if det.get("backdrop_path") else None,
+        "nota_tmdb": det.get("vote_average"),
+        "votos_tmdb": det.get("vote_count"),
+        "estreno_es": es,
+        "digital_mundo": digital_mundo,
+    }
+
+
+# ---------------------------------------------------------------- JustWatch
+CAMPOS_JW = """id objectType
+content(country:ES,language:"es"){title originalTitle originalReleaseYear fullPath runtime
+  shortDescription posterUrl backdrops{backdropUrl} externalIds{imdbId tmdbId}
+  credits(role:DIRECTOR){name}}
+offers(country:ES,platform:WEB){monetizationType standardWebURL package{clearName technicalName}}"""
+Q_BUSCAR = ("query($q:String!){popularTitles(country:ES,first:8,filter:{searchQuery:$q})"
+            "{edges{node{" + CAMPOS_JW + "}}}}")
+Q_NODO = "query($id:ID!){node(id:$id){... on Movie{" + CAMPOS_JW + "}}}"
+
+
+def jw(query, variables):
+    cuerpo = json.dumps({"query": query, "variables": variables}).encode()
+    req = urllib.request.Request(JW_URL, data=cuerpo, headers={
+        "Content-Type": "application/json", "User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.load(r)
+    except urllib.error.HTTPError as e:
+        if e.code in (403, 429):
+            raise Bloqueado(f"JustWatch {e.code}")
+        raise
+    time.sleep(1)
+    if d.get("errors"):
+        raise RuntimeError(f"JustWatch: {d['errors'][0].get('message', '')[:120]}")
+    return d["data"]
+
+
+def buscar_jw(peli):
+    """Devuelve (nodo, motivo_si_no). Primero por id de TMDB/IMDb, si no título+año+director."""
+    vistos = set()
+    titulos = [peli.get("titulo_original"), peli.get("titulo"), peli.get("titulo_letterboxd")]
+    rechazos = []
+    for t in titulos:
+        if not t or normalizar(t) in vistos:
+            continue
+        vistos.add(normalizar(t))
+        edges = jw(Q_BUSCAR, {"q": t})["popularTitles"]["edges"]
+        for e in edges:
+            n = e["node"]
+            c = n.get("content") or {}
+            ids = c.get("externalIds") or {}
+            if n.get("objectType") != "MOVIE":
+                continue
+            mismo_id = ((peli.get("tmdb") and str(ids.get("tmdbId")) == str(peli["tmdb"])) or
+                        (peli.get("imdb") and ids.get("imdbId") == peli["imdb"]))
+            anio_ok = anio_valido(peli.get("anio"), c.get("originalReleaseYear"))
+            if mismo_id:
+                if anio_ok:
+                    return n, None
+                rechazos.append(f"mismo id pero año {c.get('originalReleaseYear')}")
+                continue
+            if ids.get("tmdbId") and peli.get("tmdb"):
+                continue  # tiene otro id de TMDB: es otra película
+            titulo_ok = normalizar(t) in (normalizar(c.get("title")), normalizar(c.get("originalTitle")))
+            dir_ok = directores_coinciden(peli.get("directores"), [x["name"] for x in c.get("credits") or []])
+            if titulo_ok and anio_ok and dir_ok:
+                return n, None
+            if titulo_ok and not anio_ok:
+                rechazos.append(f"«{c.get('title')}» de {c.get('originalReleaseYear')}: año fuera de rango")
+    return None, "; ".join(rechazos) or "JustWatch no la encuentra"
+
+
+def ofertas(nodo):
+    c = nodo.get("content") or {}
+    prime, otras, alquiler, cines = None, {}, {}, False
+    for o in nodo.get("offers") or []:
+        pkg = o.get("package") or {}
+        tec, nombre = pkg.get("technicalName"), (pkg.get("clearName") or "").strip()
+        url = https(o.get("standardWebURL"))
+        tipo = o.get("monetizationType")
+        if tipo == "CINEMA":
+            cines = True
+        elif tipo in ("FLATRATE", "FREE", "ADS"):
+            if tec in PRIME:
+                if not prime or tec == "amazonprimevideo":
+                    prime = url
+            else:
+                otras.setdefault(nombre, url)
+        elif tipo in ("RENT", "BUY"):
+            a = alquiler.setdefault(nombre, {"plataforma": nombre, "tipos": [], "url": url})
+            t = "alquiler" if tipo == "RENT" else "compra"
+            if t not in a["tipos"]:
+                a["tipos"].append(t)
+    poster = c.get("posterUrl")
+    fondo = (c.get("backdrops") or [{}])[0].get("backdropUrl") if c.get("backdrops") else None
+    return {
+        "justwatch": nodo["id"],
+        "justwatch_url": "https://www.justwatch.com" + c["fullPath"] if c.get("fullPath") else None,
+        "titulo_jw": c.get("title"),
+        "anio_jw": c.get("originalReleaseYear"),
+        "sinopsis_jw": c.get("shortDescription"),
+        "duracion_jw": c.get("runtime"),
+        "poster_jw": JW_IMG + poster.replace("{profile}", "s592").replace("{format}", "jpg") if poster else None,
+        "fondo_jw": JW_IMG + fondo.replace("{profile}", "s1440").replace("{format}", "jpg") if fondo else None,
+        "prime": prime,
+        "otras_plataformas": [{"plataforma": k, "url": v} for k, v in sorted(otras.items())],
+        "alquiler_compra": sorted(alquiler.values(), key=lambda x: x["plataforma"]),
+        "cines_jw": cines,
+    }
+
+
+# ---------------------------------------------------------------- candidatas
+def candidatas(correcciones):
+    """Películas a seguir, con su origen. Clave provisional = slug de Letterboxd."""
+    lb = leer_json("letterboxd.json", {"peliculas": {}})
+    series = set(correcciones.get("series_a_mano", []))
+    salida = {}
+    for slug, p in lb["peliculas"].items():
+        if not p.get("en_watchlist") or p.get("vista"):
+            continue
+        salida[slug] = {
+            "letterboxd": slug, "titulo_letterboxd": p.get("titulo"), "anio": p.get("anio"),
+            "directores": p.get("directores") or [], "tmdb": p.get("tmdb"),
+            "imdb": p.get("imdb"), "serie": p.get("serie") or slug in series,
+            "origenes": [{"tipo": "watchlist", "peso": 1}],
+        }
+    # Fase 3: critico.json y fuentes.json añadirán aquí sus películas
+    for archivo in ("critico.json", "fuentes.json"):
+        extra = leer_json(archivo, {}).get("seguimiento", {})
+        for clave, p in extra.items():
+            c = salida.setdefault(clave, {**p, "origenes": []})
+            c["origenes"] += p.get("origenes", [])
+    return salida, lb
+
+
+# ---------------------------------------------------------------- principal
+def procesar(clave, cand, anterior, tmdb, corr, datos, descartes):
+    corr = corr.get(clave, {})
+    if corr.get("ignorar"):
+        descartes.append((clave, cand, f"ignorada a mano: {corr['ignorar']}"))
+        return None
+    if cand.get("serie"):
+        descartes.append((clave, cand, "es una serie (la app es solo de películas)"))
+        return None
+    if corr.get("tmdb"):
+        cand["tmdb"] = corr["tmdb"]
+
+    p = dict(anterior or {})
+    p.update({k: cand[k] for k in ("letterboxd", "titulo_letterboxd", "anio", "origenes") if k in cand})
+
+    # --- TMDB (se refresca cada pocos días)
+    hace = (HOY - timedelta(days=REFRESCO_TMDB_DIAS)).isoformat()
+    if tmdb.activo and (not p.get("tmdb_leido") or p["tmdb_leido"] < hace):
+        det = tmdb.pelicula(cand["tmdb"]) if cand.get("tmdb") else None
+        if det is None and not cand.get("tmdb"):
+            for r in tmdb.buscar(cand.get("titulo_letterboxd"), cand.get("anio")):
+                det = tmdb.pelicula(r["id"])
+                d = datos_tmdb(det)
+                if directores_coinciden(cand.get("directores"), d["directores"]):
+                    break
+                det = None
+        if det is None:
+            if tmdb.es_serie(cand.get("titulo_letterboxd") or "") and not cand.get("tmdb"):
+                descartes.append((clave, cand, "TMDB solo la encuentra como serie"))
+            else:
+                descartes.append((clave, cand, "TMDB no la encuentra como película"))
+            return None
+        d = datos_tmdb(det)
+        if not anio_valido(cand.get("anio"), d["anio_tmdb"]):
+            descartes.append((clave, cand, f"TMDB da el año {d['anio_tmdb']}: fuera de rango"))
+            return None
+        if not directores_coinciden(cand.get("directores"), d["directores"]):
+            descartes.append((clave, cand, f"TMDB da otro director ({', '.join(d['directores'])})"))
+            return None
+        p.update(d)
+        p["tmdb_leido"] = HOY.isoformat()
+    else:
+        for k in ("tmdb", "imdb", "directores"):
+            if not p.get(k) and cand.get(k):
+                p[k] = cand[k]
+        p.setdefault("titulo", cand.get("titulo_letterboxd"))
+
+    # --- JustWatch (cada día)
+    nodo = None
+    if corr.get("justwatch"):
+        nodo = jw(Q_NODO, {"id": corr["justwatch"]}).get("node")
+    if not nodo:
+        nodo, motivo = buscar_jw({**p, "titulo_letterboxd": cand.get("titulo_letterboxd"),
+                                  "anio": cand.get("anio")})
+    if nodo:
+        p.update(ofertas(nodo))
+        p.pop("sin_justwatch", None)
+    else:
+        p["sin_justwatch"] = motivo
+        descartes.append((clave, cand, f"sin plataformas: {motivo}"))
+        for k in ("prime", "cines_jw"):
+            p.setdefault(k, None if k == "prime" else False)
+        p.setdefault("otras_plataformas", [])
+        p.setdefault("alquiler_compra", [])
+
+    # --- resumen de dónde verla hoy
+    es = p.get("estreno_es") or {}
+    cines = es.get("cines")
+    hoy = HOY.isoformat()
+    reciente = cines and (HOY - timedelta(days=DIAS_EN_CINES)).isoformat() <= cines <= hoy
+    p["en_cines"] = bool(reciente or (p.get("cines_jw") and (not cines or reciente)))
+    p["proximamente_cines"] = cines if cines and cines > hoy else None
+    digital_mundo = p.get("digital_mundo")
+    p["copia_digital"] = bool(p.get("alquiler_compra") or p.get("prime") or p.get("otras_plataformas")
+                              or (digital_mundo and digital_mundo <= hoy)
+                              or (es.get("digital") and es["digital"] <= hoy))
+    p["stremio"] = (f"https://web.stremio.com/#/detail/movie/{p['imdb']}"
+                    if p["copia_digital"] and p.get("imdb") else None)
+    p["poster"] = p.get("poster_jw") or p.get("poster_tmdb")
+    p["fondo"] = p.get("fondo_jw") or p.get("fondo_tmdb")
+    p["sinopsis"] = p.get("sinopsis") or p.get("sinopsis_jw")
+    p["duracion"] = p.get("duracion") or p.get("duracion_jw")
+    p["donde"] = (["cines"] if p["en_cines"] else []) + (["prime"] if p.get("prime") else []) + \
+                 (["digital"] if p["copia_digital"] else [])
+    return p
+
+
+def escribir_descartadas(descartes):
+    lineas = ["# Películas descartadas o incompletas", "",
+              "Lo genera `herramientas/seguimiento.py` en cada ejecución. Para arreglar un caso, "
+              "añade una corrección en `herramientas/correcciones.json` (tmdb, justwatch o ignorar).", ""]
+    if not descartes:
+        lineas.append("Ninguna: todas las películas seguidas se han emparejado bien.")
+    for clave, cand, motivo in sorted(descartes, key=lambda x: x[0]):
+        titulo = cand.get("titulo_letterboxd") or cand.get("titulo") or clave
+        lineas.append(f"- **{titulo}** ({cand.get('anio') or '¿año?'}) · `{clave}` · {motivo}")
+    texto = "\n".join(lineas) + "\n"
+    ruta = os.path.join(RAIZ, "descartadas.md")
+    if not os.path.exists(ruta) or open(ruta, encoding="utf-8").read() != texto:
+        with open(ruta, "w", encoding="utf-8", newline="\n") as f:
+            f.write(texto)
+
+
+def main():
+    correcciones = json.load(open(os.path.join(RAIZ, "herramientas", "correcciones.json"), encoding="utf-8"))
+    corr = correcciones.get("correcciones", {})
+    tmdb = TMDB(os.environ.get("TMDB_API_KEY"))
+    if not tmdb.activo:
+        print("AVISO: sin TMDB_API_KEY; solo se usa JustWatch")
+    datos = leer_json(ARCHIVO, {"peliculas": {}})
+    previas = {p.get("letterboxd") or k: (k, p) for k, p in datos["peliculas"].items()}
+    cands, lb = candidatas(correcciones)
+    nuevas, descartes = {}, []
+    jw_bloqueado = tmdb_bloqueado = False
+    print(f"- Películas a seguir: {len(cands)}")
+    for clave, cand in cands.items():
+        clave_ant, anterior = previas.get(clave, (None, None))
+        id_fallo = f"peli:{clave}"
+        if jw_bloqueado or tmdb_bloqueado:
+            if anterior:
+                nuevas[clave_ant] = anterior  # se conserva lo de ayer
+            continue
+        try:
+            p = procesar(clave, cand, anterior, tmdb, corr, datos, descartes)
+        except Bloqueado as e:
+            print(f"  {e}: se para y se sigue mañana (se conserva lo guardado)")
+            jw_bloqueado = "JustWatch" in str(e)
+            tmdb_bloqueado = not jw_bloqueado
+            if anterior:
+                nuevas[clave_ant] = anterior
+            continue
+        except Exception as e:
+            fallo(datos, id_fallo, e)
+            if anterior:
+                nuevas[clave_ant] = anterior
+            continue
+        sin_fallo(datos, id_fallo)
+        if p:
+            nuevas[str(p.get("tmdb") or clave)] = p
+    # las vistas en Letterboxd se quedan, marcadas (la app las quita de las listas)
+    for k, p in datos["peliculas"].items():
+        slug = p.get("letterboxd")
+        if k not in nuevas and slug and lb["peliculas"].get(slug, {}).get("vista"):
+            p["vista"] = True
+            p["origenes"] = []
+            nuevas[k] = p
+    datos["peliculas"] = dict(sorted(nuevas.items(), key=lambda kv: (kv[1].get("titulo") or "")))
+    datos["resumen"] = {
+        "seguidas": len(nuevas),
+        "en_cines": sum(1 for p in nuevas.values() if p.get("en_cines")),
+        "en_prime": sum(1 for p in nuevas.values() if p.get("prime")),
+        "copia_digital": sum(1 for p in nuevas.values() if p.get("copia_digital")),
+        "descartadas": len(descartes),
+    }
+    cambio = guardar_json(ARCHIVO, datos)
+    escribir_descartadas(descartes)
+    print(f"Resumen: {datos['resumen']} | {'guardado' if cambio else 'sin cambios'}")
+    if avisos:
+        print("AVISO: fallan 3 veces seguidas:", ", ".join(avisos))
+        sys.exit(3)
+
+
+if __name__ == "__main__":
+    main()

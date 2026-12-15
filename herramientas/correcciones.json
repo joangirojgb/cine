@@ -1,0 +1,5 @@
+{
+ "_ayuda": "Correcciones a mano para casos raros. La clave es el slug de Letterboxd (o la clave de la película en seguimiento.json). Campos: tmdb (id de TMDB correcto), justwatch (id de JustWatch, p. ej. tm15897), ignorar (motivo para sacarla del seguimiento). series_a_mano: slugs o ids de TMDB que son series aunque se cuelen como película.",
+ "correcciones": {},
+ "series_a_mano": ["fullmetal-alchemist-brotherhood", "over-the-garden-wall-2014"]
+}

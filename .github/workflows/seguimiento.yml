@@ -1,0 +1,48 @@
+name: Seguimiento
+
+on:
+  schedule:
+    - cron: "45 5 * * *"   # cada día a las 05:45 UTC, después de Letterboxd
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  seguimiento:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: JustWatch + TMDB
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python herramientas/seguimiento.py || echo "FALLO=1" >> "$GITHUB_ENV"
+
+      - name: Guardar cambios (solo si hay)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/ descartadas.md
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Seguimiento: datos del $(date -u +%F)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
+
+      - name: Avisar si algo falla 3 veces
+        if: env.FALLO == '1'
+        run: |
+          echo "Alguna película ha fallado 3 veces seguidas: mira el registro de 'JustWatch + TMDB'."
+          exit 1
