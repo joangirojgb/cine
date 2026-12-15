@@ -5,100 +5,1789 @@
    "titulo": "Crítica 'Vengadores: Doomsday' (Avengers: Doomsday review)",
    "fecha": "2026-12-15T18:58:47+00:00",
    "url": "https://www.youtube.com/watch?v=RaE8ITvJCyw",
-   "estado": "pendiente"
+   "estado": "pendiente",
+   "fallos": 1,
+   "ultimo_error": "Gemini 403: The caller does not have permission"
   },
   "7Ka5RHV29dQ": {
    "titulo": "TODO lo que necesitas saber antes de 'VENGADORES: DOOMSDAY'",
    "fecha": "2026-12-13T17:30:37+00:00",
    "url": "https://www.youtube.com/watch?v=7Ka5RHV29dQ",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "The Fantastic Four: First Steps",
+     "titulo_es": "Los 4 Fantásticos: First Steps",
+     "anio": 2025,
+     "director": "",
+     "principal": false,
+     "opinion": "Los Cuatro Fantásticos son de otro universo con estética de los años 60 futurista y tienen un hijo llamado Franklin.",
+     "tono": "positivo",
+     "cita": "Recordemos que Reed, Sue, Johnny y Ben no son de este universo del 616"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "DP2f0kNIwKE": {
    "titulo": "Crítica 'Dune: Parte Tres' (Dune: Part Three review)",
    "fecha": "2026-12-10T16:12:59+00:00",
    "url": "https://www.youtube.com/watch?v=DP2f0kNIwKE",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "Dune: Part Three",
+     "titulo_es": "Dune: Parte Tres",
+     "anio": 2026,
+     "director": "Denis Villeneuve",
+     "principal": true,
+     "opinion": "Destaca su apabullante fuerza visual y su emocionante cierre tragico, aunque considera algo confusa la gran batalla en el desierto.",
+     "tono": "positivo",
+     "cita": "Los fans de las dos primeras de Dune os lo vais a pasar en grande en la tercera, aunque repito, es una pelicula distinta."
+    },
+    {
+     "titulo_original": "Arrival",
+     "titulo_es": "La llegada",
+     "anio": 2016,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "La valora como una de las obras cinematograficas mas destacadas de todo el siglo XXI.",
+     "tono": "entusiasta",
+     "cita": "estaba La llegada, que me parece una de las grandes peliculas del siglo"
+    }
+   ],
+   "modelo": "gemini-flash-latest",
+   "procesado": "2026-12-15"
   },
   "AaG5TArrW_E": {
    "titulo": "Crítica 'Artificial'",
    "fecha": "2026-12-09T17:00:07+00:00",
    "url": "https://www.youtube.com/watch?v=AaG5TArrW_E",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "Artificial",
+     "titulo_es": "Artificial",
+     "anio": 2026,
+     "director": "Luca Guadagnino",
+     "principal": true,
+     "opinion": "Una película sobre el nacimiento de las inteligencias artificiales con un enfoque similar al de La red social.",
+     "tono": "positivo",
+     "cita": "artificial capta un momento de la historia, de la vida, de unos personajes que es nuestro ahora mismo"
+    },
+    {
+     "titulo_original": "The Social Network",
+     "titulo_es": "La red social",
+     "anio": 2010,
+     "director": "David Fincher",
+     "principal": false,
+     "opinion": "Una obra maestra absoluta con un guion brutal de Aaron Sorkin dirigida por un gran David Fincher.",
+     "tono": "entusiasta",
+     "cita": "La red social es una obra maestra absoluta con un guión brutal de Aaron Sorkin dirigida por el David Fincher bueno"
+    },
+    {
+     "titulo_original": "The Social Reckoning",
+     "titulo_es": "El precio de la red",
+     "anio": 2026,
+     "director": "Aaron Sorkin",
+     "principal": false,
+     "opinion": "Una película más floja dirigida por Sorkin que explica de forma pertinente los efectos reales de Facebook.",
+     "tono": "mixto",
+     "cita": "es una peli mucho más floja porque la dirige Sorkin y no Fincher"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "ZaBRuz-V0lw": {
    "titulo": "Dune 3 vs. Doomsday: ¿Por qué se ven tan distintas?",
    "fecha": "2026-12-03T17:00:04+00:00",
    "url": "https://www.youtube.com/watch?v=ZaBRuz-V0lw",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "Avengers: Doomsday",
+     "titulo_es": "Vengadores: Doomsday",
+     "anio": 2026,
+     "director": "Joe Russo, Anthony Russo",
+     "principal": true,
+     "opinion": "Vengadores: Doomsday es un blockbuster de despacho con luces artificiales y planos demasiado limpios que contrastan con la estética de autor.",
+     "tono": "mixto",
+     "cita": "¿Cómo puede ser que una película que cuesta 400 millones de dólares luzca así?"
+    },
+    {
+     "titulo_original": "Dune: Part Three",
+     "titulo_es": "Dune: Parte Tres",
+     "anio": 2026,
+     "director": "Denis Villeneuve",
+     "principal": true,
+     "opinion": "Dune: Parte Tres sigue una metodología de trabajo muy concreta y diferente que define y afecta a su estilo visual.",
+     "tono": "entusiasta",
+     "cita": "Dune: Parte Three luce mejor que Doomsday."
+    },
+    {
+     "titulo_original": "Prisoners",
+     "titulo_es": "Prisioneros",
+     "anio": 2013,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "Denis Villeneuve llegó a Hollywood después de petarlo con Incendios y funcionar bien con prisioneros y sicarios.",
+     "tono": "positivo",
+     "cita": "Él llegó a Hollywood después de petarlo con Incendios y funcionar extremadamente bien con Prisioneros y Sicario."
+    },
+    {
+     "titulo_original": "Arrival",
+     "titulo_es": "La llegada",
+     "anio": 2016,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "La llegada cambió el género de la ciencia ficción y demostró un salto de escala en el cine de Denis Villeneuve.",
+     "tono": "entusiasta",
+     "cita": "Arrival, que no solo cambió el género de la ciencia ficción, sino que demostró un salto de escala en su cine."
+    },
+    {
+     "titulo_original": "Blade Runner 2049",
+     "titulo_es": "Blade Runner 2049",
+     "anio": 2017,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "El éxito de Arrival llevó a que le ofrecieran dirigir la secuela de una película de culto: Blade Runner 2049.",
+     "tono": "positivo",
+     "cita": "El éxito de Arrival le lleva a que le ofrezcan dirigir la secuela de una película de culto: Blade Runner 2049."
+    },
+    {
+     "titulo_original": "Dune",
+     "titulo_es": "Dune",
+     "anio": 2020,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "Dune es el ejemplo perfecto de preproducción cuidada con luz natural y paleta desaturada para romanticismo y sol.",
+     "tono": "entusiasta",
+     "cita": "Dune es el ejemplo perfecto, ya que Villeneuve y su equipo de arte trabajaron durante la preproducción."
+    },
+    {
+     "titulo_original": "Dune: Part Two",
+     "titulo_es": "Dune: Parte Dos",
+     "anio": 2024,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "En Dune: Parte Dos, el director de arte creó una biblia visual para guiar al equipo de arte y decoradores.",
+     "tono": "entusiasta",
+     "cita": "El director de arte, Patrice Vermette, creó durante siete meses de la preproducción una biblia visual."
+    },
+    {
+     "titulo_original": "Wuthering Heights",
+     "titulo_es": "Cumbres Borrascosas",
+     "anio": 2026,
+     "director": "Emerald Fennell",
+     "principal": false,
+     "opinion": "Denis Villeneuve ha mantenido su autoría y visión en sus películas, al igual que Emerald Fennell en Wuthering Heights.",
+     "tono": "positivo",
+     "cita": "Linus Sandgren, el de La La Land o Cumbres Borrascosas y, por lo tanto, Denis Villeneuve ha podido mantener en esta tercera parte su autoría."
+    },
+    {
+     "titulo_original": "Deadpool & Wolverine",
+     "titulo_es": "Deadpool y Lobezno",
+     "anio": 2024,
+     "director": "Shawn Levy",
+     "principal": false,
+     "opinion": "Deadpool y Lobezno costó la friolera de 446 millones, superando en presupuesto a Doomsday.",
+     "tono": "mixto",
+     "cita": "Deadpool y Wolverine, que costó la friolera de 446 millones."
+    },
+    {
+     "titulo_original": "Captain America: The First Avenger",
+     "titulo_es": "Capitán América: El primer vengador",
+     "anio": 2011,
+     "director": "Joe Johnston",
+     "principal": false,
+     "opinion": "Capitán América: El primer vengador tuvo propuestas con cierta personalidad y un gran éxito ante el público.",
+     "tono": "positivo",
+     "cita": "Propuestas con cierta personalidad, looks visuales más o menos interesantes y un gran éxito ante el público."
+    },
+    {
+     "titulo_original": "Avengers: Endgame",
+     "titulo_es": "Vengadores: Endgame",
+     "anio": 2019,
+     "director": "Joe Russo, Anthony Russo",
+     "principal": false,
+     "opinion": "Vengadores: Endgame fue un éxito rotundo, aunque sus efectos visuales sufrieron cambios de última hora.",
+     "tono": "mixto",
+     "cita": "Vengadores: Endgame era la película más importante para el estudio en aquel momento."
+    },
+    {
+     "titulo_original": "Thunderbolts*",
+     "titulo_es": "Thunderbolts*",
+     "anio": 2025,
+     "director": "Jake Schreier",
+     "principal": false,
+     "opinion": "Las últimas películas de Marvel muestran cierta voluntad de cambio a pesar de mantener metodologías caóticas.",
+     "tono": "positivo",
+     "cita": "Al menos ahora existe una voluntad de cambio."
+    },
+    {
+     "titulo_original": "Black Panther",
+     "titulo_es": "Black Panther",
+     "anio": 2018,
+     "director": "Ryan Coogler",
+     "principal": false,
+     "opinion": "Black Panther destaca en el estudio por tener una seña de identidad visual muy marcada de su director.",
+     "tono": "positivo",
+     "cita": "Black Panther (2018) Ryan Coogler."
+    },
+    {
+     "titulo_original": "Ant-Man and the Wasp: Quantumania",
+     "titulo_es": "Ant-Man y la Avispa: Quantumanía",
+     "anio": 2023,
+     "director": "Peyton Reed",
+     "principal": false,
+     "opinion": "Ant-Man y la Avispa: Quantumanía muestra que a veces las películas lucen feas por malas decisiones de mando.",
+     "tono": "negativo",
+     "cita": "Simplemente, puede ser que lo que se vea en pantalla sea feo porque la persona en la posición más alta tenga mal gusto."
+    },
+    {
+     "titulo_original": "Thor: The Dark World",
+     "titulo_es": "Thor: El mundo oscuro",
+     "anio": 2013,
+     "director": "Alan Taylor",
+     "principal": false,
+     "opinion": "Thor: El mundo oscuro es un ejemplo de película de Marvel que carece de seña autoral reconocible.",
+     "tono": "negativo",
+     "cita": "Es habitual ver películas de Marvel que no tienen seña autoral."
+    },
+    {
+     "titulo_original": "Eternals",
+     "titulo_es": "Eternals",
+     "anio": 2021,
+     "director": "Chloé Zhao",
+     "principal": false,
+     "opinion": "Marvel tiene mala fama de imponerse en exceso, aunque algunos directores logran dejar su impronta como en Eternals.",
+     "tono": "mixto",
+     "cita": "Marvel también tiene mala fama de imponerse en exceso en las autorías de sus directores."
+    },
+    {
+     "titulo_original": "Guardians of the Galaxy",
+     "titulo_es": "Guardianes de la Galaxia",
+     "anio": 2014,
+     "director": "James Gunn",
+     "principal": false,
+     "opinion": "Guardianes de la Galaxia es uno de los mayores éxitos de la franquicia con una seña de director muy marcada.",
+     "tono": "entusiasta",
+     "cita": "Algunos de los mayores éxitos de la franquicia son las que tienen una seña de identidad de su director más marcada."
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "os_M_SClapw": {
    "titulo": "El arte de contar historias: La dirección",
    "fecha": "2026-11-25T19:00:25+00:00",
    "url": "https://www.youtube.com/watch?v=os_M_SClapw",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "Apocalypse Now",
+     "titulo_es": "Apocalypse Now",
+     "anio": 1976,
+     "director": "Francis Ford Coppola",
+     "principal": false,
+     "opinion": "Marlon Brando no leyó el guion y Coppola lo vistió de negro y grabó a oscuras.",
+     "tono": "positivo",
+     "cita": "prácticamente sin querer, creó a uno de los villanos más enigmáticos y terroríficos de la historia del cine"
+    },
+    {
+     "titulo_original": "Alien",
+     "titulo_es": "Alien, el octavo pasajero",
+     "anio": 1979,
+     "director": "Ridley Scott",
+     "principal": false,
+     "opinion": "Ridley Scott ocultó al monstruo y llenó la nave de humo para crear terror espacial.",
+     "tono": "entusiasta",
+     "cita": "e inventó el terror espacial moderno"
+    },
+    {
+     "titulo_original": "Casablanca",
+     "titulo_es": "Casablanca",
+     "anio": 1942,
+     "director": "Michael Curtiz",
+     "principal": false,
+     "opinion": "Usaron un avión de cartón piedra y actores bajitos para forzar la perspectiva.",
+     "tono": "positivo",
+     "cita": "tú cerebro asume que están muy lejos y que el avión es enorme"
+    },
+    {
+     "titulo_original": "Rocky",
+     "titulo_es": "Rocky",
+     "anio": 1976,
+     "director": "John G. Avildsen",
+     "principal": false,
+     "opinion": "Sin presupuesto, pagaron al conserje para grabar en la pista antes de abrir.",
+     "tono": "entusiasta",
+     "cita": "consiguieron la escena más torpe, íntima y recordada de toda la película"
+    },
+    {
+     "titulo_original": "The Evil Dead",
+     "titulo_es": "Posesión infernal",
+     "anio": null,
+     "director": "Sam Raimi",
+     "principal": false,
+     "opinion": "Atornillaron la cámara a un tablón y corrieron por el bosque sin grúa.",
+     "tono": "positivo",
+     "cita": "aquí nació un estilo de cámara que hoy en día se sigue copiando"
+    },
+    {
+     "titulo_original": "Everything Everywhere All at Once",
+     "titulo_es": "Todo a la vez en todas partes",
+     "anio": 2022,
+     "director": "Daniel Kwan, Daniel Scheinert",
+     "principal": false,
+     "opinion": "Reclutaron a pocos colegas que hicieron los planos de efectos desde casa.",
+     "tono": "entusiasta",
+     "cita": "así es como barrieron en los Oscar"
+    },
+    {
+     "titulo_original": "Dune: Part Two",
+     "titulo_es": "Dune: Parte dos",
+     "anio": null,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "Villeneuve usó cámaras de seguridad en infrarrojos para rodar el sol negro.",
+     "tono": "positivo",
+     "cita": "una especie de mundo extraterrestre brutal que no parecía de este universo"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "uvkDYA1BvVA": {
    "titulo": "Crítica 'Club Kid'",
    "fecha": "2026-11-25T17:00:19+00:00",
    "url": "https://www.youtube.com/watch?v=uvkDYA1BvVA",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "Club Kid",
+     "titulo_es": "Club Kid",
+     "anio": 2026,
+     "director": "Jordan Firstman",
+     "principal": true,
+     "opinion": "Es una gran película que despunta con sensibilidad, inteligencia y buenas ideas, logrando la sorpresa en Cannes.",
+     "tono": "entusiasta",
+     "cita": "es una de las grandes películas de este año se estrena ahora en diciembre"
+    },
+    {
+     "titulo_original": "Cruising",
+     "titulo_es": "A la caza",
+     "anio": 1980,
+     "director": "William Friedkin",
+     "principal": false,
+     "opinion": "Su atmósfera leather, de drogas y fiesta queer aporta el toque salvaje a Club Kid.",
+     "tono": "positivo",
+     "cita": "la caza es una película muy bestia muy violenta"
+    },
+    {
+     "titulo_original": "Mysterious Skin",
+     "titulo_es": "Mysterious Skin",
+     "anio": 2004,
+     "director": "Gregg Araki",
+     "principal": false,
+     "opinion": "Es una película básica sobre el personaje en su vida y un referente esencial para el director.",
+     "tono": "positivo",
+     "cita": "cita una película básica del personaje en su vida"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "atWFQ7hrd48": {
    "titulo": "Crítica 'Blade Runner 2099'",
    "fecha": "2026-11-23T16:45:16+00:00",
    "url": "https://www.youtube.com/watch?v=atWFQ7hrd48",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "Blade Runner",
+     "titulo_es": "Blade Runner",
+     "anio": 1982,
+     "director": "Ridley Scott",
+     "principal": false,
+     "opinion": "Es una película que cambió la vida a una generación de espectadores a través de distintos montajes y encontró el alma de la máquina.",
+     "tono": "entusiasta",
+     "cita": "la de 1982, la que nos cambió la vida a toda una generación de espectadores."
+    },
+    {
+     "titulo_original": "Blade Runner 2049",
+     "titulo_es": "Blade Runner 2049",
+     "anio": 2017,
+     "director": "Denis Villeneuve",
+     "principal": false,
+     "opinion": "Denis Villeneuve hereda con un respeto absoluto el legado de la película original y es una de las más interesantes del cine de ciencia ficción.",
+     "tono": "entusiasta",
+     "cita": "Villenew hereda con un respeto absoluto el legado del Blade Runner original que es probablemente la película que más ha influido dentro del cine de ciencia ficción"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "o_N6sXw3DNs": {
    "titulo": "Crítica 'Las nuevas desventuras de Cliff Booth'",
    "fecha": "2026-11-20T17:24:43+00:00",
    "url": "https://www.youtube.com/watch?v=o_N6sXw3DNs",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "The Further Mis-Adventures of Cliff Booth",
+     "titulo_es": "Las nuevas desventuras de Cliff Booth",
+     "anio": 2026,
+     "director": "David Fincher",
+     "principal": true,
+     "opinion": "Es una gran película que mantiene el código genético de Tarantino pero con una apuesta en escena muy diferente y atractiva.",
+     "tono": "entusiasta",
+     "cita": "La gorra me ha hecho triple salto mortal y ha vuelto a encajarse a la perfección en mi cabeza."
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "GRvIBN0YeEM": {
    "titulo": "Crítica 'Puedes verlo todo' (You Can See Everything)",
    "fecha": "2026-11-19T10:07:43+00:00",
    "url": "https://www.youtube.com/watch?v=GRvIBN0YeEM",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "You Can See Everything",
+     "titulo_es": "Puedes verlo todo",
+     "anio": 2026,
+     "director": "Nathan Fielder y Lance Oppenheim",
+     "principal": true,
+     "opinion": "Es una de las mejores películas de 2026, una apuesta muy singular sobre la incertidumbre y la exposición personal.",
+     "tono": "entusiasta",
+     "cita": "Estamos delante de una de las mejores películas de 2026."
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "eKpAb4teEgc": {
    "titulo": "Las Mejores Películas Imposibles | AL TOP",
    "fecha": "2026-11-17T19:00:09+00:00",
    "url": "https://www.youtube.com/watch?v=eKpAb4teEgc",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "ranking",
+   "peliculas": [
+    {
+     "titulo_original": "The Wiz",
+     "titulo_es": "El mago",
+     "anio": 1978,
+     "director": "Sidney Lumet",
+     "principal": false,
+     "opinion": "Una curiosa versión blaxploitation de El mago de Oz con Michael Jackson que hoy destaca por su diseño de producción y valores artesanales únicos.",
+     "tono": "positivo",
+     "cita": "La historia que lleva a Sidney Lumet... a realizar una versión blaxploitation del Mago de Oz es un tanto rocambolesca."
+    },
+    {
+     "titulo_original": "Elvis",
+     "titulo_es": "Elvis",
+     "anio": 1979,
+     "director": "John Carpenter",
+     "principal": false,
+     "opinion": "Un biopic televisivo sobre Elvis Presley rodado por John Carpenter en solo 30 días, valorado como un gran acercamiento cinematográfico al rey del rock.",
+     "tono": "entusiasta",
+     "cita": "Visto hoy se descubre como uno de los mejores acercamientos cinematográficos a la figura del rey del rock."
+    },
+    {
+     "titulo_original": "Barbie",
+     "titulo_es": "Barbie",
+     "anio": 2023,
+     "director": "Greta Gerwig",
+     "principal": false,
+     "opinion": "Un auténtico fenómeno cultural pop que reimaginó la comedia de chistes inteligentes y se consolidó como un artefacto pop perfecto.",
+     "tono": "entusiasta",
+     "cita": "Es que Barbie la película podrá gustar más o menos, pero lo que es indudable es que fue un artefacto pop perfecto."
+    },
+    {
+     "titulo_original": "Sånt händer inte här",
+     "titulo_es": "Esto no puede ocurrir aquí",
+     "anio": 1950,
+     "director": "Ingmar Bergman",
+     "principal": false,
+     "opinion": "Una alegoría anticomunista dirigida por Ingmar Bergman por motivos económicos que el director terminó renegando, pero restaurada digitalmente en 2018.",
+     "tono": "mixto",
+     "cita": "Bergman aceptó dirigirla por motivos económicos, se trataba de una campaña de Suecia por producir películas más exportables."
+    },
+    {
+     "titulo_original": "Skidoo",
+     "titulo_es": "Skidoo",
+     "anio": 1968,
+     "director": "Otto Preminger",
+     "principal": false,
+     "opinion": "Una comedia disparatada de Otto Preminger sobre hippies y mafiosos donde se experimentó con LSD bajo la supervisión de Timothy Leary.",
+     "tono": "mixto",
+     "cita": "Skidoo quiere ser una sátira de contraste entre el viejo orden y la irrupción de la contracultura."
+    },
+    {
+     "titulo_original": "Music of the Heart",
+     "titulo_es": "Música del corazón",
+     "anio": 1999,
+     "director": "Wes Craven",
+     "principal": false,
+     "opinion": "Un dulce drama sobre una madre coraje que enseña violín en Harlem, dirigido por Wes Craven y protagonizado por Meryl Streep.",
+     "tono": "positivo",
+     "cita": "Música del corazón es un dulce drama sobre una madre coraje que tras ser abandonada por su marido... se reinventa como profesora."
+    },
+    {
+     "titulo_original": "For the Love of the Game",
+     "titulo_es": "Por amor al juego",
+     "anio": 1999,
+     "director": "Sam Raimi",
+     "principal": false,
+     "opinion": "Una de las mejores películas sobre el proceso interior de un deportista, dirigida por Sam Raimi y protagonizada por Kevin Costner.",
+     "tono": "entusiasta",
+     "cita": "Por amor al juego es una de las mejores películas sobre el proceso interior del deportista."
+    },
+    {
+     "titulo_original": "Hulk",
+     "titulo_es": "Hulk",
+     "anio": 2003,
+     "director": "Ang Lee",
+     "principal": false,
+     "opinion": "Una película de superhéroes malinterpretada en su día que destaca por la visión personalísima de Ang Lee y su narrativa visual con viñetas.",
+     "tono": "entusiasta",
+     "cita": "Una película malinterpretada en su día, que poco a poco se va reivindicando como lo que es: el gigante verde visto a través de la visión personalísima..."
+    },
+    {
+     "titulo_original": "Popeye",
+     "titulo_es": "Popeye",
+     "anio": 1980,
+     "director": "Robert Altman",
+     "principal": false,
+     "opinion": "Una rareza musical dirigida por Robert Altman y protagonizada por Robin Williams que destaca por su atmosférico e idiosincrásico diseño de producción.",
+     "tono": "entusiasta",
+     "cita": "El Popeye de Altman merece la pena, aunque sea por las historietas de su rodaje demencial."
+    },
+    {
+     "titulo_original": "Babe, Pig in the City",
+     "titulo_es": "Babe, el cerdito en la ciudad",
+     "anio": 1998,
+     "director": "George Miller",
+     "principal": true,
+     "opinion": "Una secuela oscura, cuidada y con gran humor negro y agridulce dirigida por George Miller que lleva el universo de Babe a una gran ciudad.",
+     "tono": "entusiasta",
+     "cita": "Babe, el cerdito en la ciudad es una película tan cuidada como cualquiera de sus Mad Max."
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "wuEK3iSyO7k": {
    "titulo": "¿Hasta dónde llegarías por un papel? Las transformaciones más extremas del cine",
    "fecha": "2026-11-15T17:00:03+00:00",
    "url": "https://www.youtube.com/watch?v=wuEK3iSyO7k",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "Chapter 27",
+     "titulo_es": "El asesinato de John Lennon",
+     "anio": 2007,
+     "director": "Jarrett Schaefer",
+     "principal": false,
+     "opinion": "Afirma de forma directa y sincera que la cinta sobre el asesino de John Lennon no es muy conocida ni tampoco buena.",
+     "tono": "negativo",
+     "cita": "esta película no es ni muy conocida ni muy buena sinceramente"
+    }
+   ],
+   "modelo": "gemini-flash-latest",
+   "procesado": "2026-12-15"
   },
   "FcVZD6NrcVk": {
    "titulo": "El indomable Will Hunting: una película irrepetible",
    "fecha": "2026-11-11T19:00:00+00:00",
    "url": "https://www.youtube.com/watch?v=FcVZD6NrcVk",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "Good Will Hunting",
+     "titulo_es": "El indomable Will Hunting",
+     "anio": 1997,
+     "director": "Gus Van Sant",
+     "principal": true,
+     "opinion": "Una película irrepetible sobre un joven superdotado traumatizado, llena de momentos emotivos inolvidables y con un reparto sobresaliente.",
+     "tono": "entusiasta",
+     "cita": "A medidos de los 90, dos chavales desconocidos llamados Matt Damon y Ben Affleck estaban desesperados."
+    },
+    {
+     "titulo_original": "Elephant",
+     "titulo_es": "Elephant",
+     "anio": 2003,
+     "director": "Gus Van Sant",
+     "principal": false,
+     "opinion": "Una gran película dirigida por Gus Van Sant.",
+     "tono": "positivo",
+     "cita": "Gus Van Sant, que por cierto ha hecho otras pelis buenísimas como por ejemplo Elephant."
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "Ff-x6YGTorc": {
    "titulo": "Crítica 'Godzilla Minus Zero'",
    "fecha": "2026-11-04T17:00:09+00:00",
    "url": "https://www.youtube.com/watch?v=Ff-x6YGTorc",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "Gojira Mainasu Wan",
+     "titulo_es": "Godzilla Minus Zero",
+     "anio": 2023,
+     "director": "Takashi Yamazaki",
+     "principal": true,
+     "opinion": "Es continuista, da mucho espacio al melodrama humano y soluciona con maestria los desniveles narrativos.",
+     "tono": "entusiasta",
+     "cita": "Gozilla Minus Zero es continuismo del bueno."
+    },
+    {
+     "titulo_original": "Gojira",
+     "titulo_es": "Japón bajo el terror del monstruo",
+     "anio": 1954,
+     "director": "Ishiro Honda",
+     "principal": false,
+     "opinion": "Es el gran clasico de las peliculas de kaijus de la historia del cine.",
+     "tono": "entusiasta",
+     "cita": "El Gozilla de 1954 de Ishiro Honda, que es el gran clasico de las peliculas de kaijus de la historia del cine."
+    },
+    {
+     "titulo_original": "San Daikaijū Chikyū Saidai no Kessen",
+     "titulo_es": "Godzilla contra Ghidorah, el dragón de tres cabezas",
+     "anio": 1964,
+     "director": "Ishiro Honda",
+     "principal": false,
+     "opinion": "Esta pelicula conecta ahora mismo con Godzilla Minus Zero.",
+     "tono": "positivo",
+     "cita": "Esta es la peli que conecta ahora mismo con este Gozillas Minus Zero."
+    },
+    {
+     "titulo_original": "Always san-chōme no yūhi",
+     "titulo_es": "Always san-chōme no yūhi",
+     "anio": 2005,
+     "director": "Takashi Yamazaki",
+     "principal": false,
+     "opinion": "Es una de las peliculas dirigidas por Takashi Yamazaki.",
+     "tono": "positivo",
+     "cita": "Always san-chōme no yūhi"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-15"
   },
   "SeGkJXJWBt8": {
    "titulo": "El día en que 'Godzilla Minus One' dio una lección magistral a Hollywood",
    "fecha": "2026-11-01T17:00:20+00:00",
    "url": "https://www.youtube.com/watch?v=SeGkJXJWBt8",
-   "estado": "pendiente"
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "Gojira -1.0",
+     "titulo_es": "Godzilla Minus One",
+     "anio": 2023,
+     "director": "Takashi Yamazaki",
+     "principal": true,
+     "opinion": "Elogian sus efectos visuales impecables y su calidad a la altura de cualquier superproducción de Hollywood con un presupuesto mínimo.",
+     "tono": "entusiasta",
+     "cita": "rebosante de acción y epicidad, con una propuesta artística y técnica impecable a la altura de cualquier blockbuster de Hollywood"
+    }
+   ],
+   "modelo": "gemini-3.8-flash",
+   "procesado": "2026-12-15"
   }
  },
- "seguimiento": {},
+ "seguimiento": {
+  "gojira-1-0-2023": {
+   "titulo_letterboxd": "Gojira -1.0",
+   "titulos_alt": [
+    "Godzilla Minus One"
+   ],
+   "anio": 2023,
+   "directores": [
+    "Takashi Yamazaki"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SeGkJXJWBt8",
+     "fecha": "2026-11-01",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "gojira-mainasu-wan-2023": {
+   "titulo_letterboxd": "Gojira Mainasu Wan",
+   "titulos_alt": [
+    "Godzilla Minus Zero"
+   ],
+   "anio": 2023,
+   "directores": [
+    "Takashi Yamazaki"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "gojira-1954": {
+   "titulo_letterboxd": "Gojira",
+   "titulos_alt": [
+    "Japón bajo el terror del monstruo"
+   ],
+   "anio": 1954,
+   "directores": [
+    "Ishiro Honda"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "san-daikaiju-chikyu-saidai-no-kessen-1964": {
+   "titulo_letterboxd": "San Daikaijū Chikyū Saidai no Kessen",
+   "titulos_alt": [
+    "Godzilla contra Ghidorah, el dragón de tres cabezas"
+   ],
+   "anio": 1964,
+   "directores": [
+    "Ishiro Honda"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "always-san-chome-no-yuhi-2005": {
+   "titulo_letterboxd": "Always san-chōme no yūhi",
+   "titulos_alt": [
+    "Always san-chōme no yūhi"
+   ],
+   "anio": 2005,
+   "directores": [
+    "Takashi Yamazaki"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "Ff-x6YGTorc",
+     "fecha": "2026-11-04",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "good-will-hunting-1997": {
+   "titulo_letterboxd": "Good Will Hunting",
+   "titulos_alt": [
+    "El indomable Will Hunting"
+   ],
+   "anio": 1997,
+   "directores": [
+    "Gus Van Sant"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "FcVZD6NrcVk",
+     "fecha": "2026-11-11",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "elephant-2003": {
+   "titulo_letterboxd": "Elephant",
+   "titulos_alt": [
+    "Elephant"
+   ],
+   "anio": 2003,
+   "directores": [
+    "Gus Van Sant"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "FcVZD6NrcVk",
+     "fecha": "2026-11-11",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "chapter-27-2007": {
+   "titulo_letterboxd": "Chapter 27",
+   "titulos_alt": [
+    "El asesinato de John Lennon"
+   ],
+   "anio": 2007,
+   "directores": [
+    "Jarrett Schaefer"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "wuEK3iSyO7k",
+     "fecha": "2026-11-15",
+     "tono": "negativo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "the-wiz-1978": {
+   "titulo_letterboxd": "The Wiz",
+   "titulos_alt": [
+    "El mago"
+   ],
+   "anio": 1978,
+   "directores": [
+    "Sidney Lumet"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "elvis-1979": {
+   "titulo_letterboxd": "Elvis",
+   "titulos_alt": [
+    "Elvis"
+   ],
+   "anio": 1979,
+   "directores": [
+    "John Carpenter"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "barbie-2023": {
+   "titulo_letterboxd": "Barbie",
+   "titulos_alt": [
+    "Barbie"
+   ],
+   "anio": 2023,
+   "directores": [
+    "Greta Gerwig"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "sant-hander-inte-har-1950": {
+   "titulo_letterboxd": "Sånt händer inte här",
+   "titulos_alt": [
+    "Esto no puede ocurrir aquí"
+   ],
+   "anio": 1950,
+   "directores": [
+    "Ingmar Bergman"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "skidoo-1968": {
+   "titulo_letterboxd": "Skidoo",
+   "titulos_alt": [
+    "Skidoo"
+   ],
+   "anio": 1968,
+   "directores": [
+    "Otto Preminger"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "music-of-the-heart-1999": {
+   "titulo_letterboxd": "Music of the Heart",
+   "titulos_alt": [
+    "Música del corazón"
+   ],
+   "anio": 1999,
+   "directores": [
+    "Wes Craven"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "for-the-love-of-the-game-1999": {
+   "titulo_letterboxd": "For the Love of the Game",
+   "titulos_alt": [
+    "Por amor al juego"
+   ],
+   "anio": 1999,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "hulk-2003": {
+   "titulo_letterboxd": "Hulk",
+   "titulos_alt": [
+    "Hulk"
+   ],
+   "anio": 2003,
+   "directores": [
+    "Ang Lee"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "popeye-1980": {
+   "titulo_letterboxd": "Popeye",
+   "titulos_alt": [
+    "Popeye"
+   ],
+   "anio": 1980,
+   "directores": [
+    "Robert Altman"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "babe-pig-in-the-city-1998": {
+   "titulo_letterboxd": "Babe, Pig in the City",
+   "titulos_alt": [
+    "Babe, el cerdito en la ciudad"
+   ],
+   "anio": 1998,
+   "directores": [
+    "George Miller"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "eKpAb4teEgc",
+     "fecha": "2026-11-17",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "you-can-see-everything-2026": {
+   "titulo_letterboxd": "You Can See Everything",
+   "titulos_alt": [
+    "Puedes verlo todo"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Nathan Fielder",
+    "Lance Oppenheim"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "GRvIBN0YeEM",
+     "fecha": "2026-11-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "the-further-mis-adventures-of-cliff-booth-2026": {
+   "titulo_letterboxd": "The Further Mis-Adventures of Cliff Booth",
+   "titulos_alt": [
+    "Las nuevas desventuras de Cliff Booth"
+   ],
+   "anio": 2026,
+   "directores": [
+    "David Fincher"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "o_N6sXw3DNs",
+     "fecha": "2026-11-20",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "blade-runner-1982": {
+   "titulo_letterboxd": "Blade Runner",
+   "titulos_alt": [
+    "Blade Runner"
+   ],
+   "anio": 1982,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "atWFQ7hrd48",
+     "fecha": "2026-11-23",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "blade-runner-2049-2017": {
+   "titulo_letterboxd": "Blade Runner 2049",
+   "titulos_alt": [
+    "Blade Runner 2049"
+   ],
+   "anio": 2017,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "atWFQ7hrd48",
+     "fecha": "2026-11-23",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    },
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "club-kid-2026": {
+   "titulo_letterboxd": "Club Kid",
+   "titulos_alt": [
+    "Club Kid"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Jordan Firstman"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "uvkDYA1BvVA",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "cruising-1980": {
+   "titulo_letterboxd": "Cruising",
+   "titulos_alt": [
+    "A la caza"
+   ],
+   "anio": 1980,
+   "directores": [
+    "William Friedkin"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "uvkDYA1BvVA",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "mysterious-skin-2004": {
+   "titulo_letterboxd": "Mysterious Skin",
+   "titulos_alt": [
+    "Mysterious Skin"
+   ],
+   "anio": 2004,
+   "directores": [
+    "Gregg Araki"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "uvkDYA1BvVA",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "apocalypse-now-1976": {
+   "titulo_letterboxd": "Apocalypse Now",
+   "titulos_alt": [
+    "Apocalypse Now"
+   ],
+   "anio": 1976,
+   "directores": [
+    "Francis Ford Coppola"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "alien-1979": {
+   "titulo_letterboxd": "Alien",
+   "titulos_alt": [
+    "Alien, el octavo pasajero"
+   ],
+   "anio": 1979,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "casablanca-1942": {
+   "titulo_letterboxd": "Casablanca",
+   "titulos_alt": [
+    "Casablanca"
+   ],
+   "anio": 1942,
+   "directores": [
+    "Michael Curtiz"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "rocky-1976": {
+   "titulo_letterboxd": "Rocky",
+   "titulos_alt": [
+    "Rocky"
+   ],
+   "anio": 1976,
+   "directores": [
+    "John G. Avildsen"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "the-evil-dead-x": {
+   "titulo_letterboxd": "The Evil Dead",
+   "titulos_alt": [
+    "Posesión infernal"
+   ],
+   "anio": null,
+   "directores": [
+    "Sam Raimi"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "everything-everywhere-all-at-once-2022": {
+   "titulo_letterboxd": "Everything Everywhere All at Once",
+   "titulos_alt": [
+    "Todo a la vez en todas partes"
+   ],
+   "anio": 2022,
+   "directores": [
+    "Daniel Kwan",
+    "Daniel Scheinert"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "dune-part-two-x": {
+   "titulo_letterboxd": "Dune: Part Two",
+   "titulos_alt": [
+    "Dune: Parte dos"
+   ],
+   "anio": null,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "os_M_SClapw",
+     "fecha": "2026-11-25",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "avengers-doomsday-2026": {
+   "titulo_letterboxd": "Avengers: Doomsday",
+   "titulos_alt": [
+    "Vengadores: Doomsday"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": true,
+     "peso": 2
+    }
+   ]
+  },
+  "dune-part-three-2026": {
+   "titulo_letterboxd": "Dune: Part Three",
+   "titulos_alt": [
+    "Dune: Parte Tres"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    },
+    {
+     "tipo": "critico",
+     "video": "DP2f0kNIwKE",
+     "fecha": "2026-12-10",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "prisoners-2013": {
+   "titulo_letterboxd": "Prisoners",
+   "titulos_alt": [
+    "Prisioneros"
+   ],
+   "anio": 2013,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "arrival-2016": {
+   "titulo_letterboxd": "Arrival",
+   "titulos_alt": [
+    "La llegada"
+   ],
+   "anio": 2016,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    },
+    {
+     "tipo": "critico",
+     "video": "DP2f0kNIwKE",
+     "fecha": "2026-12-10",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "dune-2020": {
+   "titulo_letterboxd": "Dune",
+   "titulos_alt": [
+    "Dune"
+   ],
+   "anio": 2020,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "dune-part-two-2024": {
+   "titulo_letterboxd": "Dune: Part Two",
+   "titulos_alt": [
+    "Dune: Parte Dos"
+   ],
+   "anio": 2024,
+   "directores": [
+    "Denis Villeneuve"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "wuthering-heights-2026": {
+   "titulo_letterboxd": "Wuthering Heights",
+   "titulos_alt": [
+    "Cumbres Borrascosas"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Emerald Fennell"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "deadpool-wolverine-2024": {
+   "titulo_letterboxd": "Deadpool & Wolverine",
+   "titulos_alt": [
+    "Deadpool y Lobezno"
+   ],
+   "anio": 2024,
+   "directores": [
+    "Shawn Levy"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "captain-america-the-first-avenger-2011": {
+   "titulo_letterboxd": "Captain America: The First Avenger",
+   "titulos_alt": [
+    "Capitán América: El primer vengador"
+   ],
+   "anio": 2011,
+   "directores": [
+    "Joe Johnston"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "avengers-endgame-2019": {
+   "titulo_letterboxd": "Avengers: Endgame",
+   "titulos_alt": [
+    "Vengadores: Endgame"
+   ],
+   "anio": 2019,
+   "directores": [
+    "Joe Russo",
+    "Anthony Russo"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "thunderbolts-2025": {
+   "titulo_letterboxd": "Thunderbolts*",
+   "titulos_alt": [
+    "Thunderbolts*"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Jake Schreier"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "black-panther-2018": {
+   "titulo_letterboxd": "Black Panther",
+   "titulos_alt": [
+    "Black Panther"
+   ],
+   "anio": 2018,
+   "directores": [
+    "Ryan Coogler"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "ant-man-and-the-wasp-quantumania-2023": {
+   "titulo_letterboxd": "Ant-Man and the Wasp: Quantumania",
+   "titulos_alt": [
+    "Ant-Man y la Avispa: Quantumanía"
+   ],
+   "anio": 2023,
+   "directores": [
+    "Peyton Reed"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "negativo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "thor-the-dark-world-2013": {
+   "titulo_letterboxd": "Thor: The Dark World",
+   "titulos_alt": [
+    "Thor: El mundo oscuro"
+   ],
+   "anio": 2013,
+   "directores": [
+    "Alan Taylor"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "negativo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "eternals-2021": {
+   "titulo_letterboxd": "Eternals",
+   "titulos_alt": [
+    "Eternals"
+   ],
+   "anio": 2021,
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "guardians-of-the-galaxy-2014": {
+   "titulo_letterboxd": "Guardians of the Galaxy",
+   "titulos_alt": [
+    "Guardianes de la Galaxia"
+   ],
+   "anio": 2014,
+   "directores": [
+    "James Gunn"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "ZaBRuz-V0lw",
+     "fecha": "2026-12-03",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "artificial-2026": {
+   "titulo_letterboxd": "Artificial",
+   "titulos_alt": [
+    "Artificial"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Luca Guadagnino"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "AaG5TArrW_E",
+     "fecha": "2026-12-09",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "the-social-network-2010": {
+   "titulo_letterboxd": "The Social Network",
+   "titulos_alt": [
+    "La red social"
+   ],
+   "anio": 2010,
+   "directores": [
+    "David Fincher"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "AaG5TArrW_E",
+     "fecha": "2026-12-09",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "the-social-reckoning-2026": {
+   "titulo_letterboxd": "The Social Reckoning",
+   "titulos_alt": [
+    "El precio de la red"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Aaron Sorkin"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "AaG5TArrW_E",
+     "fecha": "2026-12-09",
+     "tono": "mixto",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "the-fantastic-four-first-steps-2025": {
+   "titulo_letterboxd": "The Fantastic Four: First Steps",
+   "titulos_alt": [
+    "Los 4 Fantásticos: First Steps"
+   ],
+   "anio": 2025,
+   "directores": [],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "7Ka5RHV29dQ",
+     "fecha": "2026-12-13",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  }
+ },
  "resumen": {
   "videos": 15,
-  "hechos": 0,
-  "pendientes": 15,
+  "hechos": 14,
+  "pendientes": 1,
   "fallidos": 0,
-  "peliculas": 0
+  "peliculas": 52
  },
- "actualizado": "2026-12-15T20:18:23+00:00"
+ "actualizado": "2026-12-15T21:26:54+00:00"
 }
