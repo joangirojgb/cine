@@ -192,7 +192,7 @@ function pintarHoy() {
     <header class="cabecera"><h1>Hoy</h1><small>${d.getDate()} de ${MESES[d.getMonth()]}</small></header>
     <div class="propuestas">${hoy.length ? hoy.map(f => `
       <button class="propuesta" data-ficha="${f.id}">
-        ${f.fondo ? `<img class="fondo" alt="" src="${esc(f.fondo)}" data-t="${esc(f.titulo)}">` : ""}
+        ${f.poster || f.fondo ? `<img class="fondo" alt="" src="${esc(f.poster || f.fondo)}" data-alt="${esc(f.poster2 || (f.poster ? f.fondo : "") || "")}" data-t="${esc(f.titulo)}">` : ""}
         <div class="cuerpo">
           <div class="linea-etq"><span class="etiqueta">${esc(CANAL[f.canal].etq)}</span>${etqVer(f)}</div>
           <h3>${esc(f.titulo)}</h3>
@@ -225,10 +225,10 @@ function eventos() {
   for (const f of E.pelis) {
     if (vista(f)) continue;
     const e = f.s.estreno_es || {};
-    add(e.cines || f.s.proximamente_cines, f, "Estreno en cines");
-    if (f.s.proximamente_cines && f.s.proximamente_cines !== e.cines) add(f.s.proximamente_cines, f, "Estreno en cines");
-    add(e.digital || f.s.digital_mundo, f, "Llega a digital");
-    add(e.fisico, f, "Sale en físico");
+    // El físico no sale en Agenda: solo en la ficha.
+    add(e.cines || f.s.proximamente_cines, f, "cines");
+    if (f.s.proximamente_cines && f.s.proximamente_cines !== e.cines) add(f.s.proximamente_cines, f, "cines");
+    add(e.digital || f.s.digital_mundo, f, "digital");
   }
   for (const l of m.values()) l.sort((a, b) => b.f.puntos - a.f.puntos);
   return m;
@@ -248,7 +248,7 @@ function pintarAgenda() {
     const top = l[0]?.f;
     celdas += `<button class="dia${k === HOY ? " hoy" : ""}${k === E.agenda.dia ? " elegido" : ""}" data-dia="${k}">
       ${top?.poster ? `<img loading="lazy" alt="" src="${esc(top.poster)}" data-t="${esc(top.titulo)}">` : ""}
-      <span class="n">${d}</span>${l.length > 1 ? `<span class="mas">+${l.length - 1}</span>` : ""}</button>`;
+      <span class="n">${d}</span>${l.length ? `<span class="cuentas">${["cines", "digital"].map(t => { const n = l.filter(x => x.tipo === t).length; return n ? `<span class="mas">${t === "cines" ? "C" : "D"}${n}</span>` : ""; }).join("")}</span>` : ""}</button>`;
   }
   const sel = ev.get(E.agenda.dia) || [];
   $("#vista").innerHTML = `
@@ -256,12 +256,15 @@ function pintarAgenda() {
     <div class="mes"><h2>${MESES[mo - 1]} ${y}</h2><div><button data-mes="-1" aria-label="Mes anterior">‹</button><button data-mes="1" aria-label="Mes siguiente">›</button></div></div>
     <div class="dias-sem">${["L", "M", "X", "J", "V", "S", "D"].map(x => `<span>${x}</span>`).join("")}</div>
     <div class="calendario">${celdas}</div>
+    <p class="leyenda">C = en cines · D = en digital</p>
     <div class="lista-dia"><h3>${esc(fechaLarga(E.agenda.dia))}</h3>
-      ${sel.length ? sel.map(({ f, tipo }) => `
+      ${sel.length ? [["cines", "En cines"], ["digital", "En digital"]].map(([t, nombre]) => {
+        const l = sel.filter(x => x.tipo === t);
+        return l.length ? `<h4 class="apartado">${nombre} (${l.length})</h4>` + l.map(({ f }) => `
         <button class="tarjeta" data-ficha="${f.id}">${poster(f)}<div><b>${esc(f.titulo)}</b>
-          <small>${esc(tipo)}${f.estado ? " · " + esc(f.estado) : ""}</small><small>${esc(meta(f))}</small>
-          <div class="cuenta">${esc(cuenta(E.agenda.dia))}</div></div></button>`).join("")
-        : `<p class="vacio">Nada este día.</p>`}
+          <small>${t === "cines" ? "Estreno en cines" : "Llega a digital"}${f.estado ? " · " + esc(f.estado) : ""}</small><small>${esc(meta(f))}</small>
+          <div class="cuenta">${esc(cuenta(E.agenda.dia))}</div></div></button>`).join("") : "";
+      }).join("") : `<p class="vacio">Nada este día.</p>`}
     </div>`;
 }
 
@@ -450,9 +453,12 @@ function ir(tab) {
   window.scrollTo(0, 0);
 }
 
+let deslizando = 0;
+document.addEventListener("scroll", e => { if (e.target.classList?.contains("propuestas")) deslizando = Date.now(); }, true);
 document.addEventListener("click", e => {
   const b = e.target.closest("button, [data-ficha]");
   if (!b) return;
+  if (b.closest(".propuestas") && Date.now() - deslizando < 120) return;
   if (b.dataset.tab) return ir(b.dataset.tab);
   if (b.dataset.ficha) return abrirFicha(b.dataset.ficha);
   if ("cerrar" in b.dataset) return cerrarHoja(b.closest(".hoja"));

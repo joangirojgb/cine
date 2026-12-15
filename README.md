@@ -10,8 +10,8 @@ App personal de cine para el móvil: qué ver hoy, qué se estrena y todo lo que
 
 ## La app
 
-- **Hoy:** 4 propuestas que cambian cada día pero no al recargar, sin repetir en 5 días, máximo 2 por canal, al menos una de la watchlist y otra de descubrimiento. Debajo: Al cine, En casa, Próximamente, En observación y el Radar (lo que llegó ayer u hoy a cines, Prime Video o digital).
-- **Agenda:** calendario del mes con el cartel de la mejor película de cada día y «+N»; al tocar un día salen sus tarjetas con la cuenta atrás.
+- **Hoy:** 4 propuestas en tarjetas verticales tipo póster que se pasan deslizando de lado (tocar una abre su ficha); cambian cada día pero no al recargar, sin repetir en 5 días, máximo 2 por canal, al menos una de la watchlist y otra de descubrimiento. Debajo: Al cine, En casa, Próximamente, En observación y el Radar (lo que llegó ayer u hoy a cines, Prime Video o digital).
+- **Agenda:** calendario del mes con el cartel de la mejor película de cada día y cuántas hay de cada tipo (C = en cines, D = en digital); al tocar un día salen sus tarjetas en dos apartados, «En cines (N)» y «En digital (N)», con la cuenta atrás. La salida en físico no sale en Agenda, solo en la ficha.
 - **Todas:** rejilla de 3 carteles por páginas, buscador (encuentra también las ya vistas) y filtros con «Ver N películas».
 - **Ficha:** sube desde abajo y se cierra deslizando hacia abajo o con la X.
 - Las ya vistas (en Letterboxd o marcadas con «Ya la he visto») salen de las listas.
