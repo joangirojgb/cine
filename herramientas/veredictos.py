@@ -279,6 +279,11 @@ def pedir(gem, lote, perfil, base):
 
 
 # ---------------------------------------------------------------- main
+def pendientes(seg, datos):
+    """Películas que se siguen, sin ver y aún sin veredicto (para --solo, que no mira el resto)."""
+    return sum(1 for pid, p in seg.items() if not p.get("vista") and pid not in datos["peliculas"])
+
+
 def main():
     args = sys.argv[1:]
     prueba = "--prueba" in args
@@ -361,7 +366,8 @@ def main():
     datos["reglas"] = {"nota_alta": fusionar.NOTA_ALTA, "nota_baja": fusionar.NOTA_BAJA,
                        "pocos_votos": fusionar.POCOS_VOTOS, "nota_principal": "IMDb > Letterboxd > TMDB"}
     datos["resumen"] = {**fusionar.resumen(datos),
-                        "pendientes": max(0, len(nuevas) - len(ok)), "a_revisar": len(revisar)}
+                        "pendientes": pendientes(seg, datos) if solo else max(0, len(nuevas) - len(ok)),
+                       "a_revisar": datos.get("resumen", {}).get("a_revisar", 0) if solo else len(revisar)}
     cambio = guardar_json(fusionar.ARCHIVO, datos)
     print(f"Aceptados {len(ok)}, rechazados {len(mal)} | {datos['resumen']} | "
           f"{'guardado' if cambio else 'sin cambios'}")
