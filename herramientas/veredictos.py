@@ -208,7 +208,8 @@ Su nota media es {media}/5.
 
 Cada película trae sus datos: notas (nota principal con nº de votos), premios/festivales/listas,
 lo que dijo SensaCine, «permitidos» (los ÚNICOS estados que puedes elegir, ya calculados con
-las reglas) y «senales» (coincidencias con el gusto de Joan, con en cuántas películas se apoyan).
+las reglas) y «gustos_de_joan» (coincidencias con lo que Joan ya ha puntuado, con id y en
+cuántas películas se apoyan).
 
 Para cada película devuelve:
 - id: el mismo id.
@@ -220,10 +221,11 @@ Para cada película devuelve:
   trabajo («según los datos», «veredicto», «no hay información»). No inventes ni redondees cifras
   que no estén en los datos.
 - encaje: 1 frase, en segunda persona («te…»), de por qué encaja o no con Joan, diciendo en
-  cuántas películas suyas se apoya (usa los números de las señales). Si ninguna señal aplica,
-  dilo sin inventar.
-- senales: ids de las señales en que se apoya el encaje (solo los que de verdad aplican; los
+  cuántas películas suyas se apoya (usa esos números). Si nada aplica, dilo sin inventar.
+- apoyos: ids de los gustos en que se apoya el encaje (solo los que de verdad aplican; los
   patrones «b…» solo si la película encaja claramente en ese patrón).
+Escribe como un crítico: nunca uses las palabras «señal», «apoyos», «permitidos», «veredicto»
+ni hables de «los datos».
 
 Películas:
 {peliculas}"""
@@ -238,9 +240,9 @@ ESQUEMA = {
             "nota": {"type": "NUMBER", "nullable": True},
             "resumen": {"type": "STRING"},
             "encaje": {"type": "STRING"},
-            "senales": {"type": "ARRAY", "items": {"type": "STRING"}},
+            "apoyos": {"type": "ARRAY", "items": {"type": "STRING"}},
         },
-        "required": ["id", "estado", "nota", "resumen", "encaje", "senales"],
+        "required": ["id", "estado", "nota", "resumen", "encaje", "apoyos"],
     }}},
     "required": ["veredictos"],
 }
@@ -249,7 +251,8 @@ ESQUEMA = {
 def para_gemini(ctx):
     quitar = ("numeros", "firma", "defensa_critica", "titulo_original")
     c = {k: v for k, v in ctx.items() if k not in quitar and v not in (None, "", [], {})}
-    c["senales"] = {k: v["texto"] for k, v in ctx["senales"].items() if not k.startswith("b")}
+    del c["senales"]
+    c["gustos_de_joan"] = {k: v["texto"] for k, v in ctx["senales"].items() if not k.startswith("b")}
     return c
 
 
@@ -257,7 +260,7 @@ def pedir(gem, lote, perfil, base):
     pelis = json.dumps([para_gemini(c) for c in lote], ensure_ascii=False, indent=0)
     patrones = "\n".join(f"- {k}: {v['texto']}" for k, v in base.items())
     texto = PROMPT.format(media=num(perfil["media"]), peliculas=pelis)
-    texto += f"\n\nSeñales comunes a todas (patrones de Joan):\n{patrones}"
+    texto += f"\n\nGustos de Joan comunes a todas (patrones):\n{patrones}"
     cuerpo = {"contents": [{"parts": [{"text": texto}]}],
               "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json",
                                    "responseSchema": ESQUEMA}}

@@ -29,7 +29,7 @@ MAX_RECHAZOS = 3
 # Frases de trabajo, dónde verla y comparaciones con el lote: prohibidas en el texto
 PROHIBIDAS = [
     "según los datos", "datos proporcionados", "datos disponibles", "json",
-    "estado permitido", "estados permitidos", "veredicto", "señal", "perfil de gusto",
+    "estado permitido", "estados permitidos", "veredicto", "señal", "apoyos", "permitidos", "perfil de gusto",
     "no se dispone", "no hay información", "no hay datos", "como modelo", "como ia",
     "en este caso", "cabe destacar", "es importante",
     "prime video", "stremio", "netflix", "filmin", "movistar", "disney+", "hbo",
@@ -92,12 +92,18 @@ def numeros_cuadran(texto, conocidos):
     return None
 
 
-def tiene_hecho(frase):
-    """Un hecho concreto: un número, un nombre propio o una cita."""
+def palabras(texto):
+    return {w for w in re.findall(r"[a-záéíóúñü]{5,}", texto.lower())}
+
+
+def tiene_hecho(frase, del_contexto):
+    """Un hecho concreto: un número, una cita, un nombre propio o algo sacado de los datos
+    (argumento, opinión de SensaCine, premio…: 2+ palabras que estén en los datos)."""
     if re.search(r"\d", frase) or re.search(r"[«\"“]", frase):
         return True
-    palabras = frase.split()[1:]
-    return any(re.match(r"[A-ZÁÉÍÓÚÑ][\wáéíóúñ'-]+", p) for p in palabras)
+    if any(re.match(r"[A-ZÁÉÍÓÚÑ][\wáéíóúñ'-]+", p) for p in frase.split()[1:]):
+        return True
+    return len(palabras(frase) & del_contexto) >= 2
 
 
 def prohibida(texto):
@@ -129,8 +135,11 @@ def validar(r, ctx):
         return None, f"el resumen tiene {len(fs)} frases (deben ser 2-3)"
     if len(resumen) > 600:
         return None, "resumen demasiado largo"
+    del_contexto = palabras(json.dumps(
+        {k: ctx.get(k) for k in ("sinopsis", "sensacine", "premios_festivales_listas",
+                                  "directores", "reparto", "generos")}, ensure_ascii=False))
     for f in fs:
-        if not tiene_hecho(f):
+        if not tiene_hecho(f, del_contexto):
             return None, f"frase sin hecho concreto: «{f[:60]}»"
     mal = prohibida(resumen)
     if mal:
@@ -146,7 +155,7 @@ def validar(r, ctx):
     if mal:
         return None, f"encaje: {mal}"
     senales = ctx.get("senales") or {}
-    usadas = [s for s in (r.get("senales") or []) if s]
+    usadas = [s for s in (r.get("apoyos") or r.get("senales") or []) if s]
     raras = [s for s in usadas if s not in senales]
     if raras:
         return None, f"señales de encaje inventadas: {raras}"
