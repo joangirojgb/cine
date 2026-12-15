@@ -45,7 +45,7 @@ async function json(n) {
 }
 
 async function cargar() {
-  const [seg, ver, cri, lb] = await Promise.all(["seguimiento", "veredictos", "critico", "letterboxd"].map(n => json(n).catch(() => ({}))));
+  const [seg, ver, cri, lb, per] = await Promise.all(["seguimiento", "veredictos", "critico", "letterboxd", "perfil"].map(n => json(n).catch(() => ({}))));
   const lbPorTmdb = new Map();
   for (const p of Object.values(lb.peliculas || {})) if (p.tmdb) lbPorTmdb.set(String(p.tmdb), p);
   E.critico = cri.videos || {};
@@ -55,6 +55,7 @@ async function cargar() {
   }
   for (const f of E.pelis) E.porId.set(f.id, f);
   E.actualizado = seg.actualizado;
+  E.perfil = per || {};
 }
 
 function pelicula(id, s, v, lb) {
@@ -124,6 +125,51 @@ function propuestasHoy() {
   for (const [d, ids] of Object.entries(hist)) if (dias(d, HOY) <= 6 && d !== HOY) nuevo[d] = ids;
   ls.set("hoy", nuevo);
   return hoy;
+}
+
+// ---------- Clásicos para ti ----------
+const AÑO = new Date().getFullYear();
+const GEN_ES = { War: "Bélica", Crime: "Crimen", Drama: "Drama", History: "Historia", Thriller: "Suspense", Horror: "Terror", Mystery: "Misterio",
+  Action: "Acción", Comedy: "Comedia", "Science Fiction": "Ciencia ficción", Adventure: "Aventura", Romance: "Romance", Fantasy: "Fantasía",
+  Animation: "Animación", Family: "Familia", Music: "Música", Western: "Western", Documentary: "Documental" };
+const PAIS = { USA: ["US", "EE. UU."], UK: ["GB", "Reino Unido"], Germany: ["DE", "Alemania"], France: ["FR", "Francia"], Italy: ["IT", "Italia"],
+  Spain: ["ES", "España"], Japan: ["JP", "Japón"], "South Korea": ["KR", "Corea del Sur"], Canada: ["CA", "Canadá"], Belgium: ["BE", "Bélgica"] };
+
+// Encaje con el perfil de gusto (perfil.json): suma de lo que Joan puntúa por encima o por debajo de su media.
+function gusto(f) {
+  if (f._gusto) return f._gusto;
+  const c = E.perfil?.calculado || {}, media = E.perfil?.media;
+  const senales = [], pelis = new Set();
+  let total = 0;
+  const mira = (lista, tipo, nombre, coincide) => {
+    for (const x of lista || []) {
+      if (!x.diferencia || !coincide(x)) continue;
+      total += x.diferencia;
+      (x.peliculas || []).forEach(p => pelis.add(p));
+      senales.push(`${tipo} ${nombre(x)}: das ${coma(x.media)} de media en ${x.n} películas (${x.diferencia > 0 ? "+" : ""}${coma(x.diferencia)} sobre tu media ${coma(media)})`);
+    }
+  };
+  mira(c.directores, "Director", x => x.nombre, x => f.directores.includes(x.nombre));
+  mira(c.generos, "Género", x => GEN_ES[x.nombre] || x.nombre, x => f.generos.includes(GEN_ES[x.nombre] || x.nombre));
+  mira(c.paises, "País", x => PAIS[x.nombre]?.[1] || x.nombre, x => (f.s.paises || []).includes(PAIS[x.nombre]?.[0] || x.nombre));
+  mira(c.actores, "Actor", x => x.nombre, x => (f.s.reparto || []).includes(x.nombre));
+  return (f._gusto = { total, n: pelis.size, senales });
+}
+
+const historico = fuente => { const y = (String(fuente).match(/\b(19|20)\d{2}\b/) || [])[0]; return !y || Number(y) <= AÑO - 25; };
+const esClasico = f => (f.anio && f.anio <= AÑO - 25) || (f.s.origenes || []).some(o =>
+  ((o.tipo === "lista" && /sight and sound|cahiers/i.test(o.fuente || "")) || (o.tipo === "premio" && o.peso >= 5)) && historico(o.fuente));
+const enCasaHoy = f => !!(f.s.prime || (f.s.stremio && f.s.copia_digital));
+const encaja = f => {
+  if (f.estado === "Pasa" || f.v?.encaje_sentido === "en contra") return false;
+  if (f.v) return true;
+  const g = gusto(f).total;
+  return g > 0 || (f.watchlist && g >= 0);
+};
+function clasicos() {
+  const rango = f => ({ Imprescindible: 3, Probable: 2 })[f.estado] ?? 1;
+  return E.pelis.filter(f => !vista(f) && esClasico(f) && enCasaHoy(f) && encaja(f))
+    .sort((a, b) => rango(b) - rango(a) || gusto(b).total - gusto(a).total || b.puntos - a.puntos);
 }
 
 function porque(f) {
@@ -201,6 +247,7 @@ function pintarHoy() {
         </div>
       </button>`).join("") : `<p class="vacio">No hay nada disponible para hoy.</p>`}
     </div>
+    ${fila("Clásicos para ti", clasicos())}
     ${fila("Al cine", libres.filter(f => f.canal === "cines" && f.estado !== "Pasa"))}
     ${fila("En casa", libres.filter(f => (f.canal === "prime" || f.canal === "stremio") && f.estado && f.estado !== "Pasa"))}
     ${fila("Próximamente", libres.filter(f => proximaFecha(f)).sort((a, b) => proximaFecha(a).localeCompare(proximaFecha(b))))}
@@ -409,7 +456,8 @@ function abrirFicha(id) {
         <a href="${esc(https(lbUrl))}" target="_blank" rel="noopener"><small>Letterboxd</small><b>${f.lb?.media_letterboxd ? coma(f.lb.media_letterboxd.toFixed(1)) : "—"}</b><small>${f.lb?.votos_letterboxd ? f.lb.votos_letterboxd.toLocaleString("es-ES") + " votos" : "Abrir"}</small></a>
         <a href="${esc(imdbUrl)}" target="_blank" rel="noopener"><small>IMDb</small><b>${imdbNota ? coma(imdbNota.valor) : f.nota?.fuente === "TMDB" ? "—" : "—"}</b><small>${imdbNota ? imdbNota.votos.toLocaleString("es-ES") + " votos" : f.nota?.fuente === "TMDB" ? "TMDB " + coma(f.nota.valor) : "Abrir"}</small></a>
       </div></div>
-      ${v?.encaje ? `<div class="bloque"><h2>Por qué a ti</h2><p>${esc(v.encaje)}</p>${v.encaje_senales?.length ? `<ul style="margin-top:10px">${v.encaje_senales.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>` : ""}
+      ${v?.encaje ? `<div class="bloque"><h2>Por qué a ti</h2><p>${esc(v.encaje)}</p>${v.encaje_senales?.length ? `<ul style="margin-top:10px">${v.encaje_senales.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>`
+        : gusto(f).senales.length ? `<div class="bloque"><h2>Por qué a ti</h2><p>Según tu perfil de gusto, en ${gusto(f).n} películas con nota:</p><ul style="margin-top:10px">${gusto(f).senales.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}
       ${fechas.length ? `<div class="bloque"><h2>Fechas en España</h2><dl class="datos">${fechas.map(([k, d]) => `<dt>${k}</dt><dd>${esc(fechaLarga(d))} · ${esc(cuenta(d))}</dd>`).join("")}</dl></div>` : ""}
       ${otras.length ? `<div class="bloque"><h2>Otras opciones</h2><div class="enlaces">${otras.map(o => `<a href="${esc(https(o.u))}" target="_blank" rel="noopener">${esc(o.n)}</a>`).join("")}</div></div>` : ""}
       <div class="bloque"><h2>Por qué está en la lista</h2><ul>${(s.origenes || []).map(o => `<li>${esc(origen(o))}</li>`).join("")}</ul></div>

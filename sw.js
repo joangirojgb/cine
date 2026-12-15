@@ -1,7 +1,7 @@
 // Sube VERSION (y el ?v= de app.js/app.css en index.html) en cada cambio.
-const VERSION = "cine-v2";
+const VERSION = "cine-v3";
 const POSTERS = "cine-posters";
-const BASE = ["./", "index.html", "app.css?v=2", "app.js?v=2", "manifest.webmanifest", "iconos/apple-touch-icon.png"];
+const BASE = ["./", "index.html", "app.css?v=3", "app.js?v=3", "manifest.webmanifest", "iconos/apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(BASE)).then(() => self.skipWaiting()));
