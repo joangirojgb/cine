@@ -367,7 +367,7 @@ def procesar(clave, cand, anterior, tmdb, corr, datos, descartes):
     # lo que TMDB no encontró se reintenta una vez por semana (o al corregirlo a mano)
     cache = datos.setdefault("no_encontradas", {})
     hace_semana = (HOY - timedelta(days=7)).isoformat()
-    if clave in cache and cache[clave]["fecha"] > hace_semana and not corr.get("tmdb"):
+    if clave in cache and cache[clave]["fecha"] > hace_semana and not cand.get("tmdb"):
         descartes.append((clave, cand, cache[clave]["motivo"], "fuera"))
         return None
 
