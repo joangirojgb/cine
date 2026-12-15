@@ -3515,6 +3515,87 @@
    "peso": 4,
    "vista": false
   },
+  "1476614": {
+   "titulo_letterboxd": "All of a Sudden",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Cannes 2026",
+     "detalle": "Best Actress",
+     "peso": 4
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Sight and Sound: mejores de 2026",
+     "detalle": "Puesto 2",
+     "peso": 3
+    },
+    {
+     "tipo": "lista",
+     "fuente": "Cahiers du cinéma: top 10 de 2026",
+     "detalle": "Puesto 7",
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "all-of-a-sudden-2026"
+   ],
+   "tmdb": 1476614,
+   "imdb": "tt36834996",
+   "titulo": "De repente",
+   "titulo_original": "急に具合が悪くなる",
+   "anio_tmdb": 2026,
+   "directores": [
+    "Ryusuke Hamaguchi"
+   ],
+   "reparto": [
+    "Virginie Efira",
+    "岡本多緒",
+    "長塚京三",
+    "Kodai Kurosaki",
+    "Jean-Charles Clichet",
+    "Marie Bunel",
+    "Romain Cottard",
+    "Marie Denarnaud"
+   ],
+   "sinopsis": "Marie-Lou, directora de una residencia para personas mayores, intenta implantar un modelo de cuidados centrado en la escucha y en la dignidad de los residentes, pese a la resistencia de parte del personal. Su vida cambia cuando conoce a Mari, una directora de teatro japonesa que lucha contra el cáncer. A partir de una amistad profunda y de apoyo mutuo, ambas emprenden una lucha compartida por “hacer posible lo imposible”.",
+   "duracion": 196,
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "JP",
+    "FR",
+    "BE",
+    "DE"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+   "nota_tmdb": 7.8,
+   "votos_tmdb": 104,
+   "estreno_es": {
+    "cines": "2027-02-19"
+   },
+   "digital_mundo": "2026-12-15",
+   "tmdb_leido": "2026-12-15",
+   "sin_justwatch": "JustWatch no la encuentra",
+   "prime": null,
+   "cines_jw": false,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "en_cines": false,
+   "proximamente_cines": "2027-02-19",
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt36834996",
+   "poster": "https://image.tmdb.org/t/p/w500/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 4,
+   "vista": false
+  },
   "1242434": {
    "letterboxd": "highest-2-lowest",
    "titulo_letterboxd": "Highest 2 Lowest",
@@ -5817,6 +5898,71 @@
    "peso": 3,
    "vista": false
   },
+  "1329673": {
+   "titulo_letterboxd": "The Sun Rises on Us All",
+   "anio": 2025,
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Venecia 2025",
+     "detalle": "Volpi Cup for Best Actress",
+     "peso": 4
+    }
+   ],
+   "claves": [
+    "the-sun-rises-on-us-all-2025"
+   ],
+   "tmdb": 1329673,
+   "imdb": "tt32907482",
+   "titulo": "El sol nace para todos",
+   "titulo_original": "日掛中天",
+   "anio_tmdb": 2025,
+   "directores": [
+    "Cai Shangjun"
+   ],
+   "reparto": [
+    "辛芷蕾",
+    "张颂文",
+    "冯绍峰",
+    "薛媛媛",
+    "乔琳凯",
+    "易歆韵",
+    "叶沛诗",
+    "Shan Baozhong"
+   ],
+   "sinopsis": "Él se sacrificó por amor, asumiendo la culpa de un delito que ella cometió. Incapaz de corresponder a tal sacrificio, ella se marcha para comenzar una nueva vida. Muchos años después, los antiguos amantes se reencuentran; sus vidas, distanciadas pero a la vez entrelazadas, van revelando poco a poco su trágico pasado. Mientras uno busca la redención, el otro anhela la liberación. En una dolorosa despedida definitiva, ambos despiertan de su errar para fundirse en un último y desgarrador abrazo.",
+   "duracion": 131,
+   "generos": [
+    "Romance",
+    "Drama"
+   ],
+   "paises": [
+    "CN"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/wUXFMv8ElNIIGjxrORF9SdLGiVk.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/kDRhvKxJ1lx7vmvfJ8D18MmItUb.jpg",
+   "nota_tmdb": 6.793,
+   "votos_tmdb": 29,
+   "estreno_es": {},
+   "digital_mundo": "2025-12-02",
+   "tmdb_leido": "2026-12-15",
+   "sin_justwatch": "JustWatch no la encuentra",
+   "prime": null,
+   "cines_jw": false,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt32907482",
+   "poster": "https://image.tmdb.org/t/p/w500/wUXFMv8ElNIIGjxrORF9SdLGiVk.jpg",
+   "fondo": "https://image.tmdb.org/t/p/w1280/kDRhvKxJ1lx7vmvfJ8D18MmItUb.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 4,
+   "vista": false
+  },
   "1221061": {
    "titulo_letterboxd": "Sound of Falling",
    "anio": 2025,
@@ -7688,6 +7834,79 @@
    "peso": 3,
    "vista": false
   },
+  "1279865": {
+   "titulo_letterboxd": "A New Dawn",
+   "anio": 2026,
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2026",
+     "detalle": "Competición oficial",
+     "peso": 2
+    }
+   ],
+   "claves": [
+    "a-new-dawn-2026"
+   ],
+   "tmdb": 1279865,
+   "imdb": "tt32192760",
+   "titulo": "Hanarokushou ga Akeru Hi ni: A New Dawn",
+   "titulo_original": "花緑青が明ける日に",
+   "anio_tmdb": 2026,
+   "directores": [
+    "Yoshitoshi Shinomiya"
+   ],
+   "reparto": [
+    "Riku Hagiwara",
+    "古川琴音",
+    "Miyu Irino",
+    "岡部たかし",
+    "Cho",
+    "出牛力",
+    "斉藤茂一",
+    "中村シユン"
+   ],
+   "sinopsis": "La historia sigue a tres jóvenes ligados a Taitou Fireworks, una fábrica de fuegos artificiales con 330 años de historia que enfrenta el cierre. En dos días, su destino cambia tras un encuentro con la misteriosa tienda \"Shuhari\".",
+   "duracion": 75,
+   "generos": [
+    "Animación",
+    "Drama"
+   ],
+   "paises": [
+    "JP",
+    "FR"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/zGT8WEHVzGBHAzV5sHJvyFjYgTR.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/uuVLGMIIGwz9QbBlvDvGlfU5HkI.jpg",
+   "nota_tmdb": 7.107,
+   "votos_tmdb": 14,
+   "estreno_es": {},
+   "digital_mundo": "2026-11-04",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1632738",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/hanarokushou-ga-akeru-hi-ni-a-new-dawn",
+   "titulo_jw": "Hanarokushou ga Akeru Hi ni: A New Dawn",
+   "anio_jw": 2026,
+   "sinopsis_jw": "La historia sigue a tres jóvenes ligados a Taitou Fireworks, una fábrica de fuegos artificiales con 330 años de historia que enfrenta el cierre. En dos días, su destino cambia tras un encuentro con la misteriosa tienda \"Shuhari\".",
+   "duracion_jw": 75,
+   "poster_jw": "https://images.justwatch.com/poster/358170423/s592/hanarokushou-ga-akeru-hi-ni-a-new-dawn.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/356619751/s1440/hanarokushou-ga-akeru-hi-ni-a-new-dawn.jpg",
+   "prime": null,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt32192760",
+   "poster": "https://images.justwatch.com/poster/358170423/s592/hanarokushou-ga-akeru-hi-ni-a-new-dawn.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/356619751/s1440/hanarokushou-ga-akeru-hi-ni-a-new-dawn.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 2,
+   "vista": false
+  },
   "14537": {
    "letterboxd": "harakiri",
    "titulo_letterboxd": "Harakiri",
@@ -8504,6 +8723,53 @@
     "digital"
    ],
    "peso": 2,
+   "vista": false
+  },
+  "1540430": {
+   "titulo_letterboxd": "Her Heart Beats in Its Cage",
+   "anio": 2025,
+   "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "San Sebastián 2025",
+     "detalle": "Silver Shell for Best Leading Performance",
+     "peso": 4
+    }
+   ],
+   "claves": [
+    "her-heart-beats-in-its-cage-2025"
+   ],
+   "tmdb": 1540430,
+   "imdb": "tt37964058",
+   "titulo": "Jianyu Laide Mama",
+   "titulo_original": "重复待使用",
+   "anio_tmdb": null,
+   "directores": [],
+   "reparto": [],
+   "sinopsis": "Hong pasó diez años en prisión por matar a su esposo. Gracias a su contribución al taller de arte de la prisión, recibe una oportunidad inesperada de reducir su sentencia. Su hijo, Lele, fue criado por su abuela y nunca estuvo preparado para vivir con su madre. Después de su reunión, Lele siempre la trata con frialdad. Frente a una abuela solitaria que anhela que Lele regrese con ella y una sociedad que trata mal a los ex convictos, ¿podrá Hong escapar de su prisión invisible y recuperar la felicidad?",
+   "duracion": 86,
+   "generos": [],
+   "paises": [],
+   "poster_tmdb": null,
+   "fondo_tmdb": null,
+   "nota_tmdb": 0.0,
+   "votos_tmdb": 0,
+   "estreno_es": {},
+   "digital_mundo": null,
+   "tmdb_leido": "2026-12-15",
+   "sin_justwatch": "JustWatch no la encuentra",
+   "prime": null,
+   "cines_jw": false,
+   "otras_plataformas": [],
+   "alquiler_compra": [],
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": false,
+   "stremio": null,
+   "poster": null,
+   "fondo": null,
+   "donde": [],
+   "peso": 4,
    "vista": false
   },
   "1299329": {
@@ -16496,6 +16762,121 @@
    "peso": 4,
    "vista": false
   },
+  "1303613": {
+   "titulo_letterboxd": "Deaf",
+   "anio": 2025,
+   "origenes": [
+    {
+     "tipo": "premio",
+     "fuente": "Goya 2026",
+     "detalle": "Nominada: mejor película",
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "deaf-2025"
+   ],
+   "tmdb": 1303613,
+   "imdb": "tt26923797",
+   "titulo": "Sorda",
+   "titulo_original": "Sorda",
+   "anio_tmdb": 2025,
+   "directores": [
+    "Eva Libertad"
+   ],
+   "reparto": [
+    "Miriam Garlo",
+    "Álvaro Cervantes",
+    "Elena Irureta",
+    "Joaquín Notario",
+    "Daniela Saura Pérez",
+    "Elaia Sánchez",
+    "Jade Molina Uroz",
+    "Valentina Arrona Fernández"
+   ],
+   "sinopsis": "Ángela, una mujer sorda, va a tener un bebé con Héctor, su pareja oyente. El embarazo hace aflorar sus miedos frente la maternidad y sobre cómo podrá comunicarse con su hija. La llegada de la niña genera una crisis en la pareja y lleva a Ángela a afrontar la crianza de su hija en un mundo que no está hecho para ella.",
+   "duracion": 100,
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "ES"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/hfBwdvdp11wiMqdipxIY4dOzBUC.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/AfHILoD0FowwIhG2zlM57V0ogmy.jpg",
+   "nota_tmdb": 7.188,
+   "votos_tmdb": 120,
+   "estreno_es": {
+    "cines": "2025-04-04",
+    "fisico": "2025-08-26"
+   },
+   "digital_mundo": "2025-08-26",
+   "tmdb_leido": "2026-12-15",
+   "justwatch": "tm1636958",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/sorda-2025-0",
+   "titulo_jw": "Sorda",
+   "anio_jw": 2025,
+   "sinopsis_jw": "Ángela, una mujer sorda, va a tener un bebé con Héctor, su pareja oyente. El embarazo hace aflorar sus miedos frente la maternidad y sobre cómo podrá comunicarse con su hija. La llegada de la niña genera una crisis en la pareja y lleva a Ángela a afrontar la crianza de su hija en un mundo que no está hecho para ella.",
+   "duracion_jw": 99,
+   "poster_jw": "https://images.justwatch.com/poster/333767160/s592/sorda-2025-0.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/356472039/s1440/sorda-2025-0.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/83057421"
+    },
+    {
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/83057421"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Acontra Plus",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://ver.acontraplus.com/content/Drama/sorda"
+    },
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16c4d42d-8e43-4aad-bccb-446403743ba0"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/sorda/umc.cmc.3m1t7j927mk8n7ktu3kr1olju?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1819782214"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/sorda"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt26923797",
+   "poster": "https://images.justwatch.com/poster/333767160/s592/sorda-2025-0.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/356472039/s1440/sorda-2025-0.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 3,
+   "vista": false
+  },
   "1205515": {
    "letterboxd": "sorry-baby-2025",
    "titulo_letterboxd": "Sorry, Baby",
@@ -17959,7 +18340,9 @@
    "titulo": "The Stranger",
    "titulo_original": "The Stranger",
    "anio_tmdb": 2025,
-   "directores": [],
+   "directores": [
+    "François Ozon"
+   ],
    "reparto": [
     "Brandon Garcia",
     "Christian Jacobson",
@@ -19995,10 +20378,15 @@
    "vista": false
   },
   "1418849": {
-   "letterboxd": "what-does-that-nature-say-to-you",
    "titulo_letterboxd": "What Does That Nature Say to You",
    "anio": 2025,
    "origenes": [
+    {
+     "tipo": "festival",
+     "fuente": "Berlín 2025",
+     "detalle": "Competición oficial",
+     "peso": 2
+    },
     {
      "tipo": "lista",
      "fuente": "Sight and Sound: mejores de 2025",
@@ -20007,7 +20395,8 @@
     }
    ],
    "claves": [
-    "what-does-that-nature-say-to-you"
+    "what-does-that-nature-say-to-you",
+    "what-does-that-nature-say-to-you-2025"
    ],
    "tmdb": 1418849,
    "imdb": "tt35499025",
@@ -20067,6 +20456,7 @@
    "donde": [
     "digital"
    ],
+   "letterboxd": "what-does-that-nature-say-to-you",
    "peso": 3,
    "vista": false
   },
@@ -20617,14 +21007,87 @@
   }
  },
  "resumen": {
-  "seguidas": 242,
+  "seguidas": 247,
   "vistas": 4,
   "en_cines": 34,
   "en_prime": 13,
-  "copia_digital": 158,
-  "fuera": 24,
-  "sin_plataformas": 67
+  "copia_digital": 162,
+  "fuera": 18,
+  "sin_plataformas": 70
  },
- "actualizado": "2026-12-15T20:38:21+00:00",
- "no_encontradas": {}
+ "actualizado": "2026-12-15T20:48:15+00:00",
+ "no_encontradas": {
+  "minotaur-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "nagi-notes-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "woman-and-child-2025": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "mr-nelson-did-you-kill-people-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "silent-friend-2025": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "at-the-sea-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "we-are-all-strangers-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "ari-2025": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "living-the-land-2025": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "timestamp-2025": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "in-my-father-s-room-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "krux-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "my-sad-dead-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "the-castle-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "beyond-society-2026": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "undercover-2024": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  },
+  "a-house-on-fire-2024": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-15"
+  },
+  "the-blue-star-2024": {
+   "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
+   "fecha": "2026-12-15"
+  }
+ }
 }

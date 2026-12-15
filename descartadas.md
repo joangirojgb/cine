@@ -7,28 +7,22 @@ Lo genera `herramientas/seguimiento.py` en cada ejecución. Para arreglar un cas
 No se han podido identificar o no son películas.
 
 - **A House on Fire** (2024) · Goya 2025 · `a-house-on-fire-2024` · TMDB no la encuentra como película (título + año + director)
-- **A New Dawn** (2026) · Berlín 2026 · `a-new-dawn-2026` · TMDB solo la encuentra como serie
-- **All of a Sudden** (2026) · Cahiers du cinéma: top 10 de 2026, Cannes 2026, Sight and Sound: mejores de 2026 · `all-of-a-sudden-2026` · TMDB solo la encuentra como serie
-- **Ari** (2025) · Berlín 2025 · `ari-2025` · TMDB solo la encuentra como serie
-- **At the Sea** (2026) · Berlín 2026 · `at-the-sea-2026` · TMDB solo la encuentra como serie
-- **Beyond Society** (2026) · San Sebastián 2026 · `beyond-society-2026` · TMDB solo la encuentra como serie
-- **Deaf** (2025) · Goya 2026 · `deaf-2025` · TMDB solo la encuentra como serie
-- **Her Heart Beats in Its Cage** (2025) · San Sebastián 2025 · `her-heart-beats-in-its-cage-2025` · TMDB no la encuentra como película (título + año + director)
+- **Ari** (2025) · Berlín 2025 · `ari-2025` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
+- **At the Sea** (2026) · Berlín 2026 · `at-the-sea-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
+- **Beyond Society** (2026) · San Sebastián 2026 · `beyond-society-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **In My Father's Room** (2026) · San Sebastián 2026 · `in-my-father-s-room-2026` · TMDB no la encuentra como película (título + año + director)
 - **Krux** (2026) · San Sebastián 2026 · `krux-2026` · TMDB no la encuentra como película (título + año + director)
 - **Living the Land** (2025) · Berlín 2025 · `living-the-land-2025` · TMDB no la encuentra como película (título + año + director)
-- **Minotaur** (2026) · Cannes 2026, Sight and Sound: mejores de 2026 · `minotaur-2026` · TMDB solo la encuentra como serie
+- **Minotaur** (2026) · Cannes 2026, Sight and Sound: mejores de 2026 · `minotaur-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **Mr. Nelson, Did You Kill People?** (2026) · Venecia 2026 · `mr-nelson-did-you-kill-people-2026` · TMDB no la encuentra como película (título + año + director)
-- **My Sad Dead** (2026) · San Sebastián 2026 · `my-sad-dead-2026` · TMDB solo la encuentra como serie
+- **My Sad Dead** (2026) · San Sebastián 2026 · `my-sad-dead-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **Nagi Notes** (2026) · Cannes 2026 · `nagi-notes-2026` · TMDB no la encuentra como película (título + año + director)
 - **Silent Friend** (2025) · Venecia 2025 · `silent-friend-2025` · TMDB no la encuentra como película (título + año + director)
-- **The Blue Star** (2024) · Goya 2025 · `the-blue-star-2024` · TMDB solo la encuentra como serie
-- **The Castle** (2026) · San Sebastián 2026 · `the-castle-2026` · TMDB solo la encuentra como serie
-- **The Sun Rises on Us All** (2025) · Venecia 2025 · `the-sun-rises-on-us-all-2025` · TMDB no la encuentra como película (título + año + director)
-- **Timestamp** (2025) · Berlín 2025 · `timestamp-2025` · TMDB solo la encuentra como serie
-- **Undercover** (2024) · Goya 2025 · `undercover-2024` · TMDB solo la encuentra como serie
+- **The Blue Star** (2024) · Goya 2025 · `the-blue-star-2024` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
+- **The Castle** (2026) · San Sebastián 2026 · `the-castle-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
+- **Timestamp** (2025) · Berlín 2025 · `timestamp-2025` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
+- **Undercover** (2024) · Goya 2025 · `undercover-2024` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **We Are All Strangers** (2026) · Berlín 2026 · `we-are-all-strangers-2026` · TMDB no la encuentra como película (título + año + director)
-- **What Does That Nature Say to You** (2025) · Berlín 2025 · `what-does-that-nature-say-to-you-2025` · TMDB no la encuentra como película (título + año + director)
 - **Woman and Child** (2025) · Cannes 2025 · `woman-and-child-2025` · TMDB no la encuentra como película (título + año + director)
 
 ## En seguimiento pero sin datos de JustWatch
@@ -39,6 +33,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **A Day in the Life of Jo: Chapter Phaedra** (2026) · Sight and Sound: mejores de 2026 · `a-day-in-the-life-of-jo-chapter-phaedra` · JustWatch no la encuentra
 - **A Good Little Soldier** (2026) · Venecia 2026 · `a-good-little-soldier-2026` · JustWatch no la encuentra
 - **A Place to Heal** (2026) · Venecia 2026 · `a-place-to-heal-2026` · JustWatch no la encuentra
+- **All of a Sudden** (2026) · Cahiers du cinéma: top 10 de 2026, Cannes 2026, Sight and Sound: mejores de 2026 · `all-of-a-sudden-2026` · JustWatch no la encuentra
 - **Another Day** (2026) · Cannes 2026 · `another-day-2026` · JustWatch no la encuentra
 - **Back to Buenos Aires** (2026) · Venecia 2026 · `back-to-buenos-aires-2026` · JustWatch no la encuentra
 - **Bajañí** (2026) · San Sebastián 2026 · `bajani-2026` · JustWatch no la encuentra
@@ -60,6 +55,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **Girls on Wire** (2025) · Berlín 2025 · `girls-on-wire-2025` · JustWatch no la encuentra
 - **Glaxo** (2026) · San Sebastián 2026 · `glaxo-2026` · JustWatch no la encuentra
 - **Growth of the Soil** (2026) · San Sebastián 2026 · `growth-of-the-soil-2026` · JustWatch no la encuentra
+- **Her Heart Beats in Its Cage** (2025) · San Sebastián 2025 · `her-heart-beats-in-its-cage-2025` · JustWatch no la encuentra
 - **Home Stories** (2026) · Berlín 2026 · `home-stories-2026` · JustWatch no la encuentra
 - **I'm Still Here** (2024) · Óscar 2025 · `i-m-still-here-2024` · JustWatch no la encuentra
 - **Le Faux Soir** (2026) · San Sebastián 2026 · `le-faux-soir-2026` · JustWatch no la encuentra
@@ -95,6 +91,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **The Safe House** (2025) · Berlín 2025 · `the-safe-house-2025` · JustWatch no la encuentra
 - **The Spiral** (2026) · Venecia 2026 · `the-spiral-2026` · JustWatch no la encuentra
 - **The Stranger** (2025) · Venecia 2025 · `the-stranger-2025` · JustWatch no la encuentra
+- **The Sun Rises on Us All** (2025) · Venecia 2025 · `the-sun-rises-on-us-all-2025` · JustWatch no la encuentra
 - **The Unknown** (2026) · Cahiers du cinéma: top 10 de 2026, Cannes 2026, Sight and Sound: mejores de 2026 · `the-unknown-2026` · JustWatch no la encuentra
 - **Two Pianos** (2025) · San Sebastián 2025 · `two-pianos-2025` · JustWatch no la encuentra
 - **Ungrateful Beings** (2025) · San Sebastián 2025 · `ungrateful-beings-2025` · JustWatch no la encuentra
