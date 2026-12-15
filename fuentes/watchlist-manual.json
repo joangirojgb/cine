@@ -1,4 +1,5 @@
 [
   {"titulo": "El padrino", "anio": 1972, "nota": "prueba"},
+  {"titulo": "Chinatown", "anio": 1974, "nota": "prueba de entrada"},
   {"titulo": "Se7en", "anio": 1995, "nota": "prueba de duplicado"}
 ]
