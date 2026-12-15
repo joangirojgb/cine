@@ -12615,6 +12615,7 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
+      "alquiler",
       "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1770a3e3-7faf-4241-9230-69dc7b27f734"
@@ -18766,10 +18767,6 @@
     {
      "plataforma": "Netflix Standard with Ads",
      "url": "https://www.netflix.com/title/70273235"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV005515300000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -20532,6 +20529,12 @@
     {
      "tipo": "watchlist",
      "peso": 1
+    },
+    {
+     "tipo": "watchlist",
+     "fuente": "manual",
+     "peso": 1,
+     "nota": "prueba de duplicado"
     }
    ],
    "tmdb": 807,
@@ -24896,7 +24899,7 @@
    "titulo_jw": "Yes",
    "anio_jw": 2025,
    "sinopsis_jw": "Israel, tras el 7 de octubre. Y., un músico de jazz que lucha por sobrevivir, y su esposa Jasmine, bailarina, venden su arte, alma y cuerpo a la élite, brindando placer y consuelo a una nación desangrada. Pronto, Y. recibe una misión de suma importancia: musicalizar un nuevo himno nacional.",
-   "duracion_jw": 149,
+   "duracion_jw": 152,
    "poster_jw": "https://images.justwatch.com/poster/341543056/s592/yes-2025.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/337239898/s1440/yes-2025.jpg",
    "prime": null,
@@ -25819,10 +25822,10 @@
   "en_cines": 36,
   "en_prime": 20,
   "copia_digital": 203,
-  "fuera": 17,
+  "fuera": 18,
   "sin_plataformas": 73
  },
- "actualizado": "2026-12-15T21:36:08+00:00",
+ "actualizado": "2026-12-15T23:45:47+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
