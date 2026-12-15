@@ -151,8 +151,8 @@
    "titulo": "El mensaje",
    "anio": 2025,
    "estado": "En observación",
-   "resumen": "La película obtuvo una nota de 5,7 sobre 10 con 269 votos en IMDb. En su palmarés destaca haber ganado el premio Silver Bear Jury Prize en el festival Berlín 2025. La historia sigue a una niña de 9 años con el don de comunicarse con los animales y a sus oportunistas tutores.",
-   "encaje": "Te encaja porque se apoya en 1 de tus películas del género drama.",
+   "resumen": "Dirigida por Iván Fund, la historia sigue a una niña con la habilidad de comunicarse con animales mientras viaja con sus tutores estafadores por el campo argentino. Obtuvo el Oso de Plata Premio del Jurado en el Festival de Berlín de 2025 y reúne una nota de 5,7 en IMDb basada en 269 votos.",
+   "encaje": "Te apela únicamente por su faceta dramática, género en el que ostentas una media de 4,25 en 8 películas.",
    "encaje_n": 8,
    "encaje_sentido": "a favor",
    "encaje_senales": [
@@ -167,8 +167,8 @@
    "regla": "sin nota o con pocos votos",
    "firma": "En observación|5.5|0|1|False",
    "fecha": "2026-12-15",
-   "modelo": "gemini-flash-lite-latest",
-   "revision": 0
+   "modelo": "gemini-flash-latest",
+   "revision": 1
   },
   "1492198": {
    "titulo": "Artificial",
@@ -730,6 +730,30 @@
    "veces": 1,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
    "fecha": "2026-12-15"
+  },
+  "1315657": {
+   "titulo": "Cartas de estado",
+   "veces": 1,
+   "motivo": "encaje vacío o demasiado largo",
+   "fecha": "2026-12-15"
+  },
+  "1437981": {
+   "titulo": "Cobarde",
+   "veces": 1,
+   "motivo": "el encaje dice 2 películas y sus gustos citados son [3, 4, 8, 11]",
+   "fecha": "2026-12-15"
+  },
+  "1492198": {
+   "titulo": "Artificial",
+   "veces": 1,
+   "motivo": "encaje vacío o demasiado largo",
+   "fecha": "2026-12-15"
+  },
+  "1585239": {
+   "titulo": "Club Kid",
+   "veces": 1,
+   "motivo": "el encaje dice 6 películas y sus gustos citados son [8]",
+   "fecha": "2026-12-15"
   }
  },
  "reglas": {
@@ -744,9 +768,9 @@
   "Probable": 9,
   "En observación": 10,
   "Pasa": 1,
-  "rechazados": 4,
-  "pendientes": 258,
+  "rechazados": 8,
+  "pendientes": 4,
   "a_revisar": 0
  },
- "actualizado": "2026-12-15T21:47:41+00:00"
+ "actualizado": "2026-12-15T21:55:49+00:00"
 }
