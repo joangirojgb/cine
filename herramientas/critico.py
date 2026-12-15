@@ -122,6 +122,10 @@ class Gemini:
                 "mediaResolution": "MEDIA_RESOLUTION_LOW",
             },
         }
+        return self.generar(cuerpo)
+
+    def generar(self, cuerpo):
+        """Pide `cuerpo` recorriendo la cadena de modelos. Devuelve (json, modelo)."""
         ultimo = None
         for modelo in self.modelos:
             if modelo in self.agotados:

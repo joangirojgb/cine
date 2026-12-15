@@ -1,0 +1,58 @@
+name: Veredictos
+
+on:
+  schedule:
+    - cron: "30 6 * * *"   # 06:30 UTC, después del crítico y del seguimiento
+  workflow_dispatch:
+    inputs:
+      solo:
+        description: "Rehacer solo esta película (id de TMDB); vacío = lo normal"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: datos
+  cancel-in-progress: false
+
+jobs:
+  veredictos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gemini + fusionar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SOLO: ${{ github.event.inputs.solo }}
+        run: |
+          if [ -n "$SOLO" ]; then ARGS="--solo $SOLO"; else ARGS=""; fi
+          python herramientas/veredictos.py $ARGS || echo "FALLO=1" >> "$GITHUB_ENV"
+
+      - name: Guardar cambios (solo si hay)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/
+          if git diff --cached --quiet; then
+            echo "Sin cambios"
+          else
+            git commit -m "Veredictos: datos del $(date -u +%F)"
+            for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+          fi
+
+      - name: Avisar si algo se rechaza 3 veces
+        if: env.FALLO == '1'
+        run: |
+          echo "Una película se ha rechazado 3 veces: mira el registro de 'Gemini + fusionar'."
+          exit 1
