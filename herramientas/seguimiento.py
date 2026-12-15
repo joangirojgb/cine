@@ -67,8 +67,10 @@ def anio_valido(nuestro, suyo):
 def directores_coinciden(a, b):
     if not a or not b:
         return True  # sin datos no se puede descartar por director
-    na = {normalizar(x) for x in a}
-    nb = {normalizar(x) for x in b}
+    na = {normalizar(x) for x in a} - {""}
+    nb = {normalizar(x) for x in b} - {""}
+    if not na or not nb:
+        return True  # nombres en otro alfabeto (小林正樹): no sirven para descartar
     return bool(na & nb)
 
 
@@ -348,7 +350,9 @@ def procesar(clave, cand, anterior, tmdb, corr, datos, descartes):
         if not anio_valido(cand.get("anio"), d["anio_tmdb"]):
             descartes.append((clave, cand, f"TMDB da el año {d['anio_tmdb']}: fuera de rango"))
             return None
-        if not directores_coinciden(cand.get("directores"), d["directores"]):
+        # con el id de TMDB que da Letterboxd la película ya está identificada;
+        # el director solo se comprueba si se ha buscado por título
+        if not cand.get("tmdb") and not directores_coinciden(cand.get("directores"), d["directores"]):
             descartes.append((clave, cand, f"TMDB da otro director ({', '.join(d['directores'])})"))
             return None
         p.update(d)
