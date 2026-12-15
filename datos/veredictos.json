@@ -173,32 +173,6 @@
    "modelo": "gemini-flash-latest",
    "revision": 1
   },
-  "1492198": {
-   "titulo": "Artificial",
-   "anio": 2026,
-   "estado": "En observación",
-   "resumen": "Registra una puntuación de 7,1 sobre 10 basada en 641 votos en IMDb. SensaCine destacó que tiene un enfoque similar al de La red social. El relato aborda la destitución del director ejecutivo de OpenAI, Sam Altman.",
-   "encaje": "Te encaja porque se apoya en 8 películas de tus géneros y país favoritos.",
-   "encaje_n": 14,
-   "encaje_sentido": "a favor",
-   "encaje_senales": [
-    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
-    "Género History: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
-    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
-    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
-   ],
-   "nota": {
-    "fuente": "IMDb",
-    "valor": 7.1,
-    "votos": 641,
-    "escala": 10
-   },
-   "regla": "sin nota o con pocos votos",
-   "firma": "En observación|7.0|1|0|False",
-   "fecha": "2026-12-15",
-   "modelo": "gemini-flash-lite-latest",
-   "revision": 0
-  },
   "1585239": {
    "titulo": "Club Kid",
    "anio": 2026,
@@ -733,12 +707,6 @@
    "veces": 1,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
    "fecha": "2026-12-15"
-  },
-  "1492198": {
-   "titulo": "Artificial",
-   "veces": 2,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-15"
   }
  },
  "reglas": {
@@ -748,14 +716,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 29,
+  "con_veredicto": 28,
   "Imprescindible": 9,
   "Probable": 9,
-  "En observación": 10,
+  "En observación": 9,
   "Pasa": 1,
-  "rechazados": 5,
-  "pendientes": 1,
+  "rechazados": 4,
+  "pendientes": 2,
   "a_revisar": 0
  },
- "actualizado": "2026-12-15T21:56:51+00:00"
+ "actualizado": "2026-12-15T21:57:18+00:00"
 }
