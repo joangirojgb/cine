@@ -219,103 +219,522 @@
    "fecha": "2026-12-15",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
-  }
- },
- "rechazados": {
+  },
   "1401459": {
    "titulo": "Fjord",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Su argumento sigue a una familia en un pueblo remoto junto a»",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Esta película dramática dirigida por Cristian Mungiu obtuvo una notable valoración de 7,5 sobre 10 con 14488 votos en IMDb. La trama sigue a una pareja rumano-noruega devota instalada junto a un fiordo cuya vida cambia al aparecer su hija con moratones. El filme fue galardonado con la Palma de Oro en el Festival de Cannes 2026.",
+   "encaje": "Te encaja de maravilla al apoyarse en tus gustos sobre 8 películas de género drama.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 14488,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|True",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1422441": {
    "titulo": "Cinco minutos más",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Trata sobre un matrimonio en crisis en una casa aislada dond»",
-   "fecha": "2026-12-15"
+   "anio": 2027,
+   "estado": "En observación",
+   "resumen": "La obra dirigida por Javier Ruiz Caldera cuenta con un reparto encabezado por Berto Romero y Belén Cuesta. La historia narra cómo un matrimonio en crisis se reúne con un agente en una casa rural antes de que el mundo entre en un bucle temporal. Consiguió el premio a la mejor interpretación de reparto en el Festival de San Sebastián 2026.",
+   "encaje": "Desentaja un poco porque las comedias no suelen convencerte, como demuestran tus 6 películas de ese género.",
+   "encaje_n": 6,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.7,
+    "votos": 172,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1476614": {
    "titulo": "De repente",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Presenta a la directora de una residencia que entabla una pr»",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "El largometraje dramático dirigido por Ryusuke Hamaguchi alcanza una puntuación de 7,8 sobre 10 basada en 3181 votos en IMDb. La historia explora la labor de una directora de residencias que entabla una amistad profunda con una artista japonesa que lucha contra el cáncer. Entre sus reconocimientos destaca el premio a la mejor actriz en Cannes 2026 y el segundo puesto en la lista de Sight and Sound.",
+   "encaje": "Conecta de lleno con tus afinidades al respaldarse en 8 películas de tu historial dramático.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.8,
+    "votos": 3181,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|3|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1437696": {
    "titulo": "Fatherland",
-   "veces": 1,
-   "motivo": "encaje: señal",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Esta producción dirigida por Paweł Pawlikowski obtuvo una nota de 7,3 sobre 10 con 7188 votos en IMDb. Su metraje de 82 minutos relata el viaje de Thomas Mann y su hija por Alemania en el año 1949. El trabajo fue distinguido con el premio a la mejor dirección en el Festival de Cannes 2026.",
+   "encaje": "Encaja muy bien contigo al apoyarse en 8 películas de drama, 2 de historia y 3 producciones británicas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género History: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 7188,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "848700": {
    "titulo": "Minotauro",
-   "veces": 1,
-   "motivo": "encaje: señal",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "La película dirigida por Andrey Zvyagintsev recibió una puntuación de 7,6 sobre 10 respaldada por 4652 votos en IMDb. La trama se sitúa en la Rusia de 2022 para seguir el violento colapso corporativo y personal de un empresario llamado Gleb. El largometraje fue galardonado con el Gran Premio del Jurado en Cannes 2026.",
+   "encaje": "Es un acierto total para ti al apoyarse en 5 cintas de crimen, 8 de drama, 8 de thriller y varios patrones de tensión psicológica.",
+   "encaje_n": 16,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crime: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Thriller: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas",
+    "Patrón «Crimen/venganza estilizada»: Joan da 4,12 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 4652,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1755291": {
    "titulo": "NAZA",
-   "veces": 1,
-   "motivo": "encaje: señal",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Dirigido por Yuval Abraham y Rachel Szor, este documental rodado en los tejados de Tel Aviv aborda la muerte de civiles palestinos en Gaza clasificados como daños colaterales. La obra ostenta una calificación de 8,4 sobre 10 con 11304 votos en IMDb y recibió el Special Jury Prize en Venecia 2026. Además, se posiciona en el puesto 6 de las mejores películas del año según la revista Sight and Sound.",
+   "encaje": "Te puede interesar por su contundente peso moral e investigación social, faceta donde promedias un 4,38 en 4 películas, sumado a una producción británica respaldada por una media de 4,17 en 3 de tus valoraciones.",
+   "encaje_n": 7,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas",
+    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.4,
+    "votos": 11304,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
   },
   "1176962": {
    "titulo": "Rose",
-   "veces": 1,
-   "motivo": "encaje: señal",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Markus Schleinzer dirige este drama ambientado en la Guerra de los Treinta Años sobre un soldado que oculta su verdadera identidad al llegar a una remota aldea protestante. Protagonizada por Sandra Hüller, la cinta obtuvo el Silver Bear for Best Leading Performance en Berlín 2026 y figura en el puesto 50 de la selección anual de Sight and Sound. En IMDb cuenta con una puntuación de 7,4 sobre 10 basada en 4558 votos.",
+   "encaje": "Te encaja de lleno por su combinación de drama histórico y conflicto bélico con calado moral, temáticas donde acreditas una media de 4,33 en 3 películas de guerra, 4,25 en 8 dramas y 4,38 en 4 títulos afines a este patrón.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género War: Joan da 4,33 de media en 3 películas (+0,83 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género History: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 4558,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
   },
   "1378791": {
    "titulo": "Todo el mundo quiere a Bill Evans",
-   "veces": 1,
-   "motivo": "encaje: señal",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Grant Gee explora las grabaciones históricas de 1961 del pianista Bill Evans en el Village Vanguard en este drama musical. El filme fue galardonado en Berlín 2026 con el Silver Bear for Best Director y se situó en el puesto 30 de lo mejor del año para Sight and Sound. Actualmente registra una nota de 6,9 sobre 10 con 554 votos en IMDb.",
+   "encaje": "Te atrae por su base dramática y procedencia británica, terrenos donde registras notas medias de 4,25 en 8 dramas y de 4,17 en 3 títulos de ese país.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 554,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
   },
   "1370191": {
    "titulo": "Todo va a salir bien",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «La historia sigue a una trabajadora social que cuida a su pa»",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta película dirigida por Mike Leigh aborda la entrega de una trabajadora social frente al inicio de la demencia de su padre en el ámbito familiar. Se alzó con el Jury Prize for Best Screenplay en San Sebastián 2026 y alcanzó el puesto 7 de la clasificación de Sight and Sound. Su recepción crítica incluye una nota de 7,6 sobre 10 con 556 votos en IMDb.",
+   "encaje": "Te encaja por su sensibilidad dramática británica de carga social, donde tienes medias de 4,25 en 8 dramas y 4,17 en 3 producciones de Reino Unido, si bien su componente de comedia choca con tu media de 2,92 en 6 películas.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 556,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
   },
   "1170608": {
    "titulo": "Dune: Parte tres",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «SensaCine destacó su apabullante fuerza visual y su emociona»",
-   "fecha": "2026-12-15"
-  },
-  "1457866": {
-   "titulo": "Las nuevas desventuras de Cliff Booth",
-   "veces": 1,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-15"
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Denis Villeneuve concluye su saga con este metraje de 150 minutos sobre el ascenso al poder y las conspiraciones políticas que envuelven a Paul Atreides. En TMDB recoge una valoración de 5,9 sobre 10 con 42 votos. Por su parte, SensaCine subraya su apabullante fuerza visual y emocionante cierre trágico, si bien encuentra algo confusa la gran batalla en el desierto.",
+   "encaje": "Te costará conectar con ella porque la ciencia ficción de gran escala y el cine de Denis Villeneuve se sitúan muy por debajo de tus gustos habituales, con medias de 2,25 en 2 películas del director y 2,8 en 5 títulos del género.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Director Denis Villeneuve: Joan da 2,25 de media en 2 películas (-1,25 sobre su media 3,5)",
+    "Patrón «Ciencia ficción espectáculo/mundos grandes»: Joan da 2,8 de media en 5 películas (Inception es la excepción: funciona como thriller.)",
+    "Género Science Fiction: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)",
+    "Género Adventure: Joan da 2,38 de media en 4 películas (-1,12 sobre su media 3,5)",
+    "Actor/actriz Timothée Chalamet: Joan da 2,25 de media en 2 películas (-1,25 sobre su media 3,5)",
+    "Actor/actriz Rebecca Ferguson: Joan da 2,25 de media en 2 películas (-1,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "TMDB",
+    "valor": 5.9,
+    "votos": 42,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|2|0|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
   },
   "1765072": {
    "titulo": "Puedes verlo todo",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «SensaCine destaca que es una apuesta muy singular sobre la i»",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Alcanza una valoración de 8.6 sobre 10 con 90388 votos en IMDb. Se sitúa en el puesto 3 de las mejores de 2026 según Sight and Sound. El relato aborda los últimos días en libertad de la fundadora de Theranos, Elizabeth Holmes, antes de ingresar en prisión.",
+   "encaje": "Te encaja con reservas ya que no cuentas con precedentes directos en su temática documental.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.6,
+    "votos": 90388,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|1|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1054867": {
+   "titulo": "Una batalla tras otra",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "Paul Thomas Anderson dirige esta adaptación de Thomas Pynchon sobre un ex revolucionario arrastrado de nuevo a una espiral de tensión política y violencia. La cinta se coronó con el Óscar a la mejor película en 2026 y lideró la lista anual de Sight and Sound. En IMDb acumula una nota de 7,6 con 463480 votos.",
+   "encaje": "Te encaja de lleno por tu devoción hacia Leonardo DiCaprio, a quien has valorado con un 4,5 de media en 2 películas, y tu predilección por el crimen y el thriller, géneros en los que promedias un 4,3 en 5 películas y un 3,94 en 8 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Actor/actriz Leonardo DiCaprio: Joan da 4,5 de media en 2 películas (+1 sobre su media 3,5)",
+    "Género Crime: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Thriller: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas",
+    "Patrón «Crimen/venganza estilizada»: Joan da 4,12 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 463480,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|3|True",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1064213": {
+   "titulo": "Anora",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Sean Baker relata la historia de una joven prostituta de Brooklyn que contrae matrimonio con el vástago de un oligarca ruso. La película se alzó con la estatuilla a la mejor película en los Óscar de 2025. Registra una puntuación de 7,4 con 317500 votos en IMDb.",
+   "encaje": "Aunque el drama es uno de tus géneros favoritos con una media de 4,25 en 8 películas, su vertiente de comedia y romance choca con las 6 películas cómicas donde apenas promedias un 2,92.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 317500,
+    "escala": 10
+   },
+   "regla": "premio gordo",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|True",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1174481": {
+   "titulo": "El 47",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Marcel Barrena reconstruye la disidencia pacífica de Manolo Vital, el conductor que secuestró un autobús en 1978 para transformar los suburbios de Barcelona. La obra triunfó en los Goya de 2025 llevándose el premio a la mejor película. Presenta una valoración de 7,2 respaldada por 5582 votos en IMDb.",
+   "encaje": "Te convencerá plenamente al tratarse de un drama social con peso moral, territorio donde alcanzas un 4,38 de media en 4 películas, sumado a tu respaldo al género dramático con un 4,25 en 8 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 5582,
+    "escala": 10
+   },
+   "regla": "premio gordo",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.0|0|1|True",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1228682": {
+   "titulo": "Sueños en Oslo",
+   "anio": 2024,
+   "estado": "En observación",
+   "resumen": "Dirigida por Dag Johan Haugerud, la cinta explora el despertar afectivo de una joven hacia su profesora de francés a través de unos escritos íntimos. Conquistó el Oso de Oro en el Festival de Berlín de 2025 y figura en el puesto 47 de las mejores películas de ese año según Sight and Sound. Su valoración en IMDb se sitúa en 7,2 con 4171 votos.",
+   "encaje": "Pese a que el drama te funciona con una media de 4,25 en 8 películas, su núcleo exclusivamente romántico se aleja de tus preferencias habituales.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 4171,
+    "escala": 10
+   },
+   "regla": "premio gordo",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.0|0|2|True",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1240889": {
+   "titulo": "Adolescencia, sexo y muerte en campamento Miasma",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Jane Schoenbrun dirige esta sátira slasher en la que una realizadora intenta reflotar una saga decadente sumergiéndose en un delirio junto a su antigua estrella. Ocupa el octavo puesto en la selección de 2026 de la revista Sight and Sound. Cosecha una nota de 6,4 tras registrar 30197 votos en IMDb.",
+   "encaje": "No te convencerá por su combinación de comedia y terror, dos géneros en los que tropiezas con notas medias de 2,92 en 6 películas y de 2,75 en 2 películas respectivamente.",
+   "encaje_n": 8,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Patrón «Terror»: Joan da 2,75 de media en 2 películas (Funciona el misterio claustrofóbico; no el susto plano ni la adaptación de videojuego.)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 30197,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1184941": {
+   "titulo": "Blue Heron",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Sophy Romvari dirige este drama ambientado a finales de los años 90 sobre una familia de inmigrantes húngaros. La película cuenta con una puntuación de 7,1 sobre 10 basada en 4734 votos en IMDb. Además, aparece en el puesto 13 de las mejores de 2026 según Sight and Sound.",
+   "encaje": "Te encaja bien porque comparte el género de drama con 8 películas de tu historial.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 4734,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1510306": {
+   "titulo": "Con Hasan en Gaza",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Kamal Aljafari dirige esta película bélica que recupera tres cintas MiniDV de 2001 sobre la vida en Gaza. Obtiene una calificación de 6,7 sobre 10 con 170 votos en IMDb. Asimismo, figura en el puesto 50 de las mejores de 2025 para Sight and Sound.",
+   "encaje": "Te encaja porque se adentra en el género bélico, apoyándose en 3 de tus películas previas.",
+   "encaje_n": 3,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género War: Joan da 4,33 de media en 3 películas (+0,83 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 170,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1472813": {
+   "titulo": "Diario de una camarera",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Radu Jude dirige este drama sobre una joven rumana que trabaja como empleada doméstica en Burdeos. La obra registra una puntuación de 7 sobre 10 y 588 votos en IMDb. Por otro lado, ocupa el puesto 49 en la lista de las mejores de 2026 elaborada por Sight and Sound.",
+   "encaje": "Te encaja parcialmente por el componente dramático presente en 8 de tus visualizaciones.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 588,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1248832": {
+   "titulo": "Digger",
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Alejandro González Iñárritu dirige esta historia de ciencia ficción y drama sobre el hombre más poderoso del mundo. Consigue una valoración de 7,5 sobre 10 con 51127 votos en IMDb. Se encuentra además en el puesto 22 de las mejores de 2026 según Sight and Sound.",
+   "encaje": "Te encaja gracias al peso del género dramático visto en 8 de tus elecciones anteriores.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 51127,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  }
+ },
+ "rechazados": {
+  "1457866": {
+   "titulo": "Las nuevas desventuras de Cliff Booth",
+   "veces": 2,
+   "motivo": "encaje: el número 13 no está en los datos",
    "fecha": "2026-12-15"
   },
   "1443576": {
    "titulo": "Los domingos",
-   "veces": 1,
-   "motivo": "encaje: señal",
+   "veces": 2,
+   "motivo": "encaje: el número 12 no está en los datos",
    "fecha": "2026-12-15"
   },
   "1159206": {
    "titulo": "Padre, madre, hermana, hermano",
-   "veces": 1,
-   "motivo": "encaje: señal",
+   "veces": 2,
+   "motivo": "el resumen dice «de la lista»",
    "fecha": "2026-12-15"
   },
   "1456349": {
    "titulo": "Un simple accidente",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «La trama sigue a un hombre que atropella a un perro y debe l»",
+   "veces": 2,
+   "motivo": "encaje: el número 21 no está en los datos",
    "fecha": "2026-12-15"
   },
-  "1054867": {
-   "titulo": "Una batalla tras otra",
+  "1204680": {
+   "titulo": "Coyote vs. Acme",
    "veces": 1,
-   "motivo": "frase sin hecho concreto: «Su protagonista es un ex revolucionario obligado a volver a »",
+   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
    "fecha": "2026-12-15"
   }
  },
@@ -326,14 +745,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 9,
-  "Imprescindible": 3,
-  "Probable": 3,
-  "En observación": 3,
-  "Pasa": 0,
-  "rechazados": 16,
-  "pendientes": 278,
+  "con_veredicto": 29,
+  "Imprescindible": 9,
+  "Probable": 9,
+  "En observación": 10,
+  "Pasa": 1,
+  "rechazados": 5,
+  "pendientes": 258,
   "a_revisar": 0
  },
- "actualizado": "2026-12-15T21:43:56+00:00"
+ "actualizado": "2026-12-15T21:47:04+00:00"
 }
