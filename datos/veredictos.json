@@ -1,0 +1,339 @@
+{
+ "peliculas": {
+  "1315657": {
+   "titulo": "Cartas de estado",
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Ganadora del Golden Bear en el festival de Berlín 2026. La película cuenta la historia de una reconocida actriz de teatro en Ankara cuya obra la convierte en objetivo del Estado turco. Cuenta con una nota en IMDb de 7,2 sobre 10 basada en 3214 votos.",
+   "encaje": "Te encaja porque se apoya en 8 películas de tu género drama y en 2 de Alemania.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Germany: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 3214,
+    "escala": 10
+   },
+   "regla": "premio gordo",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.0|0|1|True",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1437981": {
+   "titulo": "Cobarde",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Fue galardonada con el premio a mejor actor en Cannes 2026. Narra la vivencia de un joven soldado en el frente belga de la Primera Guerra Mundial que conoce a un organizador de espectáculos. Alcanza una nota en IMDb de 7,4 sobre 10 con 2227 votos.",
+   "encaje": "Te encaja porque se apoya en 3 películas de tu género war, 8 de drama, 3 de UK y 2 de Francia.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género War: Joan da 4,33 de media en 3 películas (+0,83 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "País France: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 2227,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1318864": {
+   "titulo": "Un hombre de nuestro tiempo",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Este drama histórico dirigido por Emmanuel Marre tiene una valoración de 7 sobre 10 con 1041 votos en IMDb. Fue galardonado con el premio al mejor guion en el Festival de Cannes de 2026. La trama se sitúa en septiembre de 1940 durante el establecimiento del régimen de Pétain.",
+   "encaje": "Te encaja al apoyarse en 4 de tus visionados bajo el patrón de drama histórico y social.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género History: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 1041,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "891621": {
+   "titulo": "Wild Horse Nine",
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Dirigida por Martin McDonagh, esta obra de crimen y suspense alcanza una nota de 8,1 sobre 10 con 36161 votos en IMDb. Recibió la Copa Volpi al mejor actor en el Festival de Venecia de 2026. La sinopsis narra una misión de la CIA en la Isla de Pascua poco antes del golpe de Estado chileno.",
+   "encaje": "Te encaja perfectamente al conectar con 8 de tus thrillers favoritos y 5 de crimen.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crime: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Thriller: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas",
+    "Patrón «Crimen/venganza estilizada»: Joan da 4,12 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.1,
+    "votos": 36161,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|2|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1301844": {
+   "titulo": "Belén",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La producción dirigida por Dolores Fonzi registra una nota de 7 sobre 10 a partir de 2511 votos en IMDb. Participó en el Festival de San Sebastián de 2025 donde consiguió el premio a la mejor interpretación de reparto. El argumento aborda el juicio a una joven acusada de infanticidio en Argentina.",
+   "encaje": "Te encaja porque se apoya en 8 de tus películas dentro del género de drama.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 2511,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1172265": {
+   "titulo": "El Sendero Azul",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Bajo la dirección de Gabriel Mascaro, la cinta cuenta con una puntuación de 7 sobre 10 y 4807 votos en IMDb. Fue distinguida con el Gran Premio del Jurado en la Berlinale de 2025. La historia muestra a una mujer de 77 años que rechaza la orden gubernamental de trasladarse a una colonia de jubilados.",
+   "encaje": "Te encaja de forma muy limitada al apoyarse únicamente en 8 de tus dramas frente a géneros que te interesan menos.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 4807,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1339361": {
+   "titulo": "El mensaje",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "La película obtuvo una nota de 5,7 sobre 10 con 269 votos en IMDb. En su palmarés destaca haber ganado el premio Silver Bear Jury Prize en el festival Berlín 2025. La historia sigue a una niña de 9 años con el don de comunicarse con los animales y a sus oportunistas tutores.",
+   "encaje": "Te encaja porque se apoya en 1 de tus películas del género drama.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.7,
+    "votos": 269,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1492198": {
+   "titulo": "Artificial",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Registra una puntuación de 7,1 sobre 10 basada en 641 votos en IMDb. SensaCine destacó que tiene un enfoque similar al de La red social. El relato aborda la destitución del director ejecutivo de OpenAI, Sam Altman.",
+   "encaje": "Te encaja porque se apoya en 8 películas de tus géneros y país favoritos.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género History: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 641,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|1|0|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1585239": {
+   "titulo": "Club Kid",
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Alcanzó una nota de 8,1 sobre 10 con 7567 votos en IMDb. Fue seleccionada en el puesto 37 de las mejores de 2026 por Sight and Sound. SensaCine afirmó que logró la sorpresa en Cannes.",
+   "encaje": "Te encaja porque se apoya en 8 películas de tus géneros preferidos.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.1,
+    "votos": 7567,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|1|False",
+   "fecha": "2026-12-15",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  }
+ },
+ "rechazados": {
+  "1401459": {
+   "titulo": "Fjord",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Su argumento sigue a una familia en un pueblo remoto junto a»",
+   "fecha": "2026-12-15"
+  },
+  "1422441": {
+   "titulo": "Cinco minutos más",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Trata sobre un matrimonio en crisis en una casa aislada dond»",
+   "fecha": "2026-12-15"
+  },
+  "1476614": {
+   "titulo": "De repente",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Presenta a la directora de una residencia que entabla una pr»",
+   "fecha": "2026-12-15"
+  },
+  "1437696": {
+   "titulo": "Fatherland",
+   "veces": 1,
+   "motivo": "encaje: señal",
+   "fecha": "2026-12-15"
+  },
+  "848700": {
+   "titulo": "Minotauro",
+   "veces": 1,
+   "motivo": "encaje: señal",
+   "fecha": "2026-12-15"
+  },
+  "1755291": {
+   "titulo": "NAZA",
+   "veces": 1,
+   "motivo": "encaje: señal",
+   "fecha": "2026-12-15"
+  },
+  "1176962": {
+   "titulo": "Rose",
+   "veces": 1,
+   "motivo": "encaje: señal",
+   "fecha": "2026-12-15"
+  },
+  "1378791": {
+   "titulo": "Todo el mundo quiere a Bill Evans",
+   "veces": 1,
+   "motivo": "encaje: señal",
+   "fecha": "2026-12-15"
+  },
+  "1370191": {
+   "titulo": "Todo va a salir bien",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La historia sigue a una trabajadora social que cuida a su pa»",
+   "fecha": "2026-12-15"
+  },
+  "1170608": {
+   "titulo": "Dune: Parte tres",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «SensaCine destacó su apabullante fuerza visual y su emociona»",
+   "fecha": "2026-12-15"
+  },
+  "1457866": {
+   "titulo": "Las nuevas desventuras de Cliff Booth",
+   "veces": 1,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-15"
+  },
+  "1765072": {
+   "titulo": "Puedes verlo todo",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «SensaCine destaca que es una apuesta muy singular sobre la i»",
+   "fecha": "2026-12-15"
+  },
+  "1443576": {
+   "titulo": "Los domingos",
+   "veces": 1,
+   "motivo": "encaje: señal",
+   "fecha": "2026-12-15"
+  },
+  "1159206": {
+   "titulo": "Padre, madre, hermana, hermano",
+   "veces": 1,
+   "motivo": "encaje: señal",
+   "fecha": "2026-12-15"
+  },
+  "1456349": {
+   "titulo": "Un simple accidente",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La trama sigue a un hombre que atropella a un perro y debe l»",
+   "fecha": "2026-12-15"
+  },
+  "1054867": {
+   "titulo": "Una batalla tras otra",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Su protagonista es un ex revolucionario obligado a volver a »",
+   "fecha": "2026-12-15"
+  }
+ },
+ "reglas": {
+  "nota_alta": 7.5,
+  "nota_baja": 6.0,
+  "pocos_votos": 1000,
+  "nota_principal": "IMDb > Letterboxd > TMDB"
+ },
+ "resumen": {
+  "con_veredicto": 9,
+  "Imprescindible": 3,
+  "Probable": 3,
+  "En observación": 3,
+  "Pasa": 0,
+  "rechazados": 16,
+  "pendientes": 278,
+  "a_revisar": 0
+ },
+ "actualizado": "2026-12-15T21:43:56+00:00"
+}
