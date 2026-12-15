@@ -68,7 +68,7 @@ def wikitexto(pagina):
     url = WIKI + urllib.parse.urlencode({"action": "parse", "page": pagina, "prop": "wikitext",
                                         "format": "json", "formatversion": 2, "redirects": 1})
     # Wikipedia pide que los scripts se identifiquen como tales (no como navegador)
-    d = json.loads(descargar(url, espera=1.0, ua=UA_WIKI))
+    d = json.loads(descargar(url, espera=3.0, ua=UA_WIKI))
     if "error" in d:
         return None  # la página no existe (aún)
     return d["parse"]["wikitext"]
@@ -275,6 +275,9 @@ def main():
 
     def anadir(clave, base, origen):
         s = seg.setdefault(clave, {**base, "origenes": []})
+        for k, v in base.items():  # completa lo que falte (p. ej. el id de TMDB de una lista)
+            if v and not s.get(k):
+                s[k] = v
         s["origenes"].append(origen)
 
     for clave_f, fest in datos["festivales"].items():

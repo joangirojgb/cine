@@ -131,7 +131,7 @@ class TMDB:
 
     def pelicula(self, tmdb_id):
         return self.get(f"/movie/{tmdb_id}", language="es-ES",
-                        append_to_response="release_dates,credits,external_ids")
+                        append_to_response="release_dates,credits,external_ids,alternative_titles")
 
     def buscar(self, titulo, anio):
         res = self.get("/search/movie", query=titulo, language="es-ES",
@@ -322,7 +322,9 @@ def candidatas(correcciones):
 def buscar_tmdb(tmdb, cand):
     """Busca por título (original y alternativos) con la regla de años y el director.
     Sin coincidencia exacta de título, solo vale si el director coincide de verdad."""
-    titulos = [t for t in [cand.get("titulo_letterboxd")] + (cand.get("titulos_alt") or []) if t]
+    titulos = []
+    for t in [cand.get("titulo_letterboxd")] + (cand.get("titulos_alt") or []):
+        titulos += [x.strip() for x in (t or "").split(" / ") if x.strip()]
     anio = cand.get("anio")
     probados = set()
     for t in dict.fromkeys(titulos):
@@ -334,12 +336,13 @@ def buscar_tmdb(tmdb, cand):
                 ra = int(r["release_date"][:4]) if r.get("release_date") else None
                 if not anio_valido(anio, ra):
                     continue
-                titulo_ok = normalizar(t) in (normalizar(r.get("title")), normalizar(r.get("original_title")))
-                if not titulo_ok and not cand.get("directores"):
-                    continue
                 det = tmdb.pelicula(r["id"])
                 if not det:
                     continue
+                # el título vale si coincide con el de España, el original o uno alternativo
+                alt = [a.get("title") for a in (det.get("alternative_titles") or {}).get("titles", [])]
+                nombres = {normalizar(x) for x in [r.get("title"), r.get("original_title")] + alt}
+                titulo_ok = normalizar(t) in nombres
                 dirs = datos_tmdb(det)["directores"]
                 na = {normalizar(x) for x in cand.get("directores") or []} - {""}
                 nb = {normalizar(x) for x in dirs} - {""}
@@ -380,8 +383,9 @@ def procesar(clave, cand, anterior, tmdb, corr, datos, descartes):
         motivo = None
         if det is None:
             titulo = cand.get("titulo_letterboxd") or ""
-            motivo = ("TMDB solo la encuentra como serie" if not tmdb_id and tmdb.es_serie(titulo)
-                      else "TMDB no la encuentra como película (título + año + director)")
+            motivo = "TMDB no la encuentra como película (título + año + director)"
+            if not tmdb_id and tmdb.es_serie(titulo):
+                motivo += "; existe una serie con ese título"
         else:
             d = datos_tmdb(det)
             if not anio_valido(cand.get("anio"), d["anio_tmdb"]):
