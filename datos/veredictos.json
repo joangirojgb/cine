@@ -4,13 +4,15 @@
    "titulo": "Cartas de estado",
    "anio": 2026,
    "estado": "Imprescindible",
-   "resumen": "Ganadora del Golden Bear en el festival de Berlín 2026. La película cuenta la historia de una reconocida actriz de teatro en Ankara cuya obra la convierte en objetivo del Estado turco. Cuenta con una nota en IMDb de 7,2 sobre 10 basada en 3214 votos.",
-   "encaje": "Te encaja porque se apoya en 8 películas de tu género drama y en 2 de Alemania.",
-   "encaje_n": 9,
+   "resumen": "Esta película de drama está dirigida por İlker Çatak y cuenta con una valoración de 7,2/10 en IMDb a partir de 3214 votos. La historia sigue a una reconocida actriz de teatro y a su pareja, cuyo estreno teatral los convierte en objetivo del Estado turco. El filme recibió el premio Oso de Oro en Berlín 2026.",
+   "encaje": "Te encajará bien gracias al peso moral del drama en 8 películas, aunque con Alemania en 2 películas y Francia en 2 películas baja un poco.",
+   "encaje_n": 10,
    "encaje_sentido": "a favor",
    "encaje_senales": [
     "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
-    "País Germany: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
    ],
    "nota": {
     "fuente": "IMDb",
@@ -22,21 +24,22 @@
    "firma": "Imprescindible,Probable,En observación,Pasa|7.0|0|1|True",
    "fecha": "2026-12-15",
    "modelo": "gemini-flash-lite-latest",
-   "revision": 0
+   "revision": 1
   },
   "1437981": {
    "titulo": "Cobarde",
    "anio": 2026,
    "estado": "Probable",
-   "resumen": "Fue galardonada con el premio a mejor actor en Cannes 2026. Narra la vivencia de un joven soldado en el frente belga de la Primera Guerra Mundial que conoce a un organizador de espectáculos. Alcanza una nota en IMDb de 7,4 sobre 10 con 2227 votos.",
-   "encaje": "Te encaja porque se apoya en 3 películas de tu género war, 8 de drama, 3 de UK y 2 de Francia.",
+   "resumen": "Ambientada en el frente belga de la Primera Guerra Mundial en 1916, esta obra dramática muestra a un joven soldado que busca escapar de la brutalidad del conflicto. Logró el premio al mejor actor en Cannes 2026. En IMDb cuenta con una nota de 7,4/10 basada en 2227 votos.",
+   "encaje": "Te encaja bien por tu gusto por la bélica en 3 películas, el drama en 8 películas y el Reino Unido en 3 películas, aunque Francia en 2 películas resta un poco.",
    "encaje_n": 12,
    "encaje_sentido": "a favor",
    "encaje_senales": [
-    "Género War: Joan da 4,33 de media en 3 películas (+0,83 sobre su media 3,5)",
+    "Género Bélica: Joan da 4,33 de media en 3 películas (+0,83 sobre su media 3,5)",
     "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
-    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
-    "País France: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
    ],
    "nota": {
     "fuente": "IMDb",
@@ -48,7 +51,7 @@
    "firma": "Probable,En observación,Pasa|7.5|0|1|False",
    "fecha": "2026-12-15",
    "modelo": "gemini-flash-lite-latest",
-   "revision": 0
+   "revision": 1
   },
   "1318864": {
    "titulo": "Un hombre de nuestro tiempo",
@@ -200,13 +203,13 @@
    "titulo": "Club Kid",
    "anio": 2026,
    "estado": "Imprescindible",
-   "resumen": "Alcanzó una nota de 8,1 sobre 10 con 7567 votos en IMDb. Fue seleccionada en el puesto 37 de las mejores de 2026 por Sight and Sound. SensaCine afirmó que logró la sorpresa en Cannes.",
-   "encaje": "Te encaja porque se apoya en 8 películas de tus géneros preferidos.",
+   "resumen": "La trama gira en torno a un promotor de fiestas underground de Nueva York cuya vida cambia al recibir la visita de un niño que dice ser su hijo. SensaCine destaca que es una de las grandes películas del año que sorprende con sensibilidad e inteligencia. En IMDb registra una nota de 8,1/10 con 7567 votos.",
+   "encaje": "Te encaja estupendamente por el drama en 8 películas, aunque la comedia en 6 películas actúa en contra.",
    "encaje_n": 11,
    "encaje_sentido": "neutro",
    "encaje_senales": [
     "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
-    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
    ],
    "nota": {
     "fuente": "IMDb",
@@ -218,7 +221,7 @@
    "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|1|False",
    "fecha": "2026-12-15",
    "modelo": "gemini-flash-lite-latest",
-   "revision": 0
+   "revision": 1
   },
   "1401459": {
    "titulo": "Fjord",
@@ -731,28 +734,10 @@
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
    "fecha": "2026-12-15"
   },
-  "1315657": {
-   "titulo": "Cartas de estado",
-   "veces": 1,
-   "motivo": "encaje vacío o demasiado largo",
-   "fecha": "2026-12-15"
-  },
-  "1437981": {
-   "titulo": "Cobarde",
-   "veces": 1,
-   "motivo": "el encaje dice 2 películas y sus gustos citados son [3, 4, 8, 11]",
-   "fecha": "2026-12-15"
-  },
   "1492198": {
    "titulo": "Artificial",
-   "veces": 1,
-   "motivo": "encaje vacío o demasiado largo",
-   "fecha": "2026-12-15"
-  },
-  "1585239": {
-   "titulo": "Club Kid",
-   "veces": 1,
-   "motivo": "el encaje dice 6 películas y sus gustos citados son [8]",
+   "veces": 2,
+   "motivo": "el resumen dice «señal»",
    "fecha": "2026-12-15"
   }
  },
@@ -768,9 +753,9 @@
   "Probable": 9,
   "En observación": 10,
   "Pasa": 1,
-  "rechazados": 8,
-  "pendientes": 4,
+  "rechazados": 5,
+  "pendientes": 1,
   "a_revisar": 0
  },
- "actualizado": "2026-12-15T21:55:49+00:00"
+ "actualizado": "2026-12-15T21:56:51+00:00"
 }
