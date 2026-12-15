@@ -76,7 +76,136 @@
    "duracion": 102,
    "donde": [
     "digital"
-   ]
+   ],
+   "titulo_original": "American Psycho",
+   "anio_tmdb": 2000,
+   "reparto": [
+    "Christian Bale",
+    "Justin Theroux",
+    "Josh Lucas",
+    "Bill Sage",
+    "Chloë Sevigny",
+    "Reese Witherspoon",
+    "Samantha Mathis",
+    "Matt Ross"
+   ],
+   "generos": [
+    "Suspense",
+    "Drama",
+    "Crimen"
+   ],
+   "paises": [
+    "CA",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/ySPCri7VfAjbLLkMKs7Zjn6Njco.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/5oaMV2q0qzxkIW2ukU3lldLu5q2.jpg",
+   "nota_tmdb": 7.401,
+   "votos_tmdb": 13151,
+   "estreno_es": {
+    "cines": "2000-10-11"
+   },
+   "digital_mundo": "2000-10-27",
+   "tmdb_leido": "2026-12-15"
+  },
+  "68718": {
+   "letterboxd": "django-unchained",
+   "titulo_letterboxd": "Django Unchained",
+   "anio": 2012,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    }
+   ],
+   "tmdb": 68718,
+   "imdb": "tt1853728",
+   "directores": [
+    "Quentin Tarantino"
+   ],
+   "titulo": "Django desencadenado",
+   "justwatch": "tm41792",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/django-desencadenado",
+   "titulo_jw": "Django desencadenado",
+   "anio_jw": 2012,
+   "sinopsis_jw": "Dos años antes de estallar la Guerra Civil (1861-1865), Schultz, un cazarrecompensas alemán que le sigue la pista a unos asesinos, le promete al esclavo Django dejarlo en libertad si le ayuda a atraparlos. Terminado con éxito el trabajo, Django prefiere seguir al lado del alemán y ayudarle a capturar a los delincuentes más buscados del Sur. Se convierte así en un experto cazador de recompensas, pero su único objetivo es rescatar a su esposa Broomhilda, a la que perdió por culpa del tráfico de esclavos. La búsqueda llevará a Django y a Schultz hasta Calvin Candie, el malvado propietario de la plantación \"Candyland\". La presencia de ambos en los alrededores de la propiedad, despierta las sospechas de Stephen, el esclavo de confianza de Candie.",
+   "duracion_jw": 165,
+   "poster_jw": "https://images.justwatch.com/poster/14731762/s592/django-desencadenado.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8709797/s1440/django-desencadenado.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9",
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV004804230000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/django-desencadenado/umc.cmc.1k5z2t463bta6u5dyvu9xsp4g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A615380426"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/django-desencadenado"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt1853728",
+   "poster": "https://images.justwatch.com/poster/14731762/s592/django-desencadenado.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8709797/s1440/django-desencadenado.jpg",
+   "sinopsis": "Dos años antes de estallar la Guerra Civil (1861-1865), Schultz, un cazarrecompensas alemán que le sigue la pista a unos asesinos, le promete al esclavo Django dejarlo en libertad si le ayuda a atraparlos. Terminado con éxito el trabajo, Django prefiere seguir al lado del alemán y ayudarle a capturar a los delincuentes más buscados del Sur. Se convierte así en un experto cazador de recompensas, pero su único objetivo es rescatar a su esposa Broomhilda, a la que perdió por culpa del tráfico de esclavos. La búsqueda llevará a Django y a Schultz hasta Calvin Candie, el malvado propietario de la plantación \"Candyland\". La presencia de ambos en los alrededores de la propiedad, despierta las sospechas de Stephen, el esclavo de confianza de Candie.",
+   "duracion": 165,
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "titulo_original": "Django Unchained",
+   "anio_tmdb": 2012,
+   "reparto": [
+    "Jamie Foxx",
+    "Christoph Waltz",
+    "Leonardo DiCaprio",
+    "Kerry Washington",
+    "Samuel L. Jackson",
+    "Walton Goggins",
+    "Dennis Christopher",
+    "James Remar"
+   ],
+   "generos": [
+    "Drama",
+    "Western"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/fIxAE6BKfAzhPRYm7DdldBaYu5T.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/2oZklIzUbvZXXzIFzv7Hi68d6xf.jpg",
+   "nota_tmdb": 8.194,
+   "votos_tmdb": 29179,
+   "estreno_es": {
+    "cines": "2013-01-18"
+   },
+   "digital_mundo": "2013-04-29",
+   "tmdb_leido": "2026-12-15"
   },
   "207": {
    "letterboxd": "dead-poets-society",
@@ -93,7 +222,7 @@
    "directores": [
     "Peter Weir"
    ],
-   "titulo": "Dead Poets Society",
+   "titulo": "El club de los poetas muertos",
    "justwatch": "tm134674",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/el-club-de-los-poetas-muertos",
    "titulo_jw": "El club de los poetas muertos",
@@ -155,37 +284,68 @@
    "donde": [
     "prime",
     "digital"
-   ]
+   ],
+   "titulo_original": "Dead Poets Society",
+   "anio_tmdb": 1989,
+   "reparto": [
+    "Robin Williams",
+    "Robert Sean Leonard",
+    "Ethan Hawke",
+    "Josh Charles",
+    "Gale Hansen",
+    "Dylan Kussman",
+    "Allelon Ruggiero",
+    "James Waterston"
+   ],
+   "generos": [
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/vsLcmuk8KBN73spAIEwm1nLNSjc.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+   "nota_tmdb": 8.291,
+   "votos_tmdb": 13327,
+   "estreno_es": {
+    "cines": "1989-11-24"
+   },
+   "digital_mundo": "1990-03-28",
+   "tmdb_leido": "2026-12-15"
   },
-  "68718": {
-   "letterboxd": "django-unchained",
-   "titulo_letterboxd": "Django Unchained",
-   "anio": 2012,
+  "1233413": {
+   "letterboxd": "sinners-2025",
+   "titulo_letterboxd": "Sinners",
+   "anio": 2025,
    "origenes": [
     {
      "tipo": "watchlist",
      "peso": 1
     }
    ],
-   "tmdb": 68718,
-   "imdb": "tt1853728",
+   "tmdb": 1233413,
+   "imdb": "tt31193180",
    "directores": [
-    "Quentin Tarantino"
+    "Ryan Coogler"
    ],
-   "titulo": "Django Unchained",
-   "justwatch": "tm41792",
-   "justwatch_url": "https://www.justwatch.com/es/pelicula/django-desencadenado",
-   "titulo_jw": "Django desencadenado",
-   "anio_jw": 2012,
-   "sinopsis_jw": "Dos años antes de estallar la Guerra Civil (1861-1865), Schultz, un cazarrecompensas alemán que le sigue la pista a unos asesinos, le promete al esclavo Django dejarlo en libertad si le ayuda a atraparlos. Terminado con éxito el trabajo, Django prefiere seguir al lado del alemán y ayudarle a capturar a los delincuentes más buscados del Sur. Se convierte así en un experto cazador de recompensas, pero su único objetivo es rescatar a su esposa Broomhilda, a la que perdió por culpa del tráfico de esclavos. La búsqueda llevará a Django y a Schultz hasta Calvin Candie, el malvado propietario de la plantación \"Candyland\". La presencia de ambos en los alrededores de la propiedad, despierta las sospechas de Stephen, el esclavo de confianza de Candie.",
-   "duracion_jw": 165,
-   "poster_jw": "https://images.justwatch.com/poster/14731762/s592/django-desencadenado.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/8709797/s1440/django-desencadenado.jpg",
-   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9",
+   "titulo": "Los pecadores",
+   "justwatch": "tm1461977",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/pecadores",
+   "titulo_jw": "Los pecadores",
+   "anio_jw": 2025,
+   "sinopsis_jw": "Con el objetivos de dejar atrás sus turbulentas vidas, dos hermanos gemelos (Jordan) regresan a su ciudad natal para comenzar de nuevo. Sin embargo, una vez allí descubrirán que un gran mal espera al acecho para recibirlos. \"Si sigues bailando con el diablo, terminará siguiéndote a casa\".",
+   "duracion_jw": 137,
+   "poster_jw": "https://images.justwatch.com/poster/327644800/s592/pecadores.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/330106035/s1440/pecadores.jpg",
+   "prime": null,
    "otras_plataformas": [
     {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV004804230000?irmp=1206980&irad=599309"
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/81957166"
+    },
+    {
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/81957166"
     }
    ],
    "alquiler_compra": [
@@ -195,7 +355,7 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.41e46ee6-9f58-4102-aca1-378049c64e4e"
     },
     {
      "plataforma": "Apple TV Store",
@@ -203,7 +363,14 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://tv.apple.com/es/movie/django-desencadenado/umc.cmc.1k5z2t463bta6u5dyvu9xsp4g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A615380426"
+     "url": "https://tv.apple.com/es/movie/los-pecadores/umc.cmc.tl0hc0j1vx7nrrz89gxzxsx9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1803920888"
+    },
+    {
+     "plataforma": "Filmin Plus",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://www.filmin.es/pelicula/los-pecadores"
     },
     {
      "plataforma": "Rakuten TV",
@@ -211,22 +378,50 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://www.rakuten.tv/es/movies/django-desencadenado"
+     "url": "https://www.rakuten.tv/es/movies/los-pecadores"
     }
    ],
    "cines_jw": false,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
-   "stremio": "https://web.stremio.com/#/detail/movie/tt1853728",
-   "poster": "https://images.justwatch.com/poster/14731762/s592/django-desencadenado.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/8709797/s1440/django-desencadenado.jpg",
-   "sinopsis": "Dos años antes de estallar la Guerra Civil (1861-1865), Schultz, un cazarrecompensas alemán que le sigue la pista a unos asesinos, le promete al esclavo Django dejarlo en libertad si le ayuda a atraparlos. Terminado con éxito el trabajo, Django prefiere seguir al lado del alemán y ayudarle a capturar a los delincuentes más buscados del Sur. Se convierte así en un experto cazador de recompensas, pero su único objetivo es rescatar a su esposa Broomhilda, a la que perdió por culpa del tráfico de esclavos. La búsqueda llevará a Django y a Schultz hasta Calvin Candie, el malvado propietario de la plantación \"Candyland\". La presencia de ambos en los alrededores de la propiedad, despierta las sospechas de Stephen, el esclavo de confianza de Candie.",
-   "duracion": 165,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt31193180",
+   "poster": "https://images.justwatch.com/poster/327644800/s592/pecadores.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/330106035/s1440/pecadores.jpg",
+   "sinopsis": "Tratando de dejar atrás sus problemáticas vidas, dos hermanos gemelos regresan a su pueblo natal para empezar de nuevo, solo para descubrir que un mal aún mayor les espera para darles la bienvenida.",
+   "duracion": 138,
    "donde": [
-    "prime",
     "digital"
-   ]
+   ],
+   "titulo_original": "Sinners",
+   "anio_tmdb": 2025,
+   "reparto": [
+    "Michael B. Jordan",
+    "Hailee Steinfeld",
+    "Miles Caton",
+    "Jack O'Connell",
+    "Wunmi Mosaku",
+    "Jayme Lawson",
+    "Omar Benson Miller",
+    "Delroy Lindo"
+   ],
+   "generos": [
+    "Terror",
+    "Acción",
+    "Suspense"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/zdClwqpYQXBSCGGDMdtvsuggwec.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+   "nota_tmdb": 7.525,
+   "votos_tmdb": 5747,
+   "estreno_es": {
+    "cines": "2025-04-16"
+   },
+   "digital_mundo": "2025-06-02",
+   "tmdb_leido": "2026-12-15"
   },
   "1878": {
    "letterboxd": "fear-and-loathing-in-las-vegas",
@@ -243,7 +438,7 @@
    "directores": [
     "Terry Gilliam"
    ],
-   "titulo": "Fear and Loathing in Las Vegas",
+   "titulo": "Miedo y asco en Las Vegas",
    "justwatch": "tm58976",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/miedo-y-asco-en-las-vegas",
    "titulo_jw": "Miedo y asco en Las Vegas",
@@ -267,53 +462,66 @@
    "donde": [
     "prime",
     "digital"
-   ]
+   ],
+   "titulo_original": "Fear and Loathing in Las Vegas",
+   "anio_tmdb": 1998,
+   "reparto": [
+    "Johnny Depp",
+    "Benicio del Toro",
+    "Tobey Maguire",
+    "Michael Lee Gogin",
+    "Larry Cedar",
+    "Brian Le Baron",
+    "Katherine Helmond",
+    "Michael Warwick"
+   ],
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Comedia"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/yYoH7nCw1UXdpqZDXPoL8IsUK2y.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/hUzs26surgYxbHATjyDIyWat6ZL.jpg",
+   "nota_tmdb": 7.195,
+   "votos_tmdb": 5313,
+   "estreno_es": {
+    "cines": "1999-04-23"
+   },
+   "digital_mundo": "1999-06-01",
+   "tmdb_leido": "2026-12-15"
   },
-  "769": {
-   "letterboxd": "goodfellas",
-   "titulo_letterboxd": "GoodFellas",
-   "anio": 1990,
+  "5971": {
+   "letterboxd": "were-no-angels-1989",
+   "titulo_letterboxd": "We're No Angels",
+   "anio": 1989,
    "origenes": [
     {
      "tipo": "watchlist",
      "peso": 1
     }
    ],
-   "tmdb": 769,
-   "imdb": "tt0099685",
+   "tmdb": 5971,
+   "imdb": "tt0098625",
    "directores": [
-    "Martin Scorsese"
+    "Neil Jordan"
    ],
-   "titulo": "GoodFellas",
-   "justwatch": "tm155787",
-   "justwatch_url": "https://www.justwatch.com/es/pelicula/uno-de-los-nuestros",
-   "titulo_jw": "Uno de los nuestros",
-   "anio_jw": 1990,
-   "sinopsis_jw": "Henry, un niño de trece años de Brooklyn, vive fascinado con el mundo de los gángsters. Su sueño se hace realidad cuando entra a formar parte de la familia Pauline, dueña absoluta de la zona, que lo educan como un miembro más de la banda convirtiéndole en un destacado mafioso.",
-   "duracion_jw": 145,
-   "poster_jw": "https://images.justwatch.com/poster/237940076/s592/uno-de-los-nuestros.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/8712029/s1440/uno-de-los-nuestros.jpg",
+   "titulo": "Nunca fuimos ángeles",
+   "justwatch": "tm140065",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/were-no-angels",
+   "titulo_jw": "Nunca fuimos ángeles",
+   "anio_jw": 1989,
+   "sinopsis_jw": "En una prisión norteamericana, cerca de la frontera con Canadá, un peligroso criminal está a punto de ser ejecutado. Sin embargo, unos minutos antes, logra escapar con otros dos reos. Rápidamente se organiza su búsqueda, pero sus dos compañeros consiguen llegar a una pequeña ciudad fronteriza, donde son confudidos con una pareja de sacerdotes de Arizona y recibidos con los brazos abiertos por la comunidad religiosa local.",
+   "duracion_jw": 106,
+   "poster_jw": "https://images.justwatch.com/poster/137256389/s592/were-no-angels.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/9767281/s1440/were-no-angels.jpg",
    "prime": null,
    "otras_plataformas": [
     {
-     "plataforma": "Filmin",
-     "url": "https://www.filmin.es/pelicula/uno-de-los-nuestros"
-    },
-    {
-     "plataforma": "HBO Max",
-     "url": "https://play.hbomax.com/show/27d940f6-a526-4f2b-b2ed-277defe8c818?utm_source=universal_search"
-    },
-    {
-     "plataforma": "HBO Max Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22b54975-4ebc-89e2-1119-043fa3406660"
-    },
-    {
-     "plataforma": "Movistar Plus+",
-     "url": "https://wl.movistarplus.es/ficha/?id=124170&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-    },
-    {
-     "plataforma": "Movistar Plus+ Ficción Total",
-     "url": "https://wl.movistarplus.es/ficha/?id=124170&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV002925470000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -323,7 +531,7 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22b54975-4ebc-89e2-1119-043fa3406660"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ea9f71e-35cd-a580-e006-1e854d862e56"
     },
     {
      "plataforma": "Apple TV Store",
@@ -331,7 +539,7 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://tv.apple.com/es/movie/uno-de-los-nuestros/umc.cmc.77gvldp7rsv3dl2s6iec16srm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A275463151"
+     "url": "https://tv.apple.com/es/movie/nunca-fuimos-angeles/umc.cmc.3jyi12ue2b2q7fk1gaf68d0r0?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A421601597"
     },
     {
      "plataforma": "Rakuten TV",
@@ -339,87 +547,47 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://www.rakuten.tv/es/movies/uno-de-los-nuestros"
+     "url": "https://www.rakuten.tv/es/movies/nunca-fuimos-angeles-1989"
     }
    ],
    "cines_jw": false,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
-   "stremio": "https://web.stremio.com/#/detail/movie/tt0099685",
-   "poster": "https://images.justwatch.com/poster/237940076/s592/uno-de-los-nuestros.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/8712029/s1440/uno-de-los-nuestros.jpg",
-   "sinopsis": "Henry, un niño de trece años de Brooklyn, vive fascinado con el mundo de los gángsters. Su sueño se hace realidad cuando entra a formar parte de la familia Pauline, dueña absoluta de la zona, que lo educan como un miembro más de la banda convirtiéndole en un destacado mafioso.",
-   "duracion": 145,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0098625",
+   "poster": "https://images.justwatch.com/poster/137256389/s592/were-no-angels.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/9767281/s1440/were-no-angels.jpg",
+   "sinopsis": "En una prisión norteamericana, cerca de la frontera con Canadá, un peligroso criminal está a punto de ser ejecutado. Sin embargo, unos minutos antes, logra escapar con otros dos reos. Rápidamente se organiza su búsqueda, pero sus dos compañeros consiguen llegar a una pequeña ciudad fronteriza, donde son confudidos con una pareja de sacerdotes de Arizona y recibidos con los brazos abiertos por la comunidad religiosa local.",
+   "duracion": 106,
    "donde": [
     "digital"
-   ]
-  },
-  "14537": {
-   "letterboxd": "harakiri",
-   "titulo_letterboxd": "Harakiri",
-   "anio": 1962,
-   "origenes": [
-    {
-     "tipo": "watchlist",
-     "peso": 1
-    }
    ],
-   "tmdb": 14537,
-   "imdb": "tt0056058",
-   "directores": [
-    "Masaki Kobayashi"
+   "titulo_original": "We're No Angels",
+   "anio_tmdb": 1989,
+   "reparto": [
+    "Robert De Niro",
+    "Sean Penn",
+    "Demi Moore",
+    "Hoyt Axton",
+    "Bruno Kirby",
+    "Ray McAnally",
+    "James Russo",
+    "Wallace Shawn"
    ],
-   "titulo": "Harakiri",
-   "justwatch": "tm10087",
-   "justwatch_url": "https://www.justwatch.com/es/pelicula/harakiri",
-   "titulo_jw": "Harakiri",
-   "anio_jw": 1962,
-   "sinopsis_jw": "Un samurái pide permiso para practicarse el Seppuku (o Harakiri), ceremonia durante la cual se quitará la vida abriéndose el estómago al tiempo que otro samurái lo decapitará. Solicita también poder contar la historia que le ha llevado a tomar tan trágica decisión.",
-   "duracion_jw": 135,
-   "poster_jw": null,
-   "fondo_jw": null,
-   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f75dc995-6a26-49c9-aac4-ab2f04ffbd17",
-   "otras_plataformas": [
-    {
-     "plataforma": "Acontra Plus",
-     "url": "https://ver.acontraplus.com/content/Drama/harakiri"
-    },
-    {
-     "plataforma": "Filmin",
-     "url": "https://www.filmin.es/pelicula/harakiri"
-    }
+   "generos": [
+    "Comedia",
+    "Crimen"
    ],
-   "alquiler_compra": [
-    {
-     "plataforma": "Acontra Plus",
-     "tipos": [
-      "alquiler"
-     ],
-     "url": "https://ver.acontraplus.com/content/Drama/harakiri"
-    },
-    {
-     "plataforma": "Amazon Video",
-     "tipos": [
-      "alquiler",
-      "compra"
-     ],
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f75dc995-6a26-49c9-aac4-ab2f04ffbd17"
-    }
+   "paises": [
+    "US"
    ],
-   "cines_jw": false,
-   "en_cines": false,
-   "proximamente_cines": null,
-   "copia_digital": true,
-   "stremio": "https://web.stremio.com/#/detail/movie/tt0056058",
-   "poster": null,
-   "fondo": null,
-   "sinopsis": "Un samurái pide permiso para practicarse el Seppuku (o Harakiri), ceremonia durante la cual se quitará la vida abriéndose el estómago al tiempo que otro samurái lo decapitará. Solicita también poder contar la historia que le ha llevado a tomar tan trágica decisión.",
-   "duracion": 135,
-   "donde": [
-    "prime",
-    "digital"
-   ]
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/3ckhkPRqMKblgtq5xhKKL6Yikbk.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/tWEz8BNLThtkbyXLIgHxilViHLK.jpg",
+   "nota_tmdb": 6.168,
+   "votos_tmdb": 578,
+   "estreno_es": {},
+   "digital_mundo": "1989-06-02",
+   "tmdb_leido": "2026-12-15"
   },
   "161": {
    "letterboxd": "oceans-eleven-2001",
@@ -436,7 +604,7 @@
    "directores": [
     "Steven Soderbergh"
    ],
-   "titulo": "Ocean's Eleven",
+   "titulo": "Ocean's Eleven. Hagan juego",
    "justwatch": "tm38774",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/oceans-eleven-hagan-juego",
    "titulo_jw": "Ocean's Eleven. Hagan juego",
@@ -493,7 +661,35 @@
    "duracion": 116,
    "donde": [
     "digital"
-   ]
+   ],
+   "titulo_original": "Ocean's Eleven",
+   "anio_tmdb": 2001,
+   "reparto": [
+    "George Clooney",
+    "Brad Pitt",
+    "Andy Garcia",
+    "Matt Damon",
+    "Julia Roberts",
+    "Casey Affleck",
+    "Scott Caan",
+    "Don Cheadle"
+   ],
+   "generos": [
+    "Suspense",
+    "Crimen"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/rDWIeM3bOOxh0uP9wd9baGOtx2p.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ncoqdHs1poUaBqyKic9YI8ai7MP.jpg",
+   "nota_tmdb": 7.471,
+   "votos_tmdb": 13242,
+   "estreno_es": {
+    "cines": "2002-01-18"
+   },
+   "digital_mundo": "2002-07-17",
+   "tmdb_leido": "2026-12-15"
   },
   "872585": {
    "letterboxd": "oppenheimer-2023",
@@ -566,7 +762,37 @@
    "duracion": 181,
    "donde": [
     "digital"
-   ]
+   ],
+   "titulo_original": "Oppenheimer",
+   "anio_tmdb": 2023,
+   "reparto": [
+    "Cillian Murphy",
+    "Emily Blunt",
+    "Matt Damon",
+    "Robert Downey Jr.",
+    "Florence Pugh",
+    "Josh Hartnett",
+    "Casey Affleck",
+    "Rami Malek"
+   ],
+   "generos": [
+    "Drama",
+    "Historia",
+    "Bélica"
+   ],
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/mJRUREPjTqqMEKwEiM2sdmIGngz.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
+   "nota_tmdb": 8.023,
+   "votos_tmdb": 13154,
+   "estreno_es": {
+    "cines": "2023-07-20"
+   },
+   "digital_mundo": "2023-11-21",
+   "tmdb_leido": "2026-12-15"
   },
   "807": {
    "letterboxd": "se7en",
@@ -583,7 +809,7 @@
    "directores": [
     "David Fincher"
    ],
-   "titulo": "Se7en",
+   "titulo": "Seven",
    "justwatch": "tm15897",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/seven",
    "titulo_jw": "Seven",
@@ -641,88 +867,36 @@
    "donde": [
     "prime",
     "digital"
-   ]
-  },
-  "1233413": {
-   "letterboxd": "sinners-2025",
-   "titulo_letterboxd": "Sinners",
-   "anio": 2025,
-   "origenes": [
-    {
-     "tipo": "watchlist",
-     "peso": 1
-    }
    ],
-   "tmdb": 1233413,
-   "imdb": "tt31193180",
-   "directores": [
-    "Ryan Coogler"
+   "titulo_original": "Se7en",
+   "anio_tmdb": 1995,
+   "reparto": [
+    "Morgan Freeman",
+    "Brad Pitt",
+    "Gwyneth Paltrow",
+    "John Cassini",
+    "Peter Crombie",
+    "Reg E. Cathey",
+    "R. Lee Ermey",
+    "Daniel Zacapa"
    ],
-   "titulo": "Sinners",
-   "justwatch": "tm1461977",
-   "justwatch_url": "https://www.justwatch.com/es/pelicula/pecadores",
-   "titulo_jw": "Los pecadores",
-   "anio_jw": 2025,
-   "sinopsis_jw": "Con el objetivos de dejar atrás sus turbulentas vidas, dos hermanos gemelos (Jordan) regresan a su ciudad natal para comenzar de nuevo. Sin embargo, una vez allí descubrirán que un gran mal espera al acecho para recibirlos. \"Si sigues bailando con el diablo, terminará siguiéndote a casa\".",
-   "duracion_jw": 137,
-   "poster_jw": "https://images.justwatch.com/poster/327644800/s592/pecadores.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/330106035/s1440/pecadores.jpg",
-   "prime": null,
-   "otras_plataformas": [
-    {
-     "plataforma": "Netflix",
-     "url": "https://www.netflix.com/title/81957166"
-    },
-    {
-     "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81957166"
-    }
+   "generos": [
+    "Crimen",
+    "Misterio",
+    "Suspense"
    ],
-   "alquiler_compra": [
-    {
-     "plataforma": "Amazon Video",
-     "tipos": [
-      "alquiler",
-      "compra"
-     ],
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.41e46ee6-9f58-4102-aca1-378049c64e4e"
-    },
-    {
-     "plataforma": "Apple TV Store",
-     "tipos": [
-      "alquiler",
-      "compra"
-     ],
-     "url": "https://tv.apple.com/es/movie/los-pecadores/umc.cmc.tl0hc0j1vx7nrrz89gxzxsx9?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1803920888"
-    },
-    {
-     "plataforma": "Filmin Plus",
-     "tipos": [
-      "alquiler"
-     ],
-     "url": "https://www.filmin.es/pelicula/los-pecadores"
-    },
-    {
-     "plataforma": "Rakuten TV",
-     "tipos": [
-      "alquiler",
-      "compra"
-     ],
-     "url": "https://www.rakuten.tv/es/movies/los-pecadores"
-    }
+   "paises": [
+    "US"
    ],
-   "cines_jw": false,
-   "en_cines": false,
-   "proximamente_cines": null,
-   "copia_digital": true,
-   "stremio": "https://web.stremio.com/#/detail/movie/tt31193180",
-   "poster": "https://images.justwatch.com/poster/327644800/s592/pecadores.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/330106035/s1440/pecadores.jpg",
-   "sinopsis": "Con el objetivos de dejar atrás sus turbulentas vidas, dos hermanos gemelos (Jordan) regresan a su ciudad natal para comenzar de nuevo. Sin embargo, una vez allí descubrirán que un gran mal espera al acecho para recibirlos. \"Si sigues bailando con el diablo, terminará siguiéndote a casa\".",
-   "duracion": 137,
-   "donde": [
-    "digital"
-   ]
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/uVPcVz4b2hnSGrXYLdIGRXwcivs.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+   "nota_tmdb": 8.383,
+   "votos_tmdb": 24446,
+   "estreno_es": {
+    "cines": "1996-01-11"
+   },
+   "digital_mundo": "1996-03-26",
+   "tmdb_leido": "2026-12-15"
   },
   "103": {
    "letterboxd": "taxi-driver",
@@ -789,40 +963,84 @@
    "poster": "https://images.justwatch.com/poster/326288956/s592/taxi-driver.jpg",
    "fondo": "https://images.justwatch.com/backdrop/320564530/s1440/taxi-driver.jpg",
    "sinopsis": "Para sobrellevar el insomnio crónico que sufre después de su regreso de Vietnam, Travis decide trabajar como taxista nocturno. Como individuo tiene poco contacto con la gente, pero observa la violencia y desolación en la que se hunde la ciudad de Nueva York. Travis anota en su diario todas sus impresiones, hasta que un día decide pasar a la acción.",
-   "duracion": 114,
+   "duracion": 113,
    "donde": [
     "digital"
-   ]
+   ],
+   "titulo_original": "Taxi Driver",
+   "anio_tmdb": 1976,
+   "reparto": [
+    "Robert De Niro",
+    "Jodie Foster",
+    "Cybill Shepherd",
+    "Harvey Keitel",
+    "Peter Boyle",
+    "Leonard Harris",
+    "Albert Brooks",
+    "Diahnne Abbott"
+   ],
+   "generos": [
+    "Crimen",
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/9G26DnAeMbA4sp58Gi0Vze6eQv4.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+   "nota_tmdb": 8.114,
+   "votos_tmdb": 14155,
+   "estreno_es": {
+    "cines": "1977-03-10"
+   },
+   "digital_mundo": "1996-01-01",
+   "tmdb_leido": "2026-12-15"
   },
-  "5971": {
-   "letterboxd": "were-no-angels-1989",
-   "titulo_letterboxd": "We're No Angels",
-   "anio": 1989,
+  "769": {
+   "letterboxd": "goodfellas",
+   "titulo_letterboxd": "GoodFellas",
+   "anio": 1990,
    "origenes": [
     {
      "tipo": "watchlist",
      "peso": 1
     }
    ],
-   "tmdb": 5971,
-   "imdb": "tt0098625",
+   "tmdb": 769,
+   "imdb": "tt0099685",
    "directores": [
-    "Neil Jordan"
+    "Martin Scorsese"
    ],
-   "titulo": "We're No Angels",
-   "justwatch": "tm140065",
-   "justwatch_url": "https://www.justwatch.com/es/pelicula/were-no-angels",
-   "titulo_jw": "Nunca fuimos ángeles",
-   "anio_jw": 1989,
-   "sinopsis_jw": "En una prisión norteamericana, cerca de la frontera con Canadá, un peligroso criminal está a punto de ser ejecutado. Sin embargo, unos minutos antes, logra escapar con otros dos reos. Rápidamente se organiza su búsqueda, pero sus dos compañeros consiguen llegar a una pequeña ciudad fronteriza, donde son confudidos con una pareja de sacerdotes de Arizona y recibidos con los brazos abiertos por la comunidad religiosa local.",
-   "duracion_jw": 106,
-   "poster_jw": "https://images.justwatch.com/poster/137256389/s592/were-no-angels.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/9767281/s1440/were-no-angels.jpg",
+   "titulo": "Uno de los nuestros",
+   "justwatch": "tm155787",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/uno-de-los-nuestros",
+   "titulo_jw": "Uno de los nuestros",
+   "anio_jw": 1990,
+   "sinopsis_jw": "Henry, un niño de trece años de Brooklyn, vive fascinado con el mundo de los gángsters. Su sueño se hace realidad cuando entra a formar parte de la familia Pauline, dueña absoluta de la zona, que lo educan como un miembro más de la banda convirtiéndole en un destacado mafioso.",
+   "duracion_jw": 145,
+   "poster_jw": "https://images.justwatch.com/poster/237940076/s592/uno-de-los-nuestros.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8712029/s1440/uno-de-los-nuestros.jpg",
    "prime": null,
    "otras_plataformas": [
     {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV002925470000?irmp=1206980&irad=599309"
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/uno-de-los-nuestros"
+    },
+    {
+     "plataforma": "HBO Max",
+     "url": "https://play.hbomax.com/show/27d940f6-a526-4f2b-b2ed-277defe8c818?utm_source=universal_search"
+    },
+    {
+     "plataforma": "HBO Max Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22b54975-4ebc-89e2-1119-043fa3406660"
+    },
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=124170&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=124170&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     }
    ],
    "alquiler_compra": [
@@ -832,7 +1050,7 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0ea9f71e-35cd-a580-e006-1e854d862e56"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22b54975-4ebc-89e2-1119-043fa3406660"
     },
     {
      "plataforma": "Apple TV Store",
@@ -840,7 +1058,7 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://tv.apple.com/es/movie/nunca-fuimos-angeles/umc.cmc.3jyi12ue2b2q7fk1gaf68d0r0?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A421601597"
+     "url": "https://tv.apple.com/es/movie/uno-de-los-nuestros/umc.cmc.77gvldp7rsv3dl2s6iec16srm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A275463151"
     },
     {
      "plataforma": "Rakuten TV",
@@ -848,29 +1066,57 @@
       "alquiler",
       "compra"
      ],
-     "url": "https://www.rakuten.tv/es/movies/nunca-fuimos-angeles-1989"
+     "url": "https://www.rakuten.tv/es/movies/uno-de-los-nuestros"
     }
    ],
    "cines_jw": false,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
-   "stremio": "https://web.stremio.com/#/detail/movie/tt0098625",
-   "poster": "https://images.justwatch.com/poster/137256389/s592/were-no-angels.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/9767281/s1440/were-no-angels.jpg",
-   "sinopsis": "En una prisión norteamericana, cerca de la frontera con Canadá, un peligroso criminal está a punto de ser ejecutado. Sin embargo, unos minutos antes, logra escapar con otros dos reos. Rápidamente se organiza su búsqueda, pero sus dos compañeros consiguen llegar a una pequeña ciudad fronteriza, donde son confudidos con una pareja de sacerdotes de Arizona y recibidos con los brazos abiertos por la comunidad religiosa local.",
-   "duracion": 106,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0099685",
+   "poster": "https://images.justwatch.com/poster/237940076/s592/uno-de-los-nuestros.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8712029/s1440/uno-de-los-nuestros.jpg",
+   "sinopsis": "Henry, un niño de trece años de Brooklyn, vive fascinado con el mundo de los gángsters. Su sueño se hace realidad cuando entra a formar parte de la familia Pauline, dueña absoluta de la zona, que lo educan como un miembro más de la banda convirtiéndole en un destacado mafioso.",
+   "duracion": 146,
    "donde": [
     "digital"
-   ]
+   ],
+   "titulo_original": "GoodFellas",
+   "anio_tmdb": 1990,
+   "reparto": [
+    "Robert De Niro",
+    "Ray Liotta",
+    "Joe Pesci",
+    "Lorraine Bracco",
+    "Paul Sorvino",
+    "Frank Sivero",
+    "Tony Darrow",
+    "Mike Starr"
+   ],
+   "generos": [
+    "Drama",
+    "Crimen"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/3Yy0zBO9AlyAZH1cTI8Ko2ouCi.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+   "nota_tmdb": 8.451,
+   "votos_tmdb": 15176,
+   "estreno_es": {
+    "cines": "1990-10-19"
+   },
+   "digital_mundo": "1999-01-27",
+   "tmdb_leido": "2026-12-15"
   }
  },
  "resumen": {
-  "seguidas": 12,
+  "seguidas": 11,
   "en_cines": 0,
-  "en_prime": 5,
-  "copia_digital": 12,
-  "descartadas": 0
+  "en_prime": 4,
+  "copia_digital": 11,
+  "descartadas": 1
  },
- "actualizado": "2026-12-15T20:02:43+00:00"
+ "actualizado": "2026-12-15T20:08:44+00:00"
 }
