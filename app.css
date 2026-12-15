@@ -170,3 +170,24 @@ main{padding:calc(var(--arriba) + 16px) 0 calc(var(--pestanas) + var(--abajo) + 
 .mes>div{display:flex}
 .leyenda{font-size:11px;color:var(--tenue);padding:8px 16px 0;text-align:right}
 .apartado{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--suave);margin:10px 4px 0}
+/* Tu nota */
+.estrellas{display:inline-flex;gap:2px;font-size:18px;line-height:1;color:#3a414b;vertical-align:middle}
+.estrella{position:relative;display:inline-block}
+.estrella .llena{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:var(--texto)}
+.estrellas.grandes{font-size:44px;gap:6px}
+.selector{display:flex;justify-content:center;padding:18px 0 6px;cursor:pointer;user-select:none;-webkit-user-select:none}
+.valorar .valor{text-align:center;color:var(--suave);font-size:14px;min-height:20px}
+.nota-fila{display:flex;align-items:center;gap:10px}
+.nota-fila b{font-size:18px}
+.acciones{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.acciones .secundario{flex:1;padding:0 12px;min-width:96px}
+.principal:disabled{opacity:.35}
+.buscar button{white-space:nowrap}
+.mis-notas{list-style:none;margin:12px 0 0;padding:0}
+.mis-notas li{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--linea)}
+.mis-notas li:first-child{border-top:0}
+.mis-notas li button{flex:1;text-align:left;min-width:0}
+.mis-notas b{display:block;font-size:14.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mis-notas small{color:var(--tenue);font-size:12px}
+.mis-notas li>span:last-child{font-size:13px;color:var(--suave);width:26px;text-align:right}
+.mis-notas .estrellas{font-size:14px}

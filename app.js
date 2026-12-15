@@ -26,6 +26,7 @@ const coma = n => String(n).replace(".", ",");
 // ---------- Estado ----------
 const E = { pelis: [], porId: new Map(), critico: {}, tab: "hoy", fichaId: null,
   vistasLocal: new Set(ls.get("vistas", [])),
+  notas: ls.get("notas", {}),
   todas: { q: "", pagina: 0, f: { veredicto: [], donde: [], genero: [], duracion: [], nota: [], anio: [] } },
   agenda: { mes: HOY.slice(0, 7), dia: HOY } };
 
@@ -348,7 +349,7 @@ function pintarTodas() {
   $("#vista").innerHTML = `
     <header class="cabecera"><h1>Todas</h1></header>
     <div class="buscar"><input id="q" type="search" placeholder="Título o director" value="${esc(q)}" autocomplete="off" autocorrect="off" enterkeyhint="search">
-      <button id="abrir-filtros" class="${nFiltros() ? "activo" : ""}">Filtros${nFiltros() ? " · " + nFiltros() : ""}</button></div>
+      <button id="abrir-filtros" class="${nFiltros() ? "activo" : ""}">Filtros${nFiltros() ? " · " + nFiltros() : ""}</button><button id="mis-notas">Mis notas</button></div>
     <div id="resultado"></div>`;
   pintarRejilla();
   let t;
@@ -448,6 +449,7 @@ function abrirFicha(id) {
         ${u ? `<a class="principal" href="${esc(u)}" target="_blank" rel="noopener">${esc(CANAL[f.canal].boton)}</a>` : `<p class="aviso">Todavía no está en cines ni en tus plataformas.</p>`}
         <button class="secundario${visto ? " marcada" : ""}" data-vista="${f.id}" ${f.vistaLb ? "disabled" : ""}>${f.vistaLb ? "Vista en Letterboxd" : visto ? "Vista · deshacer" : "Ya la he visto"}</button>
       </div>
+      ${visto ? bloqueNota(f) : ""}
       ${sc.length ? `<div class="bloque"><h2>Lo que dijo SensaCine</h2>${sc.map(({ p, vid }) => `
         <p>${esc(p.opinion)}</p>${p.cita ? `<p class="cita">«${esc(p.cita)}»</p>` : ""}
         <p style="margin-top:6px"><a class="etiqueta" href="${esc(https(vid.url))}" target="_blank" rel="noopener">Ver el vídeo · ${esc(fechaCorta(vid.fecha))}</a></p>`).join("")}</div>` : ""}
@@ -465,6 +467,7 @@ function abrirFicha(id) {
     </div>`);
 }
 function origen(o) {
+  if (o.tipo === "watchlist" && o.fuente === "manual") return "En tu watchlist (añadida a mano)" + (o.nota ? " · " + o.nota : "");
   if (o.tipo === "watchlist") return "En tu watchlist de Letterboxd";
   if (o.tipo === "critico") return `SensaCine habló de ella${o.fecha ? " el " + fechaLarga(o.fecha) : ""}${o.tono ? " · tono " + o.tono : ""}`;
   return [o.fuente, o.detalle].filter(Boolean).join(" · ");
@@ -493,6 +496,95 @@ function abrirFiltros() {
   };
 }
 
+// ---------- Tu nota (solo en este móvil) ----------
+function estrellas(n, cls = "") {
+  return `<span class="estrellas ${cls}" aria-label="${coma(n)} de 5">${[1, 2, 3, 4, 5].map(i =>
+    `<span class="estrella"><span class="llena" style="width:${Math.max(0, Math.min(1, n - i + 1)) * 100}%">★</span>★</span>`).join("")}</span>`;
+}
+function bloqueNota(f) {
+  const n = E.notas[f.id];
+  return `<div class="bloque tu-nota"><h2>Tu nota</h2>${n
+    ? `<div class="nota-fila">${estrellas(n.nota)}<b>${coma(n.nota)}</b></div>
+       <div class="acciones"><button class="secundario" data-valorar="${f.id}">Cambiar nota</button><button class="secundario" data-quitar-nota="${f.id}">Quitar nota</button></div>`
+    : `<p class="aviso" style="text-align:left">Vista, sin nota.</p><div class="acciones"><button class="secundario" data-valorar="${f.id}">Poner nota</button></div>`}</div>`;
+}
+function refrescarFicha(id) {
+  const y = $("#ficha").scrollTop;
+  abrirFicha(id); $("#ficha").classList.add("abierta"); $("#ficha").scrollTop = y;
+  ({ hoy: pintarHoy, agenda: pintarAgenda, todas: pintarRejilla })[E.tab]();
+}
+function abrirValorar(id) {
+  const f = E.porId.get(id);
+  let valor = E.notas[id]?.nota || 0;
+  const el = $("#filtros");
+  abrirHoja(el, `<div class="filtros-cuerpo valorar"><h1>¿Qué te ha parecido?</h1><p class="aviso" style="text-align:left">${esc(f.titulo)}</p>
+    <div class="selector" role="slider" aria-valuemin="0.5" aria-valuemax="5">${estrellas(valor, "grandes")}</div>
+    <p class="valor">${valor ? coma(valor) + " de 5" : "Toca las estrellas (medias en la mitad izquierda)"}</p>
+    <div class="filtros-pie"><button class="secundario" data-ahora-no>Ahora no</button><button class="principal" data-guardar ${valor ? "" : "disabled"}>Guardar nota</button></div></div>`);
+  const pinta = () => {
+    $(".selector", el).innerHTML = estrellas(valor, "grandes");
+    $(".valor", el).textContent = coma(valor) + " de 5";
+    $("[data-guardar]", el).disabled = !valor;
+  };
+  el.onclick = e => {
+    const st = e.target.closest(".selector .estrella");
+    if (st) {
+      const i = [...st.parentNode.children].indexOf(st);
+      const r = st.getBoundingClientRect();
+      valor = i + (e.clientX - r.left < r.width / 2 ? 0.5 : 1);
+      return pinta();
+    }
+    const b = e.target.closest("button"); if (!b) return;
+    if ("ahoraNo" in b.dataset) return cerrarHoja(el);
+    if ("guardar" in b.dataset && valor) {
+      E.notas[id] = { nota: valor, fecha: ymd(new Date()), titulo: f.titulo, original: f.original || null, anio: f.anio || null,
+        imdb: f.s.imdb || null, tmdb: f.s.tmdb || Number(id) || null, letterboxd: f.lb?.url || (f.s.letterboxd ? `https://letterboxd.com/film/${f.s.letterboxd}/` : `https://letterboxd.com/tmdb/${f.s.tmdb || id}/`) };
+      ls.set("notas", E.notas);
+      cerrarHoja(el);
+      if (E.fichaId === id) refrescarFicha(id);
+    }
+  };
+}
+
+// Mis notas: para pasarlas a Letterboxd a mano.
+function notasLista() {
+  return Object.entries(E.notas).map(([id, n]) => ({ id, ...n, titulo: E.porId.get(id)?.titulo || n.titulo }))
+    .sort((a, b) => (b.fecha || "").localeCompare(a.fecha || ""));
+}
+const notasTexto = () => notasLista().map(n => `${n.titulo}${n.anio ? ` (${n.anio})` : ""} — ${coma(n.nota)}/5${n.fecha ? ` — vista el ${fechaLarga(n.fecha)}` : ""}`).join("\n");
+const notasJSON = () => JSON.stringify(notasLista().map(n => ({ titulo: n.titulo, titulo_original: n.original || null, anio: n.anio || null, nota: n.nota,
+  fecha: n.fecha || null, imdb: n.imdb || null, tmdb: n.tmdb || null, letterboxd: n.letterboxd || null })), null, 2);
+async function copiar(t) {
+  try { await navigator.clipboard.writeText(t); return true; } catch {}
+  const a = document.createElement("textarea"); a.value = t; a.setAttribute("readonly", ""); a.style.position = "fixed"; a.style.opacity = "0";
+  document.body.appendChild(a); a.select(); const ok = document.execCommand("copy"); a.remove(); return ok;
+}
+function abrirMisNotas() {
+  const l = notasLista();
+  const el = $("#filtros");
+  abrirHoja(el, `<div class="filtros-cuerpo"><h1>Mis notas</h1><p class="aviso" style="text-align:left">Guardadas solo en este móvil. Pásalas a Letterboxd a mano.</p>
+    ${l.length ? `<ul class="mis-notas">${l.map(n => `<li><button data-ficha-nota="${n.id}"><b>${esc(n.titulo)}</b><small>${n.anio || ""}${n.fecha ? " · " + esc(fechaCorta(n.fecha)) : ""}</small></button>${estrellas(n.nota)}<span>${coma(n.nota)}</span></li>`).join("")}</ul>
+      <div class="acciones"><button class="secundario" data-copiar>Copiar texto</button><button class="secundario" data-compartir>Compartir</button><button class="secundario" data-descargar>Descargar JSON</button></div>
+      <p class="aviso" id="hecho"></p>`
+    : `<p class="vacio">Aún no has puesto ninguna nota. Marca una película como vista y valórala.</p>`}</div>`);
+  const aviso = t => { const p = $("#hecho", el); if (p) p.textContent = t; };
+  el.onclick = async e => {
+    const b = e.target.closest("button"); if (!b) return;
+    if (b.dataset.fichaNota) { cerrarHoja(el); if (E.porId.has(b.dataset.fichaNota)) abrirFicha(b.dataset.fichaNota); return; }
+    if ("copiar" in b.dataset) aviso(await copiar(notasTexto()) ? "Texto copiado." : "No se pudo copiar.");
+    if ("compartir" in b.dataset) {
+      if (navigator.share) { try { await navigator.share({ title: "Mis notas de cine", text: notasTexto() }); } catch {} }
+      else aviso(await copiar(notasTexto()) ? "Este navegador no comparte: texto copiado." : "No se pudo compartir.");
+    }
+    if ("descargar" in b.dataset) {
+      const url = URL.createObjectURL(new Blob([notasJSON()], { type: "application/json" }));
+      const a = document.createElement("a"); a.href = url; a.download = `mis-notas-cine-${HOY}.json`;
+      document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 5000);
+      aviso("JSON descargado.");
+    }
+  };
+}
+
 // ---------- Navegación y eventos ----------
 function ir(tab) {
   E.tab = tab;
@@ -512,12 +604,16 @@ document.addEventListener("click", e => {
   if ("cerrar" in b.dataset) return cerrarHoja(b.closest(".hoja"));
   if (b.dataset.vista) {
     const id = b.dataset.vista;
-    E.vistasLocal.has(id) ? E.vistasLocal.delete(id) : E.vistasLocal.add(id);
+    const marcar = !E.vistasLocal.has(id);
+    marcar ? E.vistasLocal.add(id) : E.vistasLocal.delete(id);
     ls.set("vistas", [...E.vistasLocal]);
-    abrirFicha(id); $("#ficha").classList.add("abierta");
-    ({ hoy: pintarHoy, agenda: pintarAgenda, todas: pintarRejilla })[E.tab]();
+    refrescarFicha(id);
+    if (marcar) abrirValorar(id);
     return;
   }
+  if (b.dataset.valorar) return abrirValorar(b.dataset.valorar);
+  if (b.dataset.quitarNota) { delete E.notas[b.dataset.quitarNota]; ls.set("notas", E.notas); return refrescarFicha(b.dataset.quitarNota); }
+  if (b.id === "mis-notas") return abrirMisNotas();
   if (b.dataset.dia) { E.agenda.dia = b.dataset.dia; return pintarAgenda(); }
   if (b.dataset.mes) {
     const [y, m] = E.agenda.mes.split("-").map(Number);
