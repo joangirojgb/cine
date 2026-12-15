@@ -8658,5 +8658,15 @@
   "listas": 4,
   "peliculas": 280
  },
- "actualizado": "2026-12-15T20:25:42+00:00"
+ "actualizado": "2026-12-15T20:28:27+00:00",
+ "errores": {
+  "premio:Goya 2026": {
+   "veces": 1,
+   "ultimo": "429 en https://en.wikipedia.org/w/api.php?action=parse&page=40th+Goya+Awards&prop=wikitext&format=json&formatversion=2&redirects=1"
+  },
+  "premio:Goya 2025": {
+   "veces": 1,
+   "ultimo": "429 en https://en.wikipedia.org/w/api.php?action=parse&page=39th+Goya+Awards&prop=wikitext&format=json&formatversion=2&redirects=1"
+  }
+ }
 }
