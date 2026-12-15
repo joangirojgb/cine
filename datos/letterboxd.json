@@ -1494,7 +1494,7 @@
    "nota": null,
    "fecha": "2026-03-13",
    "en_watchlist": false,
-   "serie": true,
+   "serie": false,
    "directores": [
     "Nate Cash"
    ],
@@ -2721,5 +2721,5 @@
   "watchlist": 12,
   "media": 3.57
  },
- "actualizado": "2026-12-15T19:46:57+00:00"
+ "actualizado": "2026-12-15T19:47:31+00:00"
 }
