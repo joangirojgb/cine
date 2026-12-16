@@ -313,7 +313,7 @@
    "titulo_jw": "28 años después: El templo de los huesos",
    "anio_jw": 2026,
    "sinopsis_jw": "El Dr. Kelson (Ralph Fiennes) se ve envuelto en una nueva y sorprendente relación, cuyas consecuencias podrían cambiar el mundo tal y como se conoce. Por otra parte, el encuentro de Spike (Alfie Williams) con el Gran Lord Jimmy Crystal (Jack O'Connell) se convierte en una pesadilla de la que el chico no puede escapar. En este mundo, los infectados ya no son la mayor amenaza para la supervivencia, ya que la inhumanidad de los supervivientes puede ser aún más extraña y aterradora.",
-   "duracion_jw": 109,
+   "duracion_jw": 110,
    "poster_jw": "https://images.justwatch.com/poster/340869772/s592/28-anos-despues-parte-2-el-templo-de-hueso.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/340803651/s1440/28-anos-despues-parte-2-el-templo-de-hueso.jpg",
    "prime": null,
@@ -1820,7 +1820,7 @@
    "justwatch_url": "https://www.justwatch.com/es/pelicula/artificial",
    "titulo_jw": "Artificial",
    "anio_jw": 2026,
-   "sinopsis_jw": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes, la cual transformó radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
+   "sinopsis_jw": "En noviembre de 2023, en pleno auge mundial de la inteligencia artificial, el cofundador de OpenAI, Ilya Sutskever, se alió con la junta directiva de la empresa para tomar una de las decisiones más determinantes que transformaron radicalmente la compañía tal como la conocemos: la destitución del actual director ejecutivo, Sam Altman. Esta controvertida decisión provocó una reacción de rechazo masiva que, finalmente, desembocó en el regreso de Altman cinco días después.",
    "duracion_jw": 141,
    "poster_jw": "https://images.justwatch.com/poster/357574461/s592/artificial.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/357720235/s1440/artificial.jpg",
@@ -5824,10 +5824,6 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=1804682&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV012396930000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -9526,7 +9522,7 @@
     },
     {
      "plataforma": "Apple TV Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3fa86cfe-63ed-4811-a4f2-8a74b0f2ec70"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30eaeecc-eab5-4d4f-8ec0-73e490687e71"
     }
    ],
    "alquiler_compra": [
@@ -9879,7 +9875,7 @@
    "sinopsis_jw": "Biopic del emblemático escritor checo del siglo XX Franz Kafka. Concebida como un mosaico caleidoscópico, la película sigue la huella que Kafka dejó en el mundo desde su nacimiento en la Praga del siglo XIX hasta su muerte en la Viena posterior a la I Guerra Mundial.",
    "duracion_jw": 127,
    "poster_jw": "https://images.justwatch.com/poster/341015062/s592/franz.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/340741002/s1440/franz.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/359356969/s1440/franz.jpg",
    "prime": null,
    "otras_plataformas": [
     {
@@ -9894,7 +9890,7 @@
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt17070412",
    "poster": "https://images.justwatch.com/poster/341015062/s592/franz.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/340741002/s1440/franz.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/359356969/s1440/franz.jpg",
    "donde": [
     "digital"
    ],
@@ -12623,9 +12619,24 @@
     {
      "plataforma": "Apple TV Store",
      "tipos": [
+      "alquiler",
       "compra"
      ],
      "url": "https://tv.apple.com/es/movie/la-odisea/umc.cmc.6eajl34lcx7px4ru72dciw40r?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6822007631"
+    },
+    {
+     "plataforma": "Filmin Plus",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://www.filmin.es/pelicula/la-odisea"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://wl.movistarplus.es/ficha/?id=4376816&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     }
    ],
    "cines_jw": true,
@@ -19680,12 +19691,7 @@
    "poster_jw": "https://images.justwatch.com/poster/357729685/s592/rocky.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/315728701/s1440/rocky.jpg",
    "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
-   "otras_plataformas": [
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000481050000?irmp=1206980&irad=599309"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -24075,7 +24081,7 @@
    "titulo_jw": "Valor sentimental",
    "anio_jw": 2025,
    "sinopsis_jw": "A la muerte de su madre, Nora y Agnès ven cómo su padre Gustav reaparece en sus vidas. Gustav, director de cine, ha escrito un guión en el que le gustaría que Nora, ahora actriz, interpretara el papel principal, pero ella se niega. Durante una retrospectiva de su obra en un festival de cine francés, Gustav conoce a una joven estrella de Hollywood que, abrumada por una de sus películas, expresa su deseo de trabajar con él. Le ofrece el papel originalmente escrito para Nora, viendo en ello una oportunidad inesperada para relanzar su carrera. El rodaje en Noruega se convierte en una oportunidad para que Gustav se enfrente a sus demonios, y le da una última oportunidad de volver a conectar con sus hijas.",
-   "duracion_jw": 135,
+   "duracion_jw": 133,
    "poster_jw": "https://images.justwatch.com/poster/344093881/s592/sentimental-value.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/331303852/s1440/sentimental-value.jpg",
    "prime": null,
@@ -24134,6 +24140,14 @@
      "video": "ZaBRuz-V0lw",
      "fecha": "2026-12-03",
      "tono": "mixto",
+     "principal": true,
+     "peso": 2
+    },
+    {
+     "tipo": "critico",
+     "video": "RaE8ITvJCyw",
+     "fecha": "2026-12-15",
+     "tono": "muy negativo",
      "principal": true,
      "peso": 2
     }
@@ -24557,7 +24571,7 @@
    "titulo_jw": "Wicked: Parte uno",
    "anio_jw": 2024,
    "sinopsis_jw": "Ambientada en la Tierra de Oz, mucho antes de la llegada de Dorothy Gale desde Kansas. Elphaba es una joven incomprendida por su inusual color verde que aún no ha descubierto su verdadero poder. Glinda es una popular joven marcada por sus privilegios y su ambición que aún no ha descubierto su verdadera pasión. Las dos se conocen como estudiantes de la Universidad Shiz, en la fantástica Tierra de Oz, y forjan una insólita pero profunda amistad. La trama abarca los acontecimientos del primer acto del musical de Broadway.",
-   "duracion_jw": 162,
+   "duracion_jw": 161,
    "poster_jw": "https://images.justwatch.com/poster/316016205/s592/wicked-parte-uno.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/322142284/s1440/wicked-parte-uno.jpg",
    "prime": null,
@@ -25553,14 +25567,14 @@
    "titulo_jw": "“Cumbres Borrascosas”",
    "anio_jw": 2026,
    "sinopsis_jw": "Una apasionada y tumultuosa historia de amor con los páramos de Yorkshire como telón de fondo, que explora la intensa y destructiva relación entre Heathcliff y Catherine Earnshaw.",
-   "duracion_jw": 131,
+   "duracion_jw": 136,
    "poster_jw": "https://images.justwatch.com/poster/335570517/s592/wuthering-heights-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/338760977/s1440/wuthering-heights-2026.jpg",
    "prime": null,
    "otras_plataformas": [
     {
      "plataforma": "HBO Max",
-     "url": "https://play.hbomax.com/show/40dfd8d2-a8eb-42a4-aca1-7d44a9abf83f?utm_source=universal_search"
+     "url": "https://play.hbomax.com/show/a0e6f4e3-0462-4fef-88b5-ff68036d3998?utm_source=universal_search"
     },
     {
      "plataforma": "HBO Max Amazon Channel",
@@ -25819,7 +25833,7 @@
   "fuera": 17,
   "sin_plataformas": 73
  },
- "actualizado": "2026-12-16T00:03:06+00:00",
+ "actualizado": "2026-12-16T16:27:45+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
