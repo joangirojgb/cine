@@ -13,7 +13,6 @@ No se han podido identificar o no son películas.
 - **In My Father's Room** (2026) · San Sebastián 2026 · `in-my-father-s-room-2026` · TMDB no la encuentra como película (título + año + director)
 - **Krux** (2026) · San Sebastián 2026 · `krux-2026` · TMDB no la encuentra como película (título + año + director)
 - **Living the Land** (2025) · Berlín 2025 · `living-the-land-2025` · TMDB no la encuentra como película (título + año + director)
-- **El padrino** (1972) · manual · `manual-padrino-1972` · ya vista en Letterboxd: no entra en la watchlist manual
 - **Mr. Nelson, Did You Kill People?** (2026) · Venecia 2026 · `mr-nelson-did-you-kill-people-2026` · TMDB no la encuentra como película (título + año + director)
 - **My Sad Dead** (2026) · San Sebastián 2026 · `my-sad-dead-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **Nagi Notes** (2026) · Cannes 2026 · `nagi-notes-2026` · TMDB no la encuentra como película (título + año + director)
