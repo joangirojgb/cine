@@ -5,9 +5,23 @@
    "titulo": "Crítica 'Vengadores: Doomsday' (Avengers: Doomsday review)",
    "fecha": "2026-12-15T18:58:47+00:00",
    "url": "https://www.youtube.com/watch?v=RaE8ITvJCyw",
-   "estado": "pendiente",
+   "estado": "hecho",
    "fallos": 1,
-   "ultimo_error": "Gemini 403: The caller does not have permission"
+   "tipo_video": "critica",
+   "peliculas": [
+    {
+     "titulo_original": "Avengers: Doomsday",
+     "titulo_es": "Vengadores: Doomsday",
+     "anio": 2026,
+     "director": "Anthony Russo y Joe Russo",
+     "principal": true,
+     "opinion": "Es una gran decepción con tramas confusas, demasiados personajes y una estética muy oscura y fea, aunque destaca la presencia de Magneto.",
+     "tono": "muy negativo",
+     "cita": "Es probablemente la película más fea de todas las que ha hecho Marvel, de todas las, o sea, más que Quantumania, ¿vale?"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-16"
   },
   "7Ka5RHV29dQ": {
    "titulo": "TODO lo que necesitas saber antes de 'VENGADORES: DOOMSDAY'",
@@ -1383,6 +1397,14 @@
      "tono": "mixto",
      "principal": true,
      "peso": 2
+    },
+    {
+     "tipo": "critico",
+     "video": "RaE8ITvJCyw",
+     "fecha": "2026-12-15",
+     "tono": "muy negativo",
+     "principal": true,
+     "peso": 2
     }
    ]
   },
@@ -1784,10 +1806,10 @@
  },
  "resumen": {
   "videos": 15,
-  "hechos": 14,
-  "pendientes": 1,
+  "hechos": 15,
+  "pendientes": 0,
   "fallidos": 0,
   "peliculas": 52
  },
- "actualizado": "2026-12-15T21:26:54+00:00"
+ "actualizado": "2026-12-16T15:42:52+00:00"
 }
