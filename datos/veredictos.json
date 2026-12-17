@@ -1450,56 +1450,566 @@
    "fecha": "2026-12-16",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
-  }
- },
- "rechazados": {
+  },
   "1074074": {
    "titulo": "El ser querido",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
-   "fecha": "2026-12-16"
-  },
-  "1154730": {
-   "titulo": "La Gradiva",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
-   "fecha": "2026-12-16"
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Rodrigo Sorogoyen dirige este drama protagonizado por Javier Bardem y Victoria Luengo sobre un director de cine y su hija. La película cuenta con una valoración de 7,2 sobre 10 basada en 5467 votos en IMDb. Además, participó en la Competición oficial del festival de Cannes en 2026.",
+   "encaje": "Te encaja de forma notable porque el género drama se apoya en 8 películas con alta puntuación, aunque el origen francés se queda en 2 películas con nota más baja.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 5467,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1258509": {
    "titulo": "El amor que permanece",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 8, 12]",
-   "fecha": "2026-12-16"
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Hlynur Pálmason dirige este drama sobre una pareja recién separada protagonizado por Saga Garðarsdóttir y Sverrir Gudnason. La cinta registra una calificación de 6,8 sobre 10 con 2725 votos en IMDb. Por otra parte, figura en el puesto 27 de las mejores películas de Sight and Sound de 2025.",
+   "encaje": "Te encaja de manera moderada al apoyarse en 8 películas de drama, aunque el género comedia se basa en 6 películas y el país Francia en 2 películas con notas más flojas.",
+   "encaje_n": 12,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 2725,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1734147": {
    "titulo": "DAU",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 15]",
-   "fecha": "2026-12-16"
-  },
-  "1220564": {
-   "titulo": "El agente secreto",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 5, 8, 16]",
-   "fecha": "2026-12-16"
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Ilya Khrzhanovsky dirige este largometraje de drama y suspense con un reparto formado por Teodor Currentzis y Radmila Shegoleva. Dispone de una puntuación de 6,8 sobre 10 a partir de 113 votos en IMDb. Su trayectoria incluye la obtención del Silver Lion en el festival de Venecia en 2026.",
+   "encaje": "Te encaja gracias al respaldo de 8 películas de drama y 8 películas de suspense, aunque Alemania con 2 películas y Francia con 2 películas quedan por debajo de tu media.",
+   "encaje_n": 15,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 113,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1457842": {
    "titulo": "Historias del buen valle",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2]",
-   "fecha": "2026-12-16"
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "José Luis Guerín dirige este documental de 125 minutos coproducido entre Francia y España. La obra obtuvo el Special Jury Prize en el Festival de San Sebastián 2025. Muestra la convivencia entre casas de antiguos migrantes y nuevos bloques en un barrio periférico.",
+   "encaje": "Te puede encajar por el retrato social, aunque el país Francia cuenta con 2 películas.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 209,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1540430": {
    "titulo": "Jianyu Laide Mama",
-   "veces": 1,
-   "motivo": "encaje: datos disponibles",
-   "fecha": "2026-12-16"
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Xiaoyu Qin dirige esta película de 86 minutos sobre una mujer que sale de prisión tras matar a su esposo. Obtuvo el Silver Shell for Best Leading Performance en el Festival de San Sebastián 2025. Su puntuación en IMDb es de 3 sobre 10 con 61 votos.",
+   "encaje": "No encaja con tus preferencias habituales al tratarse de un drama con valoraciones muy bajas y sin conexiones directas con tus géneros preferidos.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 3.0,
+    "votos": 61,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|3.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   },
   "1143440": {
    "titulo": "La torre de hielo",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "Lucile Hadzihalilovic dirige este drama fantástico de 117 minutos protagonizado por Marion Cotillard y Gaspar Noé. La película logró el Silver Bear for Outstanding Artistic Contribution en la Berlinale de 2025 y alcanzó el puesto 18 en Sight and Sound. Su nota en IMDb es de 5,9 sobre 10 con 1928 votos.",
+   "encaje": "Encaja muy bien al ser del género Drama en 8 películas, aunque el país Alemania con 2 películas y el país Francia con 2 películas se sitúan por debajo de tu media.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 1928,
+    "escala": 10
+   },
+   "regla": "nota baja, pero la crítica la defiende",
+   "firma": "Probable,Pasa|6.0|0|2|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1464374": {
+   "titulo": "Los Tigres",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Alberto Rodríguez dirige este suspense criminal de 109 minutos protagonizado por Antonio de la Torre y Bárbara Lennie. La historia sigue a dos hermanos buzos que encuentran cocaína oculta en un barco en Huelva. Obtuvo el Jury Prize for Best Cinematography en el Festival de San Sebastián 2025.",
+   "encaje": "Te encaja muy bien por el género Crimen en 5 películas y el género Suspense en 8 películas, aunque el país Francia con 2 películas muestra peores notas.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Crimen/venganza estilizada»: Joan da 4,12 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 2171,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1400214": {
+   "titulo": "Maspalomas",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Vicente es un señor mayor abiertamente homosexual que opta por volver al armario tras ser ingresado en una residencia. Aitor Arregi y Jose Mari Goenaga dirigen esta producción española que obtuvo la Concha de Plata a la mejor interpretación protagonista en el Festival de San Sebastián de 2025. La película registra una nota de 7,2 sobre 10 basada en 2262 votos en IMDb.",
+   "encaje": "Te encaja bien por tu debilidad por el género dramático, apoyándose en 8 películas de tu historial.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 2262,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1242015": {
+   "titulo": "Recién nacidas",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Cinco madres jóvenes que viven en un refugio luchan por un futuro mejor para ellas y sus hijos a pesar de sus difíciles orígenes. Luc Dardenne y Jean-Pierre Dardenne dirigen este largometraje que consiguió el premio al mejor guion en el Festival de Cannes de 2025. Cuenta con una valoración de 7 sobre 10 en IMDb a partir de 2359 votos.",
+   "encaje": "Conecta con tu perfil gracias al género dramático en 8 películas, aunque el origen francés resta un poco al apoyarse en 2 cintas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 2359,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "878608": {
+   "titulo": "Resurrection",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "En un mundo donde la humanidad ha perdido la capacidad de soñar, una criatura sigue fascinada por las ilusiones del mundo onírico hasta que aparece una mujer. Dirigida por Bi Gan, la obra obtuvo el premio especial del jurado en el Festival de Cannes de 2025 y se situó en el puesto 10 de la lista de Sight and Sound de 2025. Su puntuación en IMDb alcanza el 7,2 sobre 10 con 6360 votos.",
+   "encaje": "Aunque te atrae el drama presente en 8 de tus visualizaciones, la ciencia ficción frena el interés al reflejarse en 5 títulos, al igual que la procedencia francesa en 2.",
+   "encaje_n": 14,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 6360,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1154728": {
+   "titulo": "Seis días en primavera",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Sana y sus gemelos deciden pasar seis días de sol en una villa de lujo de la Riviera tras el fracaso de sus planes vacacionales. Joachim Lafosse dirige esta propuesta que recibió el premio del jurado al mejor guion en el Festival de San Sebastián de 2025. La calificación en IMDb es de 5,6 sobre 10 con un total de 175 votos.",
+   "encaje": "Tu predilección por el drama en 8 filmes tira a favor, aunque la comedia en 6 títulos y la procedencia francesa en 2 actúan en contra.",
+   "encaje_n": 12,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.6,
+    "votos": 175,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1160360": {
+   "titulo": "Si pudiera, te daría una patada",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Linda intenta lidiar con la misteriosa enfermedad de su hija, un marido ausente y una tensa relación con su terapeuta mientras su vida se desploma. Mary Bronstein dirige este drama que logró el Oso de Plata a la mejor interpretación protagonista en la Berlinale de 2025. La cinta acumula 44079 votos y una nota media de 6,6 sobre 10 en IMDb.",
+   "encaje": "Encaja sólidamente con tus gustos gracias al peso del género dramático reflejado en 8 de tus visionados.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 44079,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|2|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1151272": {
+   "titulo": "Sirat: Trance en el desierto",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Un hombre y su hijo llegan a una rave perdida en las áridas y fantasmagóricas montañas del sur de Marruecos. La película obtuvo el premio Jury Prize en Cannes 2025 y alcanzó el puesto 4 en las listas de Sight and Sound de 2025. Cuenta con una valoración de 7 en IMDb basada en 40376 votos.",
+   "encaje": "Te encaja bien por tu querencia hacia el drama con 8 películas y el suspense con otras 8, aunque el país Francia con 2 películas te frena un poco.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 40376,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|3|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1457188": {
+   "titulo": "Sotto le nuvole",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Nápoles sigue con su vida cotidiana marcada por la silenciosa amenaza de la erupción del Vesubio. La obra fue galardonada con el Special Jury Prize en Venecia 2025. Registra una puntuación de 6.9 en IMDb a partir de 860 votos.",
+   "encaje": "El país Francia con 2 películas tira la balanza hacia abajo, limitando tu entusiasmo.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 860,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "760329": {
+   "titulo": "The Smashing Machine",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "A finales de los 90, el artista marcial mixto Mark Kerr aspira a convertirse en el mejor luchador del mundo mientras lidia con sus adicciones. Fue reconocida con el Silver Lion en Venecia 2025. Consigue una nota de 6.3 en IMDb con 79738 votos.",
+   "encaje": "Te cuadra muy bien gracias al drama con 8 películas y la historia con 2 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.3,
+    "votos": 79738,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1124566": {
+   "titulo": "Valor sentimental",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "Se trata de una exploración íntima y conmovedora de la familia, los recuerdos y el poder reconciliador del arte. Obtuvo el Grand Prix en Cannes 2025 y una nominación a mejor película en los Óscar 2026. Alcanza una sólida nota de 7.7 en IMDb con 95218 votos.",
+   "encaje": "Encaja de maravilla por el drama con 8 películas y el Reino Unido con 3 películas, aunque Alemania con 2 películas y Francia con 2 películas bajan algo la media.",
+   "encaje_n": 13,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.7,
+    "votos": 95218,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|3|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "940721": {
+   "titulo": "Godzilla Minus One",
+   "anio": 2023,
+   "estado": "Probable",
+   "resumen": "En el Japón de la posguerra, los supervivientes deben unirse para luchar contra el horror implacable de Godzilla. SensaCine destaca sus efectos visuales impecables y su calidad a la altura de cualquier superproducción con un presupuesto mínimo. Presenta una notable nota de 7.6 en IMDb respaldada por 245266 votos.",
+   "encaje": "A pesar de que la ciencia ficción con 5 películas no suele convencerte, aquí los datos salvan la propuesta.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 245266,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|2|0|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1473784": {
+   "titulo": "Búnker",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Bajo la dirección de Florian Zeller, la película narra cómo un arquitecto acepta construir un búnker para un magnate, desatando las dudas de su esposa. Participa en la competición oficial del Festival de Venecia de 2026. Cuenta con una valoración en IMDb de 6,3 sobre 10 basada en 512 votos.",
+   "encaje": "Te encaja bien por el suspense y el drama, apoyándote en tus valoraciones de 8 películas de suspense y 8 de drama, aunque la producción francesa contrasta con tus puntuaciones en 2 películas de Francia.",
+   "encaje_n": 16,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.3,
+    "votos": 512,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1736705": {
+   "titulo": "El mal padre",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra dirigida por Roberto Bueso presenta a un escritor que reúne a sus tres hijos para pasar juntos las Navidades. Fue seleccionada para la competición oficial del Festival de San Sebastián de 2026. Obtiene una calificación en IMDb de 6,9 sobre 10 con 146 votos.",
+   "encaje": "El drama conecta con tus buenas notas en 8 películas de este género, aunque la comedia baja tu interés según tu experiencia en 6 filmes cómicos.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 146,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1263337": {
+   "titulo": "En el corazón de la bestia",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "David Ayer dirige esta historia de supervivencia protagonizada por un oficial y su perro en Alaska. Obtiene una nota de 7 sobre 10 en IMDb con 80532 votos. Participa en la competición oficial del Festival de San Sebastián de 2026.",
+   "encaje": "Encaja parcialmente gracias al suspense, apoyándote en tus críticas positivas de 8 filmes de este género, aunque el tono de aventura reduce tu entusiasmo basándose en 4 títulos previos.",
+   "encaje_n": 14,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,12 sobre su media 3,5)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 80532,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "964849": {
+   "titulo": "Engendro",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Hanna Bergholm dirige este filme de terror ambientado en un bosque finlandés donde una pareja afronta la sospecha sobre su bebé. Compite de forma oficial en la Berlinale de 2026. Registra 4305 votos en IMDb con una puntuación de 5,6 sobre 10.",
+   "encaje": "Aunque el cine británico suele gustarte basándote en 3 de tus revisiones, el enfoque de terror y la procedencia francesa en 2 de tus visionados previos penalizan claramente el interés.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Terror»: Joan da 2,75 de media en 2 películas (Funciona el misterio claustrofóbico; no el susto plano ni la adaptación de videojuego.)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.6,
+    "votos": 4305,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1157869": {
+   "titulo": "Historias paralelas",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Asghar Farhadi dirige este drama sobre una novelista que espía a sus vecinos. Cuenta con una selección en la competición oficial del Festival de Cannes de 2026. Acumula 2028 votos en IMDb con una nota media de 6 sobre 10.",
+   "encaje": "Comparte muchos elementos de tus géneros favoritos al apoyarse en 8 obras de drama y 8 de suspense, aunque las referencias francesas se quedan algo por debajo en tus 2 referencias previas.",
+   "encaje_n": 16,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.0,
+    "votos": 2028,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|1|False",
+   "fecha": "2026-12-17",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  }
+ },
+ "rechazados": {
+  "1154730": {
+   "titulo": "La Gradiva",
+   "veces": 3,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-17",
+   "avisado": true
+  },
+  "1220564": {
+   "titulo": "El agente secreto",
+   "veces": 2,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-17"
+  },
+  "1480382": {
+   "titulo": "La voz de Hind",
    "veces": 1,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-16"
+   "fecha": "2026-12-17"
   }
  },
  "reglas": {
@@ -1509,14 +2019,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 60,
-  "Imprescindible": 14,
-  "Probable": 19,
-  "En observación": 25,
-  "Pasa": 2,
-  "rechazados": 8,
-  "pendientes": 227,
-  "a_revisar": 0
+  "con_veredicto": 82,
+  "Imprescindible": 15,
+  "Probable": 31,
+  "En observación": 32,
+  "Pasa": 4,
+  "rechazados": 3,
+  "pendientes": 205,
+  "a_revisar": 1
  },
- "actualizado": "2026-12-16T19:16:48+00:00"
+ "actualizado": "2026-12-17T13:36:44+00:00"
 }
