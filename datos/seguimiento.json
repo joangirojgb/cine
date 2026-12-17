@@ -4232,7 +4232,7 @@
    "titulo_jw": "Confidencial (Black Bag)",
    "anio_jw": 2025,
    "sinopsis_jw": "Cuando su amada esposa Kathryn es sospechosa de traicionar a la nación, el legendario agente de inteligencia George Woodhouse se enfrenta a la prueba definitiva: la lealtad a su matrimonio o a su país.",
-   "duracion_jw": 94,
+   "duracion_jw": 93,
    "poster_jw": "https://images.justwatch.com/poster/331528833/s592/black-bag.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/327311134/s1440/black-bag.jpg",
    "prime": null,
@@ -5643,7 +5643,7 @@
    "titulo_jw": "Dos fiscales",
    "anio_jw": 2025,
    "sinopsis_jw": "Unión Soviética, 1937. Miles de cartas de detenidos acusados ​​falsamente por el régimen son quemadas en una celda. Contra todo pronóstico, una de ellas llega a su destino: el escritorio del recién nombrado fiscal local, Alexander Kornev. Kornev hace todo lo posible por encontrar al prisionero, víctima de agentes corruptos de la policía secreta, la NKVD. Bolchevique íntegro y dedicado, el joven fiscal sospecha de algo ilícito. Su búsqueda de justicia lo llevará hasta la Fiscalía General de Moscú. En la época de las grandes purgas estalinistas, esta es la zambullida de un hombre en los pasillos de un régimen totalitario que no lleva dicho nombre.",
-   "duracion_jw": 118,
+   "duracion_jw": 117,
    "poster_jw": "https://images.justwatch.com/poster/343771122/s592/two-prosecutors.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/342157719/s1440/two-prosecutors.jpg",
    "prime": null,
@@ -5733,7 +5733,7 @@
    "otras_plataformas": [
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV027454660000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV026934960000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [],
@@ -5830,8 +5830,8 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "compra",
-      "alquiler"
+      "alquiler",
+      "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8025548-3908-4562-8896-8fffd945cfb6"
     },
@@ -9522,7 +9522,7 @@
     },
     {
      "plataforma": "Apple TV Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30eaeecc-eab5-4d4f-8ec0-73e490687e71"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3fa86cfe-63ed-4811-a4f2-8a74b0f2ec70"
     }
    ],
    "alquiler_compra": [
@@ -13722,7 +13722,7 @@
    "otras_plataformas": [
     {
      "plataforma": "Filmin",
-     "url": "https://www.filmin.es/pelicula/la-sustancia-version-lengua-de-signos"
+     "url": "https://www.filmin.es/pelicula/la-sustancia"
     },
     {
      "plataforma": "HBO Max",
@@ -23741,7 +23741,7 @@
     },
     {
      "plataforma": "HBO Max Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cc60167d-9d76-4a5f-a6ee-579ca6bf09ea"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3184add7-44e2-4b40-9f27-fe5de0a01de2"
     },
     {
      "plataforma": "Movistar Plus+",
@@ -24205,13 +24205,15 @@
    "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": true,
-   "en_cines": false,
-   "proximamente_cines": "2026-12-17",
+   "en_cines": true,
+   "proximamente_cines": null,
    "copia_digital": false,
    "stremio": null,
    "poster": "https://images.justwatch.com/poster/356407195/s592/vengadores-la-dinastia-kang.jpg",
    "fondo": "https://images.justwatch.com/backdrop/347550364/s1440/vengadores-la-dinastia-kang.jpg",
-   "donde": [],
+   "donde": [
+    "cines"
+   ],
    "peso": 2,
    "vista": false
   },
@@ -25827,13 +25829,13 @@
  "resumen": {
   "seguidas": 295,
   "vistas": 8,
-  "en_cines": 36,
+  "en_cines": 37,
   "en_prime": 20,
   "copia_digital": 203,
   "fuera": 17,
   "sin_plataformas": 73
  },
- "actualizado": "2026-12-16T16:27:45+00:00",
+ "actualizado": "2026-12-17T12:03:04+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
