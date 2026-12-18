@@ -1989,6 +1989,353 @@
    "fecha": "2026-12-17",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1220564": {
+   "titulo": "El agente secreto",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La película cuenta con una nota de 7,1 sobre 10 basada en 66641 votos en IMDb. El director Kleber Mendonça Filho sitúa la historia en el Brasil de 1977 siguiendo a un especialista en tecnología que huye hacia Recife. En su recorrido por festivales destaca su paso por Cannes 2025 donde obtuvo el premio al mejor actor.",
+   "encaje": "Te encaja de maravilla porque se alinea con tu pasión por el crimen en 5 películas y el drama en 8 películas, aunque las referencias de Alemania en 2 películas y Francia en 2 películas tiran un poco hacia abajo.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 66641,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|5|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1480382": {
+   "titulo": "La voz de Hind",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "La obra alcanza una notable puntuación de 8,2 sobre 10 con 23123 votos en IMDb. La dirección corre a cargo de Kaouther Ben Hania en un relato donde voluntarios de la Media Luna Roja intentan salvar a una niña en Gaza. Entre sus reconocimientos destaca el Gran Premio del Jurado en Venecia 2025.",
+   "encaje": "Te fascinará porque encaja plenamente con tu debilidad por el drama en 8 películas, la historia en 2 películas y el Reino Unido en 3 películas, además de cumplir el patrón de drama histórico o social con peso moral en 4 películas, aunque Francia en 2 películas queda rezagada.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.2,
+    "votos": 23123,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|2|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1299329": {
+   "titulo": "Josephine",
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Obtiene una calificación de 8 sobre 10 respaldada por 2759 votos en IMDb. Beth de Araújo dirige este largometraje donde una niña de ocho años presencia un crimen en el Golden Gate Park de San Francisco. El filme formó parte de la competición oficial en la Berlinale 2026.",
+   "encaje": "Te cautivará sin duda al tocar tus géneros favoritos del crimen en 5 películas y el drama en 8 películas, encajando además perfectamente en el patrón de crimen o venganza estilizada en 4 películas.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Patrón «Crimen/venganza estilizada»: Joan da 4,12 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.0,
+    "votos": 2759,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1553969": {
+   "titulo": "Kakeru (Sheep in the Box)",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Alcanza una puntuación de 5,9 sobre 10 con 1537 votos en IMDb. El director Hirokazu Koreeda plantea una historia de ciencia ficción en un futuro cercano donde un matrimonio acoge a un robot humanoide. Su trayectoria incluye la selección en la competición oficial del festival de Cannes 2026.",
+   "encaje": "Aunque mantiene tu interés por el drama en 8 películas, este título tropieza con tu rechazo general hacia la ciencia ficción en 5 películas y no encaja con el mundo de la ciencia ficción de altos vuelos en 5 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)",
+    "Patrón «Ciencia ficción espectáculo/mundos grandes»: Joan da 2,8 de media en 5 películas (Inception es la excepción: funciona como thriller.)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 1537,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|6.0|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1437925": {
+   "titulo": "Moulin",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "László Nemes dirige este drama histórico bélico de 132 minutos presentado en la competición oficial de Cannes 2026. Ambientada en 1943, narra la detención e interrogatorio por la Gestapo de Jean Moulin, líder de la Resistencia francesa. Registra 6,9 sobre 10 con 693 votos en IMDb.",
+   "encaje": "Conecta perfectamente con tus gustos bélicos, dramáticos e históricos en 3, 8 y 2 películas respectivamente, además de encajar en el patrón de drama histórico y social en 4 cintas, aunque el origen francés se queda en 3 de media en 2 visionados.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Bélica: Joan da 4,33 de media en 3 películas (+0,83 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 693,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1371661": {
+   "titulo": "Sacamantecas",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La película compitió en el Festival de San Sebastián 2026 bajo la dirección de David Pérez Sañudo. Ambientada en Álava a finales del siglo XIX, sigue los asesinatos de varias mujeres mientras una hermana busca justicia. IMDb la valora con un 6.6 sobre 10 a partir de 171 votos.",
+   "encaje": "Te encaja bien por tu debilidad por el género drama, apoyado en 8 películas, y por tu gusto histórico en 2 películas, aunque sus pocos votos actuales piden prudencia.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 171,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1736709": {
+   "titulo": "Sants",
+   "anio": 2027,
+   "estado": "En observación",
+   "resumen": "Mikel Gurrea dirige este drama seleccionado en la competición oficial de San Sebastián 2026. La historia sigue a Lali uniéndose a una banda de ladrones de figuras religiosas mientras lidia con la muerte de su madre. Cuenta con una valoración de 4.7 sobre 10 basada en 34 votos en IMDb.",
+   "encaje": "Aunque el género drama se apoya en 8 películas de tu historial, la escasez de votos y su discreta nota inicial hacen que debas mantenerla bajo prudente observación.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 4.7,
+    "votos": 34,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|4.5|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1499546": {
+   "titulo": "Sucederá esta noche",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Nanni Moretti dirige este drama que formó parte de la competición oficial en Venecia 2026. La trama entrelaza vidas en Oslo, Bombay y Roma marcadas por encuentros inesperados y amores persistentes. Obtiene una nota de 6.4 sobre 10 con 472 votos en IMDb.",
+   "encaje": "Resuena positivamente con el género drama en 8 películas, aunque choca con tu media en 6 comedias y en 2 películas de Francia.",
+   "encaje_n": 12,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 472,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "9447": {
+   "titulo": "Babe 2: El cerdito en la ciudad",
+   "anio": 1998,
+   "estado": "Pasa",
+   "resumen": "George Miller traslada al célebre cerdo a un entorno urbano en una secuela que registra un 5,9 con 38147 votos en IMDb. La crítica de SensaCine la ensalza como una obra cuidada y con humor negro, comparándola con la saga Mad Max. La trama sigue los esfuerzos por salvar la granja tras el accidente del granjero Hoggett.",
+   "encaje": "Aunque el drama suele convencerte en 8 películas, te frenan la comedia en 6 películas y la aventura en 4 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,12 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 38147,
+    "escala": 10
+   },
+   "regla": "nota baja, pero la crítica la defiende",
+   "firma": "Probable,Pasa|6.0|1|0|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1069905": {
+   "titulo": "Jay Kelly",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Noah Baumbach compitió en la sección oficial del Festival de Venecia de 2025 con esta crónica sobre una veterana estrella de cine en crisis vital. Protagonizada por George Clooney y Adam Sandler, la cinta cosecha un 6,5 con 43244 votos en IMDb. La trama aborda el ajuste de cuentas personal del actor antes de acudir a un homenaje en Italia.",
+   "encaje": "Te atraen el drama refrendado en 8 de tus películas y el cine británico en 3 películas, aunque la comedia te causa reparos en 6 películas.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 43244,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1421148": {
+   "titulo": "Mother's Baby (La semilla)",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Johanna Moder compitió en la sección oficial del Festival de Berlín de 2025 con este relato de suspense sobre un dilema de fertilidad. La película cuenta con un 6,2 tras 587 votos en IMDb. Su argumento sigue a una prestigiosa directora de orquesta que inicia un procedimiento médico experimental para ser madre.",
+   "encaje": "Te estimula la intriga del suspense presente en 8 de tus películas, aunque la producción alemana te deja dudas en 2 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 587,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1281331": {
+   "titulo": "El precio de la red",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Dirigida por Aaron Sorkin y protagonizada por Jeremy Strong, la cinta explora los escándalos internos de Facebook y los sucesos del Capitolio. Acumula una nota de 6,5 sobre 19285 votos en IMDb. La reseña de SensaCine califica la obra de pertinente en su trasfondo, si bien considera la dirección más floja que la de Fincher.",
+   "encaje": "Te encaja de pleno por el drama en 8 películas y el suspense en 8 películas, además del peso social y moral que buscas en 4 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 19285,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1272837": {
+   "titulo": "28 años después: El templo de los huesos",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Nia DaCosta dirige a Ralph Fiennes en una propuesta que alcanzó el puesto 33 entre las mejores de 2026 según Sight and Sound. En IMDb registra una nota de 7,2 respaldada por 139544 votos. El argumento presenta al doctor Kelson frente a un vínculo crucial mientras el joven Spike intenta huir de una pesadilla entre infectados.",
+   "encaje": "Te atraen el suspense presente en 8 de tus películas y el marco británico en 3 películas, aunque la ciencia ficción te despierta recelo en 5 películas.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 139544,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1736494": {
+   "titulo": "Biografía de Jorge Luis Borges",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra dirigida por Mariano Llinás alcanza una nota de 7.5 sobre 10 en IMDb basada en 60 votos y figura en el puesto 36 de las mejores de 2026 según Sight and Sound. Con una duración de 330 minutos, la propuesta narra un ambicioso intento de plasmar la biografía de Borges mediante objetos y lugares. El elenco está formado por Ernesto Montequín y Nicolás Helft, entre otros.",
+   "encaje": "Al tratarse de una propuesta muy minoritaria con apenas votos, requiere prudencia a pesar de su gran reconocimiento crítico.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 60,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|1|False",
+   "fecha": "2026-12-18",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -1999,17 +2346,71 @@
    "fecha": "2026-12-17",
    "avisado": true
   },
-  "1220564": {
-   "titulo": "El agente secreto",
-   "veces": 2,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-17"
-  },
-  "1480382": {
-   "titulo": "La voz de Hind",
+  "1532610": {
+   "titulo": "Ink. El escándalo es noticia",
    "veces": 1,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-17"
+   "fecha": "2026-12-18"
+  },
+  "1258181": {
+   "titulo": "La vida de una mujer",
+   "veces": 1,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 8, 12]",
+   "fecha": "2026-12-18"
+  },
+  "1241803": {
+   "titulo": "Los miserables",
+   "veces": 1,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 8, 9]",
+   "fecha": "2026-12-18"
+  },
+  "1437703": {
+   "titulo": "Moscas",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «El argumento relata cómo una mujer alquila una habitación y »",
+   "fecha": "2026-12-18"
+  },
+  "1522071": {
+   "titulo": "Ruega por nosotras",
+   "veces": 1,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 8, 9]",
+   "fecha": "2026-12-18"
+  },
+  "1458914": {
+   "titulo": "The Man I Love",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Carece actualmente de puntuaciones registradas en las plataf»",
+   "fecha": "2026-12-18"
+  },
+  "1473148": {
+   "titulo": "Un monstruo amable",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-18"
+  },
+  "1083381": {
+   "titulo": "Backrooms",
+   "veces": 1,
+   "motivo": "encaje: el número 9 no está en los datos",
+   "fecha": "2026-12-18"
+  },
+  "1636410": {
+   "titulo": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+   "veces": 1,
+   "motivo": "el encaje dice 2 películas y sus gustos citados son [6, 8, 11]",
+   "fecha": "2026-12-18"
+  },
+  "1599181": {
+   "titulo": "Chronovisor",
+   "veces": 1,
+   "motivo": "encaje: el número 9 no está en los datos",
+   "fecha": "2026-12-18"
+  },
+  "1630464": {
+   "titulo": "Clarissa",
+   "veces": 1,
+   "motivo": "el encaje dice 2 películas y sus gustos citados son [8]",
+   "fecha": "2026-12-18"
   }
  },
  "reglas": {
@@ -2019,14 +2420,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 82,
-  "Imprescindible": 15,
-  "Probable": 31,
-  "En observación": 32,
-  "Pasa": 4,
-  "rechazados": 3,
-  "pendientes": 205,
-  "a_revisar": 1
+  "con_veredicto": 96,
+  "Imprescindible": 17,
+  "Probable": 35,
+  "En observación": 38,
+  "Pasa": 6,
+  "rechazados": 12,
+  "pendientes": 190,
+  "a_revisar": 2
  },
- "actualizado": "2026-12-17T13:36:44+00:00"
+ "actualizado": "2026-12-18T13:11:16+00:00"
 }
