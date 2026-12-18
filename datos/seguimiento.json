@@ -313,7 +313,7 @@
    "titulo_jw": "28 años después: El templo de los huesos",
    "anio_jw": 2026,
    "sinopsis_jw": "El Dr. Kelson (Ralph Fiennes) se ve envuelto en una nueva y sorprendente relación, cuyas consecuencias podrían cambiar el mundo tal y como se conoce. Por otra parte, el encuentro de Spike (Alfie Williams) con el Gran Lord Jimmy Crystal (Jack O'Connell) se convierte en una pesadilla de la que el chico no puede escapar. En este mundo, los infectados ya no son la mayor amenaza para la supervivencia, ya que la inhumanidad de los supervivientes puede ser aún más extraña y aterradora.",
-   "duracion_jw": 110,
+   "duracion_jw": 109,
    "poster_jw": "https://images.justwatch.com/poster/340869772/s592/28-anos-despues-parte-2-el-templo-de-hueso.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/340803651/s1440/28-anos-despues-parte-2-el-templo-de-hueso.jpg",
    "prime": null,
@@ -353,7 +353,7 @@
      "url": "https://www.rakuten.tv/es/movies/28-anos-despues-el-templo-de-los-huesos"
     }
    ],
-   "cines_jw": false,
+   "cines_jw": true,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
@@ -494,14 +494,6 @@
     {
      "plataforma": "Disney Plus",
      "url": "https://www.disneyplus.com/browse/entity-d73f062d-182a-4409-ba9a-9a2fd5069573"
-    },
-    {
-     "plataforma": "HBO Max",
-     "url": "https://play.hbomax.com/show/321b7b63-ae32-4033-b531-2ae2e6ce829b?utm_source=universal_search"
-    },
-    {
-     "plataforma": "HBO Max Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a5d29d36-b460-4059-bee1-66dbc4fbf94d"
     },
     {
      "plataforma": "Movistar Plus+ Ficción Total",
@@ -799,6 +791,10 @@
     {
      "plataforma": "HBO Max Amazon Channel",
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.17f084f6-52b7-4e7e-940d-00f46bf8f85c"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=4475283&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     }
    ],
    "alquiler_compra": [],
@@ -1900,7 +1896,12 @@
    "poster_jw": "https://images.justwatch.com/poster/101452628/s592/babe-pig-in-the-city.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/336269200/s1440/babe-pig-in-the-city.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000653850000?irmp=1206980&irad=599309"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -3137,7 +3138,7 @@
    "titulo_jw": "Búnker",
    "anio_jw": 2026,
    "sinopsis_jw": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-   "duracion_jw": 118,
+   "duracion_jw": 126,
    "poster_jw": "https://images.justwatch.com/poster/358149634/s592/bunker-2027.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/354108609/s1440/bunker-2027.jpg",
    "prime": null,
@@ -3324,13 +3325,15 @@
    "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": true,
-   "en_cines": false,
-   "proximamente_cines": "2026-12-18",
+   "en_cines": true,
+   "proximamente_cines": null,
    "copia_digital": false,
    "stremio": null,
    "poster": "https://images.justwatch.com/poster/359201760/s592/yellow-letters.jpg",
    "fondo": "https://images.justwatch.com/backdrop/341015248/s1440/yellow-letters.jpg",
-   "donde": [],
+   "donde": [
+    "cines"
+   ],
    "peso": 5,
    "vista": false
   },
@@ -4232,7 +4235,7 @@
    "titulo_jw": "Confidencial (Black Bag)",
    "anio_jw": 2025,
    "sinopsis_jw": "Cuando su amada esposa Kathryn es sospechosa de traicionar a la nación, el legendario agente de inteligencia George Woodhouse se enfrenta a la prueba definitiva: la lealtad a su matrimonio o a su país.",
-   "duracion_jw": 93,
+   "duracion_jw": 94,
    "poster_jw": "https://images.justwatch.com/poster/331528833/s592/black-bag.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/327311134/s1440/black-bag.jpg",
    "prime": null,
@@ -6080,13 +6083,15 @@
    "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": true,
-   "en_cines": false,
-   "proximamente_cines": "2026-12-18",
+   "en_cines": true,
+   "proximamente_cines": null,
    "copia_digital": false,
    "stremio": null,
    "poster": "https://images.justwatch.com/poster/347338887/s592/dune-part-three.jpg",
    "fondo": "https://images.justwatch.com/backdrop/358564615/s1440/dune-part-three.jpg",
-   "donde": [],
+   "donde": [
+    "cines"
+   ],
    "peso": 3,
    "vista": false
   },
@@ -6350,6 +6355,10 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=3081477&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV024803510000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -7145,7 +7154,7 @@
    "titulo_jw": "El drama",
    "anio_jw": 2026,
    "sinopsis_jw": "Una pareja, en los días previos a su boda, se enfrenta a una crisis cuando unas inesperadas revelaciones desbaratan lo que uno de ellos creía saber sobre el otro.",
-   "duracion_jw": 106,
+   "duracion_jw": 105,
    "poster_jw": "https://images.justwatch.com/poster/344756600/s592/the-drama.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/344049530/s1440/the-drama.jpg",
    "prime": null,
@@ -8837,7 +8846,7 @@
    "titulo_jw": "En el corazón de la bestia",
    "anio_jw": 2026,
    "sinopsis_jw": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
-   "duracion_jw": 102,
+   "duracion_jw": 105,
    "poster_jw": "https://images.justwatch.com/poster/356703009/s592/en-el-corazon-de-la-bestia.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/346328143/s1440/en-el-corazon-de-la-bestia.jpg",
    "prime": null,
@@ -10297,7 +10306,7 @@
     },
     {
      "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81767635"
+     "url": "https://www.netflix.com/title/81767637"
     }
    ],
    "alquiler_compra": [
@@ -10879,7 +10888,7 @@
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f75dc995-6a26-49c9-aac4-ab2f04ffbd17"
     }
    ],
-   "cines_jw": false,
+   "cines_jw": true,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
@@ -11617,7 +11626,7 @@
    "titulo_jw": "Ink. El escándalo es noticia",
    "anio_jw": 2026,
    "sinopsis_jw": "A finales de la década de 1960, en Gran Bretaña, el magnate de los medios de comunicación Rupert Murdoch adquiere el periódico The Sun, que atravesaba dificultades, y se propone cambiar su rumbo editorial y noticioso por completo. Junto al director Larry Lamb, Murdoch reinventa el periódico como un tabloide atrevido y provocador, cambiando el panorama del periodismo británico y sentando las bases de un imperio mediático.",
-   "duracion_jw": 117,
+   "duracion_jw": 116,
    "poster_jw": "https://images.justwatch.com/poster/358080362/s592/ink-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/355273244/s1440/ink-2026.jpg",
    "prime": null,
@@ -11823,7 +11832,7 @@
    "titulo_jw": "Josephine: Fragmentos de un crimen",
    "anio_jw": 2026,
    "sinopsis_jw": "Después de que Josephine, de ocho años, presencia accidentalmente un crimen en el Golden Gate Park, comienza a reaccionar de forma violenta para protegerse. Este trauma emocional provoca conflictos entre sus padres mientras buscan justicia y una manera de volver a sentirse seguros.",
-   "duracion_jw": 121,
+   "duracion_jw": 119,
    "poster_jw": "https://images.justwatch.com/poster/343788668/s592/josephine-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/340130777/s1440/josephine-2026.jpg",
    "prime": null,
@@ -13613,7 +13622,7 @@
    "titulo_jw": "La sombra de mi padre",
    "anio_jw": 2025,
    "sinopsis_jw": "Un relato semiautobiográfico que transcurre en un solo día en Lagos, la capital de Nigeria, durante la crisis electoral de 1993. La historia sigue a un padre, distanciado de sus dos hijos pequeños, mientras viajan por la inmensa ciudad mientras la inestabilidad política amenaza su regreso a casa.",
-   "duracion_jw": 94,
+   "duracion_jw": 93,
    "poster_jw": "https://images.justwatch.com/poster/344440468/s592/my-fathers-shadow.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/355451232/s1440/my-fathers-shadow.jpg",
    "prime": null,
@@ -13722,7 +13731,7 @@
    "otras_plataformas": [
     {
      "plataforma": "Filmin",
-     "url": "https://www.filmin.es/pelicula/la-sustancia"
+     "url": "https://www.filmin.es/pelicula/la-sustancia-version-lengua-de-signos"
     },
     {
      "plataforma": "HBO Max",
@@ -16067,7 +16076,12 @@
    "poster_jw": "https://images.justwatch.com/poster/85016904/s592/miedo-y-asco-en-las-vegas.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/8724778/s1440/miedo-y-asco-en-las-vegas.jpg",
    "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2aa9f733-19fe-4653-2512-1c136c47cbc4",
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/miedo-y-asco-en-las-vegas"
+    }
+   ],
    "alquiler_compra": [],
    "cines_jw": false,
    "en_cines": false,
@@ -17503,7 +17517,7 @@
    "titulo_jw": "Núremberg",
    "anio_jw": 2025,
    "sinopsis_jw": "Tras el fin de la II Guerra Mundial, con ocasión de los cruciales e inminentes juicios de Nuremberg contra el derrotado régimen Nazi, el psiquiatra estadounidense Douglas Kelley (Malek), encargado de determinar si los oficiales nazis prisioneros son aptos para ser juzgados por sus crímenes de guerra, se ve inmerso en una compleja batalla de ingenio dialéctico con Hermann Göring (Crowe), mano derecha de Hitler. Basada en el libro \"El nazi y el psiquiatra\", de Jack El-Hai.",
-   "duracion_jw": 149,
+   "duracion_jw": 148,
    "poster_jw": "https://images.justwatch.com/poster/338493213/s592/nuremberg.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/327856305/s1440/nuremberg.jpg",
    "prime": null,
@@ -18246,7 +18260,7 @@
    "anio_jw": 2026,
    "sinopsis_jw": "Dos hermanos se ven envueltos en un plan que resulta ser demasiado bueno para ser verdad. Mientras intentan desenvolverse en el peligroso mundo de la mafia rusa, los lazos familiares comienzan a resquebrajarse, con consecuencias que cambiarán sus vidas.",
    "duracion_jw": 115,
-   "poster_jw": "https://images.justwatch.com/poster/350868216/s592/paper-tiger-negocios-de-familia.jpg",
+   "poster_jw": "https://images.justwatch.com/poster/359455320/s592/paper-tiger-negocios-de-familia.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/358561421/s1440/paper-tiger-negocios-de-familia.jpg",
    "prime": null,
    "otras_plataformas": [],
@@ -18256,7 +18270,7 @@
    "proximamente_cines": "2027-02-12",
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt34385689",
-   "poster": "https://images.justwatch.com/poster/350868216/s592/paper-tiger-negocios-de-familia.jpg",
+   "poster": "https://images.justwatch.com/poster/359455320/s592/paper-tiger-negocios-de-familia.jpg",
    "fondo": "https://images.justwatch.com/backdrop/358561421/s1440/paper-tiger-negocios-de-familia.jpg",
    "donde": [
     "digital"
@@ -19063,7 +19077,7 @@
    "titulo_jw": "Recién nacidas",
    "anio_jw": 2025,
    "sinopsis_jw": "Cinco madres jóvenes que viven en un refugio luchan por un mejor futuro para ellas y sus hijos a pesar de sus difíciles orígenes.",
-   "duracion_jw": 105,
+   "duracion_jw": 106,
    "poster_jw": "https://images.justwatch.com/poster/343807370/s592/young-mothers.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/336227004/s1440/young-mothers.jpg",
    "prime": null,
@@ -19312,7 +19326,7 @@
    "titulo_jw": "Renoir",
    "anio_jw": 2025,
    "sinopsis_jw": "Tokio, 1987. Mientras su madre sostiene el hogar y su padre lucha contra la enfermedad, Fuki, una niña de 11 años con una imaginación desbordante, vive un verano marcado por una curiosidad inmensa por el mundo que la rodea. Entre juegos, fantasías y pequeños descubrimientos, emprende un viaje íntimo y luminoso para comprender la realidad cambiante que se despliega ante ella.",
-   "duracion_jw": 120,
+   "duracion_jw": 118,
    "poster_jw": "https://images.justwatch.com/poster/344387722/s592/renoir-2025.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/348287337/s1440/renoir-2025.jpg",
    "prime": null,
@@ -20555,7 +20569,7 @@
    "otras_plataformas": [
     {
      "plataforma": "Movistar Plus+ Ficción Total",
-     "url": "https://wl.movistarplus.es/ficha/?id=3274324&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+     "url": "https://wl.movistarplus.es/ficha/?id=2081&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     },
     {
      "plataforma": "fuboTV",
@@ -23741,7 +23755,7 @@
     },
     {
      "plataforma": "HBO Max Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3184add7-44e2-4b40-9f27-fe5de0a01de2"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cc60167d-9d76-4a5f-a6ee-579ca6bf09ea"
     },
     {
      "plataforma": "Movistar Plus+",
@@ -24198,8 +24212,8 @@
    "titulo_jw": "Vengadores: Doomsday",
    "anio_jw": 2026,
    "sinopsis_jw": "Los héroes más queridos de tres universos distintos son abocados a una colisión catastrófica donde tendrán que hacer frente a la mayor amenaza a su existencia hasta la fecha.",
-   "duracion_jw": 152,
-   "poster_jw": "https://images.justwatch.com/poster/356407195/s592/vengadores-la-dinastia-kang.jpg",
+   "duracion_jw": 165,
+   "poster_jw": "https://images.justwatch.com/poster/359443656/s592/vengadores-la-dinastia-kang.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/347550364/s1440/vengadores-la-dinastia-kang.jpg",
    "prime": null,
    "otras_plataformas": [],
@@ -24209,7 +24223,7 @@
    "proximamente_cines": null,
    "copia_digital": false,
    "stremio": null,
-   "poster": "https://images.justwatch.com/poster/356407195/s592/vengadores-la-dinastia-kang.jpg",
+   "poster": "https://images.justwatch.com/poster/359443656/s592/vengadores-la-dinastia-kang.jpg",
    "fondo": "https://images.justwatch.com/backdrop/347550364/s1440/vengadores-la-dinastia-kang.jpg",
    "donde": [
     "cines"
@@ -24278,7 +24292,7 @@
    "titulo_jw": "Vengadores: Endgame",
    "anio_jw": 2019,
    "sinopsis_jw": "Tras el chasquido de Thanos que eliminó a la mitad de la vida en el universo, los Vengadores supervivientes quedan devastados y divididos. Cinco años después, una inesperada oportunidad les permite intentar revertir la catástrofe. Reuniéndose una vez más, los héroes emprenden una misión extrema que los obliga a viajar al pasado, enfrentarse a sus propias pérdidas y hacer sacrificios definitivos para restaurar el equilibrio del universo.",
-   "duracion_jw": 182,
+   "duracion_jw": 181,
    "poster_jw": "https://images.justwatch.com/poster/139509768/s592/vengadores-endgame.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/124348627/s1440/vengadores-endgame.jpg",
    "prime": null,
@@ -25829,13 +25843,13 @@
  "resumen": {
   "seguidas": 295,
   "vistas": 8,
-  "en_cines": 37,
+  "en_cines": 39,
   "en_prime": 20,
   "copia_digital": 203,
   "fuera": 17,
   "sin_plataformas": 73
  },
- "actualizado": "2026-12-17T12:03:04+00:00",
+ "actualizado": "2026-12-18T11:46:17+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
