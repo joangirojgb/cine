@@ -2336,6 +2336,416 @@
    "fecha": "2026-12-18",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1391239": {
+   "titulo": "El debut",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Jesse Eisenberg dirige este drama musical protagonizado por Julianne Moore y Paul Giamatti. La cinta cuenta con una puntuación de 7.8 sobre 10 basada en 1869 votos en IMDb. Además, participó en la competición oficial del Festival de San Sebastián 2026.",
+   "encaje": "Te encajará bien por el género de drama con una valoración de 4,25 de media en 8 películas, aunque el toque de comedia cuenta con 2,92 de media en 6 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.8,
+    "votos": 1869,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1532610": {
+   "titulo": "Ink. El escándalo es noticia",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Danny Boyle dirige este drama histórico sobre la transformación del periódico The Sun en los años sesenta. La producción británica, francesa y estadounidense obtuvo una nota de 6.9 sobre 10 con 1447 votos en IMDb. La película compitió de forma oficial en el Festival de Venecia 2026.",
+   "encaje": "Te gustará por el drama con 4,25 de media en 8 películas y la historia con 4,25 de media en 2 películas, sumado al apoyo al cine de Reino Unido con 4,17 de media en 3 películas, aunque Francia se queda en 3 de media en 2 películas.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 1447,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1591675": {
+   "titulo": "Look Back",
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "Hirokazu Koreeda dirige este drama sobre dos jóvenes artistas de manga que forjan una estrecha relación creativa. La película acumula una nota de 7.6 sobre 10 con 1570 votos en IMDb. Asimismo, formó parte de la selección oficial en competición en el Festival de Venecia 2026.",
+   "encaje": "Es una gran opción para ti gracias a la presencia del género de drama con una media de 4,25 en 8 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 1570,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1522071": {
+   "titulo": "Ruega por nosotras",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra dirigida por Daniel Monzón compitió oficialmente en el festival de San Sebastián 2026. Registra una puntuación de 7 sobre 10 en IMDb con 492 votos. Su historia sigue a una joven de 19 años ingresada en 1974 en un reformatorio en Madrid.",
+   "encaje": "Te puede interesar por el drama, apoyándose en 8 películas de tu gusto, aunque el origen francés resta al apoyarse en solo 2 de tus revisiones.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 492,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1083381": {
+   "titulo": "Backrooms",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Esta producción dirigida por Kane Parsons incluye entre sus reconocimientos el puesto 18 en la lista Sight and Sound de mejores de 2026. Obtiene una puntuación de 6,7 sobre 10 en IMDb con un total de 265854 votos. Su argumento gira en torno a una terapeuta que se adentra en una dimensión desconocida tras la desaparición de un paciente.",
+   "encaje": "No encaja con tus preferencias debido a la ciencia ficción, un género que se apoya negativamente en 5 de tus visionados previos.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 265854,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1636410": {
+   "titulo": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra canadiense dirigida por Louise Weard alcanza una nota de 8.2 sobre 10 basada en 73 votos en IMDb. La producción figura en el puesto 34 de la lista de mejores de 2026 elaborada por Sight and Sound. Combina los géneros de comedia y drama a lo largo de 127 minutos de metraje.",
+   "encaje": "Te puede interesar por el género drama, apoyándose en 8 películas, aunque el género comedia con 6 películas te suele gustar menos.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.2,
+    "votos": 73,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|8.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1599181": {
+   "titulo": "Chronovisor",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La trama sigue a una académica francesa seducida por un misterioso artefacto capaz de capturar la historia creado por monjes clandestinos. Obtiene una calificación de 6.9 sobre 10 con 492 votos en IMDb. Además, ocupa el puesto 20 en la selección de mejores de 2026 de Sight and Sound.",
+   "encaje": "Encaja poco con tus preferencias debido al género ciencia ficción, analizado en 5 películas, donde tu nota media es más baja.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 492,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1630464": {
+   "titulo": "Clarissa",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta producción estadounidense y nigeriana tiene una duración de 125 minutos bajo la dirección de Chuko Esiri y Arie Esiri. Consigue una puntuación de 6.9 sobre 10 con 198 votos en IMDb. El largometraje aparece en el puesto 48 de las mejores películas de 2026 para Sight and Sound.",
+   "encaje": "Te encaja bien gracias al género drama, un apartado en el que te apoyas en 8 películas con una valoración alta.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 198,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1135582": {
+   "titulo": "Dao",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La dirección corre a cargo de Alain Gomis en una extensa duración de 192 minutos y coproducción de varios países. Alcanza el segundo puesto en el top 10 de 2026 de Cahiers du cinéma y el puesto 24 en Sight and Sound. Cuenta con una nota de 6.2 sobre 10 a partir de 216 votos en IMDb.",
+   "encaje": "Conecta con tus afinidades por el género drama con 8 películas de apoyo, aunque la procedencia francesa en 2 películas se queda por debajo de tu media.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 216,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|3|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1168719": {
+   "titulo": "El amigo silencioso",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Enyedi Ildikó dirige este drama ambientado junto a un majestuoso ginkgo en un jardín botánico alemán. Registra una sólida valoración de 7.2 sobre 10 con 4417 votos en IMDb. Consolidó su recorrido figurando en el puesto 36 de la lista de mejores de 2025 de Sight and Sound.",
+   "encaje": "Te resulta interesante al encajar con el género drama en 8 películas, aunque los países Alemania y Francia, con 2 películas cada uno, obtienen notas algo menores.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 4417,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1325734": {
+   "titulo": "El drama",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Esta producción dirigida por Kristoffer Borgli cuenta con una puntuación de 7.1 y 154084 votos en IMDb. La trama se centra en una pareja que afronta una crisis antes de casarse tras unas revelaciones inesperadas. Además, figura en el puesto 44 de la lista de mejores de 2026 de Sight and Sound.",
+   "encaje": "Te encaja bien por el drama, apoyándote en 8 películas, aunque la comedia te entusiasma menos basándote en 6 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 154084,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1275779": {
+   "titulo": "El día de la revelación",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Bajo la dirección de Steven Spielberg, la película aborda cómo la humanidad afronta la verdad sobre la existencia extraterrestre. Obtiene una calificación de 6.3 basada en 194595 votos en IMDb. Asimismo, ocupa el puesto 38 en la lista de mejores de 2026 de Sight and Sound.",
+   "encaje": "Te atrae por el suspense respaldándote en 8 películas, aunque la ciencia ficción te convence menos basándote en 5 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.3,
+    "votos": 194595,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1655419": {
+   "titulo": "Everytime",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Dirigida por Sandra Wollner, esta obra cinematográfica ostenta un 7.1 en IMDb con 1369 votos registrados. Consiguió alcanzar el puesto 11 en la lista de las mejores películas de 2026 de Sight and Sound. Su metraje se extiende a lo largo de 124 minutos.",
+   "encaje": "Te cuadra gracias al drama fundamentándote en 8 películas, aunque el país de origen te resulta menos afín basándote en 2 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 1369,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1057888": {
+   "titulo": "Hoja seca",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Alexandre Koberidze dirige este largometraje donde un padre busca a su desaparecida hija que fotografiaba estadios rurales en Georgia. Recoge una valoración de 6.6 en IMDb a partir de 439 votos. Aparece además en la selección de mejores de 2025 de Sight and Sound en el puesto 9.",
+   "encaje": "Te seduce por el drama apoyándote en 8 películas, aunque el país germano te frena basándote en 2 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 439,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1227877": {
+   "titulo": "I Love Boosters",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Boots Riley escribe y dirige esta comedia negra sobre una banda que roba ropa de alta moda a una magnate. Logra una nota de 6.5 respaldada por 10743 votos en IMDb. Cierra su trayectoria en los listados ocupando el puesto 46 de las mejores de 2026 para Sight and Sound.",
+   "encaje": "Te llama la atención por el crimen basándote en 5 películas, aunque la comedia te frena en 6 películas y la ciencia ficción en otras 5.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 10743,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1368337": {
+   "titulo": "La Odisea",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Bajo la dirección de Christopher Nolan, el relato sigue al rey de Ítaca en su peligroso viaje de regreso a casa tras la guerra de Troya. Logra una destacada nota de 8,3 sobre 10 con 630790 votos en IMDb. Aparece mencionada entre las mejores de 2026 según Sight and Sound.",
+   "encaje": "Te cuadra con el director que sigues en 2 películas y el país británico en 3 películas, aunque el cine de aventuras desciende a 2,38 en 4 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Director Christopher Nolan: Joan da 4 de media en 2 películas (+0,5 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,12 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.3,
+    "votos": 630790,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|0|1|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1152312": {
+   "titulo": "Meine Frau weint",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta propuesta dirigida por Angela Schanelec formó parte de la competición oficial de la Berlinale 2026. Obtiene una calificación de 5,5 sobre 10 mediante 209 votos en IMDb. Se sitúa en el puesto 47 de las mejores películas de 2026 para Sight and Sound.",
+   "encaje": "Comparte el gusto por el drama en 8 películas, aunque tanto la procedencia alemana en 2 películas como la francesa en 2 películas se sitúan por debajo de tu media.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.5,
+    "votos": 209,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|2|False",
+   "fecha": "2026-12-19",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -2346,71 +2756,53 @@
    "fecha": "2026-12-17",
    "avisado": true
   },
-  "1532610": {
-   "titulo": "Ink. El escándalo es noticia",
-   "veces": 1,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-18"
-  },
   "1258181": {
    "titulo": "La vida de una mujer",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 8, 12]",
-   "fecha": "2026-12-18"
+   "fecha": "2026-12-19"
   },
   "1241803": {
    "titulo": "Los miserables",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 8, 9]",
-   "fecha": "2026-12-18"
+   "veces": 2,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
+   "fecha": "2026-12-19"
   },
   "1437703": {
    "titulo": "Moscas",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «El argumento relata cómo una mujer alquila una habitación y »",
-   "fecha": "2026-12-18"
-  },
-  "1522071": {
-   "titulo": "Ruega por nosotras",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 8, 9]",
-   "fecha": "2026-12-18"
+   "veces": 2,
+   "motivo": "el resumen dice «alquil»",
+   "fecha": "2026-12-19"
   },
   "1458914": {
    "titulo": "The Man I Love",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Carece actualmente de puntuaciones registradas en las plataf»",
-   "fecha": "2026-12-18"
+   "veces": 2,
+   "motivo": "el resumen dice «plataforma»",
+   "fecha": "2026-12-19"
   },
   "1473148": {
    "titulo": "Un monstruo amable",
-   "veces": 1,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-18"
+   "veces": 2,
+   "motivo": "encaje: apoyos",
+   "fecha": "2026-12-19"
   },
-  "1083381": {
-   "titulo": "Backrooms",
+  "1182935": {
+   "titulo": "L'Inconnue",
    "veces": 1,
-   "motivo": "encaje: el número 9 no está en los datos",
-   "fecha": "2026-12-18"
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
+   "fecha": "2026-12-19"
   },
-  "1636410": {
-   "titulo": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
+  "1660660": {
+   "titulo": "Marie Madeleine",
    "veces": 1,
-   "motivo": "el encaje dice 2 películas y sus gustos citados son [6, 8, 11]",
-   "fecha": "2026-12-18"
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
+   "fecha": "2026-12-19"
   },
-  "1599181": {
-   "titulo": "Chronovisor",
+  "1670563": {
+   "titulo": "Merci d'être venu",
    "veces": 1,
-   "motivo": "encaje: el número 9 no está en los datos",
-   "fecha": "2026-12-18"
-  },
-  "1630464": {
-   "titulo": "Clarissa",
-   "veces": 1,
-   "motivo": "el encaje dice 2 películas y sus gustos citados son [8]",
-   "fecha": "2026-12-18"
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2]",
+   "fecha": "2026-12-19"
   }
  },
  "reglas": {
@@ -2420,14 +2812,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 96,
-  "Imprescindible": 17,
-  "Probable": 35,
-  "En observación": 38,
-  "Pasa": 6,
-  "rechazados": 12,
-  "pendientes": 190,
+  "con_veredicto": 113,
+  "Imprescindible": 18,
+  "Probable": 43,
+  "En observación": 45,
+  "Pasa": 7,
+  "rechazados": 9,
+  "pendientes": 173,
   "a_revisar": 2
  },
- "actualizado": "2026-12-18T13:11:16+00:00"
+ "actualizado": "2026-12-19T12:37:27+00:00"
 }
