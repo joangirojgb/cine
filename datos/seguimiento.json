@@ -2896,7 +2896,7 @@
    "titulo_jw": "Luna Azul",
    "anio_jw": 2025,
    "sinopsis_jw": "En la noche del 31 de marzo de 1943, el legendario letrista Lorenz Hart se enfrenta a su dañada autoestima en el bar Sardi mientras su antiguo compañero creativo Richard Rodgers acoge la noche inaugural de su exitoso musical '¡Oklahoma!'. Antes de que la noche acabe, Hart se habrá enfrentado tanto a un mundo que ya no valora su talento como a la aparente imposibilidad del amor.",
-   "duracion_jw": 100,
+   "duracion_jw": 101,
    "poster_jw": "https://images.justwatch.com/poster/338865979/s592/blue-moon-2025.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/336170981/s1440/blue-moon-2025.jpg",
    "prime": null,
@@ -5378,7 +5378,7 @@
      "url": "https://tv.apple.com/es/movie/die-my-love/umc.cmc.23tarr4aiuuvv9pkw86tiknhu?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1849667590"
     }
    ],
-   "cines_jw": true,
+   "cines_jw": false,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
@@ -5731,7 +5731,7 @@
    "otras_plataformas": [
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV026934960000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV027454660000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [],
@@ -5977,8 +5977,8 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "compra",
-      "alquiler"
+      "alquiler",
+      "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9392c069-96f9-421b-ac7a-275308e1327a"
     },
@@ -6366,10 +6366,6 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=3081477&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV024803510000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -7895,13 +7891,6 @@
       "compra"
      ],
      "url": "https://tv.apple.com/es/movie/el-precio-de-la-red/umc.cmc.3uu9iew3x8nwhhhukira0m44b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6817542115"
-    },
-    {
-     "plataforma": "Movistar Plus+ Ficción Total",
-     "tipos": [
-      "alquiler"
-     ],
-     "url": "https://wl.movistarplus.es/ficha/?id=4423604&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     },
     {
      "plataforma": "Rakuten TV",
@@ -9826,7 +9815,7 @@
     }
    ],
    "alquiler_compra": [],
-   "cines_jw": true,
+   "cines_jw": false,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
@@ -10319,7 +10308,7 @@
     },
     {
      "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81767635"
+     "url": "https://www.netflix.com/title/81767637"
     }
    ],
    "alquiler_compra": [
@@ -11727,15 +11716,14 @@
     }
    ],
    "alquiler_compra": [],
-   "cines_jw": true,
-   "en_cines": true,
+   "cines_jw": false,
+   "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt30446847",
    "poster": "https://images.justwatch.com/poster/338680924/s592/jay-kelly.jpg",
    "fondo": "https://images.justwatch.com/backdrop/330813230/s1440/jay-kelly.jpg",
    "donde": [
-    "cines",
     "digital"
    ],
    "peso": 2,
@@ -11760,7 +11748,9 @@
    "titulo": "Jianyu Laide Mama",
    "titulo_original": "重复待使用",
    "anio_tmdb": null,
-   "directores": [],
+   "directores": [
+    "Xiaoyu Qin"
+   ],
    "reparto": [],
    "sinopsis": "Hong pasó diez años en prisión por matar a su esposo. Gracias a su contribución al taller de arte de la prisión, recibe una oportunidad inesperada de reducir su sentencia. Su hijo, Lele, fue criado por su abuela y nunca estuvo preparado para vivir con su madre. Después de su reunión, Lele siempre la trata con frialdad. Frente a una abuela solitaria que anhela que Lele regrese con ella y una sociedad que trata mal a los ex convictos, ¿podrá Hong escapar de su prisión invisible y recuperar la felicidad?",
    "duracion": 86,
@@ -17674,7 +17664,7 @@
      "url": "https://wl.movistarplus.es/ficha/?id=4376315&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     }
    ],
-   "cines_jw": false,
+   "cines_jw": true,
    "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
@@ -22520,7 +22510,9 @@
    "titulo": "The Stranger",
    "titulo_original": "The Stranger",
    "anio_tmdb": 2025,
-   "directores": [],
+   "directores": [
+    "François Ozon"
+   ],
    "reparto": [
     "Brandon Garcia",
     "Christian Jacobson",
@@ -23756,12 +23748,12 @@
    "prime": null,
    "otras_plataformas": [
     {
-     "plataforma": "Movistar Plus+",
-     "url": "https://wl.movistarplus.es/ficha/?id=4106468&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/82064534"
     },
     {
-     "plataforma": "Movistar Plus+ Ficción Total",
-     "url": "https://wl.movistarplus.es/ficha/?id=4106468&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/82064534"
     }
    ],
    "alquiler_compra": [
@@ -24585,7 +24577,7 @@
    "titulo_jw": "Wicked: Parte uno",
    "anio_jw": 2024,
    "sinopsis_jw": "Ambientada en la Tierra de Oz, mucho antes de la llegada de Dorothy Gale desde Kansas. Elphaba es una joven incomprendida por su inusual color verde que aún no ha descubierto su verdadero poder. Glinda es una popular joven marcada por sus privilegios y su ambición que aún no ha descubierto su verdadera pasión. Las dos se conocen como estudiantes de la Universidad Shiz, en la fantástica Tierra de Oz, y forjan una insólita pero profunda amistad. La trama abarca los acontecimientos del primer acto del musical de Broadway.",
-   "duracion_jw": 161,
+   "duracion_jw": 162,
    "poster_jw": "https://images.justwatch.com/poster/316016205/s592/wicked-parte-uno.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/322142284/s1440/wicked-parte-uno.jpg",
    "prime": null,
@@ -25841,13 +25833,13 @@
  "resumen": {
   "seguidas": 295,
   "vistas": 8,
-  "en_cines": 39,
+  "en_cines": 38,
   "en_prime": 20,
   "copia_digital": 203,
   "fuera": 17,
   "sin_plataformas": 73
  },
- "actualizado": "2026-12-19T11:10:31+00:00",
+ "actualizado": "2026-12-20T11:18:42+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
