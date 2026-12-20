@@ -1,6 +1,14 @@
 {
  "canal": "SensaCine España (@sensacineSPAIN)",
  "videos": {
+  "hoEFaPTvLCE": {
+   "titulo": "Las Mejores Películas de 2026 | TOP 50",
+   "fecha": "2026-12-19T22:59:07+00:00",
+   "url": "https://www.youtube.com/watch?v=hoEFaPTvLCE",
+   "estado": "pendiente",
+   "fallos": 1,
+   "ultimo_error": "Gemini 403: The caller does not have permission"
+  },
   "RaE8ITvJCyw": {
    "titulo": "Crítica 'Vengadores: Doomsday' (Avengers: Doomsday review)",
    "fecha": "2026-12-15T18:58:47+00:00",
@@ -1805,11 +1813,11 @@
   }
  },
  "resumen": {
-  "videos": 15,
+  "videos": 16,
   "hechos": 15,
-  "pendientes": 0,
+  "pendientes": 1,
   "fallidos": 0,
   "peliculas": 52
  },
- "actualizado": "2026-12-16T15:42:52+00:00"
+ "actualizado": "2026-12-20T10:29:38+00:00"
 }
