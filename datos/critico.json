@@ -5,9 +5,583 @@
    "titulo": "Las Mejores Películas de 2026 | TOP 50",
    "fecha": "2026-12-19T22:59:07+00:00",
    "url": "https://www.youtube.com/watch?v=hoEFaPTvLCE",
-   "estado": "pendiente",
+   "estado": "hecho",
    "fallos": 1,
-   "ultimo_error": "Gemini 403: The caller does not have permission"
+   "tipo_video": "ranking",
+   "peliculas": [
+    {
+     "titulo_original": "Digger",
+     "titulo_es": "Digger",
+     "anio": 2026,
+     "director": "Alejandro G. Iñárritu",
+     "principal": true,
+     "opinion": "Una meta-sátira teatral donde el ser humano es retratado con toda su crueldad, destacando la interpretación de Tom Cruise.",
+     "tono": "positivo",
+     "cita": "Digger es una meta-sátira de nuestro mundo observado desde una obra de teatro distópica."
+    },
+    {
+     "titulo_original": "Leviticus",
+     "titulo_es": "Leviticus",
+     "anio": 2026,
+     "director": "Adrian Chiarella",
+     "principal": true,
+     "opinion": "Joyita del terror queer ambientada en una comunidad religiosa asfixiante.",
+     "tono": "entusiasta",
+     "cita": "Leviticus es una joya del terror queer arrancando a su paso por festivales."
+    },
+    {
+     "titulo_original": "It Follows",
+     "titulo_es": "It Follows",
+     "anio": 2014,
+     "director": "David Robert Mitchell",
+     "principal": false,
+     "opinion": "Obra maestra del terror de David Robert Mitchell con indudable parecido a su nueva película.",
+     "tono": "positivo",
+     "cita": "Gay Follows la llamó la crítica por su indudable parecido a la obra maestra."
+    },
+    {
+     "titulo_original": "The End of Oak Street",
+     "titulo_es": "El final de Oak Street",
+     "anio": 2026,
+     "director": "David Robert Mitchell",
+     "principal": true,
+     "opinion": "Delicatesen veraniega de David Robert Mitchell que traslada a sus protagonistas a la era jurásica.",
+     "tono": "positivo",
+     "cita": "El final de Oak Street nos entregó esta delicatesen veraniega que traslada a sus protagonistas a la era jurásica."
+    },
+    {
+     "titulo_original": "Esta Soledad",
+     "titulo_es": "Esta soledad",
+     "anio": 2026,
+     "director": "Javier Giner",
+     "principal": true,
+     "opinion": "Notable debut en el largometraje de Javier Giner que mide la precariedad vital actual.",
+     "tono": "positivo",
+     "cita": "Esta soledad es el debut en el largometraje de Javier Giner."
+    },
+    {
+     "titulo_original": "Histórias del buen valle",
+     "titulo_es": "Historias del buen valle",
+     "anio": 2025,
+     "director": "José Luis Guerín",
+     "principal": false,
+     "opinion": "Película española del 2025 que se quedó fuera del top de 2026.",
+     "tono": "positivo",
+     "cita": "Historias del buen Valle de José Luis Guerín."
+    },
+    {
+     "titulo_original": "Luger",
+     "titulo_es": "Luger",
+     "anio": 2025,
+     "director": "Bruno Martín",
+     "principal": false,
+     "opinion": "Película española de 2025 que se quedó fuera del top del cine español.",
+     "tono": "positivo",
+     "cita": "Luger de Bruno Martín."
+    },
+    {
+     "titulo_original": "Fackham Hall",
+     "titulo_es": "Un muerto a la hora del té",
+     "anio": 2025,
+     "director": "Jim O'Hanlon",
+     "principal": true,
+     "opinion": "Comedia británica de época con descalabro humorístico estilo Mel Brooks.",
+     "tono": "positivo",
+     "cita": "Fackham Hall o Un muerto a la hora del té de Jim O'Hanlon."
+    },
+    {
+     "titulo_original": "Reflet dans un diamant mort",
+     "titulo_es": "Reflejo de un diamante muerto",
+     "anio": 2025,
+     "director": "Hélène Cattet y Bruno Forzani",
+     "principal": true,
+     "opinion": "Orgía sensorial de montaje sincopado y fetichismo visual del dúo belga.",
+     "tono": "entusiasta",
+     "cita": "Reflet dans un diamant mort, fetichismo visual llevado al paroxismo."
+    },
+    {
+     "titulo_original": "Pillion",
+     "titulo_es": "Pillion",
+     "anio": 2025,
+     "director": "Harry Lighton",
+     "principal": true,
+     "opinion": "Romance queer BDSM de Harry Lighton con Alexander Skarsgård.",
+     "tono": "entusiasta",
+     "cita": "Pillion con la ayuda de unos excelentes Harry Melling y Alexander Skarsgård."
+    },
+    {
+     "titulo_original": "Wicker",
+     "titulo_es": "Wicker",
+     "anio": 2026,
+     "director": "Alex Huston Fischer y Eleanor Wilson",
+     "principal": true,
+     "opinion": "Notable película protagonizada por Mia Wasikowska ambientada en una comunidad pesquera.",
+     "tono": "positivo",
+     "cita": "Wicker de Alex Huston Fischer y Eleanor Wilson."
+    },
+    {
+     "titulo_original": "Ella McCay",
+     "titulo_es": "Ella McCay",
+     "anio": 2025,
+     "director": "James L. Brooks",
+     "principal": true,
+     "opinion": "Delicia de aroma hoxiano dirigida por James L. Brooks con Jamie Lee Curtis.",
+     "tono": "positivo",
+     "cita": "Ella McCay de James L. Brooks en un mundo feliz."
+    },
+    {
+     "titulo_original": "Fatherland",
+     "titulo_es": "Fatherland",
+     "anio": 2026,
+     "director": "Paweł Pawlikowski",
+     "principal": true,
+     "opinion": "Retrato devastador de Paweł Pawlikowski sobre la Alemania de posguerra en blanco y negro.",
+     "tono": "entusiasta",
+     "cita": "Fatherland de Paweł Pawlikowski, 80 minutos le bastan al maestro polaco."
+    },
+    {
+     "titulo_original": "Ida",
+     "titulo_es": "Ida",
+     "anio": 2013,
+     "director": "Paweł Pawlikowski",
+     "principal": false,
+     "opinion": "Magnífica obra de Paweł Pawlikowski ganadora del Óscar.",
+     "tono": "entusiasta",
+     "cita": "Ida 2013 y Cold War 2018."
+    },
+    {
+     "titulo_original": "They Will Kill You",
+     "titulo_es": "Te van a matar",
+     "anio": 2026,
+     "director": "Kirill Sokolov",
+     "principal": true,
+     "opinion": "Violenta y deschacharrante comedia de terror del ruso Kirill Sokolov.",
+     "tono": "positivo",
+     "cita": "Te van a matar del director ruso Kirill Sokolov."
+    },
+    {
+     "titulo_original": "El Ser Querido",
+     "titulo_es": "El ser querido",
+     "anio": 2026,
+     "director": "Rodrigo Sorogoyen",
+     "principal": true,
+     "opinion": "Intenso duelo actoral entre Javier Bardem y Victoria Luengo bajo la dirección de Rodrigo Sorogoyen.",
+     "tono": "entusiasta",
+     "cita": "El ser querido de Rodrigo Sorogoyen, posiblemente el director más en forma de nuestro cine."
+    },
+    {
+     "titulo_original": "Amarga Navidad",
+     "titulo_es": "Amarga Navidad",
+     "anio": 2026,
+     "director": "Pedro Almodóvar",
+     "principal": true,
+     "opinion": "Nueva maestría de Pedro Almodóvar ambientada en Lanzarote con Bárbara Lennie.",
+     "tono": "entusiasta",
+     "cita": "Amarga Navidad de Pedro Almodóvar en Lanzarote, nuestro borabora volcánico."
+    },
+    {
+     "titulo_original": "Dream Scenario",
+     "titulo_es": "Dream Scenario",
+     "anio": 2023,
+     "director": "Kristoffer Borgli",
+     "principal": true,
+     "opinion": "Sátira necrótica de comedias románticas dirigida por Kristoffer Borgli.",
+     "tono": "positivo",
+     "cita": "Dream Scenario de Kristoffer Borgli, el responsable de uno de los grandes hits cinematográficos."
+    },
+    {
+     "titulo_original": "In Die Sonne Schauen",
+     "titulo_es": "El sonido de la caída",
+     "anio": 2025,
+     "director": "Mascha Schilinski",
+     "principal": true,
+     "opinion": "Premiada obra de Mascha Schilinski sobre cuatro mujeres en distintas épocas.",
+     "tono": "positivo",
+     "cita": "El sonido de la caída de Mascha Schilinski, premio del jurado en Cannes 2025."
+    },
+    {
+     "titulo_original": "Wild Horse Nine",
+     "titulo_es": "Wild Horse Nine",
+     "anio": 2026,
+     "director": "Martin McDonagh",
+     "principal": true,
+     "opinion": "Cínico y cínico trabajo de Martin McDonagh en la Isla de Pascua con John Malkovich.",
+     "tono": "positivo",
+     "cita": "Wild Horse Nine de Martin McDonagh, cuatro años después de Almas en pena en Inisherin."
+    },
+    {
+     "titulo_original": "Lee Cronin's The Mummy",
+     "titulo_es": "La momia de Lee Cronin",
+     "anio": 2026,
+     "director": "Lee Cronin",
+     "principal": true,
+     "opinion": "Terror macabro de Lee Cronin en la línea de Posesión Infernal.",
+     "tono": "positivo",
+     "cita": "La momia de Lee Cronin, a calzón quitado Lee Cronin como John Carpenter."
+    },
+    {
+     "titulo_original": "Blue Heron",
+     "titulo_es": "Blue Heron",
+     "anio": 2025,
+     "director": "Sophy Romvari",
+     "principal": true,
+     "opinion": "Autobiografía desgarradora y reveladora de la cineasta canadiense Sophy Romvari.",
+     "tono": "positivo",
+     "cita": "Blue Heron de Sophy Romvari, debut categórico de la cineasta canadiense."
+    },
+    {
+     "titulo_original": "Nouvelle Vague",
+     "titulo_es": "Nouvelle Vague",
+     "anio": 2025,
+     "director": "Richard Linklater",
+     "principal": true,
+     "opinion": "Homenaje a la cinefilia y reconstitución del rodaje de Al final de la escapada por Richard Linklater.",
+     "tono": "entusiasta",
+     "cita": "Nouvelle Vague de Richard Linklater, carta de amor a la cinefilia."
+    },
+    {
+     "titulo_original": "Hamnet",
+     "titulo_es": "Hamnet",
+     "anio": 2025,
+     "director": "Chloé Zhao",
+     "principal": true,
+     "opinion": "Elegía luminosa sobre el amor y la culpa dirigida por Chloé Zhao.",
+     "tono": "positivo",
+     "cita": "Hamnet de Chloé Zhao, la ganadora de los Óscar regresa al cine intimista."
+    },
+    {
+     "titulo_original": "Disclosure Day",
+     "titulo_es": "El día de la revelación",
+     "anio": 2026,
+     "director": "Steven Spielberg",
+     "principal": true,
+     "opinion": "Obra de Steven Spielberg sobre la obsesión moderna y el cine clásico de aventuras.",
+     "tono": "positivo",
+     "cita": "El día de la revelación de Steven Spielberg, el mejor cineasta artesano."
+    },
+    {
+     "titulo_original": "We're All Going to the World's Fair",
+     "titulo_es": "We're All Going to the World's Fair",
+     "anio": 2021,
+     "director": "Jane Schoenbrun",
+     "principal": false,
+     "opinion": "Película previa de Jane Schoenbrun.",
+     "tono": "positivo",
+     "cita": "We're All Going to the World's Fair 2021."
+    },
+    {
+     "titulo_original": "I Saw the TV Glow",
+     "titulo_es": "El brillo de la televisión",
+     "anio": 2024,
+     "director": "Jane Schoenbrun",
+     "principal": false,
+     "opinion": "Notable película previa de Jane Schoenbrun.",
+     "tono": "positivo",
+     "cita": "El brillo de la televisión 2024."
+    },
+    {
+     "titulo_original": "Teenage Sex and Death at Camp Miasma",
+     "titulo_es": "Adolescencia, sexo y muerte en campamento Miasma",
+     "anio": 2026,
+     "director": "Jane Schoenbrun",
+     "principal": true,
+     "opinion": "Viaje metafílmico y atmosférico al campamento de terror dirigido por Jane Schoenbrun.",
+     "tono": "positivo",
+     "cita": "Adolescencia, sexo y muerte en campamento Miasma de Jane Schoenbrun."
+    },
+    {
+     "titulo_original": "La Luz",
+     "titulo_es": "La luz",
+     "anio": 2026,
+     "director": "Fernando Franco",
+     "principal": true,
+     "opinion": "Sobresaliente drama intimista sobre la fe y el perdón dirigido por Fernando Franco.",
+     "tono": "entusiasta",
+     "cita": "La luz de Fernando Franco, nuestro cineasta más bresoniano."
+    },
+    {
+     "titulo_original": "Backrooms",
+     "titulo_es": "Backrooms",
+     "anio": 2026,
+     "director": "Kane Parsons",
+     "principal": true,
+     "opinion": "Fenómeno del terror viral en internet llevado al cine por Kane Parsons.",
+     "tono": "positivo",
+     "cita": "Backrooms de Kane Parsons, uno de los claros fenómenos cinematográficos del año."
+    },
+    {
+     "titulo_original": "Coyote vs. Acme",
+     "titulo_es": "Coyote vs. Acme",
+     "anio": 2026,
+     "director": "Dave Green",
+     "principal": true,
+     "opinion": "Alegría cinematográfica de animación y acción real protagonizada por el Coyote.",
+     "tono": "entusiasta",
+     "cita": "Coyote vs. Acme de Dave Green, una de las grandes alegrías de 2026."
+    },
+    {
+     "titulo_original": "Ganeunghan sarang",
+     "titulo_es": "Un amor posible",
+     "anio": 2026,
+     "director": "Lee Chang-dong",
+     "principal": true,
+     "opinion": "Drama romántico surcoreano de Lee Chang-dong sobre la hipocresía social.",
+     "tono": "entusiasta",
+     "cita": "Un amor posible de Lee Chang-dong, un fijo en nuestras listas siempre que estrena."
+    },
+    {
+     "titulo_original": "Primetime",
+     "titulo_es": "Primetime",
+     "anio": 2026,
+     "director": "Lance Oppenheim",
+     "principal": true,
+     "opinion": "Thriller bizarro de Lance Oppenheim sobre cazadores de pederastas.",
+     "tono": "positivo",
+     "cita": "Primetime de Lance Oppenheim, un thriller muy del gusto de Aronofsky."
+    },
+    {
+     "titulo_original": "O Riso e a Faca",
+     "titulo_es": "La risa y la navaja",
+     "anio": 2025,
+     "director": "Pedro Pinho",
+     "principal": true,
+     "opinion": "Epopeya brutalista de Pedro Pinho sobre un ingeniero en Mauritania.",
+     "tono": "positivo",
+     "cita": "La risa y la navaja de Pedro Pinho, una de las puntas de lanza más afiladas."
+    },
+    {
+     "titulo_original": "The Further Mis-Adventures of Cliff Booth",
+     "titulo_es": "Las nuevas desventuras de Cliff Booth",
+     "anio": 2026,
+     "director": "David Fincher",
+     "principal": true,
+     "opinion": "Precuela ambientada en el Hollywood de los 70 dirigida por David Fincher.",
+     "tono": "positivo",
+     "cita": "Las nuevas desventuras de Cliff Booth de David Fincher, escrita por Quentin Tarantino."
+    },
+    {
+     "titulo_original": "Good Luck, Have Fun, Don't Die",
+     "titulo_es": "Buena suerte, pásalo bien, no mueras",
+     "anio": 2025,
+     "director": "Gore Verbinski",
+     "principal": true,
+     "opinion": "Regreso sci-fi desatado y caótico de Gore Verbinski con Sam Rockwell.",
+     "tono": "entusiasta",
+     "cita": "Buena suerte, pásalo bien, no mueras de Gore Verbinski, el regreso de ese genio."
+    },
+    {
+     "titulo_original": "Moscas",
+     "titulo_es": "Moscas",
+     "anio": 2026,
+     "director": "Fernando Eimbcke",
+     "principal": true,
+     "opinion": "Tragicomedia minimalista del director mexicano Fernando Eimbcke.",
+     "tono": "entusiasta",
+     "cita": "Moscas de Fernando Eimbcke, un gran maestro alquimista."
+    },
+    {
+     "titulo_original": "Dune: Part Three",
+     "titulo_es": "Dune: Parte Tres",
+     "anio": 2026,
+     "director": "Denis Villeneuve",
+     "principal": true,
+     "opinion": "Cierre épico y trágico de Denis Villeneuve para la trilogía de Dune.",
+     "tono": "entusiasta",
+     "cita": "Dune: Parte Tres de Denis Villeneuve, la mejor trilogía de la década."
+    },
+    {
+     "titulo_original": "Club Kid",
+     "titulo_es": "Club Kid",
+     "anio": 2026,
+     "director": "Jordan Firstman",
+     "principal": true,
+     "opinion": "Retrato moderno de Nueva York dirigido por Jordan Firstman con estética queer.",
+     "tono": "positivo",
+     "cita": "Club Kid de Jordan Firstman, una de las tres películas revelación de Cannes."
+    },
+    {
+     "titulo_original": "Big Daddy",
+     "titulo_es": "Un papá genial",
+     "anio": 1999,
+     "director": "Dennis Dugan",
+     "principal": false,
+     "opinion": "Comedia de Adam Sandler mencionada como referencia sentimental.",
+     "tono": "positivo",
+     "cita": "Un papá genial de 1999 con Adam Sandler."
+    },
+    {
+     "titulo_original": "Elvis",
+     "titulo_es": "Elvis",
+     "anio": 2022,
+     "director": "Baz Luhrmann",
+     "principal": false,
+     "opinion": "Biopic musical de Baz Luhrmann.",
+     "tono": "positivo",
+     "cita": "Elvis 2022 del director australiano Baz Luhrmann."
+    },
+    {
+     "titulo_original": "Epic: Elvis Presley in Concert",
+     "titulo_es": "Epic: Elvis Presley in Concert",
+     "anio": 2025,
+     "director": "Baz Luhrmann",
+     "principal": true,
+     "opinion": "Concierto documental inmersivo de Baz Luhrmann sobre Elvis Presley.",
+     "tono": "entusiasta",
+     "cita": "Epic: Elvis Presley in Concert de Baz Luhrmann, un poema tonal."
+    },
+    {
+     "titulo_original": "No Other Choice",
+     "titulo_es": "No hay otra opción",
+     "anio": 2025,
+     "director": "Park Chan-wook",
+     "principal": true,
+     "opinion": "Sátira social brutal y negra de Park Chan-wook sobre el capitalismo.",
+     "tono": "entusiasta",
+     "cita": "No hay otra opción de Park Chan-wook, una adaptación de la novela de Donald E. Westlake."
+    },
+    {
+     "titulo_original": "Rose",
+     "titulo_es": "Rose",
+     "anio": 2026,
+     "director": "Markus Schleinzer",
+     "principal": true,
+     "opinion": "Rigor estético en blanco y negro de Markus Schleinzer sobre una comunidad rural.",
+     "tono": "entusiasta",
+     "cita": "Rose de Markus Schleinzer, la tercera película de Sandra Hüller en el top."
+    },
+    {
+     "titulo_original": "Obsession",
+     "titulo_es": "Obsession",
+     "anio": 2026,
+     "director": "Curry Barker",
+     "principal": true,
+     "opinion": "Joyita del terror inmediato de Curry Barker con Sydney Sweeney.",
+     "tono": "positivo",
+     "cita": "Obsession de Curry Barker, la actriz revelación de 2026."
+    },
+    {
+     "titulo_original": "Milk & Serial",
+     "titulo_es": "Milk & Serial",
+     "anio": 2024,
+     "director": "Curry Barker",
+     "principal": false,
+     "opinion": "Terror independiente surgido de YouTube dirigido por Curry Barker.",
+     "tono": "positivo",
+     "cita": "Milk & Serial 2024."
+    },
+    {
+     "titulo_original": "The Furious",
+     "titulo_es": "The Furious",
+     "anio": 2025,
+     "director": "Kenji Tanigaki",
+     "principal": true,
+     "opinion": "Fiesta de acción y artes marciales dirigida por Kenji Tanigaki con Jason Statham.",
+     "tono": "entusiasta",
+     "cita": "The Furious de Kenji Tanigaki, la mejor película de hostias pardas del año."
+    },
+    {
+     "titulo_original": "O Agente Secreto",
+     "titulo_es": "El agente secreto",
+     "anio": 2025,
+     "director": "Kleber Mendonça Filho",
+     "principal": true,
+     "opinion": "Thriller político ambientado en Brasil dirigido por Kleber Mendonça Filho con Wagner Moura.",
+     "tono": "entusiasta",
+     "cita": "El agente secreto de Kleber Mendonça Filho, una obra desatada y cinéfila."
+    },
+    {
+     "titulo_original": "Resident Evil",
+     "titulo_es": "Resident Evil",
+     "anio": 2026,
+     "director": "Zach Cregger",
+     "principal": true,
+     "opinion": "Terror retorcido y divertido de Zach Cregger basado en el videojuego.",
+     "tono": "positivo",
+     "cita": "Resident Evil de Zach Cregger, el director de Barbarian."
+    },
+    {
+     "titulo_original": "The Odyssey",
+     "titulo_es": "La Odisea",
+     "anio": 2026,
+     "director": "Christopher Nolan",
+     "principal": true,
+     "opinion": "Monumental y épica adaptación de la obra de Homero dirigida por Christopher Nolan.",
+     "tono": "entusiasta",
+     "cita": "La Odisea de Christopher Nolan, el mito fundacional de Homero convertido en un colosal."
+    },
+    {
+     "titulo_original": "Marty Supreme",
+     "titulo_es": "Marty Supreme",
+     "anio": 2025,
+     "director": "Josh Safdie",
+     "principal": true,
+     "opinion": "Falso biopic sobre un campeón de ping-pong dirigido por Josh Safdie con Timothée Chalamet.",
+     "tono": "entusiasta",
+     "cita": "Marty Supreme de Josh Safdie, una inmensa Gwyneth Paltrow lleva el sello Safdie."
+    },
+    {
+     "titulo_original": "Un poeta",
+     "titulo_es": "Un poeta",
+     "anio": 2025,
+     "director": "Simón Mesa Soto",
+     "principal": true,
+     "opinion": "Tragicofarmedia conmovedora de Simón Mesa Soto ambientada en Colombia.",
+     "tono": "entusiasta",
+     "cita": "Un poeta de Simón Mesa Soto, una obra cósmica y entrañable."
+    },
+    {
+     "titulo_original": "Hope",
+     "titulo_es": "Hope",
+     "anio": 2026,
+     "director": "Na Hong-jin",
+     "principal": true,
+     "opinion": "Desenfreno sci-fi y acción violenta del director coreano Na Hong-jin.",
+     "tono": "entusiasta",
+     "cita": "Hope de Na Hong-jin, el cuarto largometraje del director coreano."
+    },
+    {
+     "titulo_original": "Jaleos",
+     "titulo_es": "Jaleos",
+     "anio": 2026,
+     "director": "Isaki Lacuesta",
+     "principal": true,
+     "opinion": "Obra maestra documental sobre el flamenco firmada por Isaki Lacuesta.",
+     "tono": "entusiasta",
+     "cita": "Jaleos de Isaki Lacuesta, la mejor película española de 2026."
+    },
+    {
+     "titulo_original": "Project Hail Mary",
+     "titulo_es": "Proyecto salvación",
+     "anio": 2026,
+     "director": "Phil Lord y Christopher Miller",
+     "principal": true,
+     "opinion": "Aventura espacial épica protagonizada por Ryan Gosling y dirigida por Phil Lord y Christopher Miller.",
+     "tono": "entusiasta",
+     "cita": "Proyecto salvación de Phil Lord y Christopher Miller, una aventura espacial definitiva."
+    },
+    {
+     "titulo_original": "Wildwood",
+     "titulo_es": "Wildwood: El bosque salvaje",
+     "anio": 2026,
+     "director": "Travis Knight",
+     "principal": true,
+     "opinion": "Maravilla de animación stop-motion producida por Laika y dirigida por Travis Knight.",
+     "tono": "entusiasta",
+     "cita": "Wildwood: El bosque salvaje de Travis Knight, medalla de plata para Laika."
+    },
+    {
+     "titulo_original": "You Can See Everything",
+     "titulo_es": "Puedes verlo todo",
+     "anio": 2026,
+     "director": "Nathan Fielder y Lance Oppenheim",
+     "principal": true,
+     "opinion": "Falso documental psicológico sobre la mentira protagonizado por Amanda Seyfried.",
+     "tono": "entusiasta",
+     "cita": "Puedes verlo todo de Nathan Fielder y Lance Oppenheim, la medalla de oro del top."
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-20"
   },
   "RaE8ITvJCyw": {
    "titulo": "Crítica 'Vengadores: Doomsday' (Avengers: Doomsday review)",
@@ -1115,6 +1689,14 @@
      "tono": "entusiasta",
      "principal": true,
      "peso": 3
+    },
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
     }
    ]
   },
@@ -1133,6 +1715,14 @@
      "video": "o_N6sXw3DNs",
      "fecha": "2026-11-20",
      "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    },
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
      "principal": true,
      "peso": 3
     }
@@ -1201,6 +1791,14 @@
      "video": "uvkDYA1BvVA",
      "fecha": "2026-11-25",
      "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    },
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
      "principal": true,
      "peso": 3
     }
@@ -1439,6 +2037,14 @@
      "video": "DP2f0kNIwKE",
      "fecha": "2026-12-10",
      "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    },
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
      "principal": true,
      "peso": 3
     }
@@ -1810,14 +2416,1077 @@
      "peso": 1
     }
    ]
+  },
+  "digger-2026": {
+   "titulo_letterboxd": "Digger",
+   "titulos_alt": [
+    "Digger"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Alejandro G. Iñárritu"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "leviticus-2026": {
+   "titulo_letterboxd": "Leviticus",
+   "titulos_alt": [
+    "Leviticus"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Adrian Chiarella"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "it-follows-2014": {
+   "titulo_letterboxd": "It Follows",
+   "titulos_alt": [
+    "It Follows"
+   ],
+   "anio": 2014,
+   "directores": [
+    "David Robert Mitchell"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "the-end-of-oak-street-2026": {
+   "titulo_letterboxd": "The End of Oak Street",
+   "titulos_alt": [
+    "El final de Oak Street"
+   ],
+   "anio": 2026,
+   "directores": [
+    "David Robert Mitchell"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "esta-soledad-2026": {
+   "titulo_letterboxd": "Esta Soledad",
+   "titulos_alt": [
+    "Esta soledad"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Javier Giner"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "historias-del-buen-valle-2025": {
+   "titulo_letterboxd": "Histórias del buen valle",
+   "titulos_alt": [
+    "Historias del buen valle"
+   ],
+   "anio": 2025,
+   "directores": [
+    "José Luis Guerín"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "luger-2025": {
+   "titulo_letterboxd": "Luger",
+   "titulos_alt": [
+    "Luger"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Bruno Martín"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "fackham-hall-2025": {
+   "titulo_letterboxd": "Fackham Hall",
+   "titulos_alt": [
+    "Un muerto a la hora del té"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Jim O'Hanlon"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "reflet-dans-un-diamant-mort-2025": {
+   "titulo_letterboxd": "Reflet dans un diamant mort",
+   "titulos_alt": [
+    "Reflejo de un diamante muerto"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Hélène Cattet",
+    "Bruno Forzani"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "pillion-2025": {
+   "titulo_letterboxd": "Pillion",
+   "titulos_alt": [
+    "Pillion"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Harry Lighton"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "wicker-2026": {
+   "titulo_letterboxd": "Wicker",
+   "titulos_alt": [
+    "Wicker"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Alex Huston Fischer",
+    "Eleanor Wilson"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "ella-mccay-2025": {
+   "titulo_letterboxd": "Ella McCay",
+   "titulos_alt": [
+    "Ella McCay"
+   ],
+   "anio": 2025,
+   "directores": [
+    "James L. Brooks"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "fatherland-2026": {
+   "titulo_letterboxd": "Fatherland",
+   "titulos_alt": [
+    "Fatherland"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Paweł Pawlikowski"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "ida-2013": {
+   "titulo_letterboxd": "Ida",
+   "titulos_alt": [
+    "Ida"
+   ],
+   "anio": 2013,
+   "directores": [
+    "Paweł Pawlikowski"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "they-will-kill-you-2026": {
+   "titulo_letterboxd": "They Will Kill You",
+   "titulos_alt": [
+    "Te van a matar"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Kirill Sokolov"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "el-ser-querido-2026": {
+   "titulo_letterboxd": "El Ser Querido",
+   "titulos_alt": [
+    "El ser querido"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Rodrigo Sorogoyen"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "amarga-navidad-2026": {
+   "titulo_letterboxd": "Amarga Navidad",
+   "titulos_alt": [
+    "Amarga Navidad"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Pedro Almodóvar"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "dream-scenario-2023": {
+   "titulo_letterboxd": "Dream Scenario",
+   "titulos_alt": [
+    "Dream Scenario"
+   ],
+   "anio": 2023,
+   "directores": [
+    "Kristoffer Borgli"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "in-die-sonne-schauen-2025": {
+   "titulo_letterboxd": "In Die Sonne Schauen",
+   "titulos_alt": [
+    "El sonido de la caída"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Mascha Schilinski"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "wild-horse-nine-2026": {
+   "titulo_letterboxd": "Wild Horse Nine",
+   "titulos_alt": [
+    "Wild Horse Nine"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Martin McDonagh"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "lee-cronin-s-the-mummy-2026": {
+   "titulo_letterboxd": "Lee Cronin's The Mummy",
+   "titulos_alt": [
+    "La momia de Lee Cronin"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Lee Cronin"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "blue-heron-2025": {
+   "titulo_letterboxd": "Blue Heron",
+   "titulos_alt": [
+    "Blue Heron"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Sophy Romvari"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "nouvelle-vague-2025": {
+   "titulo_letterboxd": "Nouvelle Vague",
+   "titulos_alt": [
+    "Nouvelle Vague"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Richard Linklater"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "hamnet-2025": {
+   "titulo_letterboxd": "Hamnet",
+   "titulos_alt": [
+    "Hamnet"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Chloé Zhao"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "disclosure-day-2026": {
+   "titulo_letterboxd": "Disclosure Day",
+   "titulos_alt": [
+    "El día de la revelación"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Steven Spielberg"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "we-re-all-going-to-the-world-s-fair-2021": {
+   "titulo_letterboxd": "We're All Going to the World's Fair",
+   "titulos_alt": [
+    "We're All Going to the World's Fair"
+   ],
+   "anio": 2021,
+   "directores": [
+    "Jane Schoenbrun"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "i-saw-the-tv-glow-2024": {
+   "titulo_letterboxd": "I Saw the TV Glow",
+   "titulos_alt": [
+    "El brillo de la televisión"
+   ],
+   "anio": 2024,
+   "directores": [
+    "Jane Schoenbrun"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "teenage-sex-and-death-at-camp-miasma-2026": {
+   "titulo_letterboxd": "Teenage Sex and Death at Camp Miasma",
+   "titulos_alt": [
+    "Adolescencia, sexo y muerte en campamento Miasma"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Jane Schoenbrun"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "la-luz-2026": {
+   "titulo_letterboxd": "La Luz",
+   "titulos_alt": [
+    "La luz"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Fernando Franco"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "backrooms-2026": {
+   "titulo_letterboxd": "Backrooms",
+   "titulos_alt": [
+    "Backrooms"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Kane Parsons"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "coyote-vs-acme-2026": {
+   "titulo_letterboxd": "Coyote vs. Acme",
+   "titulos_alt": [
+    "Coyote vs. Acme"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Dave Green"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "ganeunghan-sarang-2026": {
+   "titulo_letterboxd": "Ganeunghan sarang",
+   "titulos_alt": [
+    "Un amor posible"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Lee Chang-dong"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "primetime-2026": {
+   "titulo_letterboxd": "Primetime",
+   "titulos_alt": [
+    "Primetime"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Lance Oppenheim"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "o-riso-e-a-faca-2025": {
+   "titulo_letterboxd": "O Riso e a Faca",
+   "titulos_alt": [
+    "La risa y la navaja"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Pedro Pinho"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "good-luck-have-fun-don-t-die-2025": {
+   "titulo_letterboxd": "Good Luck, Have Fun, Don't Die",
+   "titulos_alt": [
+    "Buena suerte, pásalo bien, no mueras"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Gore Verbinski"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "moscas-2026": {
+   "titulo_letterboxd": "Moscas",
+   "titulos_alt": [
+    "Moscas"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Fernando Eimbcke"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "big-daddy-1999": {
+   "titulo_letterboxd": "Big Daddy",
+   "titulos_alt": [
+    "Un papá genial"
+   ],
+   "anio": 1999,
+   "directores": [
+    "Dennis Dugan"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "elvis-2022": {
+   "titulo_letterboxd": "Elvis",
+   "titulos_alt": [
+    "Elvis"
+   ],
+   "anio": 2022,
+   "directores": [
+    "Baz Luhrmann"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "epic-elvis-presley-in-concert-2025": {
+   "titulo_letterboxd": "Epic: Elvis Presley in Concert",
+   "titulos_alt": [
+    "Epic: Elvis Presley in Concert"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Baz Luhrmann"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "no-other-choice-2025": {
+   "titulo_letterboxd": "No Other Choice",
+   "titulos_alt": [
+    "No hay otra opción"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Park Chan-wook"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "rose-2026": {
+   "titulo_letterboxd": "Rose",
+   "titulos_alt": [
+    "Rose"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Markus Schleinzer"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "obsession-2026": {
+   "titulo_letterboxd": "Obsession",
+   "titulos_alt": [
+    "Obsession"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Curry Barker"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "milk-serial-2024": {
+   "titulo_letterboxd": "Milk & Serial",
+   "titulos_alt": [
+    "Milk & Serial"
+   ],
+   "anio": 2024,
+   "directores": [
+    "Curry Barker"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "the-furious-2025": {
+   "titulo_letterboxd": "The Furious",
+   "titulos_alt": [
+    "The Furious"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kenji Tanigaki"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "o-agente-secreto-2025": {
+   "titulo_letterboxd": "O Agente Secreto",
+   "titulos_alt": [
+    "El agente secreto"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Kleber Mendonça Filho"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "resident-evil-2026": {
+   "titulo_letterboxd": "Resident Evil",
+   "titulos_alt": [
+    "Resident Evil"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Zach Cregger"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "the-odyssey-2026": {
+   "titulo_letterboxd": "The Odyssey",
+   "titulos_alt": [
+    "La Odisea"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Christopher Nolan"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "marty-supreme-2025": {
+   "titulo_letterboxd": "Marty Supreme",
+   "titulos_alt": [
+    "Marty Supreme"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Josh Safdie"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "un-poeta-2025": {
+   "titulo_letterboxd": "Un poeta",
+   "titulos_alt": [
+    "Un poeta"
+   ],
+   "anio": 2025,
+   "directores": [
+    "Simón Mesa Soto"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "hope-2026": {
+   "titulo_letterboxd": "Hope",
+   "titulos_alt": [
+    "Hope"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Na Hong-jin"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "jaleos-2026": {
+   "titulo_letterboxd": "Jaleos",
+   "titulos_alt": [
+    "Jaleos"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Isaki Lacuesta"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "project-hail-mary-2026": {
+   "titulo_letterboxd": "Project Hail Mary",
+   "titulos_alt": [
+    "Proyecto salvación"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Phil Lord",
+    "Christopher Miller"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "wildwood-2026": {
+   "titulo_letterboxd": "Wildwood",
+   "titulos_alt": [
+    "Wildwood: El bosque salvaje"
+   ],
+   "anio": 2026,
+   "directores": [
+    "Travis Knight"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "hoEFaPTvLCE",
+     "fecha": "2026-12-19",
+     "tono": "entusiasta",
+     "principal": true,
+     "peso": 3
+    }
+   ]
   }
  },
  "resumen": {
   "videos": 16,
-  "hechos": 15,
-  "pendientes": 1,
+  "hechos": 16,
+  "pendientes": 0,
   "fallidos": 0,
-  "peliculas": 52
+  "peliculas": 105
  },
- "actualizado": "2026-12-20T10:29:38+00:00"
+ "actualizado": "2026-12-20T20:29:01+00:00"
 }
