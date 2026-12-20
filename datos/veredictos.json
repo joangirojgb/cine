@@ -2746,6 +2746,509 @@
    "fecha": "2026-12-19",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1258181": {
+   "titulo": "La vida de una mujer",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra dramática dirigida por Charline Bourgeois-Tacquet obtuvo una calificación de 6.7 sobre 10 con 395 votos en IMDb. La trama sigue a Gabrielle, una cirujana cuya rutina se desestabiliza cuando una escritora llega a su departamento hospitalario. Participó en la competición oficial del festival de Cannes en 2026.",
+   "encaje": "Te puede llamar la atención por el peso del drama en 8 películas, aunque el género comedia baja tu media en 6 películas y la procedencia francesa en 2 películas.",
+   "encaje_n": 12,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 395,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1241803": {
+   "titulo": "Los miserables",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Fred Cavayé dirige esta adaptación de la historia clásica situada en el siglo XIX francés donde Jean Valjean intenta dejar atrás su pasado. La película consiguió una nota de 7.2 sobre 10 basada en 918 votos en IMDb. Formó parte de la competición oficial en el festival de San Sebastián de 2026.",
+   "encaje": "Encaja bien con tus afinidades al tocar el drama en 8 películas y la historia en 2 películas, aunque el origen francés en 2 películas actúa en contra.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 918,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1473148": {
+   "titulo": "Un monstruo amable",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Marie Kreutzer dirige este suspense dramático protagonizado por Léa Seydoux donde una madre descubre la detención de su marido. Acumula una nota de 6.5 sobre 10 a partir de 3010 votos en IMDb. Su recorrido incluye la participación en la competición oficial del festival de Cannes de 2026.",
+   "encaje": "Te encaja muy bien por el suspense en 8 películas y el drama en 8 películas, aunque Alemania en 2 películas y Francia en 2 películas restan puntos.",
+   "encaje_n": 15,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 3010,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1182935": {
+   "titulo": "L'Inconnue",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La película participa en la competición oficial de Cannes 2026 y forma parte del top 10 de Cahiers du cinéma en el puesto 8. Cuenta con una valoración en IMDb de 6,4 sobre 10 basada en 775 votos. La dirección corre a cargo de Arthur Harari.",
+   "encaje": "Te encaja bien por el género de drama en 8 películas, aunque el país Francia baja tu nota media en 2 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 775,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|3|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1660660": {
+   "titulo": "Marie Madeleine",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Gessica Généus dirige esta obra que destaca por aparecer en el top 10 de Cahiers du cinéma de 2026 en el puesto 6. En IMDb obtiene una nota de 7,1 sobre 10 con 97 votos registrados. En su reparto principal figuran Gessica Généus y Beonard Monteau.",
+   "encaje": "Encaja positivamente con tu afinidad por el drama en 8 películas, aunque el origen francés en 2 películas actúa en contra.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 97,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1670563": {
+   "titulo": "Merci d'être venu",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Alain Cavalier dirige este documental que se sitúa en el puesto 10 del top 10 de Cahiers du cinéma de 2026. Su puntuación en IMDb alcanza el 7 sobre 10 a partir de 42 votos. Entre sus protagonistas se encuentran Alain Cavalier y Françoise Widhoff.",
+   "encaje": "Aunque el país Francia figura negativamente en 2 películas tuyas, no hay más conexiones reseñables para este título.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 42,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1594307": {
+   "titulo": "My Undesirable Friends: Part II - Exile",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Julia Loktev dirige este largometraje documental incluido en la lista de las mejores de Sight and Sound de 2026 en el puesto 29. Los usuarios de IMDb le otorgan un 7,1 sobre 10 mediante 40 votos. El reparto está compuesto por intérpretes como Anna Nemzer y Valeria Ratnikova.",
+   "encaje": "No comparte suficientes elementos con tus preferencias previas para establecer una conexión clara.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 40,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1154538": {
+   "titulo": "Nirvanna the Band the Show the Movie",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Matt Johnson dirige esta comedia de ciencia ficción y aventuras donde los protagonistas viajan accidentalmente al año 2008 tras fallar un plan. Consigue aparecer en el puesto 31 de la lista de mejores de Sight and Sound de 2026. Mantiene una nota de 7,6 sobre 10 con un total de 15882 votos en IMDb.",
+   "encaje": "A pesar de sus buenas valoraciones generales, la comedia en 6 películas, la ciencia ficción en 5 películas y la aventura en 4 películas desentonan con tus gustos.",
+   "encaje_n": 9,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,12 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 15882,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "661603": {
+   "titulo": "Nuestra Tierra",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Este documental dirigido por Lucrecia Martel cuenta con una puntuación de 7,4 sobre 10 basada en 659 votos en IMDb. La obra ha sido reconocida al aparecer en el puesto 44 de la lista de mejores de 2025 de Sight and Sound. La historia gira en torno al asesinato del activista indígena Javier Chocobar a manos de un terrateniente blanco.",
+   "encaje": "Te encaja porque el peso moral conecta con tus preferencias, aunque los antecedentes en Reino Unido en 3 películas y en Alemania en 2 películas tiran en direcciones opuestas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 659,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1339713": {
+   "titulo": "Obsession",
+   "anio": 2026,
+   "estado": "Imprescindible",
+   "resumen": "El largometraje dirigido por Curry Barker alcanza una nota de 7,8 sobre 10 con 458447 votos en IMDb. La producción figura en el puesto 14 de la selección de mejores de 2026 elaborada por Sight and Sound. Su trama sigue el anhelo romántico desesperado de un chico que desencadena un siniestro hechizo.",
+   "encaje": "Te fascinará por la tensión psicológica que despliega, respaldado por tus 8 visionados previos en suspense que promedian una nota alta y las 3 producciones británicas que tanto te gustan.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.8,
+    "votos": 458447,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1596300": {
+   "titulo": "Once Upon a Time in Harlem",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Este documental dirigido por David Greaves y William Greaves obtiene una valoración de 7,6 sobre 10 a partir de 525 votos en IMDb. El trabajo forma parte de las mejores de 2026 en el puesto 12 según Sight and Sound. La propuesta profundiza en aspectos históricos y culturales de Harlem.",
+   "encaje": "No existen antecedentes suficientes en tus gustos para asegurar un encaje firme, por lo que conviene mantener la prudencia.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 525,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "687163": {
+   "titulo": "Proyecto Salvación",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Esta película de ciencia ficción y aventura dirigida por Phil Lord y Christopher Miller ostenta un 8,2 sobre 10 con 630133 votos en IMDb. La producción se sitúa en el puesto 39 de la lista de mejores de 2026 de Sight and Sound. La trama muestra al profesor Ryland Grace despertando en una nave espacial sin recuerdos para resolver una misión.",
+   "encaje": "A pesar de su gran recepción general, los géneros de comedia en 6 películas, ciencia ficción en 5 películas y aventura en 4 películas suelen recibir bajas valoraciones por tu parte.",
+   "encaje_n": 9,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Patrón «Ciencia ficción espectáculo/mundos grandes»: Joan da 2,8 de media en 5 películas (Inception es la excepción: funciona como thriller.)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,12 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.2,
+    "votos": 630133,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1329909": {
+   "titulo": "Remake",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Este documental dirigido por Ross McElwee registra una calificación de 7,7 sobre 10 con 411 votos en IMDb. La pieza ocupa el puesto 34 en la lista de mejores de 2025 de Sight and Sound. El relato explora la pérdida del hijo del director y el vínculo que el cine formó entre ambos.",
+   "encaje": "La ausencia de referencias previas similares en tu historial deja su encaje en el aire, quedando pendiente de una valoración más detallada.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.7,
+    "votos": 411,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1399525": {
+   "titulo": "Rose of Nevada",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "En un olvidado pueblo pesquero, un barco aparece misteriosamente en el viejo puerto. La pelicula obtuvo una nota de 6,2 sobre 10 con 4567 votos en IMDb. Ademas, figura en el puesto 21 de las mejores de 2026 segun Sight and Sound.",
+   "encaje": "Te encaja porque cuadra con tu gusto por el misterio y el drama, apoyandose en 8 peliculas, y tambien con el origen britanico presente en 3 peliculas tuyas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 4567,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|2|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1400357": {
+   "titulo": "The Christophers",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Los hijos de un artista antaño famoso contratan a una falsificadora para que complete unos lienzos inacabados. La pelicula alcanza una valoracion de 6,8 sobre 10 con 7684 votos en IMDb. Ademas, aparece en el puesto 45 de las mejores de 2026 en Sight and Sound.",
+   "encaje": "Te encaja por tu buena nota en drama en 8 peliculas y por las 3 peliculas britanicas vistas, aunque la comedia baja a 6 peliculas tuyas.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 7684,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1510542": {
+   "titulo": "Μία μέρα στη ζωή της Τζο: Κεφάλαιο Φαίδρα",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La obra esta dirigida por Jacqueline Lentzou y cuenta con una duracion de 88 minutos. Obtuvo una calificacion de 6,7 sobre 10 con un total de 121 votos en IMDb. Ademas, alcanzo el puesto 32 en las listas de mejores de 2026 de Sight and Sound.",
+   "encaje": "Te encaja bien por el drama en 8 peliculas, aunque debes tener en cuenta que Alemania en 2 peliculas y Francia en 2 peliculas no destacan en tus notas.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 121,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1100988": {
+   "titulo": "28 años después",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Casi 30 años después de que el virus de la rabia asolara Inglaterra el joven Spike y su padre abandonan su fortaleza. La pelicula acumula 234552 votos en IMDb con una nota media de 6,6 sobre 10. Se situa en el puesto 38 de las mejores de 2025 segun Sight and Sound.",
+   "encaje": "Te encaja por el suspense presente en 8 peliculas y el origen en Reino Unido de 3 peliculas, aunque la ciencia ficcion penaliza en 5 de tus visionados.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 234552,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "701387": {
+   "titulo": "Bugonia",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Esta obra dirigida por Yorgos Lánthimos acumula 239242 votos en IMDb con un valor de 7,4 sobre 10. Cuenta con selección en la competición oficial de Venecia 2025 y una nominación al Óscar a la mejor película en 2026. La historia muestra a dos jóvenes que secuestran a la directora de una empresa convencidos de que es un alienígena.",
+   "encaje": "Apunta al suspense con un 3,94 de media en 8 películas, pero choca con la comedia con un 2,92 en 6 películas y la ciencia ficción con un 2,8 en 5 películas.",
+   "encaje_n": 16,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 239242,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|2|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1233575": {
+   "titulo": "Confidencial (Black Bag)",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Bajo la dirección de Steven Soderbergh, este filme alcanza una puntuación de 6,7 sobre 10 con 102323 votos en IMDb. Figura en el puesto 29 de las mejores de 2025 según Sight and Sound. Narra el dilema de un agente de inteligencia cuya esposa es sospechosa de traicionar a la nación.",
+   "encaje": "Encaja muy bien en tu preferencia por el suspense, donde tu media es de 3,94 en 8 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 102323,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1516391": {
+   "titulo": "Cover-Up: Un periodista en las trincheras",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Dirigida por Laura Poitras y Mark Obenhaus, la cinta logra una calificación de 7,4 sobre 10 con 4320 votos en IMDb. Aparece en el puesto 39 de las mejores de 2025 de Sight and Sound. El documental profundiza en la carrera del periodista Seymour Hersh sacando a la luz historias ocultas.",
+   "encaje": "Aunque no hay referencias directas previas en tus gustos para este contenido, la recepción general y la sólida puntuación respaldan un acercamiento favorable.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 4320,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1242434": {
+   "titulo": "Del cielo al infierno",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Esta película de Spike Lee cuenta con 36636 votos y un 5,5 sobre 10 en IMDb. Se sitúa en el puesto 43 de la lista de mejores de 2025 de Sight and Sound. Su argumento gira en torno a un empresario musical víctima de una extorsión que debe luchar por su familia y su legado.",
+   "encaje": "Te atrae enormemente el crimen con un 4,3 de media en 5 películas y el drama con un 4,25 de media en 8 películas.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.5,
+    "votos": 36636,
+    "escala": 10
+   },
+   "regla": "nota baja, pero la crítica la defiende",
+   "firma": "Probable,Pasa|5.5|0|1|False",
+   "fecha": "2026-12-20",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -2756,53 +3259,31 @@
    "fecha": "2026-12-17",
    "avisado": true
   },
-  "1258181": {
-   "titulo": "La vida de una mujer",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 8, 12]",
-   "fecha": "2026-12-19"
-  },
-  "1241803": {
-   "titulo": "Los miserables",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
-   "fecha": "2026-12-19"
-  },
   "1437703": {
    "titulo": "Moscas",
-   "veces": 2,
-   "motivo": "el resumen dice «alquil»",
-   "fecha": "2026-12-19"
+   "veces": 3,
+   "motivo": "el resumen dice «plataforma»",
+   "fecha": "2026-12-20",
+   "avisado": true
   },
   "1458914": {
    "titulo": "The Man I Love",
-   "veces": 2,
-   "motivo": "el resumen dice «plataforma»",
-   "fecha": "2026-12-19"
+   "veces": 3,
+   "motivo": "frase sin hecho concreto: «Los datos de la obra no recogen ninguna puntuación de usuari»",
+   "fecha": "2026-12-20",
+   "avisado": true
   },
-  "1473148": {
-   "titulo": "Un monstruo amable",
-   "veces": 2,
-   "motivo": "encaje: apoyos",
-   "fecha": "2026-12-19"
+  "1659748": {
+   "titulo": "The Dinner",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «No registra una nota principal con votos validos en las plat»",
+   "fecha": "2026-12-20"
   },
-  "1182935": {
-   "titulo": "L'Inconnue",
+  "1064021": {
+   "titulo": "April",
    "veces": 1,
    "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
-   "fecha": "2026-12-19"
-  },
-  "1660660": {
-   "titulo": "Marie Madeleine",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
-   "fecha": "2026-12-19"
-  },
-  "1670563": {
-   "titulo": "Merci d'être venu",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2]",
-   "fecha": "2026-12-19"
+   "fecha": "2026-12-20"
   }
  },
  "reglas": {
@@ -2812,14 +3293,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 113,
-  "Imprescindible": 18,
-  "Probable": 43,
-  "En observación": 45,
-  "Pasa": 7,
-  "rechazados": 9,
-  "pendientes": 173,
-  "a_revisar": 2
+  "con_veredicto": 134,
+  "Imprescindible": 19,
+  "Probable": 50,
+  "En observación": 56,
+  "Pasa": 9,
+  "rechazados": 5,
+  "pendientes": 152,
+  "a_revisar": 3
  },
- "actualizado": "2026-12-19T12:37:27+00:00"
+ "actualizado": "2026-12-20T12:44:04+00:00"
 }
