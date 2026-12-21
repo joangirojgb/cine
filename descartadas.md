@@ -10,9 +10,11 @@ No se han podido identificar o no son películas.
 - **Ari** (2025) · Berlín 2025 · `ari-2025` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **At the Sea** (2026) · Berlín 2026 · `at-the-sea-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **Beyond Society** (2026) · San Sebastián 2026 · `beyond-society-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
+- **Coyote vs. Acme** (2026) · critico · `coyote-vs-acme-2026` · TMDB no la encuentra como película (título + año + director)
 - **In My Father's Room** (2026) · San Sebastián 2026 · `in-my-father-s-room-2026` · TMDB no la encuentra como película (título + año + director)
 - **Krux** (2026) · San Sebastián 2026 · `krux-2026` · TMDB no la encuentra como película (título + año + director)
 - **Living the Land** (2025) · Berlín 2025 · `living-the-land-2025` · TMDB no la encuentra como película (título + año + director)
+- **Milk & Serial** (2024) · critico · `milk-serial-2024` · TMDB no la encuentra como película (título + año + director)
 - **Mr. Nelson, Did You Kill People?** (2026) · Venecia 2026 · `mr-nelson-did-you-kill-people-2026` · TMDB no la encuentra como película (título + año + director)
 - **My Sad Dead** (2026) · San Sebastián 2026 · `my-sad-dead-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **Nagi Notes** (2026) · Cannes 2026 · `nagi-notes-2026` · TMDB no la encuentra como película (título + año + director)
@@ -40,7 +42,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **Border** (2026) · San Sebastián 2026 · `border-2026` · JustWatch no la encuentra
 - **Brace Your Heart** (2026) · San Sebastián 2026 · `brace-your-heart-2026` · JustWatch no la encuentra
 - **Bravo Bene!** (2025) · Venecia 2025 · `bravo-bene-2025` · JustWatch no la encuentra
-- **Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage** (2026) · Sight and Sound: mejores de 2026 · `castration-movie-chapter-iiiii-junior-ghosts` · JustWatch no la encuentra
+- **Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage** (2026) · Sight and Sound: mejores de 2026 · `castration-movie-chapter-iii-junior-ghosts` · JustWatch no la encuentra
 - **Chronovisor** (2026) · Sight and Sound: mejores de 2026 · `chronovisor` · JustWatch no la encuentra
 - **Clarissa** (2026) · Sight and Sound: mejores de 2026 · `clarissa-2026` · JustWatch no la encuentra
 - **Company** (2026) · Venecia 2026 · `company-2026` · JustWatch no la encuentra
@@ -50,7 +52,6 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **Dust** (2026) · Berlín 2026 · `dust-2026` · JustWatch no la encuentra
 - **Elisa** (2025) · Venecia 2025 · `elisa-2025` · JustWatch no la encuentra
 - **Elvis** (1979) · critico · `elvis-1979` · JustWatch no la encuentra
-- **Everytime** (2026) · Sight and Sound: mejores de 2026 · `everytime` · JustWatch no la encuentra
 - **Ghost Song** (2026) · San Sebastián 2026 · `ghost-song-2026` · JustWatch no la encuentra
 - **Girl** (2025) · Venecia 2025 · `girl-2025` · JustWatch no la encuentra
 - **Girls on Wire** (2025) · Berlín 2025 · `girls-on-wire-2025` · JustWatch no la encuentra
@@ -61,7 +62,6 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **I'm Still Here** (2024) · Óscar 2025 · `i-m-still-here-2024` · JustWatch no la encuentra
 - **Le Faux Soir** (2026) · San Sebastián 2026 · `le-faux-soir-2026` · JustWatch no la encuentra
 - **Life of Jorge Luis Borges** (2026) · Sight and Sound: mejores de 2026 · `life-of-jorge-luis-borges` · JustWatch no la encuentra
-- **Look Back** (2026) · Venecia 2026 · `look-back-2026` · JustWatch no la encuentra
 - **Marie Madeleine** (2026) · Cahiers du cinéma: top 10 de 2026 · `marie-madeleine` · JustWatch no la encuentra
 - **Milo** (2026) · San Sebastián 2026 · `milo-2026` · JustWatch no la encuentra
 - **My Undesirable Friends: Part II - Exile** (2026) · Sight and Sound: mejores de 2026 · `my-undesirable-friends-part-ii-exile` · JustWatch no la encuentra
@@ -71,7 +71,7 @@ Se siguen igual (con datos de TMDB), pero aún no se sabe dónde verlas en Espa�
 - **Once Upon a Time in Harlem** (2026) · Sight and Sound: mejores de 2026 · `once-upon-a-time-in-harlem` · JustWatch no la encuentra
 - **One Minute to Midnight** (2026) · Venecia 2026 · `one-minute-to-midnight-2026` · JustWatch no la encuentra
 - **Orphan** (2025) · Venecia 2025 · `orphan-2025` · JustWatch no la encuentra
-- **Primetime** (2026) · Venecia 2026 · `primetime-2026` · JustWatch no la encuentra
+- **Primetime** (2026) · Venecia 2026, critico · `primetime-2026` · JustWatch no la encuentra
 - **Queen at Sea** (2026) · Sight and Sound: mejores de 2026 · `queen-at-sea` · JustWatch no la encuentra
 - **Queen at Sea** (2026) · Berlín 2026, Sight and Sound: mejores de 2026 · `queen-at-sea-2026` · JustWatch no la encuentra
 - **Remake** (2025) · Sight and Sound: mejores de 2025 · `remake-2025` · JustWatch no la encuentra
