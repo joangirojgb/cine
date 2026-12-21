@@ -1952,8 +1952,8 @@
      "puesto": 33
     },
     {
-     "slug": "castration-movie-chapter-iiiii-junior-ghosts",
-     "titulo": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
+     "slug": "castration-movie-chapter-iii-junior-ghosts",
+     "titulo": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
      "anio": 2026,
      "puesto": 34
     },
@@ -3356,6 +3356,14 @@
     "Anton Balekdjian",
     "Léo Couture",
     "Mattéo Eustachon"
+   ],
+   "serie": null
+  },
+  "castration-movie-chapter-iii-junior-ghosts": {
+   "tmdb": 1636410,
+   "imdb": "tt40123429",
+   "directores": [
+    "Louise Weard"
    ],
    "serie": null
   }
@@ -7489,8 +7497,8 @@
     }
    ]
   },
-  "castration-movie-chapter-iiiii-junior-ghosts": {
-   "titulo_letterboxd": "Castration Movie Chapter iii.ii: Junior Ghosts—Premorphic Drift; a fragmentary passage",
+  "castration-movie-chapter-iii-junior-ghosts": {
+   "titulo_letterboxd": "Castration Movie Chapter iii. Junior Ghosts—Premorphic Drift; a fragmentary passage",
    "titulos_alt": [],
    "anio": 2026,
    "directores": [
@@ -7498,7 +7506,7 @@
    ],
    "tmdb": 1636410,
    "imdb": "tt40123429",
-   "letterboxd": "castration-movie-chapter-iiiii-junior-ghosts",
+   "letterboxd": "castration-movie-chapter-iii-junior-ghosts",
    "origenes": [
     {
      "tipo": "lista",
@@ -8717,6 +8725,15 @@
   "listas": 4,
   "peliculas": 280
  },
- "actualizado": "2026-12-15T20:40:25+00:00",
- "errores": {}
+ "actualizado": "2026-12-21T12:05:51+00:00",
+ "errores": {
+  "premio:Goya 2026": {
+   "veces": 1,
+   "ultimo": "429 en https://en.wikipedia.org/w/api.php?action=parse&page=40th+Goya+Awards&prop=wikitext&format=json&formatversion=2&redirects=1"
+  },
+  "premio:Goya 2025": {
+   "veces": 1,
+   "ultimo": "429 en https://en.wikipedia.org/w/api.php?action=parse&page=39th+Goya+Awards&prop=wikitext&format=json&formatversion=2&redirects=1"
+  }
+ }
 }
