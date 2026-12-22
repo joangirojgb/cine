@@ -781,7 +781,7 @@
    "titulo_jw": "Adolescencia, sexo y muerte en campamento Miasma",
    "anio_jw": 2026,
    "sinopsis_jw": "Tras años de secuelas cutres y un fandom en declive, la franquicia slasher 'Camp Miasma' es puesta en manos de una joven y entusiasta directora para que la resucite. Pero cuando visita a la estrella de la película original, una actriz que ahora vive recluida y envuelta en misterio, las dos caen en una espiral de sangre, deseo, miedo y delirio.",
-   "duracion_jw": 112,
+   "duracion_jw": 106,
    "poster_jw": "https://images.justwatch.com/poster/346688893/s592/adolescencia-sexo-y-muerte-en-camp-miasma.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/348440189/s1440/adolescencia-sexo-y-muerte-en-camp-miasma.jpg",
    "prime": null,
@@ -2509,7 +2509,7 @@
    "titulo_jw": "Pantera negra",
    "anio_jw": 2018,
    "sinopsis_jw": "Después de los acontecimientos de \"Capitán América: Civil War\", T'Challa vuelve a casa, la nación aislada y muy avanzada tecnológicamente de Wakanda, para ser proclamado Rey. Pero la reaparición de un viejo enemigo pone a prueba el temple de T'Challa como Rey y Black Panther ya que se ve arrastrado a un conflicto que pone en peligro todo el destino de Wakanda y del mundo.",
-   "duracion_jw": 134,
+   "duracion_jw": 135,
    "poster_jw": "https://images.justwatch.com/poster/164730844/s592/black-panther.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/14131422/s1440/black-panther.jpg",
    "prime": null,
@@ -4105,12 +4105,13 @@
    "cines_jw": true,
    "en_cines": true,
    "proximamente_cines": null,
-   "copia_digital": false,
-   "stremio": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt38058097",
    "poster": "https://images.justwatch.com/poster/355335874/s592/club-kid.jpg",
    "fondo": "https://images.justwatch.com/backdrop/355374877/s1440/club-kid.jpg",
    "donde": [
-    "cines"
+    "cines",
+    "digital"
    ],
    "letterboxd": "club-kid",
    "peso": 3,
@@ -5642,7 +5643,7 @@
    "sinopsis_jw": "Dos años antes de estallar la Guerra Civil (1861-1865), Schultz, un cazarrecompensas alemán que le sigue la pista a unos asesinos, le promete al esclavo Django dejarlo en libertad si le ayuda a atraparlos. Terminado con éxito el trabajo, Django prefiere seguir al lado del alemán y ayudarle a capturar a los delincuentes más buscados del Sur. Se convierte así en un experto cazador de recompensas, pero su único objetivo es rescatar a su esposa Broomhilda, a la que perdió por culpa del tráfico de esclavos. La búsqueda llevará a Django y a Schultz hasta Calvin Candie, el malvado propietario de la plantación \"Candyland\". La presencia de ambos en los alrededores de la propiedad, despierta las sospechas de Stephen, el esclavo de confianza de Candie.",
    "duracion_jw": 165,
    "poster_jw": "https://images.justwatch.com/poster/14731762/s592/django-desencadenado.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/8709797/s1440/django-desencadenado.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/175247853/s1440/django-desencadenado.jpg",
    "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9",
    "otras_plataformas": [
     {
@@ -5682,7 +5683,7 @@
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt1853728",
    "poster": "https://images.justwatch.com/poster/14731762/s592/django-desencadenado.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/8709797/s1440/django-desencadenado.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/175247853/s1440/django-desencadenado.jpg",
    "sinopsis": "Dos años antes de estallar la Guerra Civil (1861-1865), Schultz, un cazarrecompensas alemán que le sigue la pista a unos asesinos, le promete al esclavo Django dejarlo en libertad si le ayuda a atraparlos. Terminado con éxito el trabajo, Django prefiere seguir al lado del alemán y ayudarle a capturar a los delincuentes más buscados del Sur. Se convierte así en un experto cazador de recompensas, pero su único objetivo es rescatar a su esposa Broomhilda, a la que perdió por culpa del tráfico de esclavos. La búsqueda llevará a Django y a Schultz hasta Calvin Candie, el malvado propietario de la plantación \"Candyland\". La presencia de ambos en los alrededores de la propiedad, despierta las sospechas de Stephen, el esclavo de confianza de Candie.",
    "duracion": 165,
    "donde": [
@@ -6084,18 +6085,14 @@
     {
      "plataforma": "Netflix Standard with Ads",
      "url": "https://www.netflix.com/title/81199139"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV012396930000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "compra",
-      "alquiler"
+      "alquiler",
+      "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8025548-3908-4562-8896-8fffd945cfb6"
     },
@@ -6221,10 +6218,6 @@
     {
      "plataforma": "HBO Max Amazon Channel",
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9392c069-96f9-421b-ac7a-275308e1327a"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV017449300000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -6641,6 +6634,7 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
+      "alquiler",
       "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a403b098-02ac-48b6-ba4a-ee7e0018e3d8"
@@ -7437,7 +7431,7 @@
    "titulo_jw": "El club de los poetas muertos",
    "anio_jw": 1989,
    "sinopsis_jw": "En un elitista y estricto colegio privado de Nueva Inglaterra, un grupo de alumnos descubrirá la poesía, el significado de \"Carpe Diem\" -aprovechar el momento- y la importancia de perseguir los sueños, gracias a un excéntrico profesor que despierta sus mentes por medio de métodos poco convencionales.",
-   "duracion_jw": 128,
+   "duracion_jw": 129,
    "poster_jw": "https://images.justwatch.com/poster/336518189/s592/el-club-de-los-poetas-muertos.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/342161117/s1440/el-club-de-los-poetas-muertos.jpg",
    "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f47d27e9-9077-4f5e-915c-067740d37be7",
@@ -8016,7 +8010,7 @@
    "titulo_jw": "El indomable Will Hunting",
    "anio_jw": 1997,
    "sinopsis_jw": "Will es un joven rebelde con una inteligencia asombrosa, especialmente con las matemáticas. El descubrimiento de su talento por parte de los académicos le obligará a elegir entre seguir con su vida de siempre -un trabajo fácil, buenos amigos, muchas cervezas y alguna bronca- o aprovechar sus grandes cualidades intelectuales en alguna universidad. Sólo los consejos de un solitario y bohemio profesor le ayudará a decidirse.",
-   "duracion_jw": 127,
+   "duracion_jw": 126,
    "poster_jw": "https://images.justwatch.com/poster/309073311/s592/el-indomable-will-hunting.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/327369524/s1440/el-indomable-will-hunting.jpg",
    "prime": null,
@@ -8426,14 +8420,13 @@
     }
    ],
    "cines_jw": false,
-   "en_cines": true,
+   "en_cines": false,
    "proximamente_cines": null,
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt35499146",
    "poster": "https://images.justwatch.com/poster/358980255/s592/el-mensaje-2025.jpg",
    "fondo": "https://images.justwatch.com/backdrop/324878379/s1440/el-mensaje-2025.jpg",
    "donde": [
-    "cines",
     "digital"
    ],
    "peso": 4,
@@ -8512,7 +8505,6 @@
     {
      "plataforma": "Apple TV Store",
      "tipos": [
-      "alquiler",
       "compra"
      ],
      "url": "https://tv.apple.com/es/movie/el-precio-de-la-red/umc.cmc.3uu9iew3x8nwhhhukira0m44b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6817542115"
@@ -8520,8 +8512,7 @@
     {
      "plataforma": "Rakuten TV",
      "tipos": [
-      "compra",
-      "alquiler"
+      "compra"
      ],
      "url": "https://www.rakuten.tv/es/movies/el-precio-de-la-red"
     }
@@ -9613,7 +9604,7 @@
    "titulo_jw": "En el corazón de la bestia",
    "anio_jw": 2026,
    "sinopsis_jw": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
-   "duracion_jw": 105,
+   "duracion_jw": 102,
    "poster_jw": "https://images.justwatch.com/poster/356703009/s592/en-el-corazon-de-la-bestia.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/346328143/s1440/en-el-corazon-de-la-bestia.jpg",
    "prime": null,
@@ -10309,7 +10300,7 @@
    "titulo_jw": "Everytime",
    "anio_jw": 2026,
    "sinopsis_jw": "A tragedy brings a mother, daughter, and teenage boy together. Struggling with blame and forgiveness, the unlikely trio take a trip to Tenerife for a family holiday that never happened. Under the glow of the sun, past and present quietly start to overlap.",
-   "duracion_jw": 123,
+   "duracion_jw": 124,
    "poster_jw": "https://images.justwatch.com/poster/358458546/s592/everytime.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/345759414/s1440/everytime.jpg"
   },
@@ -10380,7 +10371,7 @@
     },
     {
      "plataforma": "Apple TV Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30eaeecc-eab5-4d4f-8ec0-73e490687e71"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3fa86cfe-63ed-4811-a4f2-8a74b0f2ec70"
     }
    ],
    "alquiler_compra": [
@@ -11163,7 +11154,7 @@
     },
     {
      "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81767635"
+     "url": "https://www.netflix.com/title/81767637"
     }
    ],
    "alquiler_compra": [
@@ -12965,7 +12956,7 @@
    "titulo_jw": "Josephine: Fragmentos de un crimen",
    "anio_jw": 2026,
    "sinopsis_jw": "Después de que Josephine, de ocho años, presencia accidentalmente un crimen en el Golden Gate Park, comienza a reaccionar de forma violenta para protegerse. Este trauma emocional provoca conflictos entre sus padres mientras buscan justicia y una manera de volver a sentirse seguros.",
-   "duracion_jw": 119,
+   "duracion_jw": 121,
    "poster_jw": "https://images.justwatch.com/poster/343788668/s592/josephine-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/340130777/s1440/josephine-2026.jpg",
    "prime": null,
@@ -13670,7 +13661,7 @@
    "sinopsis_jw": "Un pequeño grupo de estudiantes de secundaria franceses realiza una excursión escolar a Pompeya para descubrir sus ruinas y los cuerpos petrificados por el Vesubio en el año 79 d. C. Es en esta ciudad fantasma donde, de repente, se ven invadidos por una sensación vertiginosa. Uno tras otro, James, Toni, Suzanne y su profesora de latín, la señora Mercier, se dejan arrastrar por el deseo, la ira y la desesperación, hasta que se entregan por completo a ellos y lo pierden todo.",
    "duracion_jw": 145,
    "poster_jw": "https://images.justwatch.com/poster/345645135/s592/la-gradiva.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/357182305/s1440/la-gradiva.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/359599780/s1440/la-gradiva.jpg",
    "prime": null,
    "otras_plataformas": [],
    "alquiler_compra": [],
@@ -13680,7 +13671,7 @@
    "copia_digital": false,
    "stremio": null,
    "poster": "https://images.justwatch.com/poster/345645135/s592/la-gradiva.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/357182305/s1440/la-gradiva.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/359599780/s1440/la-gradiva.jpg",
    "donde": [],
    "peso": 3,
    "vista": false
@@ -14464,7 +14455,7 @@
    "sinopsis_jw": "Unas misteriosas naves espaciales aterrizan por todo el mundo. Un equipo, liderado por la lingüista Louise Banks, intenta descifrar el motivo de su visita. A medida que la humanidad se tambalea al borde de la guerra, Louise y su equipo luchan contra el tiempo, llegando a poner en peligro su vida y, muy posiblemente, la del resto de la humanidad.",
    "duracion_jw": 116,
    "poster_jw": "https://images.justwatch.com/poster/151896712/s592/la-llegada.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/2767670/s1440/la-llegada.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/293052170/s1440/la-llegada.jpg",
    "prime": null,
    "otras_plataformas": [
     {
@@ -14507,7 +14498,7 @@
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt2543164",
    "poster": "https://images.justwatch.com/poster/151896712/s592/la-llegada.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/2767670/s1440/la-llegada.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/293052170/s1440/la-llegada.jpg",
    "donde": [
     "digital"
    ],
@@ -18373,7 +18364,12 @@
    "poster_jw": "https://images.justwatch.com/poster/355296552/s592/naza.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/358587444/s1440/naza.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/naza"
+    }
+   ],
    "alquiler_compra": [],
    "cines_jw": false,
    "en_cines": true,
@@ -20376,9 +20372,9 @@
    "titulo_jw": "Prisioneros",
    "anio_jw": 2013,
    "sinopsis_jw": "Keller Dover se enfrenta a la peor de las pesadillas: Anna, su hija de seis años, ha desaparecido con su amiga Joy y, a medida que pasa el tiempo, el pánico lo va dominando. Desesperado, decide ocuparse personalmente del asunto. Pero, ¿hasta dónde está dispuesto a llegar para averiguar el paradero de su hija?",
-   "duracion_jw": 148,
+   "duracion_jw": 153,
    "poster_jw": "https://images.justwatch.com/poster/99687201/s592/prisioneros.jpg",
-   "fondo_jw": "https://images.justwatch.com/backdrop/9032891/s1440/prisioneros.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/343771969/s1440/prisioneros.jpg",
    "prime": null,
    "otras_plataformas": [
     {
@@ -20421,7 +20417,7 @@
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt1392214",
    "poster": "https://images.justwatch.com/poster/99687201/s592/prisioneros.jpg",
-   "fondo": "https://images.justwatch.com/backdrop/9032891/s1440/prisioneros.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/343771969/s1440/prisioneros.jpg",
    "donde": [
     "digital"
    ],
@@ -21339,7 +21335,7 @@
    "justwatch_url": "https://www.justwatch.com/es/pelicula/rocky",
    "titulo_jw": "Rocky",
    "anio_jw": 1976,
-   "sinopsis_jw": "Rocky Balboa es un desconocido boxeador a quien se le ofrece la posibilidad de pelear por el título mundial de los pesos pesados. Con mucha fuerza de voluntad, Rocky se preparará concienzudamente para este combate, y también para los cambios que producirá en su vida.",
+   "sinopsis_jw": "Rocky Balboa es un desconocido boxeador de Philadelphia a quien se le ofrece la posibilidad de alcanzar la fama y ganar el título mundial de los pesos pesados enfrentándose al actual campeón, Apollo Creed. Con una gran fuerza de voluntad, Rocky se prepara concienzudamente para el combate y también para los cambios que acabarán produciéndose en su vida.",
    "duracion_jw": 119,
    "poster_jw": "https://images.justwatch.com/poster/357729685/s592/rocky.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/315728701/s1440/rocky.jpg",
@@ -22225,8 +22221,7 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "alquiler",
-      "compra"
+      "alquiler"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.58a9f7ae-e989-6bf7-a14d-e7465c7e1aa6"
     },
@@ -24136,7 +24131,7 @@
    "titulo_jw": "The Man I Love",
    "anio_jw": 2026,
    "sinopsis_jw": "En el vibrante Nueva York de finales de los 80, Jimmy George (Rami Malik), un conocido artista de la escena underground, atraviesa un momento decisivo en su vida en el que, pese a todo, la belleza y el amor siguen siendo posibles.",
-   "duracion_jw": 95,
+   "duracion_jw": 96,
    "poster_jw": "https://images.justwatch.com/poster/356248928/s592/the-man-i-love.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/344242859/s1440/the-man-i-love.jpg",
    "prime": null,
@@ -24833,7 +24828,7 @@
    "titulo_jw": "Todo el mundo quiere a Bill Evans",
    "anio_jw": 2026,
    "sinopsis_jw": "Junio de 1961, Nueva York. El legendario pianista de jazz Bill Evans ha encontrado su propia voz y ha formado el trío perfecto junto al contrabajista Scott LaFaro, su alma gemela musical. Una residencia en el Village Vanguard culmina con la grabación en directo, en un solo día, de dos de los mejores discos de jazz de todos los tiempos. Días después, LaFaro muere trágicamente en un accidente de tráfico. Paralizado por el dolor, Evans deja de tocar por primera vez desde su infancia. Esta es la historia de lo que sucedió poco después para una de las figuras más influyentes y con más talento de la música del siglo XX.",
-   "duracion_jw": 102,
+   "duracion_jw": 103,
    "poster_jw": "https://images.justwatch.com/poster/358187710/s592/todo-el-mundo-quiere-a-bill-evans.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/341444467/s1440/todo-el-mundo-quiere-a-bill-evans.jpg",
    "prime": null,
@@ -25293,7 +25288,7 @@
    "anio_jw": 2026,
    "sinopsis_jw": "Septiembre de 1940, se instaura el régimen de Pétain. Henri Marre, de 49 años, llega a Vichy sin dinero ni contactos, lejos de su mujer y sus hijos. Ve en la nueva administración la oportunidad de ocupar por fin el lugar que cree merecer. En su maleta lleva su tratado político autopublicado, Notre Salut, donde defiende sus convicciones patrióticas y sus métodos de ingeniero; su credo es “ganar en eficacia” para sacar a Francia de la debacle. Pero quizá Henri, ante todo, intenta huir de su propia debacle.",
    "duracion_jw": 155,
-   "poster_jw": "https://images.justwatch.com/poster/356245598/s592/un-hombre-de-nuestro-tiempo.jpg",
+   "poster_jw": "https://images.justwatch.com/poster/359612362/s592/un-hombre-de-nuestro-tiempo.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/345759195/s1440/un-hombre-de-nuestro-tiempo.jpg",
    "prime": null,
    "otras_plataformas": [],
@@ -25303,7 +25298,7 @@
    "proximamente_cines": "2027-01-06",
    "copia_digital": false,
    "stremio": null,
-   "poster": "https://images.justwatch.com/poster/356245598/s592/un-hombre-de-nuestro-tiempo.jpg",
+   "poster": "https://images.justwatch.com/poster/359612362/s592/un-hombre-de-nuestro-tiempo.jpg",
    "fondo": "https://images.justwatch.com/backdrop/345759195/s1440/un-hombre-de-nuestro-tiempo.jpg",
    "donde": [],
    "letterboxd": "a-man-of-his-time",
@@ -25938,7 +25933,7 @@
    "titulo_jw": "Una batalla tras otra",
    "anio_jw": 2025,
    "sinopsis_jw": "Un ex revolucionario, tras años apartado de la lucha, se ve obligado a volver a la acción para enfrentar a viejos enemigos en un ambiente cargado de tensión política, racismo y violencia militar... Adaptación modernizada de la novela 'Vineland', de Thomas Pynchon (1990), sobre los movimientos radicales de los años sesenta.",
-   "duracion_jw": 161,
+   "duracion_jw": 162,
    "poster_jw": "https://images.justwatch.com/poster/336235470/s592/the-battle-of-baktan-cross.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/338574541/s1440/the-battle-of-baktan-cross.jpg",
    "prime": null,
@@ -28205,81 +28200,81 @@
  "resumen": {
   "seguidas": 316,
   "vistas": 9,
-  "en_cines": 41,
+  "en_cines": 40,
   "en_prime": 24,
-  "copia_digital": 222,
+  "copia_digital": 223,
   "fuera": 19,
   "sin_plataformas": 71
  },
- "actualizado": "2026-12-21T13:43:18+00:00",
+ "actualizado": "2026-12-22T13:08:23+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "woman-and-child-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "mr-nelson-did-you-kill-people-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "silent-friend-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "at-the-sea-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "we-are-all-strangers-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "ari-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "living-the-land-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "timestamp-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "in-my-father-s-room-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "krux-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "my-sad-dead-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "the-castle-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "beyond-society-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "undercover-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "a-house-on-fire-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "the-blue-star-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-15"
+   "fecha": "2026-12-22"
   },
   "coyote-vs-acme-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
