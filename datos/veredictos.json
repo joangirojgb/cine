@@ -3249,6 +3249,297 @@
    "fecha": "2026-12-20",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1101383": {
+   "titulo": "El final de Oak Street",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Esta obra de David Robert Mitchell cuenta con una puntuación de 6.1 en IMDb respaldada por más de 128000 votos. SensaCine la define como una delicatesen veraniega que transporta a sus personajes a la era jurásica. La trama sigue a una familia atrapada tras un misterioso fenómeno cósmico.",
+   "encaje": "Te encaja bien por el suspense, apoyándote en 8 películas, aunque la ciencia ficción te frena un poco al promediar en 5 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,7 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 128457,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|1|0|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1547311": {
+   "titulo": "Esta soledad",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "El filme dirigido por Javier Giner alcanza una nota de 6.4 en IMDb con 54 votos. SensaCine destaca este trabajo como un notable debut que explora la precariedad vital actual. La historia narra las vivencias de dos personas tras finalizar una relación de cinco años.",
+   "encaje": "Encaja positivamente con tu predilección por el género dramático, reflejado en 8 películas de tu historial.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 54,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|1|0|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1195803": {
+   "titulo": "Wicker",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Esta producción cuenta con una valoración de 7.2 en IMDb basada en 20424 votos. SensaCine menciona el largometraje dirigido por Alex Huston Fischer y Eleanor Wilson en sus críticas. La trama gira en torno a una pescadora que decide encargar un marido de mimbre.",
+   "encaje": "Te atrae por su procedencia del Reino Unido, presente en 3 películas, aunque la comedia te suele convencer menos en 6 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 20424,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1088548": {
+   "titulo": "Amarga Navidad",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "La obra de Pedro Almodóvar compitió en la sección oficial del Festival de Cannes 2026. Registra una nota de 6.2 en IMDb con 6753 votos y fue descrita por SensaCine como una muestra de nueva maestría rodada en Lanzarote. Su protagonista es una directora de publicidad que viaja tras la muerte de su madre.",
+   "encaje": "Encaja favorablemente con tu gusto por el drama visto en 8 películas, a pesar de que la comedia te entusiasma menos en 6 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 6753,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|1|1|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1317288": {
+   "titulo": "Marty Supreme",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Esta película de drama y suspense cuenta con una nota de 7,5 de 10 basada en 236603 votos en IMDb. La dirección corre a cargo de Josh Safdie y fue nominada en los Óscar 2026 en la categoría de mejor película. SensaCine destacó que se trata de un falso biopic sobre un campeón de ping-pong.",
+   "encaje": "Te encaja bien por el género suspense en 8 películas y el drama en 8 películas, aunque el actor Timothée Chalamet baja tu media en 2 películas.",
+   "encaje_n": 15,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Actor/actriz Timothée Chalamet: Joan da 2,25 de media en 2 películas (-1,25 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 236603,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|1|1|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "639988": {
+   "titulo": "No hay otra opción",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "Dirigida por Park Chan-wook, la obra muestra la búsqueda desesperada de empleo de un hombre tras ser despedido. Obtuvo una puntuación de 7,5 sobre 10 con 81208 votos en IMDb y participó en la competición oficial de Venecia 2025. SensaCine la calificó como una sátira social brutal y negra sobre el capitalismo.",
+   "encaje": "Te encaja de pleno por el género crimen en 5 películas y el suspense en 8 películas, aunque Francia en 2 películas y la comedia en 6 películas quedan por debajo de tu media.",
+   "encaje_n": 17,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 81208,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|1|2|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1287141": {
+   "titulo": "Pillion",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "Esta producción fue dirigida por Harry Lighton y narra la relación entre un hombre introvertido y el líder de una banda de moteros. Obtuvo 6,9 de 10 con 26755 votos en IMDb y formó parte de las mejores de 2025 para Sight and Sound. SensaCine indicó que se trata de un romance queer BDSM.",
+   "encaje": "Aunque el Reino Unido en 3 películas y el drama en 8 películas te gustan, la comedia en 6 películas y el carácter romántico de la propuesta juegan en contra.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 26755,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|1|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1013446": {
+   "titulo": "Reflejo en un diamante muerto",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "La historia sigue a un hombre de 70 años en un hotel de la Costa Azul que investiga la misteriosa desaparición de su vecina. Cuenta con una valoración de 6,1 de 10 a partir de 2754 votos en IMDb y compitió en Berlín 2025. SensaCine la definió como una orgía sensorial de montaje sincopado.",
+   "encaje": "Te encaja por el género suspense en 8 películas, aunque Francia en 2 películas penaliza tu media.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 2754,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|1|1|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1175174": {
+   "titulo": "Un muerto a la hora del té",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Un nuevo portero entabla un extraño vínculo con la hija menor de los Davenport en esta producción con 18596 votos y un 6,4 en IMDb. Jim O'Hanlon dirige este largometraje británico de época descrito por SensaCine como una comedia con descalabro humorístico estilo Mel Brooks. La trama sigue el desastre provocado por la boda de la hija mayor con su primo.",
+   "encaje": "Aunque encaja en Reino Unido con tus 3 películas, te penaliza al pertenecer a la comedia según tus 6 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 18596,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1465563": {
+   "titulo": "Un poeta",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La obsesión de Óscar Restrepo por la poesía centra esta historia dirigida por Simón Mesa Soto y ambientada en Colombia. SensaCine definió la obra como una tragicofarmedia conmovedora y entrañable. La producción cuenta con un 7,8 en IMDb basado en 6988 votos.",
+   "encaje": "Te encaja muy bien al tratarse de un drama, apoyándose en tus 8 películas del género, aunque la comedia en tus 6 películas te frena un poco y Alemania en tus 2 películas apenas suma.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.8,
+    "votos": 6988,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "823482": {
+   "titulo": "Dream Scenario",
+   "anio": 2023,
+   "estado": "Probable",
+   "resumen": "Paul Matthews ve cómo su vida da un vuelco cuando millones de extraños empiezan a verle en sueños. Kristoffer Borgli dirige esta sátira necrótica de comedias románticas protagonizada por Nicolas Cage. La película acumula 99463 votos y una valoración de 6,8 en IMDb.",
+   "encaje": "Aunque te aparta un poco la comedia según tus 6 películas, la premisa mantiene tu interés.",
+   "encaje_n": 6,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 99463,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1064021": {
+   "titulo": "April",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Una ginecóloga obstetra afronta acusaciones de negligencia tras la muerte de un recién nacido en una pequeña ciudad georgiana. La obra logró el puesto 24 en las listas de Sight and Sound de mejores de 2025. Dea Kulumbegashvili dirige este drama con un 6,5 en IMDb y 1552 votos.",
+   "encaje": "Te encaja muy bien al ser un drama según tus 8 películas, aunque Francia en tus 2 películas resta un poco.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 1552,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-22",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -3275,15 +3566,21 @@
   },
   "1659748": {
    "titulo": "The Dinner",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «No registra una nota principal con votos validos en las plat»",
-   "fecha": "2026-12-20"
+   "veces": 2,
+   "motivo": "frase sin hecho concreto: «Carece de puntuación pública en las principales plataformas »",
+   "fecha": "2026-12-22"
   },
-  "1064021": {
-   "titulo": "April",
+  "1564614": {
+   "titulo": "Leviticus",
    "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
-   "fecha": "2026-12-20"
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-22"
+  },
+  "1254808": {
+   "titulo": "Nouvelle Vague",
+   "veces": 1,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-22"
   }
  },
  "reglas": {
@@ -3293,14 +3590,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 134,
-  "Imprescindible": 19,
-  "Probable": 50,
-  "En observación": 56,
-  "Pasa": 9,
-  "rechazados": 5,
-  "pendientes": 170,
+  "con_veredicto": 146,
+  "Imprescindible": 20,
+  "Probable": 57,
+  "En observación": 59,
+  "Pasa": 10,
+  "rechazados": 6,
+  "pendientes": 158,
   "a_revisar": 25
  },
- "actualizado": "2026-12-21T16:08:02+00:00"
+ "actualizado": "2026-12-22T14:35:50+00:00"
 }
