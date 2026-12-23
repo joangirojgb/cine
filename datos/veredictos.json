@@ -3540,6 +3540,360 @@
    "fecha": "2026-12-22",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1564614": {
+   "titulo": "Leviticus",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Dos adolescentes en un pequeño pueblo rural son atormentados por una violenta entidad sobrenatural que adopta la forma de la persona que más desean. IMDb le otorga una calificación de 6,4 sobre 10 con 24.665 votos. SensaCine la define como una joya del terror queer ambientada en una comunidad religiosa asfixiante.",
+   "encaje": "Aunque el terror no suele destacar en tus preferencias, este título explora el misterio claustrofóbico que a veces te atrae.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 24665,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1445363": {
+   "titulo": "EPiC: Elvis Presley in Concert",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Rescata la figura del gran Elvis Presley, con imágenes de archivo y grabaciones nunca vistas del Rey del rock. IMDb registra una valoración de 8 sobre 10 basada en 7.486 votos. SensaCine destaca que es un concierto documental inmersivo dirigido por Baz Luhrmann.",
+   "encaje": "Es un documental musical de gran envergadura que se sale de tus géneros habituales de crimen y suspense.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.0,
+    "votos": 7486,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1736729": {
+   "titulo": "Jaleos",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "A partir de materiales de archivo y una estructura fragmentada y polifónica, la película propone una historia del flamenco que lo vincula con la modernidad, lo popular y lo político. Cuenta con una nota de 7,4 sobre 10 en IMDb a partir de 19 votos. SensaCine la describe como una obra maestra documental sobre el flamenco firmada por Isaki Lacuesta.",
+   "encaje": "Al tratarse de un documental musical con muy pocos votos, resulta difícil predecir tu respuesta.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 19,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|1|0|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1609604": {
+   "titulo": "La luz",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "El querido párroco Manuel está dispuesto a dejar el clero y comenzar de nuevo, pero su pasado amenaza con salir a la luz. La producción alcanza una puntuación de 6,9 sobre 10 con 315 votos en IMDb bajo la dirección de Fernando Franco. SensaCine apunta que se trata de un sobresaliente drama intimista sobre la fe y el perdón.",
+   "encaje": "Encaja bien porque el género drama se apoya en 8 películas donde tu media es alta con 4,25.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 315,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|1|0|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1375441": {
+   "titulo": "Primetime",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "La película obtiene una puntuación de 6,8 sobre 10 con un total de 61660 votos en IMDb y participa en la competición oficial de Venecia 2026. SensaCine describe la obra como un thriller bizarro de Lance Oppenheim sobre cazadores de pederastas. La trama se centra en el año 2006, cuando Chris Hansen, presentador de To Catch a Predator, se propone hacer historia en la televisión.",
+   "encaje": "Te encajará bien porque conecta con tus preferencias en suspense y crimen, apoyándose en 8 películas y en 5 películas de tu historial, además de encajar en el patrón de thriller o misterio con tensión psicológica en 8 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 61660,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|1|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1292695": {
+   "titulo": "Te van a matar",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Esta producción cuenta con una nota de 6,3 sobre 10 basada en 59450 votos en IMDb. SensaCine destaca la propuesta calificándola como una violenta y deschacharrante comedia de terror del ruso Kirill Sokolov. Su argumento sigue a una mujer que acepta un trabajo como ama de llaves en un rascacielos de Nueva York, sin conocer el historial de desapariciones del edificio.",
+   "encaje": "Aunque es una comedia de terror, la comedia no es tu fuerte y se apoya negativamente en tus 6 películas del género, y tampoco comulga plenamente con tu afinidad por el terror en 2 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Patrón «Terror»: Joan da 2,75 de media en 2 películas (Funciona el misterio claustrofóbico; no el susto plano ni la adaptación de videojuego.)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.3,
+    "votos": 59450,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "858024": {
+   "titulo": "Hamnet",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "Alcanza una notable calificación de 7,8 sobre 10 con 145754 votos en IMDb y cuenta con una nominación al Óscar a la mejor película en 2026. SensaCine alaba el filme describiéndolo como una elegía luminosa sobre el amor y la culpa dirigida por Chloé Zhao. El relato profundiza en la poderosa historia de amor que inspiró la creación de Hamlet y la lucha de la esposa de William Shakespeare tras una tragedia familiar.",
+   "encaje": "Es una elección perfecta para ti porque combina tu pasión por el drama en 8 películas, su origen británico en 3 películas y encaja de lleno en el patrón de drama histórico o social con peso moral en 4 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.8,
+    "votos": 145754,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|2|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1103551": {
+   "titulo": "La risa y la navaja",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "La película cuenta con una nota de 7 de 10 basada en 539 votos en IMDb. SensaCine describe la obra como una epopeya brutalista de Pedro Pinho sobre un ingeniero en Mauritania. Consiguió formar parte del top 10 de Cahiers du cinéma de 2025 en el puesto 5.",
+   "encaje": "Te encaja porque el género drama cuenta con un apoyo positivo en 8 películas, aunque el país Francia flojea en 2 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 539,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|1|1|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1659748": {
+   "titulo": "The Dinner",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La obra obtuvo una nominación a mejor película en los Goya 2026. Está dirigida por Joseph Vigliante y cuenta con una duración de 14 minutos.",
+   "encaje": "Te encaja por el género drama en 8 películas, aunque el género comedia se queda en 6 películas con peor nota.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": null,
+    "valor": null,
+    "votos": 0
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|0.0|0|1|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1033148": {
+   "titulo": "Die My Love",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Registra una nota de 6 de 10 con 53001 votos en IMDb. Participó en la competición oficial del festival de Cannes 2025. La dirección corre a cargo de Lynne Ramsay y cuenta con Jennifer Lawrence en su reparto.",
+   "encaje": "Te encaja claramente al tratarse de un drama con fuerte trasfondo psicológico que se apoya en 8 películas de tu historial.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.0,
+    "votos": 53001,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|2|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1257406": {
+   "titulo": "Dos fiscales",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Suma 3645 votos en IMDb con una calificación de 7 de 10. Su paso por festivales incluye la competición oficial de Cannes 2025. La dirección está firmada por Sergei Loznitsa y sitúa su trama en la Unión Soviética de 1937.",
+   "encaje": "Te encaja muy bien por combinar drama, historia y suspense respaldados por 8, 2 y 8 películas, aunque Alemania en 2 películas y Francia en 2 películas obtienen notas más bajas.",
+   "encaje_n": 17,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 3645,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "648878": {
+   "titulo": "Eddington",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La película se ambienta en Nuevo México en mayo de 2020 durante un enfrentamiento local dirigido por Ari Aster. Cuenta con una puntuación en IMDb de 6,6 sobre 10 basada en 68503 votos. Participó en la competición oficial de Cannes en 2025.",
+   "encaje": "Te encaja bien por el género crimen en el que te apoyas en 5 películas, aunque el género comedia que aparece en 6 películas se queda por debajo.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 68503,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|2|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1178602": {
+   "titulo": "Espejos n.º 3",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Christian Petzold dirige este largometraje de 86 minutos sobre una estudiante de música que afronta una pérdida repentina. Obtuvo una valoración de 6,6 sobre 10 en IMDb con 3212 votos. Aparece seleccionada en el puesto 10 del top de Cahiers du cinéma de 2025.",
+   "encaje": "Encaja gracias al género drama en el que te apoyas en 8 películas, aunque el país Alemania con 2 películas se sitúa por debajo.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 3212,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|2|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "911430": {
+   "titulo": "F1 la película",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "Brad Pitt protagoniza esta historia sobre el regreso de un veterano piloto a la competición dirigida por Joseph Kosinski. Consiguió una nota de 7,6 sobre 10 en IMDb con un total de 407894 votos. Fue nominada a mejor película en los Óscar de 2026.",
+   "encaje": "Te encaja muy bien al conectar directamente con el género drama en el que te apoyas en 8 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 407894,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1317616": {
+   "titulo": "L'Aventura",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Sophie Letourneur dirige y protagoniza este viaje familiar por carretera rodado en Cerdeña. Registra una puntuación de 5,6 sobre 10 en IMDb a partir de 283 votos. Ocupa el puesto 6 en el top de Cahiers du cinéma de 2025.",
+   "encaje": "No resulta muy afín ya que el género comedia cuenta con 6 películas y el país Francia con 2 películas se sitúan por debajo.",
+   "encaje_n": 8,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.6,
+    "votos": 283,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|1|False",
+   "fecha": "2026-12-23",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -3564,23 +3918,35 @@
    "fecha": "2026-12-20",
    "avisado": true
   },
-  "1659748": {
-   "titulo": "The Dinner",
-   "veces": 2,
-   "motivo": "frase sin hecho concreto: «Carece de puntuación pública en las principales plataformas »",
-   "fecha": "2026-12-22"
-  },
-  "1564614": {
-   "titulo": "Leviticus",
-   "veces": 1,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-22"
-  },
   "1254808": {
    "titulo": "Nouvelle Vague",
+   "veces": 2,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 8, 9]",
+   "fecha": "2026-12-23"
+  },
+  "1304313": {
+   "titulo": "La momia de Lee Cronin",
    "veces": 1,
    "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-23"
+  },
+  "1280738": {
+   "titulo": "The Furious",
+   "veces": 1,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-23"
+  },
+  "1206008": {
+   "titulo": "Ella McCay",
+   "veces": 1,
+   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
+   "fecha": "2026-12-23"
+  },
+  "1432605": {
+   "titulo": "La sombra de mi padre",
+   "veces": 1,
+   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
+   "fecha": "2026-12-23"
   }
  },
  "reglas": {
@@ -3590,14 +3956,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 146,
-  "Imprescindible": 20,
-  "Probable": 57,
-  "En observación": 59,
-  "Pasa": 10,
-  "rechazados": 6,
-  "pendientes": 158,
+  "con_veredicto": 161,
+  "Imprescindible": 22,
+  "Probable": 63,
+  "En observación": 65,
+  "Pasa": 11,
+  "rechazados": 8,
+  "pendientes": 143,
   "a_revisar": 25
  },
- "actualizado": "2026-12-22T14:35:50+00:00"
+ "actualizado": "2026-12-23T14:12:17+00:00"
 }
