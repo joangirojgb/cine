@@ -1,6 +1,77 @@
 {
  "canal": "SensaCine España (@sensacineSPAIN)",
  "videos": {
+  "SJGdfL2PfO4": {
+   "titulo": "Por qué 'Solo en casa' cambia por completo al crecer",
+   "fecha": "2026-12-23T18:00:23+00:00",
+   "url": "https://www.youtube.com/watch?v=SJGdfL2PfO4",
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "Home Alone",
+     "titulo_es": "Solo en casa",
+     "anio": 1990,
+     "director": "Chris Columbus",
+     "principal": true,
+     "opinion": "La primera entrega de la saga de John Hughes recaudó más de 476 millones de dólares en todo el mundo y se convirtió en un clásico navideño.",
+     "tono": "positivo",
+     "cita": "La peli acabó recaudando más de 476 millones de dólares en todo el mundo y claro, con esas cifras de recaudación la secuela iba a ser una realidad."
+    },
+    {
+     "titulo_original": "Home Alone 2: Lost in New York",
+     "titulo_es": "Solo en casa 2: Perdido en Nueva York",
+     "anio": 1992,
+     "director": "Chris Columbus",
+     "principal": true,
+     "opinion": "Solo en casa 2 es prácticamente la misma película, pero con Kevin en Nueva York y recaudó casi 360 millones de dólares.",
+     "tono": "mixto",
+     "cita": "Solo en casa 2 es prácticamente la misma película. Kevin vuelve a separarse de toda su familia, esta vez por subirse al avión equivocado."
+    },
+    {
+     "titulo_original": "National Lampoon's Christmas Vacation",
+     "titulo_es": "¡Socorro! Ya es Navidad",
+     "anio": 1989,
+     "director": "Chevy Chase",
+     "principal": false,
+     "opinion": "Comedia navideña escrita por John Hughes que iba a dirigir Chris Columbus antes de dejarla porque no aguantaba a Chevy Chase.",
+     "tono": "positivo",
+     "cita": "Iba a dirigir Socorro ya es Navidad, que era otra comedia navideña escrita por Hughes, pero la dejó porque no aguantaba a Chevy Chase."
+    },
+    {
+     "titulo_original": "Ghost",
+     "titulo_es": "Ghost",
+     "anio": 1990,
+     "director": "Jerry Zucker",
+     "principal": false,
+     "opinion": "Éxito de taquilla en 1990 que quedó en el puesto número dos del box office mundial, justo por detrás de Solo en casa.",
+     "tono": "positivo",
+     "cita": "La peli acabó recaudando más de 476 millones de dólares en todo el mundo y claro, con esas cifras de recaudación la secuela iba a ser una realidad."
+    },
+    {
+     "titulo_original": "Dances with Wolves",
+     "titulo_es": "Bailando con lobos",
+     "anio": 1990,
+     "director": "Kevin Costner",
+     "principal": false,
+     "opinion": "Película destacada en la taquilla mundial de 1990 que aparece en los rankings de recaudación del año.",
+     "tono": "positivo",
+     "cita": "La peli acabó recaudando más de 476 millones de dólares en todo el mundo y claro, con esas cifras de recaudación la secuela iba a ser una realidad."
+    },
+    {
+     "titulo_original": "Pretty Woman",
+     "titulo_es": "Pretty Woman",
+     "anio": 1990,
+     "director": "Garry Marshall",
+     "principal": false,
+     "opinion": "Uno de los grandes éxitos de 1990 que figura en los primeros puestos de la taquilla mundial.",
+     "tono": "positivo",
+     "cita": "La peli acabó recaudando más de 476 millones de dólares en todo el mundo y claro, con esas cifras de recaudación la secuela iba a ser una realidad."
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-23"
+  },
   "hoEFaPTvLCE": {
    "titulo": "Las Mejores Películas de 2026 | TOP 50",
    "fecha": "2026-12-19T22:59:07+00:00",
@@ -3479,14 +3550,134 @@
      "peso": 3
     }
    ]
+  },
+  "home-alone-1990": {
+   "titulo_letterboxd": "Home Alone",
+   "titulos_alt": [
+    "Solo en casa"
+   ],
+   "anio": 1990,
+   "directores": [
+    "Chris Columbus"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ]
+  },
+  "home-alone-2-lost-in-new-york-1992": {
+   "titulo_letterboxd": "Home Alone 2: Lost in New York",
+   "titulos_alt": [
+    "Solo en casa 2: Perdido en Nueva York"
+   ],
+   "anio": 1992,
+   "directores": [
+    "Chris Columbus"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "mixto",
+     "principal": true,
+     "peso": 2
+    }
+   ]
+  },
+  "national-lampoon-s-christmas-vacation-1989": {
+   "titulo_letterboxd": "National Lampoon's Christmas Vacation",
+   "titulos_alt": [
+    "¡Socorro! Ya es Navidad"
+   ],
+   "anio": 1989,
+   "directores": [
+    "Chevy Chase"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "ghost-1990": {
+   "titulo_letterboxd": "Ghost",
+   "titulos_alt": [
+    "Ghost"
+   ],
+   "anio": 1990,
+   "directores": [
+    "Jerry Zucker"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "dances-with-wolves-1990": {
+   "titulo_letterboxd": "Dances with Wolves",
+   "titulos_alt": [
+    "Bailando con lobos"
+   ],
+   "anio": 1990,
+   "directores": [
+    "Kevin Costner"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "pretty-woman-1990": {
+   "titulo_letterboxd": "Pretty Woman",
+   "titulos_alt": [
+    "Pretty Woman"
+   ],
+   "anio": 1990,
+   "directores": [
+    "Garry Marshall"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
   }
  },
  "resumen": {
-  "videos": 16,
-  "hechos": 16,
+  "videos": 17,
+  "hechos": 17,
   "pendientes": 0,
   "fallidos": 0,
-  "peliculas": 105
+  "peliculas": 111
  },
- "actualizado": "2026-12-20T20:29:01+00:00"
+ "actualizado": "2026-12-23T21:50:29+00:00"
 }
