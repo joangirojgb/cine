@@ -3894,6 +3894,389 @@
    "fecha": "2026-12-23",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1280738": {
+   "titulo": "The Furious",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Kenji Tanigaki dirige esta fiesta de acción y artes marciales con un reparto encabezado por Joe Taslim y Yayan Ruhian. Un padre se lanza a la guerra tras el secuestro de su hija por una red de tráfico de menores. Cuenta con una puntuación de 7,2 sobre 10 basada en 32839 votos en IMDb.",
+   "encaje": "Te encaja bien por tu inclinación hacia el género crimen, donde promedias 4,3 en 5 películas, y por tu gusto por el suspense con un 3,94 en 8 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 32839,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1137350": {
+   "titulo": "La trama fenicia",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "El argumento gira en torno al magnate europeo Zsa-zsa Korda envuelto en una trama de espionaje junto a su hija. La cinta obtuvo una calificación de 6,6 en IMDb con 76292 votos y compitió oficialmente en el festival de Cannes en 2025. Asimismo, ocupa el puesto 48 en la lista de mejores de 2025 elaborada por Sight and Sound.",
+   "encaje": "Aunque el suspense aparece en 8 de tus visionados, las comedias y aventuras que has puntuado previamente frenan el entusiasmo general.",
+   "encaje_n": 15,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,12 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 76292,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|2|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1383289": {
+   "titulo": "Laurent dans le vent",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Laurent es un joven de 29 años que busca el sentido de su vida en una estación de esquí desierta fuera de temporada. La producción francesa obtuvo un 6,2 en IMDb basado en 279 votos. Por otro lado, la publicación Cahiers du cinéma la situó en el puesto 9 de su top 10 de 2025.",
+   "encaje": "El drama suma 8 títulos en tu historial, pero el tono cómico presente en 6 de tus valoraciones no suele convencerte demasiado.",
+   "encaje_n": 12,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 279,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1233413": {
+   "titulo": "Los pecadores",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "Dos hermanos gemelos regresan a su pueblo natal para empezar de nuevo, descubriendo un mal inesperado. Ryan Coogler dirige esta obra que logró una nominación al Óscar a la mejor película en 2026. Cuenta con una notable acogida reflejada en sus 551673 votos en IMDb y el segundo puesto en Sight and Sound.",
+   "encaje": "Es una apuesta segura para ti, ya que entronca directamente con el suspense que valoras positivamente en 8 de tus revisiones.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 551673,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|2|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1225624": {
+   "titulo": "On Falling",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Aurora es una mujer portuguesa inmigrante que trabaja en un gran almacén de Escocia intentando resistir al aislamiento y a la alienación. La película cuenta con una valoración de 6,9 sobre 10 basada en 2519 votos en IMDb. Además, figura en el puesto 33 de la lista de mejores de 2025 elaborada por Sight and Sound.",
+   "encaje": "Te encaja porque el drama es un género que valoras con una media de 4,25 en 8 películas, aunque el país Reino Unido se sitúa en un promedio de 4,17 en 3 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 2519,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1303613": {
+   "titulo": "Sorda",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Ángela es una mujer sorda que afronta los miedos del embarazo junto a su pareja oyente en un mundo que no está adaptado para ella. La cinta alcanzó una puntuación de 7,3 sobre 10 con 3184 votos en IMDb. También destaca por haber sido nominada a mejor película en los Goya 2026.",
+   "encaje": "Te encaja plenamente al pertenecer al género drama, donde promedias un 4,25 en 8 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 3184,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1241983": {
+   "titulo": "Sueños de trenes",
+   "anio": 2025,
+   "estado": "Imprescindible",
+   "resumen": "Un leñador introvertido experimenta el amor y la pérdida en los Estados Unidos de principios del siglo XX. Cosechó una notable calificación de 7,5 sobre 10 con 121281 votos en IMDb. Adicionalmente, logró una nominación a mejor película en los Óscar 2026.",
+   "encaje": "Te encaja de forma excelente dado que el drama es un terreno donde alcanzas una media de 4,25 en 8 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 121281,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "975324": {
+   "titulo": "Tardes de soledad",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "Esta obra dirigida por Albert Serra cuenta con una nota de 7,1 sobre 10 basada en 2268 votos. El documental retrata la experiencia íntima de un torero en activo que asume grandes riesgos. Entre sus reconocimientos destaca el puesto 1 en el top 10 de Cahiers du cinéma del año 2025.",
+   "encaje": "Te encaja con reservas ya que, aunque la patria gala no te convence tanto en 2 películas, aquí se explora un terreno muy particular.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 2268,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1352624": {
+   "titulo": "The Mastermind",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Este drama criminal está ambientado en 1970 y sigue a un padre que planea robar importantes obras de arte en Massachusetts. La producción cosechó una puntuación de 6,2 sobre 10 con 14982 votos en su haber. Su recorrido incluye la participación en la competición oficial del festival de Cannes de 2025.",
+   "encaje": "Te encaja de maravilla al apoyarse en 5 películas de crimen, 8 filmes de drama y 3 obras británicas.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 14982,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|3|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1078605": {
+   "titulo": "Weapons",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La trama de misterio gira en torno a la desaparición inexplicable de casi todos los alumnos de una misma clase en una pequeña ciudad. El largometraje obtuvo una nota de 7,4 sobre 10 con un total de 434652 votos registrados. Además, figura en el puesto 8 de las mejores películas del año 2025 según Sight and Sound.",
+   "encaje": "Te encaja de forma natural al conectar con tus preferencias por el misterio tenso y los enigmas bien armados.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 434652,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1149614": {
+   "titulo": "Yes",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "La historia se sitúa en Israel tras el 7 de octubre y muestra a una pareja de artistas que vende su talento a la élite local. La cinta alcanzó una nota de 6,4 sobre 10 a partir de 1029 votos emitidos. Su paso por los circuitos de crítica incluye el puesto 3 en el top de Cahiers du cinéma.",
+   "encaje": "Te encaja con dudas porque, aunque suma 8 dramas, desciende con 6 comedias y con los antecedentes alemanes y franceses.",
+   "encaje_n": 12,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,25 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 1029,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1418849": {
+   "titulo": "¿Qué te dice esa naturaleza?",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Bajo la dirección de Hong Sang-soo, el joven poeta Donghwa visita la lujosa casa familiar de su novia para pasar el día. La película consiguió una nota de 6,9 sobre 10 y 657 votos por parte de los usuarios. Asimismo, formó parte de la competición oficial en la Berlinale del año 2025.",
+   "encaje": "Te encaje de forma moderada al apoyarse directamente en 8 títulos de drama dentro de tus preferencias.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 657,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|2|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "661539": {
+   "titulo": "A Complete Unknown",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Bob Dylan revoluciona el Newport Festival en 1965 al usar una guitarra eléctrica frente a los puristas del folk. Dirigida por James Mangold, la cinta cuenta con una nominación al Óscar 2025 a mejor película. IMDb le otorga una nota de 7,3 sobre 10 con 125174 votos.",
+   "encaje": "Te encaja por tu predilección por el género drama en 8 películas, aunque el actor Timothée Chalamet promedia 2 en 2 películas tuyas.",
+   "encaje_n": 10,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Actor/actriz Timothée Chalamet: Joan da 2,25 de media en 2 películas (-1,25 sobre su media 3,5)",
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 125174,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1244244": {
+   "titulo": "Cloud",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Un hombre deja su trabajo en una fábrica para revender productos por Internet y empezar de nuevo en el campo. La película consigue el puesto 30 en la lista de mejores de 2025 de Sight and Sound. Su puntuación en IMDb es de 6,4 sobre 10 con 5653 votos.",
+   "encaje": "Te encaja plenamente al conectar con tu pasión por el género crimen en 5 películas y el suspense en 8 películas, sumado a tu afinidad por el thriller y misterio con giro en 8 películas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 5653,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "974950": {
+   "titulo": "Emilia Pérez",
+   "anio": 2024,
+   "estado": "Pasa",
+   "resumen": "Una abogada infravalorada que defiende a criminales recibe un encargo del líder de una organización criminal. La dirección corre a cargo de Jacques Audiard y destaca por su nominación a mejor película en los Óscar 2025. Registra una nota de 5,3 sobre 10 en IMDb con 136331 votos.",
+   "encaje": "Aunque el drama en 8 películas y el suspense en 8 películas entran en tus gustos, el cine francés en 2 películas se queda en tu media baja.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,5 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.3,
+    "votos": 136331,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1292373": {
+   "titulo": "I'm Still Here",
+   "anio": 2024,
+   "estado": "En observación",
+   "resumen": "Esta obra dramática dirigida por Kate Lamasz cuenta con una duración de 8 minutos. Recibe una nominación a mejor película en los Óscar 2025. La base de datos de TMDB muestra una nota de 10 sobre 10 basada en 1 voto.",
+   "encaje": "Te encaja por tu excelente media en el género drama en 8 películas, aunque apenas acumula un voto.",
+   "encaje_n": 8,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+   ],
+   "nota": {
+    "fuente": "TMDB",
+    "valor": 10.0,
+    "votos": 1,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|10.0|0|1|False",
+   "fecha": "2026-12-24",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -3920,33 +4303,58 @@
   },
   "1254808": {
    "titulo": "Nouvelle Vague",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 8, 9]",
-   "fecha": "2026-12-23"
+   "veces": 3,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 8, 9]",
+   "fecha": "2026-12-24",
+   "avisado": true
   },
   "1304313": {
    "titulo": "La momia de Lee Cronin",
-   "veces": 1,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-23"
-  },
-  "1280738": {
-   "titulo": "The Furious",
-   "veces": 1,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-23"
+   "veces": 2,
+   "motivo": "el encaje dice 2 películas y sus gustos citados son [0]",
+   "fecha": "2026-12-24"
   },
   "1206008": {
    "titulo": "Ella McCay",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2026-12-23"
+   "fecha": "2026-12-24"
   },
   "1432605": {
    "titulo": "La sombra de mi padre",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2026-12-23"
+   "fecha": "2026-12-24"
+  },
+  "771": {
+   "titulo": "Solo en casa",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Un niño de ocho años se queda olvidado en su casa y debe def»",
+   "fecha": "2026-12-24"
+  },
+  "970947": {
+   "titulo": "Los sudarios",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-24"
+  },
+  "1301218": {
+   "titulo": "Sept promenades avec Mark Brown",
+   "veces": 1,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2]",
+   "fecha": "2026-12-24"
+  },
+  "1205515": {
+   "titulo": "Sorry, Baby",
+   "veces": 1,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 8, 12]",
+   "fecha": "2026-12-24"
+  },
+  "974576": {
+   "titulo": "Cónclave",
+   "veces": 1,
+   "motivo": "el resumen dice «plataforma»",
+   "fecha": "2026-12-24"
   }
  },
  "reglas": {
@@ -3956,14 +4364,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 161,
-  "Imprescindible": 22,
-  "Probable": 63,
-  "En observación": 65,
-  "Pasa": 11,
-  "rechazados": 8,
-  "pendientes": 143,
+  "con_veredicto": 177,
+  "Imprescindible": 24,
+  "Probable": 70,
+  "En observación": 69,
+  "Pasa": 14,
+  "rechazados": 12,
+  "pendientes": 132,
   "a_revisar": 25
  },
- "actualizado": "2026-12-23T14:12:17+00:00"
+ "actualizado": "2026-12-24T14:12:23+00:00"
 }
