@@ -18,6 +18,7 @@ No se han podido identificar o no son películas.
 - **Mr. Nelson, Did You Kill People?** (2026) · Venecia 2026 · `mr-nelson-did-you-kill-people-2026` · TMDB no la encuentra como película (título + año + director)
 - **My Sad Dead** (2026) · San Sebastián 2026 · `my-sad-dead-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **Nagi Notes** (2026) · Cannes 2026 · `nagi-notes-2026` · TMDB no la encuentra como película (título + año + director)
+- **National Lampoon's Christmas Vacation** (1989) · critico · `national-lampoon-s-christmas-vacation-1989` · TMDB no la encuentra como película (título + año + director)
 - **Silent Friend** (2025) · Venecia 2025 · `silent-friend-2025` · TMDB no la encuentra como película (título + año + director)
 - **The Blue Star** (2024) · Goya 2025 · `the-blue-star-2024` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título
 - **The Castle** (2026) · San Sebastián 2026 · `the-castle-2026` · TMDB no la encuentra como película (título + año + director); existe una serie con ese título

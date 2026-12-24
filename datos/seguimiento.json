@@ -1982,7 +1982,12 @@
    "poster_jw": "https://images.justwatch.com/poster/101452628/s592/babe-pig-in-the-city.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/336269200/s1440/babe-pig-in-the-city.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000653850000?irmp=1206980&irad=599309"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -2131,6 +2136,90 @@
     "digital"
    ],
    "peso": 3,
+   "vista": false
+  },
+  "581": {
+   "titulo_letterboxd": "Dances with Wolves",
+   "anio": 1990,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "dances-with-wolves-1990"
+   ],
+   "tmdb": 581,
+   "imdb": "tt0099348",
+   "titulo": "Bailando con lobos",
+   "titulo_original": "Dances with Wolves",
+   "anio_tmdb": 1990,
+   "directores": [
+    "Kevin Costner"
+   ],
+   "reparto": [
+    "Kevin Costner",
+    "Mary McDonnell",
+    "Graham Greene",
+    "Rodney A. Grant",
+    "Floyd 'Red Crow' Westerman",
+    "Tantoo Cardinal",
+    "Robert Pastorelli",
+    "Charles Rocket"
+   ],
+   "sinopsis": "En torno a 1860, en vísperas de la Guerra de Secesión y a punto de terminar el periodo de colonización del Oeste (1785-1890), el teniente John J. Dunbar se dirige a un lejano puesto fronterizo que ha sido abandonado por los soldados. Su soledad lo impulsa a entrar en contacto con los indios sioux y, gracias a ello, conoce a 'En pie con el puño en alto', una mujer blanca que fue adoptada por la tribu cuando era niña. Poco a poco, entre Dunbar y los sioux se establece una relación de respeto y admiración mutuos.",
+   "duracion": 180,
+   "generos": [
+    "Aventura",
+    "Drama",
+    "Western"
+   ],
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/NYzUSchNAs0Q3K2ebPRvkPrlrs.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ywWva4trKw7f3wtbz81Fe3FnrtC.jpg",
+   "nota_tmdb": 7.84,
+   "votos_tmdb": 4978,
+   "estreno_es": {
+    "cines": "1991-03-08"
+   },
+   "digital_mundo": "1991-02-08",
+   "tmdb_leido": "2026-12-24",
+   "justwatch": "tm155112",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/bailando-con-lobos",
+   "titulo_jw": "Bailando con Lobos",
+   "anio_jw": 1990,
+   "sinopsis_jw": "En torno a 1860, en vísperas de la Guerra de Secesión y a punto de terminar el periodo de colonización del Oeste (1785-1890), el teniente John J. Dunbar se dirige a un lejano puesto fronterizo que ha sido abandonado por los soldados. Su soledad lo impulsa a entrar en contacto con los indios sioux y, gracias a ello, conoce a 'En pie con el puño en alto', una mujer blanca que fue adoptada por la tribu cuando era niña. Poco a poco, entre Dunbar y los sioux se establece una relación de respeto y admiración mutuos.",
+   "duracion_jw": 181,
+   "poster_jw": "https://images.justwatch.com/poster/305814875/s592/bailando-con-lobos.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/211953910/s1440/bailando-con-lobos.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.abceeb97-e79d-4dfb-ada0-5187fb767dbe",
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000124690000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0099348",
+   "poster": "https://images.justwatch.com/poster/305814875/s592/bailando-con-lobos.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/211953910/s1440/bailando-con-lobos.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1736720": {
@@ -6223,8 +6312,8 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "compra",
-      "alquiler"
+      "alquiler",
+      "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9392c069-96f9-421b-ac7a-275308e1327a"
     },
@@ -6646,13 +6735,6 @@
       "compra"
      ],
      "url": "https://tv.apple.com/es/movie/eddington/umc.cmc.16hrancuhb81jh76au2988hqv?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1831346764"
-    },
-    {
-     "plataforma": "Filmin Plus",
-     "tipos": [
-      "alquiler"
-     ],
-     "url": "https://www.filmin.es/pelicula/eddington"
     },
     {
      "plataforma": "Rakuten TV",
@@ -8502,6 +8584,7 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
+      "alquiler",
       "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.997b49dc-7534-4153-891f-a93659e454dc"
@@ -8512,6 +8595,13 @@
       "compra"
      ],
      "url": "https://tv.apple.com/es/movie/el-precio-de-la-red/umc.cmc.3uu9iew3x8nwhhhukira0m44b?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6817542115"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://wl.movistarplus.es/ficha/?id=4423604&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     },
     {
      "plataforma": "Rakuten TV",
@@ -10375,7 +10465,7 @@
     },
     {
      "plataforma": "Apple TV Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3fa86cfe-63ed-4811-a4f2-8a74b0f2ec70"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30eaeecc-eab5-4d4f-8ec0-73e490687e71"
     }
    ],
    "alquiler_compra": [
@@ -10571,12 +10661,7 @@
    "poster_jw": "https://images.justwatch.com/poster/359594198/s592/fjord.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/348777285/s1440/fjord.jpg",
    "prime": null,
-   "otras_plataformas": [
-    {
-     "plataforma": "Filmin",
-     "url": "https://www.filmin.es/pelicula/fjord"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": true,
    "en_cines": false,
@@ -10954,6 +11039,129 @@
    "peso": 2,
    "vista": false
   },
+  "251": {
+   "titulo_letterboxd": "Ghost",
+   "anio": 1990,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "ghost-1990"
+   ],
+   "tmdb": 251,
+   "imdb": "tt0099653",
+   "titulo": "Ghost (Más allá del amor)",
+   "titulo_original": "Ghost",
+   "anio_tmdb": 1990,
+   "directores": [
+    "Jerry Zucker"
+   ],
+   "reparto": [
+    "Patrick Swayze",
+    "Demi Moore",
+    "Whoopi Goldberg",
+    "Tony Goldwyn",
+    "Vincent Schiavelli",
+    "Rick Aviles",
+    "Martina Deignan",
+    "Rick Kleber"
+   ],
+   "sinopsis": "Una pareja de enamorados ve truncada su felicidad cuando él es asesinado por un ladrón. La necesidad de salvar la vida a la chica hace que él permanezca en la Tierra en forma de fantasma, e intente advertirla del peligro que corre. Su único medio de comunicación es una alocada vidente.",
+   "duracion": 126,
+   "generos": [
+    "Fantasía",
+    "Romance",
+    "Suspense"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/gwli1EMll3AJfL5waL9SWEtg3ZI.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/6nLdSON3ErniBZTXWG7WRqs5jGz.jpg",
+   "nota_tmdb": 7.247,
+   "votos_tmdb": 6382,
+   "estreno_es": {
+    "cines": "1990-12-14"
+   },
+   "digital_mundo": "1991-03-21",
+   "tmdb_leido": "2026-12-24",
+   "justwatch": "tm148145",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/ghost-mas-alla-del-amor",
+   "titulo_jw": "Ghost (Más allá del amor)",
+   "anio_jw": 1990,
+   "sinopsis_jw": "Una pareja de enamorados ve truncada su felicidad cuando él es asesinado por un ladrón. La necesidad de salvar la vida a la chica hace que él permanezca en la Tierra en forma de fantasma, e intente advertirla del peligro que corre. Su único medio de comunicación es una alocada vidente.",
+   "duracion_jw": 126,
+   "poster_jw": "https://images.justwatch.com/poster/322357813/s592/ghost-mas-alla-del-amor.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8712351/s1440/ghost-mas-alla-del-amor.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=4012589&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Netflix",
+     "url": "https://www.netflix.com/title/60010395"
+    },
+    {
+     "plataforma": "Netflix Standard with Ads",
+     "url": "https://www.netflix.com/title/60010395"
+    },
+    {
+     "plataforma": "Sky Showtime Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0a218b66-d162-4387-a0ea-915fa6a91df4"
+    },
+    {
+     "plataforma": "SkyShowtime",
+     "url": "https://www.skyshowtime.com/es/stream/movies/ghost/355bfafe-ead8-3e4b-993e-0270eca9d119"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0a218b66-d162-4387-a0ea-915fa6a91df4"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/ghost/umc.cmc.3rtnrt23sub4j8tspcg5xyr72?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A444960075"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/ghost-mas-alla-del-amor"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0099653",
+   "poster": "https://images.justwatch.com/poster/322357813/s592/ghost-mas-alla-del-amor.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8712351/s1440/ghost-mas-alla-del-amor.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1357759": {
    "titulo_letterboxd": "Girl",
    "anio": 2025,
@@ -11163,7 +11371,7 @@
     },
     {
      "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81767637"
+     "url": "https://www.netflix.com/title/81767635"
     }
    ],
    "alquiler_compra": [
@@ -12880,7 +13088,9 @@
    "titulo": "Jianyu Laide Mama",
    "titulo_original": "重复待使用",
    "anio_tmdb": null,
-   "directores": [],
+   "directores": [
+    "Xiaoyu Qin"
+   ],
    "reparto": [],
    "sinopsis": "Hong pasó diez años en prisión por matar a su esposo. Gracias a su contribución al taller de arte de la prisión, recibe una oportunidad inesperada de reducir su sentencia. Su hijo, Lele, fue criado por su abuela y nunca estuvo preparado para vivir con su madre. Después de su reunión, Lele siempre la trata con frialdad. Frente a una abuela solitaria que anhela que Lele regrese con ella y una sociedad que trata mal a los ex convictos, ¿podrá Hong escapar de su prisión invisible y recuperar la felicidad?",
    "duracion": 86,
@@ -13374,23 +13584,16 @@
    "poster_jw": "https://images.justwatch.com/poster/350107616/s592/laventura.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/338540095/s1440/laventura.jpg",
    "prime": null,
-   "otras_plataformas": [
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV026018310000?irmp=1206980&irad=599309"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": false,
    "en_cines": false,
    "proximamente_cines": null,
-   "copia_digital": true,
-   "stremio": "https://web.stremio.com/#/detail/movie/tt36594601",
+   "copia_digital": false,
+   "stremio": null,
    "poster": "https://images.justwatch.com/poster/350107616/s592/laventura.jpg",
    "fondo": "https://images.justwatch.com/backdrop/338540095/s1440/laventura.jpg",
-   "donde": [
-    "digital"
-   ],
+   "donde": [],
    "peso": 3,
    "vista": false
   },
@@ -13463,11 +13666,13 @@
    "alquiler_compra": [],
    "en_cines": false,
    "proximamente_cines": null,
-   "copia_digital": false,
-   "stremio": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt32359586",
    "poster": "https://image.tmdb.org/t/p/w500/ctlJ5wXjYiapPEPRVOVXM6cg6l9.jpg",
    "fondo": "https://image.tmdb.org/t/p/w1280/hHP8fvXcTSULxsONiXp2fqxYUpY.jpg",
-   "donde": [],
+   "donde": [
+    "digital"
+   ],
    "peso": 3,
    "vista": false,
    "letterboxd": "the-unknown-2026"
@@ -18830,7 +19035,7 @@
    "titulo_jw": "Nouvelle Vague",
    "anio_jw": 2025,
    "sinopsis_jw": "Esta es la historia de la creación de \"Sin aliento\" por Godard, contada en el estilo y espíritu con el que Godard filmó \"Sin aliento\".",
-   "duracion_jw": 105,
+   "duracion_jw": 106,
    "poster_jw": "https://images.justwatch.com/poster/340700002/s592/nouvelle-vague.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/331213999/s1440/nouvelle-vague.jpg",
    "prime": null,
@@ -19302,6 +19507,10 @@
     {
      "plataforma": "Netflix Standard with Ads",
      "url": "https://www.netflix.com/title/60021783"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV001152850000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -20248,6 +20457,113 @@
    "poster": "https://images.justwatch.com/poster/305388904/s592/posesion-infernal-1981.jpg",
    "fondo": "https://images.justwatch.com/backdrop/322118402/s1440/posesion-infernal-1981.jpg",
    "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
+  "114": {
+   "titulo_letterboxd": "Pretty Woman",
+   "anio": 1990,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "pretty-woman-1990"
+   ],
+   "tmdb": 114,
+   "imdb": "tt0100405",
+   "titulo": "Pretty Woman",
+   "titulo_original": "Pretty Woman",
+   "anio_tmdb": 1990,
+   "directores": [
+    "Garry Marshall"
+   ],
+   "reparto": [
+    "Julia Roberts",
+    "Richard Gere",
+    "Ralph Bellamy",
+    "Jason Alexander",
+    "Laura San Giacomo",
+    "Héctor Elizondo",
+    "Alex Hyde-White",
+    "Amy Yasbeck"
+   ],
+   "sinopsis": "Un acaudalado y frío hombre de negocios conoce en Hollywood Boulevard a una joven y atractiva prostituta a la que alquila durante una semana para que sea su acompañante en sus cenas con los clientes. Para ello la chica se verá sometida a todo un cambio de look tras el que nadie podrá ver, a simple vista, que es una chica de la calle.",
+   "duracion": 119,
+   "generos": [
+    "Romance",
+    "Comedia"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/iKaKr8aUqOy1aojENu5XuwBI8Uj.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/sGEqHTylawwS6hwKultk1mKUjdB.jpg",
+   "nota_tmdb": 7.433,
+   "votos_tmdb": 9408,
+   "estreno_es": {
+    "cines": "1990-10-09"
+   },
+   "digital_mundo": "1999-02-01",
+   "tmdb_leido": "2026-12-24",
+   "justwatch": "tm153016",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/pretty-woman",
+   "titulo_jw": "Pretty Woman",
+   "anio_jw": 1990,
+   "sinopsis_jw": "Un acaudalado y frío hombre de negocios conoce en Hollywood Boulevard a una joven y atractiva prostituta a la que alquila durante una semana para que sea su acompañante en sus cenas con los clientes. Para ello la chica se verá sometida a todo un cambio de look tras el que nadie podrá ver, a simple vista, que es una chica de la calle.",
+   "duracion_jw": 119,
+   "poster_jw": "https://images.justwatch.com/poster/175431580/s592/pretty-woman.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/176331768/s1440/pretty-woman.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1fd52bce-2e9d-4e21-94aa-e4a827172c24",
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-d4cddf96-fc7c-4a1a-ab19-f70f51e66252"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1fd52bce-2e9d-4e21-94aa-e4a827172c24"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/pretty-woman/umc.cmc.4396uoplfg0n9qdx4emr64dk5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A418718281"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/pretty-woman"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0100405",
+   "poster": "https://images.justwatch.com/poster/175431580/s592/pretty-woman.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/176331768/s1440/pretty-woman.jpg",
+   "donde": [
+    "prime",
     "digital"
    ],
    "peso": 1,
@@ -22582,6 +22898,227 @@
    "peso": 1,
    "vista": false
   },
+  "771": {
+   "titulo_letterboxd": "Home Alone",
+   "anio": 1990,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "positivo",
+     "principal": true,
+     "peso": 3
+    }
+   ],
+   "claves": [
+    "home-alone-1990"
+   ],
+   "tmdb": 771,
+   "imdb": "tt0099785",
+   "titulo": "Solo en casa",
+   "titulo_original": "Home Alone",
+   "anio_tmdb": 1990,
+   "directores": [
+    "Chris Columbus"
+   ],
+   "reparto": [
+    "Macaulay Culkin",
+    "Joe Pesci",
+    "Daniel Stern",
+    "John Heard",
+    "Roberts Blossom",
+    "Catherine O'Hara",
+    "Angela Goethals",
+    "Devin Ratray"
+   ],
+   "sinopsis": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+   "duracion": 102,
+   "generos": [
+    "Comedia",
+    "Familia"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
+   "nota_tmdb": 7.487,
+   "votos_tmdb": 13441,
+   "estreno_es": {
+    "cines": "1990-12-20"
+   },
+   "digital_mundo": "1991-08-22",
+   "tmdb_leido": "2026-12-24",
+   "justwatch": "tm155184",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/home-alone",
+   "titulo_jw": "Solo en casa",
+   "anio_jw": 1990,
+   "sinopsis_jw": "Kevin McAllister es un niño de ocho años, miembro de una familia numerosa, que accidentalmente se queda abandonado en su casa cuando toda la familia se marcha a pasar las vacaciones a Francia. Kevin aprende a valerse por sí mismo e incluso a protegerse de Harry y Marv, dos bribones que se proponen asaltar todas las casas cerradas de su vecindario. Cuando su madre Kate lo hecha en falta, realiza un pintoresco viaje de vuelta contra reloj a Chicago para recuperar a su hijo.",
+   "duracion_jw": 103,
+   "poster_jw": "https://images.justwatch.com/poster/101468484/s592/home-alone.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/319970131/s1440/home-alone.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000324900000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.00a9f78f-9bb3-697b-88f6-5dfdd2dd5228"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/solo-en-casa/umc.cmc.43qg0hbj3zyyum9us4nzbz9x5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A398922828"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/solo-en-casa"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0099785",
+   "poster": "https://images.justwatch.com/poster/101468484/s592/home-alone.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/319970131/s1440/home-alone.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 3,
+   "vista": false
+  },
+  "772": {
+   "titulo_letterboxd": "Home Alone 2: Lost in New York",
+   "anio": 1992,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "SJGdfL2PfO4",
+     "fecha": "2026-12-23",
+     "tono": "mixto",
+     "principal": true,
+     "peso": 2
+    }
+   ],
+   "claves": [
+    "home-alone-2-lost-in-new-york-1992"
+   ],
+   "tmdb": 772,
+   "imdb": "tt0104431",
+   "titulo": "Solo en casa 2: Perdido en Nueva York",
+   "titulo_original": "Home Alone 2: Lost in New York",
+   "anio_tmdb": 1992,
+   "directores": [
+    "Chris Columbus"
+   ],
+   "reparto": [
+    "Macaulay Culkin",
+    "Joe Pesci",
+    "Daniel Stern",
+    "Catherine O'Hara",
+    "John Heard",
+    "Brenda Fricker",
+    "Tim Curry",
+    "Devin Ratray"
+   ],
+   "sinopsis": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+   "duracion": 120,
+   "generos": [
+    "Comedia",
+    "Familia",
+    "Aventura"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
+   "nota_tmdb": 6.811,
+   "votos_tmdb": 11270,
+   "estreno_es": {
+    "cines": "1992-11-25"
+   },
+   "digital_mundo": "1999-10-05",
+   "tmdb_leido": "2026-12-24",
+   "justwatch": "tm130837",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/solo-en-casa-2-perdido-en-nueva-york",
+   "titulo_jw": "Solo en casa 2: Perdido en Nueva York",
+   "anio_jw": 1992,
+   "sinopsis_jw": "En plenas fiestas navideñas, el pequeño Kevin y su familia están a punto de coger un avión para disfrutar de unas pequeñas vacaciones, pero Kevin se equivoca y embarca en un avión que lo lleva a Nueva York, donde vuelve a encontrarse solo y desprotegido.",
+   "duracion_jw": 120,
+   "poster_jw": "https://images.justwatch.com/poster/100318039/s592/solo-en-casa-2-perdido-en-nueva-york.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/327417986/s1440/solo-en-casa-2-perdido-en-nueva-york.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-86cd0f62-cec4-4426-9e35-9f8263a550a6"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000359530000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a9f7bb-3696-8c7c-4a0f-bc503939f3bc"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/solo-en-casa-2-perdido-en-nueva-york/umc.cmc.516g6quqejy6mmjpyi3prg8vp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A931195266"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/solo-en-casa-2-perdido-en-nueva-york"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0104431",
+   "poster": "https://images.justwatch.com/poster/100318039/s592/solo-en-casa-2-perdido-en-nueva-york.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/327417986/s1440/solo-en-casa-2-perdido-en-nueva-york.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 2,
+   "vista": false
+  },
   "1303613": {
    "titulo_letterboxd": "Deaf",
    "anio": 2025,
@@ -24400,7 +24937,9 @@
    "titulo": "The Stranger",
    "titulo_original": "The Stranger",
    "anio_tmdb": 2025,
-   "directores": [],
+   "directores": [
+    "François Ozon"
+   ],
    "reparto": [
     "Brandon Garcia",
     "Christian Jacobson",
@@ -28206,15 +28745,15 @@
   }
  },
  "resumen": {
-  "seguidas": 316,
+  "seguidas": 321,
   "vistas": 9,
   "en_cines": 40,
-  "en_prime": 24,
-  "copia_digital": 224,
-  "fuera": 19,
+  "en_prime": 26,
+  "copia_digital": 229,
+  "fuera": 20,
   "sin_plataformas": 71
  },
- "actualizado": "2026-12-23T12:53:03+00:00",
+ "actualizado": "2026-12-24T12:58:16+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
@@ -28291,6 +28830,10 @@
   "milk-serial-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
    "fecha": "2026-12-21"
+  },
+  "national-lampoon-s-christmas-vacation-1989": {
+   "motivo": "TMDB no la encuentra como película (título + año + director)",
+   "fecha": "2026-12-24"
   }
  }
 }
