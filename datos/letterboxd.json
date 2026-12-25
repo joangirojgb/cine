@@ -1871,10 +1871,10 @@
    "titulo": "Taxi Driver",
    "anio": 1976,
    "url": "https://letterboxd.com/film/taxi-driver/",
-   "vista": false,
-   "nota": null,
-   "fecha": null,
-   "en_watchlist": true,
+   "vista": true,
+   "nota": 4.0,
+   "fecha": "2026-12-23",
+   "en_watchlist": false,
    "serie": false,
    "directores": [
     "Martin Scorsese"
@@ -2712,14 +2712,13 @@
   "oppenheimer-2023",
   "se7en",
   "sinners-2025",
-  "taxi-driver",
   "were-no-angels-1989"
  ],
  "resumen": {
-  "vistas": 56,
-  "con_nota": 23,
-  "watchlist": 12,
-  "media": 3.57
+  "vistas": 57,
+  "con_nota": 24,
+  "watchlist": 11,
+  "media": 3.58
  },
- "actualizado": "2026-12-15T19:47:31+00:00"
+ "actualizado": "2026-12-25T12:12:29+00:00"
 }
