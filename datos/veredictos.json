@@ -4277,6 +4277,250 @@
    "fecha": "2026-12-24",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1304313": {
+   "titulo": "La momia de Lee Cronin",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "La película dirigida por Lee Cronin cuenta con una nota de 6,1 en IMDb respaldada por 81276 votos. SensaCine destaca este terror macabro en la línea de Posesión Infernal. La trama gira en torno a una joven que regresa tras ocho años desaparecida, convirtiendo la reunión familiar en una pesadilla.",
+   "encaje": "Te puede interesar por el misterio claustrofóbico, aunque el terror se apoya en que Joan da 2,75 de media en 2 películas.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Patrón «Terror»: Joan da 2,75 de media en 2 películas (Funciona el misterio claustrofóbico; no el susto plano ni la adaptación de videojuego.)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 81276,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|1|0|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "771": {
+   "titulo": "Solo en casa",
+   "anio": 1990,
+   "estado": "Probable",
+   "resumen": "Esta comedia dirigida por Chris Columbus alcanza una nota de 7,8 en IMDb gracias a 772706 votos. SensaCine recuerda que recaudó más de 476 millones de dólares en todo el mundo. La sinopsis narra cómo un niño olvidado por su familia debe proteger su hogar de dos ladrones.",
+   "encaje": "Aunque la comedia se sitúa en contra con 6 películas, la calidad general de esta emblemática cinta navideña compensa con creces.",
+   "encaje_n": 6,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,61 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.8,
+    "votos": 772706,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "970947": {
+   "titulo": "Los sudarios",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Esta propuesta dirigida por David Cronenberg registra una nota de 5,7 en IMDb con 10197 votos y aparece en la lista de Sight and Sound de 2025. La historia muestra a un viudo que inventa una tecnología para vigilar a los difuntos cuyas tumbas terminan siendo profanadas.",
+   "encaje": "El drama se apoya sólidamente en 9 películas, pero la ciencia ficción choca con que Joan da 2,8 de media en 5 películas, al igual que Francia en 2 películas.",
+   "encaje_n": 15,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,72 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.7,
+    "votos": 10197,
+    "escala": 10
+   },
+   "regla": "nota baja, pero la crítica la defiende",
+   "firma": "Probable,Pasa|5.5|0|1|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1028196": {
+   "titulo": "Los chicos de la Nickel",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "La obra dirigida por RaMell Ross profundiza en la poderosa amistad entre dos jóvenes en un reformatorio de Florida. Consiguió una nominación al Óscar a la mejor película en 2025. Registra una valoración de 6,9 sobre 10 con 25101 votos en IMDb.",
+   "encaje": "Te encaja bien gracias a tus 2 películas de historia y tus 9 de drama.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,73 sobre su media 3,52)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 25101,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1013154": {
+   "titulo": "Mi única familia",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Mike Leigh dirige este drama donde una mujer desborda rabia frente a su apocado entorno mientras su hermana triunfa como peluquera. Alcanza el puesto 42 en las mejores de 2025 de Sight and Sound. Obtiene un 7,1 de nota media con 9778 votos en IMDb.",
+   "encaje": "Encaja positivamente por tus 9 de drama y 3 del Reino Unido, aunque tus 6 de comedia restan interés.",
+   "encaje_n": 15,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,64 sobre su media 3,52)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,61 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 9778,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1063574": {
+   "titulo": "Misericordia",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Alain Guiraudie presenta el regreso de un hombre a su pueblo natal que desemboca en una inesperada desaparición. Obtuvo el puesto 14 en la lista de mejores de 2025 de Sight and Sound. Cuenta con 5493 votos y un 6,7 sobre 10 en IMDb.",
+   "encaje": "Te cuadra por tus 9 de drama y 8 de suspense, aunque tus 6 de comedia y 2 de Francia juegan en contra.",
+   "encaje_n": 18,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,42 sobre su media 3,52)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,61 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 5493,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "549509": {
+   "titulo": "The Brutalist",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Brady Corbet dirige a Adrien Brody como un arquitecto visionario que huye a América tras la posguerra. Logró una nominación al Óscar a la mejor película en 2025. Acumula 168458 votos y una nota de 7,2 sobre 10 en IMDb.",
+   "encaje": "Es muy afín a tus gustos por tus 9 películas de drama y 3 del Reino Unido.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,64 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 168458,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1733908": {
+   "titulo": "Company",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra dirigida por Casey Affleck cuenta con una valoración de 5,8 sobre 10 y 148 votos en IMDb. Participó en la competición oficial del festival de Venecia 2026 y está protagonizada por Nick Nolte y Adelaide Clemens. Su trama se enmarca dentro del suspense y el drama.",
+   "encaje": "Encaja bien con tus preferencias gracias al género drama en 9 películas y al género suspense en 8 películas.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,42 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.8,
+    "votos": 148,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1001375": {
+   "titulo": "Dust",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Dirigida por Anke Blondé, la película recibió un 5,9 sobre 10 basado en 275 votos en IMDb. Formó parte de la competición oficial en Berlín 2026 y cuenta con Arieh Worthalter en su reparto. La trama gira en torno a dos empresarios belgas que descubren que su red fantasma va a ser expuesta.",
+   "encaje": "Conecta con tus afinidades por el género drama en 9 películas, el género suspense en 8 películas y el Reino Unido en 3 películas.",
+   "encaje_n": 16,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,42 sobre su media 3,52)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,64 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 275,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1291659": {
+   "titulo": "El mago del Kremlin",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "El filme dirigido por Olivier Assayas acumula una puntuación de 6,1 sobre 10 con 8692 votos en IMDb. Participó en la competición oficial de Venecia 2025 y está protagonizado por Paul Dano y Jude Law. La historia relata el ascenso de un joven artista como asesor de Vladimir Putin tras el caos postsoviético.",
+   "encaje": "Te encaja notablemente por el género drama en 9 películas y el Reino Unido en 3 películas, aunque Francia en 2 películas queda en contra.",
+   "encaje_n": 13,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,64 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 8692,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|1|False",
+   "fecha": "2026-12-25",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -4308,53 +4552,67 @@
    "fecha": "2026-12-24",
    "avisado": true
   },
-  "1304313": {
-   "titulo": "La momia de Lee Cronin",
-   "veces": 2,
-   "motivo": "el encaje dice 2 películas y sus gustos citados son [0]",
-   "fecha": "2026-12-24"
-  },
   "1206008": {
    "titulo": "Ella McCay",
-   "veces": 2,
+   "veces": 3,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25",
+   "avisado": true
   },
   "1432605": {
    "titulo": "La sombra de mi padre",
-   "veces": 2,
+   "veces": 3,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2026-12-24"
-  },
-  "771": {
-   "titulo": "Solo en casa",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Un niño de ocho años se queda olvidado en su casa y debe def»",
-   "fecha": "2026-12-24"
-  },
-  "970947": {
-   "titulo": "Los sudarios",
-   "veces": 1,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25",
+   "avisado": true
   },
   "1301218": {
    "titulo": "Sept promenades avec Mark Brown",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el encaje dice 3 películas y sus gustos citados son [2]",
-   "fecha": "2026-12-24"
+   "fecha": "2026-12-25"
   },
   "1205515": {
    "titulo": "Sorry, Baby",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 8, 12]",
-   "fecha": "2026-12-24"
+   "veces": 2,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 9, 13]",
+   "fecha": "2026-12-25"
   },
   "974576": {
    "titulo": "Cónclave",
+   "veces": 2,
+   "motivo": "encaje: el número 0 no está en los datos",
+   "fecha": "2026-12-25"
+  },
+  "1158996": {
+   "titulo": "La historia de Souleymane",
    "veces": 1,
-   "motivo": "el resumen dice «plataforma»",
-   "fecha": "2026-12-24"
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 9, 10]",
+   "fecha": "2026-12-25"
+  },
+  "933260": {
+   "titulo": "La sustancia",
+   "veces": 1,
+   "motivo": "encaje: el número 0 no está en los datos",
+   "fecha": "2026-12-25"
+  },
+  "1269818": {
+   "titulo": "Saturn Return",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Carece de puntuación y de registros de votaciones en las pri»",
+   "fecha": "2026-12-25"
+  },
+  "1429713": {
+   "titulo": "Bucking Fastard",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La sinopsis sigue a dos hermanas muy unidas que hablan al un»",
+   "fecha": "2026-12-25"
+  },
+  "1390382": {
+   "titulo": "Couture (Alta costura)",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-25"
   }
  },
  "reglas": {
@@ -4364,14 +4622,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 177,
+  "con_veredicto": 187,
   "Imprescindible": 24,
-  "Probable": 70,
-  "En observación": 69,
+  "Probable": 78,
+  "En observación": 71,
   "Pasa": 14,
-  "rechazados": 12,
-  "pendientes": 132,
-  "a_revisar": 25
+  "rechazados": 14,
+  "pendientes": 120,
+  "a_revisar": 26
  },
- "actualizado": "2026-12-24T14:12:23+00:00"
+ "actualizado": "2026-12-25T14:15:02+00:00"
 }
