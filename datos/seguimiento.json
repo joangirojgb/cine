@@ -1982,12 +1982,7 @@
    "poster_jw": "https://images.justwatch.com/poster/101452628/s592/babe-pig-in-the-city.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/336269200/s1440/babe-pig-in-the-city.jpg",
    "prime": null,
-   "otras_plataformas": [
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000653850000?irmp=1206980&irad=599309"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -11367,7 +11362,7 @@
     },
     {
      "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81767637"
+     "url": "https://www.netflix.com/title/81767635"
     }
    ],
    "alquiler_compra": [
@@ -28740,10 +28735,10 @@
   "en_cines": 43,
   "en_prime": 26,
   "copia_digital": 230,
-  "fuera": 20,
-  "sin_plataformas": 71
+  "fuera": 0,
+  "sin_plataformas": 3
  },
- "actualizado": "2026-12-25T12:48:03+00:00",
+ "actualizado": "2026-12-26T11:57:49+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
