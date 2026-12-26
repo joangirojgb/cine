@@ -710,27 +710,27 @@
   "1457866": {
    "titulo": "Las nuevas desventuras de Cliff Booth",
    "anio": 2026,
-   "estado": "Imprescindible",
-   "resumen": "David Fincher toma el mando de esta historia donde Cliff Booth ejerce de mediador en los turbios entresijos criminales de Hollywood. Registra una puntuación de 7,7 sobre 10 sustentada en 8414 votos en IMDb. La crítica en SensaCine destacó con entusiasmo su atractiva puesta en escena sin perder el ADN de Tarantino.",
-   "encaje": "Te atrapará de lleno por tu devoción por el crimen en 5 películas y el suspense en 8, aunque el toque de comedia te frena en 6 precedentes.",
-   "encaje_n": 15,
-   "encaje_sentido": "a favor",
+   "estado": "Probable",
+   "resumen": "Esta precuela ambientada en el Hollywood de los setenta está dirigida por David Fincher y escrita por Quentin Tarantino. SensaCine destacó que la puesta en escena resulta muy atractiva y mantiene el código genético característico de Tarantino. Cuenta con una puntuación de 7,4 sobre 10 a partir de 25634 votos en IMDb.",
+   "encaje": "Te encaja de maravilla por tu afinidad con el género suspense en 8 películas, aunque con tu debilidad por la comedia en 6 películas baja enteros.",
+   "encaje_n": 13,
+   "encaje_sentido": "neutro",
    "encaje_senales": [
-    "Género Crimen: Joan da 4,3 de media en 5 películas (+0,8 sobre su media 3,5)",
-    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,44 sobre su media 3,5)",
-    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,42 sobre su media 3,52)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,61 sobre su media 3,52)"
    ],
    "nota": {
     "fuente": "IMDb",
-    "valor": 7.7,
-    "votos": 8414,
+    "valor": 7.4,
+    "votos": 25634,
     "escala": 10
    },
-   "regla": "nota alta",
-   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|1|0|False",
-   "fecha": "2026-12-16",
-   "modelo": "gemini-flash-latest",
-   "revision": 0
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|2|0|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 1,
+   "antes": "Imprescindible"
   },
   "1443576": {
    "titulo": "Los domingos",
@@ -4521,6 +4521,264 @@
    "fecha": "2026-12-25",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1301218": {
+   "titulo": "Sept promenades avec Mark Brown",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Este ensayo cinematográfico sigue los pasos de un botánico inglés en los paisajes de la costa normanda mientras la gente observa las flores. La producción francesa figura en el puesto 7 del top 10 de Cahiers du cinéma del año 2025. Obtuvo una nota de 6,6 sobre 10 en IMDb respaldada por 98 votos.",
+   "encaje": "Al tratarse de Francia en 2 películas, se aleja de tus preferencias habituales.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 98,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1205515": {
+   "titulo": "Sorry, Baby",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La trama explora cómo la vida continúa para quienes rodean a Agnes tras sufrir un suceso desafortunado. La obra obtuvo el puesto 7 en la lista de los mejores títulos de 2025 elaborada por Sight and Sound. Acumula una valoración de 7,1 sobre 10 basada en 27856 votos en IMDb.",
+   "encaje": "Tu pasión por el género drama en 9 películas sostiene el visionado, aunque la comedia en 6 películas y Francia en 2 películas frenan el entusiasmo.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,61 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 27856,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "974576": {
+   "titulo": "Cónclave",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "El cardenal Lawrence debe liderar el complejo ritual de la elección de un nuevo papa tras la muerte inesperada del pontífice. Esta producción británica y estadounidense logró una nominación al Óscar a la mejor película en 2025. En IMDb registra una nota de 7,4 sobre 10 con un total de 293171 votos.",
+   "encaje": "Conecta de lleno contigo gracias al suspense en 8 películas y al Reino Unido en 3 películas, además de encajar en el patrón de thriller o misterio con giro o tensión psicológica en 8 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 3,94 de media en 8 películas (+0,42 sobre su media 3,52)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,64 sobre su media 3,52)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 293171,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "933260": {
+   "titulo": "La sustancia",
+   "anio": 2024,
+   "estado": "En observación",
+   "resumen": "La película cuenta con una nota de 7,2 sobre 10 basada en 480652 votos en IMDb. Fue nominada a mejor película en los Óscar 2025. Muestra una sustancia revolucionaria basada en la división celular.",
+   "encaje": "Te encaja a pesar de ser del Reino Unido en 3 películas, aunque el género ciencia ficción en 5 películas te da una media baja de 2,8.",
+   "encaje_n": 9,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,72 sobre su media 3,52)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,64 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.2,
+    "votos": 480652,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1269818": {
+   "titulo": "Saturn Return",
+   "anio": 2024,
+   "estado": "En observación",
+   "resumen": "Esta obra obtuvo una nominación a mejor película en los Goya 2025. Su duración es de 30 minutos.",
+   "encaje": "No hay referencias previas para valorar tu interés en esta obra.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": null,
+    "valor": null,
+    "votos": 0
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|0.0|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "402431": {
+   "titulo": "Wicked",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "Alcanza una puntuación de 7,3 sobre 10 con 261808 votos en IMDb. Recibió una nominación a mejor película en los Óscar 2025. La historia se ambienta en la Tierra de Oz antes de la llegada de Dorothy Gale.",
+   "encaje": "Te cuadra porque el género drama en 9 películas te gusta bastante con una media de 4,22.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 261808,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1736720": {
+   "titulo": "Bajañí",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Este documental musical dirigido por Fernando Trueba cuenta con una puntuación de 7,7 sobre 10 a partir de 10 votos en IMDb. El largometraje forma parte de la competición oficial del Festival de San Sebastián 2026. La trama gira en torno a la guitarra española y tres universos sonoros como el flamenco y el jazz.",
+   "encaje": "Al tratarse de un documental musical, no hay registros previos directos en tu historial para calibrar tu interés de antemano.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.7,
+    "votos": 10,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1390382": {
+   "titulo": "Couture (Alta costura)",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "La realización corre a cargo de Alice Winocour y acumula 2.858 votos con una nota de 5,6 sobre 10 en IMDb. El metraje formó parte de la competición oficial en San Sebastián 2025. El argumento entrelaza las vivencias de tres mujeres durante la Semana de la Moda de París.",
+   "encaje": "Aunque encaja con tus 9 películas de drama, tu paso por tus 2 películas de Francia te deja un sabor agridulce.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.6,
+    "votos": 2858,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1507877": {
+   "titulo": "Garance",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La película fue seleccionada en la competición oficial del Festival de Cannes 2026. Cuenta con un reparto encabezado por Adèle Exarchopoulos bajo la dirección de Jeanne Herry. Obtiene una calificación de 7 sobre 10 en IMDb basada en 710 votos.",
+   "encaje": "Te encaja bien por el género dramático presente en 9 películas, aunque Francia en 2 películas resta puntos.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 710,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1551179": {
+   "titulo": "Glaxo",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La obra compitió oficialmente en el Festival de San Sebastián 2026. Está dirigida por Benjamín Naishtat y protagonizada por Lali Espósito y Marcelo Subiotto. Registra una nota de 6,8 sobre 10 en IMDb a partir de 89 votos.",
+   "encaje": "Encaja perfectamente con tus preferencias de crimen en 6 películas y drama en 9 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,25 de media en 6 películas (+0,73 sobre su media 3,52)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 89,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1279865": {
+   "titulo": "Hanarokushou ga Akeru Hi ni: A New Dawn",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La historia sigue a tres jóvenes ligados a Taitou Fireworks, una fábrica de fuegos artificiales con 330 años de historia que enfrenta el cierre. En dos días, su destino cambia tras un encuentro con la misteriosa tienda Shuhari. Participó en la competición oficial de la Berlin 2026 y suma 6,1 sobre 10 en IMDb con 454 votos.",
+   "encaje": "Te atrae por el drama en 9 películas, aunque el origen francés en 2 películas actúa en contra.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,7 sobre su media 3,52)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,52 sobre su media 3,52)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 454,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-26",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -4566,53 +4824,53 @@
    "fecha": "2026-12-25",
    "avisado": true
   },
-  "1301218": {
-   "titulo": "Sept promenades avec Mark Brown",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2]",
-   "fecha": "2026-12-25"
-  },
-  "1205515": {
-   "titulo": "Sorry, Baby",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 9, 13]",
-   "fecha": "2026-12-25"
-  },
-  "974576": {
-   "titulo": "Cónclave",
-   "veces": 2,
-   "motivo": "encaje: el número 0 no está en los datos",
-   "fecha": "2026-12-25"
-  },
   "1158996": {
    "titulo": "La historia de Souleymane",
-   "veces": 1,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 4, 9, 10]",
-   "fecha": "2026-12-25"
-  },
-  "933260": {
-   "titulo": "La sustancia",
-   "veces": 1,
-   "motivo": "encaje: el número 0 no está en los datos",
-   "fecha": "2026-12-25"
-  },
-  "1269818": {
-   "titulo": "Saturn Return",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Carece de puntuación y de registros de votaciones en las pri»",
-   "fecha": "2026-12-25"
+   "veces": 2,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-26"
   },
   "1429713": {
    "titulo": "Bucking Fastard",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «La sinopsis sigue a dos hermanas muy unidas que hablan al un»",
-   "fecha": "2026-12-25"
+   "veces": 2,
+   "motivo": "frase sin hecho concreto: «La historia sigue a dos hermanas inseparables cuyas vidas ge»",
+   "fecha": "2026-12-26"
   },
-  "1390382": {
-   "titulo": "Couture (Alta costura)",
+  "772": {
+   "titulo": "Solo en casa 2: Perdido en Nueva York",
+   "veces": 1,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-26"
+  },
+  "1560399": {
+   "titulo": "7h40 ce matin-là",
+   "veces": 1,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 9, 13]",
+   "fecha": "2026-12-26"
+  },
+  "1666153": {
+   "titulo": "Artakalan",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Se trata de un drama que explora diversas relaciones familia»",
+   "fecha": "2026-12-26"
+  },
+  "1299061": {
+   "titulo": "Etwas ganz Besonderes",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La propuesta se sumerge en las complejidades del género dram»",
+   "fecha": "2026-12-26"
+  },
+  "1447206": {
+   "titulo": "Geister",
+   "veces": 1,
+   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
+   "fecha": "2026-12-26"
+  },
+  "1191818": {
+   "titulo": "Histoires de la nuit",
    "veces": 1,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-25"
+   "fecha": "2026-12-26"
   }
  },
  "reglas": {
@@ -4622,14 +4880,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 187,
-  "Imprescindible": 24,
-  "Probable": 78,
-  "En observación": 71,
-  "Pasa": 14,
+  "con_veredicto": 198,
+  "Imprescindible": 23,
+  "Probable": 82,
+  "En observación": 78,
+  "Pasa": 15,
   "rechazados": 14,
-  "pendientes": 120,
-  "a_revisar": 26
+  "pendientes": 107,
+  "a_revisar": 25
  },
- "actualizado": "2026-12-25T14:15:02+00:00"
+ "actualizado": "2026-12-26T13:34:47+00:00"
 }
