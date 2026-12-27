@@ -4779,6 +4779,339 @@
    "fecha": "2026-12-26",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "772": {
+   "titulo": "Solo en casa 2: Perdido en Nueva York",
+   "anio": 1992,
+   "estado": "Probable",
+   "resumen": "Esta comedia familiar de 1992 está dirigida por Chris Columbus y protagonizada por Macaulay Culkin. Muestra al pequeño Kevin extraviado en Nueva York y acumulando una recaudación cercana a los 360 millones de dólares. Alcanza una nota de 7 sobre 10 con 473885 votos en IMDb.",
+   "encaje": "No encaja del todo con tus preferencias habituales, ya que el género comedia te otorga 2,92 de media en 6 películas y el género aventura baja hasta 2,38 de media en 4 películas.",
+   "encaje_n": 8,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,19 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 473885,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1666153": {
+   "titulo": "Artakalan",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La obra cuenta con la dirección de Yeşim Ustaoğlu y formó parte de la competición oficial en San Sebastián 2026. Su duración alcanza los 126 minutos y cuenta con un reparto encabezado por Öykü Karayel. Obtiene una calificación de 6,2 sobre 10 con 239 votos en IMDb.",
+   "encaje": "Conecta positivamente con el género drama (4,22 de media en 9 películas) y el país Reino Unido (4,17 de media en 3 películas), aunque el país Francia promedia 3 en 2 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,6 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 239,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1299061": {
+   "titulo": "Etwas ganz Besonderes",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Este drama está dirigido por Eva Trobisch y cuenta con una duración de 116 minutos. Participó en la competición oficial del festival de Berlín 2026. En IMDb cuenta con una valoración de seis sobre diez basada en 164 votos.",
+   "encaje": "Te encaja bien porque el género dramático es un punto fuerte en 9 de tus películas, aunque el país Alemania te suele convencer menos en 2 de tus visionados.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.0,
+    "votos": 164,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1447206": {
+   "titulo": "Geister",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La dirección corre a cargo de Fatih Akin en esta producción que combina romance y fantasía. Fue seleccionada para la competición oficial del festival de San Sebastián 2026. Obtiene una calificación de siete sobre diez con 305 votos en IMDb.",
+   "encaje": "Aunque el país Alemania registra una media más baja en 2 de tus títulos, esta propuesta alemana de Fatih Akin se queda en observación.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 305,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1191818": {
+   "titulo": "Histoires de la nuit",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Bajo la dirección de Léa Mysius, esta obra de suspense tiene una duración de 114 minutos. Estuvo presente en la competición oficial del festival de Cannes 2026. Registra un seis con cuatro sobre diez en IMDb a partir de 348 votos.",
+   "encaje": "Te atrae por el suspense presente en 9 de tus filmes, aunque el país Francia flojea ligeramente en 2 de tus antecedentes.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 348,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1307474": {
+   "titulo": "Las disculpas de Vicentina",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta película dramática dirigida por Gabriel Martins cuenta con una puntuación de 6,5 sobre 10 basada en 469 votos en IMDb. La trama sigue a Vicentina en su viaje para pedir perdón a las familias de las víctimas tras la trágica muerte de su hijo. Participó en la competición oficial del Festival de San Sebastián 2026.",
+   "encaje": "Te encaja bien por tu gran debilidad hacia el género dramático, apoyándose en 9 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 469,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1597199": {
+   "titulo": "Ritorno a Buenos Aires",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "El director Marco Bechis presenta este drama que alcanza una nota de 7 sobre 10 con 155 votos en IMDb. Formó parte de la competición oficial en el Festival de Venecia 2026. El elenco está encabezado por actores como Adriano Giannini y Paula Cohen.",
+   "encaje": "Conecta directamente con tus gustos habituales al encajar perfectamente dentro del género dramático visto en 9 de tus filmes.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.0,
+    "votos": 155,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1130948": {
+   "titulo": "Rosebush Pruning",
+   "anio": 2026,
+   "estado": "Pasa",
+   "resumen": "Esta película dirigida por Karim Aïnouz obtuvo una nota de 5,1 sobre 10 basada en 3571 votos en IMDb. El largometraje formó parte de la competición oficial en el festival de Berlín 2026. La trama sigue a cuatro hermanos en una opulenta villa española que se enfrentan a la revelación de secretos familiares tras el anuncio de una mudanza.",
+   "encaje": "Te encaja bien por el género suspense en 9 películas, aunque la comedia en 6 películas y Alemania en 2 películas juegan en contra.",
+   "encaje_n": 14,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.1,
+    "votos": 3571,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.0|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1576934": {
+   "titulo": "The Echo Chamber",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "El largometraje dirigido por Andrea Pallaoro registra una puntuación de 5,4 sobre 10 con 280 votos contabilizados en IMDb. Fue incluido dentro de la sección de competición oficial en el festival de Venecia 2026. La historia explora la compleja relación entre Leo y Ava a través de los recuerdos y el tiempo.",
+   "encaje": "Te interesa principalmente por el género drama en 9 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.4,
+    "votos": 280,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1480672": {
+   "titulo": "Un peu avant minuit",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta película dramática cuenta con una puntuación de 5,5 sobre 10 basada en 103 votos en IMDb. La dirección corre a cargo de Nicolas Pariser. Además, participó en la competición oficial del festival de Venecia 2026.",
+   "encaje": "Te encaja bien por el género drama, apoyándose en 9 películas tuyas, aunque el cine de Francia baja tu media al contar con 2 de tus visionados.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.5,
+    "votos": 103,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1476362": {
+   "titulo": "Wolfram",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La producción obtuvo una valoración de 6,5 sobre 10 con 160 votos en IMDb. El largometraje estuvo seleccionado en la competición oficial de Berlín 2026. La dirección está firmada por Warwick Thornton.",
+   "encaje": "Conecta con tus gustos de suspense y drama basándose en 9 y 9 películas respectivamente, aunque el componente de aventura resta puntos al apoyarse en 4 de tus visionados.",
+   "encaje_n": 19,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,19 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 160,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1595538": {
+   "titulo": "Último adiós",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "El filme muestra a un dueño de funeraria civil que intenta manejar su vida cotidiana entre decisiones cuestionables. En IMDb registra un 6,9 sobre 10 con 20 votos. Fue seleccionada en la competición oficial del festival de San Sebastián 2026.",
+   "encaje": "Encaja perfectamente con tus preferencias dramáticas al apoyarse en 9 películas de tu historial.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 20,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1736490": {
+   "titulo": "کمی نور",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra dramática fue dirigida por Ali Asgari. Logró una calificación de 6,7 sobre 10 a partir de 160 votos en IMDb. Formó parte de la competición oficial en Venecia 2026.",
+   "encaje": "Te encaja de manera idónea por el género dramático, encontrando un fuerte respaldo en 9 películas que ya has puntuado.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 160,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1521352": {
+   "titulo": "災 劇場版",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La duración de este largometraje es de 128 minutos. En IMDb alcanza una nota de 6,2 sobre 10 con 109 votos. Participó en la competición oficial de San Sebastián 2025.",
+   "encaje": "Es una propuesta muy afín gracias al género crimen y al drama, apoyándose firmemente en 7 y 9 de tus películas anteriores.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,29 de media en 7 películas (+0,72 sobre su media 3,56)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 109,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-27",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -4826,51 +5159,71 @@
   },
   "1158996": {
    "titulo": "La historia de Souleymane",
-   "veces": 2,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-26"
+   "veces": 3,
+   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 9, 10]",
+   "fecha": "2026-12-27",
+   "avisado": true
   },
   "1429713": {
    "titulo": "Bucking Fastard",
-   "veces": 2,
-   "motivo": "frase sin hecho concreto: «La historia sigue a dos hermanas inseparables cuyas vidas ge»",
-   "fecha": "2026-12-26"
-  },
-  "772": {
-   "titulo": "Solo en casa 2: Perdido en Nueva York",
-   "veces": 1,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-26"
+   "veces": 3,
+   "motivo": "frase sin hecho concreto: «Narra la historia de dos hermanas unidas que comparten sueño»",
+   "fecha": "2026-12-27",
+   "avisado": true
   },
   "1560399": {
    "titulo": "7h40 ce matin-là",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 9, 13]",
-   "fecha": "2026-12-26"
+   "fecha": "2026-12-27"
   },
-  "1666153": {
-   "titulo": "Artakalan",
+  "1632188": {
+   "titulo": "Il fuoco che ti porti dentro",
    "veces": 1,
-   "motivo": "frase sin hecho concreto: «Se trata de un drama que explora diversas relaciones familia»",
-   "fecha": "2026-12-26"
+   "motivo": "el resumen dice «plataforma»",
+   "fecha": "2026-12-27"
   },
-  "1299061": {
-   "titulo": "Etwas ganz Besonderes",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «La propuesta se sumerge en las complejidades del género dram»",
-   "fecha": "2026-12-26"
-  },
-  "1447206": {
-   "titulo": "Geister",
-   "veces": 1,
-   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2026-12-26"
-  },
-  "1191818": {
-   "titulo": "Histoires de la nuit",
+  "1412795": {
+   "titulo": "L'estranea",
    "veces": 1,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-26"
+   "fecha": "2026-12-27"
+  },
+  "1254800": {
+   "titulo": "Le Cri des gardes",
+   "veces": 1,
+   "motivo": "resumen: el número 469 no está en los datos",
+   "fecha": "2026-12-27"
+  },
+  "1090025": {
+   "titulo": "Le Faux Soir",
+   "veces": 1,
+   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
+   "fecha": "2026-12-27"
+  },
+  "1532470": {
+   "titulo": "Nevděčné bytosti",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Su metraje se centra en una historia de corte dramático con »",
+   "fecha": "2026-12-27"
+  },
+  "1376457": {
+   "titulo": "Soumsoum, la nuit des astres",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Esta producción combina elementos dramáticos en su metraje.»",
+   "fecha": "2026-12-27"
+  },
+  "1426957": {
+   "titulo": "The Loneliest Man in Town",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La producción explora temas musicales y dramáticos en su des»",
+   "fecha": "2026-12-27"
+  },
+  "1119547": {
+   "titulo": "Tres mujeres",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-27"
   }
  },
  "reglas": {
@@ -4880,14 +5233,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 198,
+  "con_veredicto": 212,
   "Imprescindible": 23,
-  "Probable": 82,
-  "En observación": 78,
-  "Pasa": 15,
-  "rechazados": 14,
-  "pendientes": 107,
-  "a_revisar": 25
+  "Probable": 83,
+  "En observación": 90,
+  "Pasa": 16,
+  "rechazados": 17,
+  "pendientes": 92,
+  "a_revisar": 24
  },
- "actualizado": "2026-12-26T13:34:47+00:00"
+ "actualizado": "2026-12-27T13:46:21+00:00"
 }
