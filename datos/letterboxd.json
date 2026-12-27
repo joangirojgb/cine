@@ -1714,10 +1714,10 @@
    "titulo": "Se7en",
    "anio": 1995,
    "url": "https://letterboxd.com/film/se7en/",
-   "vista": false,
-   "nota": null,
-   "fecha": null,
-   "en_watchlist": true,
+   "vista": true,
+   "nota": 4.5,
+   "fecha": "2026-12-26",
+   "en_watchlist": false,
    "serie": false,
    "directores": [
     "David Fincher"
@@ -2710,15 +2710,14 @@
   "harakiri",
   "oceans-eleven-2001",
   "oppenheimer-2023",
-  "se7en",
   "sinners-2025",
   "were-no-angels-1989"
  ],
  "resumen": {
-  "vistas": 57,
-  "con_nota": 24,
-  "watchlist": 11,
-  "media": 3.58
+  "vistas": 58,
+  "con_nota": 25,
+  "watchlist": 10,
+  "media": 3.62
  },
- "actualizado": "2026-12-25T12:12:29+00:00"
+ "actualizado": "2026-12-27T11:47:52+00:00"
 }
