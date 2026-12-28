@@ -1,6 +1,46 @@
 {
  "usuario": "xoanxi",
  "peliculas": {
+  "2001-a-space-odyssey": {
+   "titulo": "2001: A Space Odyssey",
+   "anio": 1968,
+   "url": "https://letterboxd.com/film/2001-a-space-odyssey/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Stanley Kubrick"
+   ],
+   "reparto": [
+    "Keir Dullea",
+    "Gary Lockwood",
+    "William Sylvester",
+    "Douglas Rain",
+    "Daniel Richter",
+    "Leonard Rossiter",
+    "Margaret Tyzack",
+    "Robert Beatty",
+    "Sean Sullivan",
+    "Frank W. Miller"
+   ],
+   "generos": [
+    "Science Fiction",
+    "Adventure",
+    "Mystery"
+   ],
+   "paises": [
+    "UK",
+    "USA"
+   ],
+   "duracion": 149,
+   "media_letterboxd": 4.22,
+   "votos_letterboxd": 1699669,
+   "imdb": "tt0062622",
+   "tmdb": 62,
+   "ficha": "2026-12-28"
+  },
   "american-history-x": {
    "titulo": "American History X",
    "anio": 1998,
@@ -233,6 +273,47 @@
    "imdb": "tt33175825",
    "tmdb": 1333100,
    "ficha": "2026-12-15"
+  },
+  "blade-runner": {
+   "titulo": "Blade Runner",
+   "anio": 1982,
+   "url": "https://letterboxd.com/film/blade-runner/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Ridley Scott"
+   ],
+   "reparto": [
+    "Harrison Ford",
+    "Rutger Hauer",
+    "Sean Young",
+    "Edward James Olmos",
+    "M. Emmet Walsh",
+    "Daryl Hannah",
+    "William Sanderson",
+    "Brion James",
+    "Joe Turkel",
+    "Joanna Cassidy"
+   ],
+   "generos": [
+    "Thriller",
+    "Drama",
+    "Science Fiction"
+   ],
+   "paises": [
+    "USA",
+    "Hong Kong",
+    "UK"
+   ],
+   "duracion": 118,
+   "media_letterboxd": 4.09,
+   "votos_letterboxd": 1639241,
+   "imdb": "tt0083658",
+   "tmdb": 78,
+   "ficha": "2026-12-28"
   },
   "dead-poets-society": {
    "titulo": "Dead Poets Society",
@@ -2355,6 +2436,45 @@
    "tmdb": 950028,
    "ficha": "2026-12-15"
   },
+  "the-matrix": {
+   "titulo": "The Matrix",
+   "anio": 1999,
+   "url": "https://letterboxd.com/film/the-matrix/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Lana Wachowski",
+    "Lilly Wachowski"
+   ],
+   "reparto": [
+    "Keanu Reeves",
+    "Laurence Fishburne",
+    "Carrie-Anne Moss",
+    "Hugo Weaving",
+    "Gloria Foster",
+    "Joe Pantoliano",
+    "Marcus Chong",
+    "Julian Arahanga",
+    "Matt Doran",
+    "Belinda McClory"
+   ],
+   "generos": [
+    "Science Fiction",
+    "Action"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 136,
+   "media_letterboxd": 4.19,
+   "votos_letterboxd": 3303274,
+   "imdb": "tt0133093",
+   "tmdb": 603,
+   "ficha": "2026-12-28"
+  },
   "the-maze-runner": {
    "titulo": "The Maze Runner",
    "anio": 2014,
@@ -2702,7 +2822,9 @@
   "https://boxd.it/22f6": "were-no-angels-1989"
  },
  "watchlist_web": [
+  "2001-a-space-odyssey",
   "american-psycho",
+  "blade-runner",
   "dead-poets-society",
   "django-unchained",
   "fear-and-loathing-in-las-vegas",
@@ -2711,13 +2833,14 @@
   "oceans-eleven-2001",
   "oppenheimer-2023",
   "sinners-2025",
+  "the-matrix",
   "were-no-angels-1989"
  ],
  "resumen": {
   "vistas": 58,
   "con_nota": 25,
-  "watchlist": 10,
+  "watchlist": 13,
   "media": 3.62
  },
- "actualizado": "2026-12-27T11:47:52+00:00"
+ "actualizado": "2026-12-28T14:15:49+00:00"
 }
