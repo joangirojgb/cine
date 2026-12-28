@@ -62,6 +62,111 @@
    "peso": 4,
    "vista": false
   },
+  "62": {
+   "letterboxd": "2001-a-space-odyssey",
+   "titulo_letterboxd": "2001: A Space Odyssey",
+   "anio": 1968,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "2001-a-space-odyssey"
+   ],
+   "tmdb": 62,
+   "imdb": "tt0062622",
+   "titulo": "2001. Una odisea del espacio",
+   "titulo_original": "2001: A Space Odyssey",
+   "anio_tmdb": 1968,
+   "directores": [
+    "Stanley Kubrick"
+   ],
+   "reparto": [
+    "Keir Dullea",
+    "Gary Lockwood",
+    "William Sylvester",
+    "Douglas Rain",
+    "Daniel Richter",
+    "Leonard Rossiter",
+    "Margaret Tyzack",
+    "Robert Beatty"
+   ],
+   "sinopsis": "Mientras investigan la aparición de misteriosos monolitos en el universo, dos astronautas luchan contra la inteligencia artificial de su nave.",
+   "duracion": 149,
+   "generos": [
+    "Ciencia ficción",
+    "Misterio",
+    "Aventura"
+   ],
+   "paises": [
+    "GB",
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/pGabanxaE2YvN4jhZuSN3oXO0mi.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+   "nota_tmdb": 8.044,
+   "votos_tmdb": 13345,
+   "estreno_es": {
+    "cines": "1968-10-17"
+   },
+   "digital_mundo": "2001-06-07",
+   "tmdb_leido": "2026-12-28",
+   "justwatch": "tm362",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/2001-una-odisea-del-espacio",
+   "titulo_jw": "2001. Una odisea del espacio",
+   "anio_jw": 1968,
+   "sinopsis_jw": "Mientras investigan la aparición de misteriosos monolitos en el universo, dos astronautas luchan contra la inteligencia artificial de su nave.",
+   "duracion_jw": 149,
+   "poster_jw": "https://images.justwatch.com/poster/167085609/s592/2001-una-odisea-del-espacio.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/327086620/s1440/2001-una-odisea-del-espacio.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/2001-una-odisea-del-espacio"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "compra",
+      "alquiler"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92a9f688-d43b-4e9a-b14d-6394c8b616c9"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/2001-una-odisea-del-espacio/umc.cmc.1au04fbnh3q5i2p6sy0ik4rkz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A285993250"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/2001-una-odisea-del-espacio"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0062622",
+   "poster": "https://images.justwatch.com/poster/167085609/s592/2001-una-odisea-del-espacio.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/327086620/s1440/2001-una-odisea-del-espacio.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1327769": {
    "titulo_letterboxd": "27 Nights",
    "anio": 2025,
@@ -2644,9 +2749,14 @@
    "vista": false
   },
   "78": {
+   "letterboxd": "blade-runner",
    "titulo_letterboxd": "Blade Runner",
    "anio": 1982,
    "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    },
     {
      "tipo": "critico",
      "video": "atWFQ7hrd48",
@@ -2657,6 +2767,7 @@
     }
    ],
    "claves": [
+    "blade-runner",
     "blade-runner-1982"
    ],
    "tmdb": 78,
@@ -2692,13 +2803,13 @@
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
    "nota_tmdb": 7.935,
-   "votos_tmdb": 15899,
+   "votos_tmdb": 15904,
    "estreno_es": {
     "cines": "1982-08-21",
     "fisico": "1992-12-29"
    },
    "digital_mundo": "1984-09-07",
-   "tmdb_leido": "2026-12-27",
+   "tmdb_leido": "2026-12-28",
    "justwatch": "tm40461",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/blade-runner",
    "titulo_jw": "Blade Runner",
@@ -5730,7 +5841,7 @@
    "otras_plataformas": [
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV004804230000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV004006340000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -17606,6 +17717,115 @@
    "peso": 4,
    "vista": false
   },
+  "603": {
+   "letterboxd": "the-matrix",
+   "titulo_letterboxd": "The Matrix",
+   "anio": 1999,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "the-matrix"
+   ],
+   "tmdb": 603,
+   "imdb": "tt0133093",
+   "titulo": "Matrix",
+   "titulo_original": "The Matrix",
+   "anio_tmdb": 1999,
+   "directores": [
+    "Lana Wachowski",
+    "Lilly Wachowski"
+   ],
+   "reparto": [
+    "Keanu Reeves",
+    "Laurence Fishburne",
+    "Carrie-Anne Moss",
+    "Hugo Weaving",
+    "Gloria Foster",
+    "Joe Pantoliano",
+    "Marcus Chong",
+    "Julian Arahanga"
+   ],
+   "sinopsis": "Thomas Anderson lleva una doble vida: por el día es programador en una importante empresa de software, y por la noche un hacker informático llamado Neo. Su vida no volverá a ser igual cuando unos misteriosos personajes le inviten a descubrir la respuesta a la pregunta que no le deja dormir: ¿qué es Matrix?",
+   "duracion": 138,
+   "generos": [
+    "Acción",
+    "Ciencia ficción"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/8rT9kG2EYkZpJmYCuTJNnPDEube.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+   "nota_tmdb": 8.268,
+   "votos_tmdb": 29652,
+   "estreno_es": {
+    "cines": "1999-06-25"
+   },
+   "digital_mundo": "1999-11-25",
+   "tmdb_leido": "2026-12-28",
+   "justwatch": "tm10",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/matrix",
+   "titulo_jw": "Matrix",
+   "anio_jw": 1999,
+   "sinopsis_jw": "Thomas Anderson lleva una doble vida: por el día es programador en una importante empresa de software, y por la noche un hacker informático llamado Neo. Su vida no volverá a ser igual cuando unos misteriosos personajes le inviten a descubrir la respuesta a la pregunta que no le deja dormir: ¿qué es Matrix?",
+   "duracion_jw": 136,
+   "poster_jw": "https://images.justwatch.com/poster/306311161/s592/matrix.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/8668185/s1440/matrix.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=184188&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=184188&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/matrix/umc.cmc.af8k9kcq9r1s1qmmdxpq4itn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A271469518"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/matrix"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0133093",
+   "poster": "https://images.justwatch.com/poster/306311161/s592/matrix.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/8668185/s1440/matrix.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1152312": {
    "titulo_letterboxd": "My Wife Cries",
    "anio": 2026,
@@ -19523,7 +19743,7 @@
     },
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV001152850000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV001313540000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -28756,15 +28976,15 @@
   }
  },
  "resumen": {
-  "seguidas": 321,
+  "seguidas": 323,
   "vistas": 11,
   "en_cines": 42,
-  "en_prime": 26,
-  "copia_digital": 231,
-  "fuera": 20,
-  "sin_plataformas": 70
+  "en_prime": 27,
+  "copia_digital": 233,
+  "fuera": 0,
+  "sin_plataformas": 1
  },
- "actualizado": "2026-12-27T12:18:10+00:00",
+ "actualizado": "2026-12-28T14:52:42+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
