@@ -5112,6 +5112,392 @@
    "fecha": "2026-12-27",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1560399": {
+   "titulo": "7h40 ce matin-là",
+   "anio": 2027,
+   "estado": "En observación",
+   "resumen": "Esta película de drama y comedia dirigida por Nicole Garcia obtuvo una puntuación de 6.1 sobre 10 basada en 33 votos en IMDb. Participó en la competición oficial del Festival de San Sebastián en el año 2026. El metraje cuenta con una duración de 114 minutos y un reparto principal que incluye a Marion Cotillard y Théodore Pellerin.",
+   "encaje": "Te encaja bien por el género drama apoyado en 9 películas, aunque choca un poco con la comedia presente en 6 películas y el origen francés respaldado en 2 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 33,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1632188": {
+   "titulo": "Il fuoco che ti porti dentro",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Bajo la dirección de Edoardo De Angelis, este drama obtuvo una nota de 6.9 sobre 10 con un total de 137 votos en IMDb. El filme formó parte de la competición oficial en el Festival de Venecia de 2026. Cuenta con una duración de 93 minutos e integra en su reparto a intérpretes como Vanessa Scalera y Lino Musella.",
+   "encaje": "Te encaja de maravilla gracias a tu buena acogida del género drama respaldada en 9 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 137,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1254800": {
+   "titulo": "Le Cri des gardes",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Este drama dirigido por Claire Denis recibió una valoración de 5.5 sobre 10 con 435 votos registrados en IMDb. Su recorrido incluye la participación en la competición oficial del Festival de San Sebastián en 2025. La duración total es de 107 minutos con un elenco encabezado por Isaach de Bankolé y Matt Dillon.",
+   "encaje": "Conecta positivamente con tu preferencia por el drama vista en 9 películas, aunque la procedencia francesa en 2 películas actúa en contra.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.5,
+    "votos": 435,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1532470": {
+   "titulo": "Nevděčné bytosti",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Esta obra dirigida por Olmo Omerzu obtuvo una nota de 5,8 sobre 10 basada en 82 votos en IMDb. La película cuenta con una duración de 110 minutos y participó en la competición oficial de San Sebastián 2025.",
+   "encaje": "Encaja positivamente en género dramático apoyándose en 9 películas de tu historial, aunque cuenta con pocos votos.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.8,
+    "votos": 82,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1376457": {
+   "titulo": "Soumsoum, la nuit des astres",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "La dirección corre a cargo de Mahamat-Saleh Haroun y su metraje se extiende durante 101 minutos. Su puntuación en IMDb es de 5,9 sobre 10 con un total de 130 votos, tras formar parte de la competición oficial de Berlín 2026.",
+   "encaje": "Se apoya en 9 películas de género dramático, aunque el país de origen recorta puntos al basarse en 2 títulos previos.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 130,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1426957": {
+   "titulo": "The Loneliest Man in Town",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Este largometraje dirigido por Tizza Covi y Rainer Frimmel dura 86 minutos. Logró una calificación de 7,3 sobre 10 con 291 votos en IMDb y estuvo seleccionado en la competición oficial de Berlín 2026.",
+   "encaje": "Tiene afinidad gracias a tus 9 películas previas dentro del género dramático.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 291,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.5|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1119547": {
+   "titulo": "Tres mujeres",
+   "anio": 2026,
+   "estado": "En observación",
+   "resumen": "Bajo la dirección de Leyla Bouzid, la película transcurre a lo largo de 113 minutos. Recibió 398 votos que se tradujeron en un 6,8 sobre 10 en IMDb, tras su paso por la competición oficial de Berlín 2026.",
+   "encaje": "Encuentra respaldo en las 9 películas de drama que has visto, aunque la procedencia francesa resta algo al sumar solo 2 antecedentes.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 398,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1327769": {
+   "titulo": "27 noches",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "Daniel Hendler dirige esta comedia de 107 minutos centrada en una mujer internada en una clínica psiquiátrica. Participó en la competición oficial de San Sebastián 2025 y acumula 1920 votos con una nota de 6,4 sobre 10 en IMDb.",
+   "encaje": "Desentaja notablemente debido a que se adscribe a la comedia, un género respaldado por solo 6 películas de tu recorrido.",
+   "encaje_n": 6,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 1920,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "933490": {
+   "titulo": "Agua salada (Hot Milk)",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "La película formó parte de la competición oficial en Berlín 2025. Cuenta con una valoración de 5,6 sobre 10 basada en 4214 votos en IMDb. Dirigida por Rebecca Lenkiewicz, sigue el viaje de una madre y su hija a España.",
+   "encaje": "Aunque te gusta el género drama en 9 películas, el resultado general se queda corto para tus expectativas habituales.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.6,
+    "votos": 4214,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1284460": {
+   "titulo": "Alpha",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "Esta obra dirigida por Julia Ducournau compitió oficialmente en Cannes 2025. Obtuvo una nota de 5,9 sobre 10 con 5355 votos en IMDb. Su trama se centra en una adolescente problemática que regresa a casa con un tatuaje.",
+   "encaje": "Aunque el drama suma en 9 películas, el peso de la ciencia ficción en 5 obras y Francia en 2 lastran el interés.",
+   "encaje_n": 15,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,76 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 5355,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|6.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1294698": {
+   "titulo": "Caso 137",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La dirección corre a cargo de Dominik Moll y fue seleccionada para la competición oficial de Cannes 2025. Registra una puntuación de 7,1 sobre 10 con 5035 votos en IMDb. La historia sigue a una agente de asuntos internos tras una tensa manifestación en París.",
+   "encaje": "Encaja bien porque te atrae el crimen en 7 películas y el drama en 9, aunque Francia en 2 frena un poco.",
+   "encaje_n": 15,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,29 de media en 7 películas (+0,72 sobre su media 3,56)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 5035,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1134463": {
+   "titulo": "Dreams: Sueños",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "Michel Franco dirige este largometraje presentado en la competición oficial de Berlín 2025. Alcanza una calificación de 5,6 sobre 10 con 4528 votos en IMDb. La trama aborda la relación entre un bailarín mexicano y una mujer adinerada en Estados Unidos.",
+   "encaje": "A pesar de que disfrutas del drama en 9 películas, el suspense en 9 y el Reino Unido en 3, la recepción general no acompaña.",
+   "encaje_n": 17,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,6 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.6,
+    "votos": 4528,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1266809": {
+   "titulo": "La Cache",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Esta película de comedia y drama fue dirigida por Lionel Baier. Participó en la competición oficial del festival de Berlín en 2025. Su nota en IMDb es de 5,8 sobre 10 con 416 votos.",
+   "encaje": "Te puede interesar por el drama en 9 películas, aunque la comedia en 6 películas y el país Francia en 2 películas no te convencen tanto.",
+   "encaje_n": 13,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.8,
+    "votos": 416,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1310830": {
+   "titulo": "La Vida Fuera",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Ambientada en la Roma del verano de 1980, narra cómo la escritora Goliarda Sapienza acaba en prisión tras un acto impulsivo. Esta obra de drama e historia compitió oficialmente en Cannes en 2025. Cuenta con una puntuación de 6 sobre 10 basada en 1127 votos en IMDb.",
+   "encaje": "Encaja muy bien con tu gusto por la historia en 2 películas y el drama en 9 películas, además de compartir el patrón de drama histórico y social en 4 películas, aunque el país Francia en 2 películas resta un poco.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,69 sobre su media 3,56)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.0,
+    "votos": 1127,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1031084": {
+   "titulo": "Las corrientes",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "La diseñadora argentina Lina salta a un helado río durante un viaje y, de regreso en Buenos Aires, desarrolla un profundo miedo al agua. Este largometraje de drama formó parte de la competición oficial en San Sebastián en 2025. Obtuvo una valoración de 6 sobre 10 con 449 votos en IMDb.",
+   "encaje": "Te encaja principalmente por tu buena valoración del género drama en 9 películas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.0,
+    "votos": 449,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1416893": {
+   "titulo": "Marielle lo sabe todo",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "La pequeña Marielle desarrolla poderes telepáticos, provocando situaciones incómodas y divertidas a sus padres mientras ocultan secretos familiares. Esta producción alemana de drama, comedia y fantasía compitió en el festival de Berlín en 2025. Registra una nota en IMDb de 6,4 sobre 10 con 978 votos.",
+   "encaje": "Resuena positivamente con el drama en 9 películas, aunque la comedia en 6 películas y Alemania en 2 películas no son tus preferencias más fuertes.",
+   "encaje_n": 12,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 978,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-28",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -5171,59 +5557,29 @@
    "fecha": "2026-12-27",
    "avisado": true
   },
-  "1560399": {
-   "titulo": "7h40 ce matin-là",
-   "veces": 2,
-   "motivo": "el encaje dice 3 películas y sus gustos citados son [2, 6, 9, 13]",
-   "fecha": "2026-12-27"
-  },
-  "1632188": {
-   "titulo": "Il fuoco che ti porti dentro",
-   "veces": 1,
-   "motivo": "el resumen dice «plataforma»",
-   "fecha": "2026-12-27"
-  },
   "1412795": {
    "titulo": "L'estranea",
-   "veces": 1,
+   "veces": 2,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-27"
-  },
-  "1254800": {
-   "titulo": "Le Cri des gardes",
-   "veces": 1,
-   "motivo": "resumen: el número 469 no está en los datos",
-   "fecha": "2026-12-27"
+   "fecha": "2026-12-28"
   },
   "1090025": {
    "titulo": "Le Faux Soir",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2026-12-27"
+   "fecha": "2026-12-28"
   },
-  "1532470": {
-   "titulo": "Nevděčné bytosti",
+  "1331349": {
+   "titulo": "Deux pianos",
    "veces": 1,
-   "motivo": "frase sin hecho concreto: «Su metraje se centra en una historia de corte dramático con »",
-   "fecha": "2026-12-27"
+   "motivo": "frase sin hecho concreto: «Su metraje combina elementos musicales y dramáticos.»",
+   "fecha": "2026-12-28"
   },
-  "1376457": {
-   "titulo": "Soumsoum, la nuit des astres",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Esta producción combina elementos dramáticos en su metraje.»",
-   "fecha": "2026-12-27"
-  },
-  "1426957": {
-   "titulo": "The Loneliest Man in Town",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «La producción explora temas musicales y dramáticos en su des»",
-   "fecha": "2026-12-27"
-  },
-  "1119547": {
-   "titulo": "Tres mujeres",
+  "1272166": {
+   "titulo": "Maldita suerte",
    "veces": 1,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-27"
+   "fecha": "2026-12-28"
   }
  },
  "reglas": {
@@ -5233,14 +5589,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 212,
+  "con_veredicto": 228,
   "Imprescindible": 23,
-  "Probable": 83,
-  "En observación": 90,
-  "Pasa": 16,
-  "rechazados": 17,
-  "pendientes": 92,
-  "a_revisar": 24
+  "Probable": 84,
+  "En observación": 101,
+  "Pasa": 20,
+  "rechazados": 12,
+  "pendientes": 76,
+  "a_revisar": 26
  },
- "actualizado": "2026-12-27T13:46:21+00:00"
+ "actualizado": "2026-12-28T17:09:32+00:00"
 }
