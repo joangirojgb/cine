@@ -662,25 +662,28 @@
   "1248832": {
    "titulo": "Digger",
    "anio": 2026,
-   "estado": "Imprescindible",
-   "resumen": "Alejandro González Iñárritu dirige esta historia de ciencia ficción y drama sobre el hombre más poderoso del mundo. Consigue una valoración de 7,5 sobre 10 con 51127 votos en IMDb. Se encuentra además en el puesto 22 de las mejores de 2026 según Sight and Sound.",
-   "encaje": "Te encaja gracias al peso del género dramático visto en 8 de tus elecciones anteriores.",
-   "encaje_n": 8,
-   "encaje_sentido": "a favor",
+   "estado": "Pasa",
+   "resumen": "Dirigida por Alejandro González Iñárritu, esta película de ciencia ficción muestra a un líder en una misión frenética antes de que un desastre lo destruya todo. Ha conseguido una nota de 7,4 sobre 10 con 55069 votos en IMDb y ha sido seleccionada en la lista de Sight and Sound de mejores de 2026. SensaCine destaca que es una meta-sátira de nuestro mundo observado desde una obra de teatro distópica.",
+   "encaje": "Te encajará el drama en 9 películas, pero aunque la ciencia ficción en 5 películas y la comedia en 6 películas penalizan tu media, la experiencia se aleja de tus thrillers preferidos.",
+   "encaje_n": 15,
+   "encaje_sentido": "en contra",
    "encaje_senales": [
-    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,76 sobre su media 3,56)"
    ],
    "nota": {
     "fuente": "IMDb",
-    "valor": 7.5,
-    "votos": 51127,
+    "valor": 7.4,
+    "votos": 55069,
     "escala": 10
    },
-   "regla": "nota alta",
-   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|1|False",
-   "fecha": "2026-12-15",
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|1|1|False",
+   "fecha": "2026-12-29",
    "modelo": "gemini-flash-lite-latest",
-   "revision": 0
+   "revision": 1,
+   "antes": "Imprescindible"
   },
   "1492198": {
    "titulo": "Artificial",
@@ -5498,6 +5501,420 @@
    "fecha": "2026-12-28",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1412795": {
+   "titulo": "L'estranea",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Esta obra de suspense cuenta con una valoración de 7,4 sobre 10 basada en 1842 votos en IMDb. Participó en la competición oficial del Festival de Venecia 2026. Cuenta en su reparto con intérpretes como Jasmine Trinca y Romana Maggiora Vergano.",
+   "encaje": "Te encaja bien por tu afinidad con el suspense en 9 películas y el drama en 9 películas, aunque Francia en 2 películas se queda algo por debajo de tu media.",
+   "encaje_n": 16,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 1842,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1331349": {
+   "titulo": "Deux pianos",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Esta película dramática dirigida por Arnaud Desplechin obtuvo una nota de 5,7 sobre 10 con 516 votos en IMDb. Participó en la competición oficial del Festival de San Sebastián 2025. El reparto está encabezado por François Civil y Nadia Tereszkiewicz.",
+   "encaje": "Aunque el drama en 9 películas suele agradarte, la nota general y la presencia de romance y música no terminan de alinearse con tus preferencias habituales.",
+   "encaje_n": 10,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.7,
+    "votos": 516,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.5|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1401281": {
+   "titulo": "El testamento de Ann Lee",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Inspirada en hechos reales y dirigida por Mona Fastvold, narra la historia del movimiento Shaker fundado por Ann Lee en el siglo XVIII. Cuenta con una nota de 6,4 sobre 10 y 11632 votos en IMDb. Fue seleccionada en la competición oficial del Festival de Venecia 2025.",
+   "encaje": "Es una opción atractiva gracias a tu buena acogida del drama en 9 películas, la historia en 2 películas y el Reino Unido en 3 películas, encajando además en el drama histórico en 4 películas.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,69 sobre su media 3,56)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,6 sobre su media 3,56)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 11632,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1291202": {
+   "titulo": "Eleonora Duse, La Divina",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Dirigida por Pietro Marcello y protagonizada por Valeria Bruni Tedeschi, la cinta compitió en la sección oficial del Festival de Venecia de 2025. La trama aborda el ocaso profesional de la legendaria actriz de teatro italiana Eleonora Duse. En IMDb mantiene una puntuación de 5,9 sobre 10 con 676 votos.",
+   "encaje": "Te encaja por tu aprecio hacia el género histórico reflejado en 2 películas y el drama en 9 títulos, aunque las producciones francesas te han convencido menos en 2 ocasiones.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,69 sobre su media 3,56)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 676,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1438959": {
+   "titulo": "Elisa",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Este largometraje dirigido por Leonardo Di Costanzo formó parte de la competición oficial del Festival de Venecia de 2025. Su elenco principal cuenta con las interpretaciones de Barbara Ronchi y Roschdy Zem. Registra una nota de 5,8 sobre 10 tras 352 votos en IMDb.",
+   "encaje": "Te encaja por tu predilección tanto por el suspense como por el drama, dos géneros en los que has valorado positivamente 9 películas en cada caso.",
+   "encaje_n": 15,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.8,
+    "votos": 352,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.0|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1157322": {
+   "titulo": "Franz Kafka",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "La directora Agnieszka Holland presenta un biopic concebido como un mosaico caleidoscópico sobre la vida y huella del célebre escritor Franz Kafka. El filme participó en la competición oficial del Festival de San Sebastián de 2025. En IMDb reúne 2260 votos con una calificación de 6,2 sobre 10.",
+   "encaje": "Te encaja por tu inclinación hacia la historia con 2 películas y el drama con 9 valoraciones, aunque las producciones de Alemania y Francia te han funcionado peor en 2 títulos respectivamente.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,69 sobre su media 3,56)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.2,
+    "votos": 2260,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1357759": {
+   "titulo": "Girl",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Dirigida por Shu Qi, la película compitió en la sección oficial del Festival de Venecia de 2025. El argumento narra el consuelo que una joven encuentra en la amistad con otra chica que representa los sueños que ella ha reprimido. En IMDb sostiene una nota media de 6,3 sobre 10 con 528 votos.",
+   "encaje": "Te puede interesar por su naturaleza dramática, un género que has respaldado ampliamente a lo largo de 9 películas con notas superiores a tu media.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.3,
+    "votos": 528,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1272166": {
+   "titulo": "Maldita suerte",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "Edward Berger dirige a Colin Farrell y Tilda Swinton en este relato criminal ambientado en los casinos de Macao sobre un jugador que huye de su pasado. La película participó en la competición oficial del Festival de San Sebastián de 2025. En IMDb acumula una nota de 5,9 sobre 10 con 27683 votos.",
+   "encaje": "Aunque te atraen el crimen con 7 películas, el drama con 9 y el cine británico con 3, difícilmente te compensará dado su pobre consenso y tus 2 tropiezos con filmes alemanes.",
+   "encaje_n": 17,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,29 de media en 7 películas (+0,72 sobre su media 3,56)",
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,6 sobre su media 3,56)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.9,
+    "votos": 27683,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|6.0|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-latest",
+   "revision": 0
+  },
+  "1276271": {
+   "titulo": "Un film fatto per Bene",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Este documental dirigido por Franco Maresco compitió oficialmente en el festival de Venecia 2025. La obra cuenta con un reparto formado por Umberto Cantone y el propio director entre otros intérpretes. Actualmente registra una puntuación de 6,7 sobre 10 basada en 245 votos en IMDb.",
+   "encaje": "Al tratarse de un documental sin suficientes referencias en tus géneros habituales, te sugiero mantener la prudencia a pesar de su paso por Venecia.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 245,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|6.5|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1220566": {
+   "titulo": "Águilas de El Cairo",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Tarik Saleh dirige este drama de suspense donde Fares Fares interpreta al actor más querido de Egipto. La producción formó parte de la competición oficial del festival de Cannes 2025. Cuenta con una valoración de 6,6 sobre 10 emitida por 2773 votantes en IMDb.",
+   "encaje": "Te encaja muy bien al aunar tus 9 películas de drama y tus 9 filmes de suspense, aunque las producciones de Alemania y Francia restan algo en tus balances con 2 metrajes cada una.",
+   "encaje_n": 17,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 2773,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "803208": {
+   "titulo": "Árva",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "László Nemes dirige este largometraje dramático que formó parte de la competición oficial en Venecia 2025. El elenco incluye intérpretes como Bojtorján Barabas y Grégory Gadebois. La cinta alcanza una calificación de 6,5 sobre 10 respaldada por 1415 votos.",
+   "encaje": "Conecta perfectamente con tus 9 obras de drama y tus 3 títulos del Reino Unido, aunque las producciones de Alemania y Francia bajan ligeramente la media con 2 muestras cada una.",
+   "encaje_n": 14,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,6 sobre su media 3,56)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,31 sobre su media 3,56)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,56 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 1415,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1275332": {
+   "titulo": "想飞的女孩",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Vivian Qu dirige este drama que formó parte de la selección oficial en el festival de Berlín 2025. El reparto principal cuenta con la participación de Liu Haocun y Wen Qi. Su valoración actual en IMDb es de 5,1 sobre 10 a partir de 220 votos.",
+   "encaje": "A pesar de encajar en tus 9 visionados de drama, la baja nota obtenida te invita a mantener la cautela.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.1,
+    "votos": 220,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.0|0|1|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1316092": {
+   "titulo": "“Cumbres Borrascosas”",
+   "anio": 2026,
+   "estado": "Probable",
+   "resumen": "Esta adaptación dirigida por Emerald Fennell cuenta con una nota de 6,1 sobre 10 basada en 100451 votos en IMDb. La sinopsis detalla una apasionada y tumultuosa historia de amor con los páramos de Yorkshire como telón de fondo. SensaCine destacó el trabajo de Linus Sandgren en la fotografía de la película.",
+   "encaje": "Te encaja porque se adentra en el género de drama con una valoración positiva en 9 películas de tu historial, aunque el origen en Reino Unido suma con 3 de tus visualizaciones.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,22 de media en 9 películas (+0,66 sobre su media 3,56)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,6 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 100451,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|1|0|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "617126": {
+   "titulo": "Los Cuatro Fantásticos: Primeros pasos",
+   "anio": 2025,
+   "estado": "Pasa",
+   "resumen": "La producción dirigida por Matt Shakman obtuvo una puntuación de 6,7 sobre 10 a partir de 316798 votos en IMDb. La trama sitúa a la Primera Familia de Marvel en un mundo retrofuturista inspirado en los años 60 para defender la Tierra de Galactus. SensaCine recordó que los protagonistas no proceden del universo del 616.",
+   "encaje": "No encaja del todo con tus preferencias habituales, ya que desentona con el género de ciencia ficción que promedia en 5 de tus visionados y el género de aventura reflejado en otras 4.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,76 sobre su media 3,56)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,19 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 316798,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1310846": {
+   "titulo": "Luger",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "El largometraje dirigido por Bruno Martín registra una calificación de 6,8 sobre 10 con 571 votos en IMDb. Su argumento gira en torno a dos buscavidas que trabajan para una abogada y hallan una misteriosa caja fuerte en el maletero. SensaCine la situó como una película española de 2025 que quedó fuera del top del cine nacional.",
+   "encaje": "Te cuadra moderadamente dentro del suspense respaldado positivamente en 9 de tus valoraciones previas.",
+   "encaje_n": 9,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 4 de media en 9 películas (+0,44 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 571,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|7.0|1|0|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "986056": {
+   "titulo": "Thunderbolts*",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Este filme dirigido por Jake Schreier alcanzó una nota de 7,1 sobre 10 gracias a 330348 votos en IMDb. La historia presenta a un grupo de supervillanos reclutados para misiones gubernamentales tras una trampa mortal de Valentina Allegra de Fontaine. SensaCine valoró la voluntad de cambio en las últimas producciones de Marvel.",
+   "encaje": "A pesar de su buena acogida general, tropieza con tus registros previos en ciencia ficción a lo largo de 5 visionados y en aventura con otras 4.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,76 sobre su media 3,56)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,19 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 330348,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "533535": {
+   "titulo": "Deadpool y Lobezno",
+   "anio": 2024,
+   "estado": "Probable",
+   "resumen": "La película dirigida por Shawn Levy consiguió un 7,5 sobre 10 respaldada por 614613 votos en IMDb. El relato muestra a Wade Wilson abandonando la vida civil para volver a vestirse como Deadpool junto a Lobezno ante una amenaza existencial. SensaCine apuntó que el presupuesto de producción ascendió a 446 millones.",
+   "encaje": "Aunque cuenta con un respaldo masivo, el género de comedia registrado en 6 de tus pasadas elecciones y la ciencia ficción presente en 5 no suelen destacar entre tus favoritas.",
+   "encaje_n": 9,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,65 sobre su media 3,56)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,76 sobre su media 3,56)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.5,
+    "votos": 614613,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2026-12-29",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -5557,29 +5974,18 @@
    "fecha": "2026-12-27",
    "avisado": true
   },
-  "1412795": {
-   "titulo": "L'estranea",
-   "veces": 2,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-28"
-  },
   "1090025": {
    "titulo": "Le Faux Soir",
-   "veces": 2,
+   "veces": 3,
    "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2026-12-28"
+   "fecha": "2026-12-29",
+   "avisado": true
   },
-  "1331349": {
-   "titulo": "Deux pianos",
+  "1189738": {
+   "titulo": "Yunan",
    "veces": 1,
-   "motivo": "frase sin hecho concreto: «Su metraje combina elementos musicales y dramáticos.»",
-   "fecha": "2026-12-28"
-  },
-  "1272166": {
-   "titulo": "Maldita suerte",
-   "veces": 1,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-28"
+   "motivo": "el encaje dice 4 películas y sus gustos citados son [2, 9, 11]",
+   "fecha": "2026-12-29"
   }
  },
  "reglas": {
@@ -5589,14 +5995,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 228,
-  "Imprescindible": 23,
-  "Probable": 84,
-  "En observación": 101,
-  "Pasa": 20,
-  "rechazados": 12,
-  "pendientes": 76,
-  "a_revisar": 26
+  "con_veredicto": 245,
+  "Imprescindible": 22,
+  "Probable": 91,
+  "En observación": 109,
+  "Pasa": 23,
+  "rechazados": 10,
+  "pendientes": 62,
+  "a_revisar": 25
  },
- "actualizado": "2026-12-28T17:09:32+00:00"
+ "actualizado": "2026-12-29T15:26:19+00:00"
 }
