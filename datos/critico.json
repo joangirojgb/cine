@@ -1,6 +1,67 @@
 {
  "canal": "SensaCine España (@sensacineSPAIN)",
  "videos": {
+  "8Z4KcxPVapA": {
+   "titulo": "El arte de contar historias: El montaje",
+   "fecha": "2026-12-29T18:00:24+00:00",
+   "url": "https://www.youtube.com/watch?v=8Z4KcxPVapA",
+   "estado": "hecho",
+   "tipo_video": "analisis",
+   "peliculas": [
+    {
+     "titulo_original": "Annie Hall",
+     "titulo_es": "Annie Hall",
+     "anio": 1977,
+     "director": "Woody Allen",
+     "principal": false,
+     "opinion": "Woody Allen rodó una película que se iba a llamar Anhedonia y el primer montaje duraba unas dos horas y veinte minutos.",
+     "tono": "positivo",
+     "cita": "Woody Allen rodó una película que se iba a llamar Anhedonia"
+    },
+    {
+     "titulo_original": "Lawrence of Arabia",
+     "titulo_es": "Lawrence de Arabia",
+     "anio": 1962,
+     "director": "David Lean",
+     "principal": false,
+     "opinion": "El paso de la cerilla al desierto era un fundido encadenado en el que Lawrence sopla una cerilla y la imagen se va disolviendo poco a poco.",
+     "tono": "positivo",
+     "cita": "Lawrence sopla una cerilla y la imagen se va disolviendo poco a poco en el desierto"
+    },
+    {
+     "titulo_original": "Touch of Evil",
+     "titulo_es": "Sed de mal",
+     "anio": 1958,
+     "director": "Orson Welles",
+     "principal": false,
+     "opinion": "Universal le quitó la película a Orson Welles en plena postproducción y rodó escenas nuevas con otro director para montarla a su manera.",
+     "tono": "positivo",
+     "cita": "Universal le quitó la película en plena postproducción y rodó escenas nuevas con otro director"
+    },
+    {
+     "titulo_original": "Psycho",
+     "titulo_es": "Psicosis",
+     "anio": 1960,
+     "director": "Alfred Hitchcock",
+     "principal": false,
+     "opinion": "La escena de la ducha tiene setenta y ocho posiciones de cámara y cincuenta y dos cortes, y tardaron siete días en rodarla.",
+     "tono": "positivo",
+     "cita": "La escena tiene setenta y ocho posiciones de cámara y cincuenta y dos cortes"
+    },
+    {
+     "titulo_original": "The Silence of the Lambs",
+     "titulo_es": "El silencio de los corderos",
+     "anio": 1991,
+     "director": "Jonathan Demme",
+     "principal": false,
+     "opinion": "La mentira está en el orden en el que te van poniendo los planos y la montó Craig McKay, que estuvo nominado al Óscar.",
+     "tono": "positivo",
+     "cita": "La mentira está en el orden en el que te van poniendo los planos"
+    }
+   ],
+   "modelo": "gemini-flash-lite-latest",
+   "procesado": "2026-12-29"
+  },
   "SJGdfL2PfO4": {
    "titulo": "Por qué 'Solo en casa' cambia por completo al crecer",
    "fecha": "2026-12-23T18:00:23+00:00",
@@ -3670,14 +3731,114 @@
      "peso": 1
     }
    ]
+  },
+  "annie-hall-1977": {
+   "titulo_letterboxd": "Annie Hall",
+   "titulos_alt": [
+    "Annie Hall"
+   ],
+   "anio": 1977,
+   "directores": [
+    "Woody Allen"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "lawrence-of-arabia-1962": {
+   "titulo_letterboxd": "Lawrence of Arabia",
+   "titulos_alt": [
+    "Lawrence de Arabia"
+   ],
+   "anio": 1962,
+   "directores": [
+    "David Lean"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "touch-of-evil-1958": {
+   "titulo_letterboxd": "Touch of Evil",
+   "titulos_alt": [
+    "Sed de mal"
+   ],
+   "anio": 1958,
+   "directores": [
+    "Orson Welles"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "psycho-1960": {
+   "titulo_letterboxd": "Psycho",
+   "titulos_alt": [
+    "Psicosis"
+   ],
+   "anio": 1960,
+   "directores": [
+    "Alfred Hitchcock"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
+  },
+  "the-silence-of-the-lambs-1991": {
+   "titulo_letterboxd": "The Silence of the Lambs",
+   "titulos_alt": [
+    "El silencio de los corderos"
+   ],
+   "anio": 1991,
+   "directores": [
+    "Jonathan Demme"
+   ],
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ]
   }
  },
  "resumen": {
-  "videos": 17,
-  "hechos": 17,
+  "videos": 18,
+  "hechos": 18,
   "pendientes": 0,
   "fallidos": 0,
-  "peliculas": 111
+  "peliculas": 116
  },
- "actualizado": "2026-12-23T21:50:29+00:00"
+ "actualizado": "2026-12-29T22:38:06+00:00"
 }
