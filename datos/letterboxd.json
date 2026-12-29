@@ -274,6 +274,45 @@
    "tmdb": 1333100,
    "ficha": "2026-12-15"
   },
+  "big-fish": {
+   "titulo": "Big Fish",
+   "anio": 2003,
+   "url": "https://letterboxd.com/film/big-fish/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Tim Burton"
+   ],
+   "reparto": [
+    "Ewan McGregor",
+    "Albert Finney",
+    "Billy Crudup",
+    "Jessica Lange",
+    "Helena Bonham Carter",
+    "Alison Lohman",
+    "Robert Guillaume",
+    "Marion Cotillard",
+    "Matthew McGrory",
+    "David Denman"
+   ],
+   "generos": [
+    "Drama",
+    "Fantasy",
+    "Adventure"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 125,
+   "media_letterboxd": 3.96,
+   "votos_letterboxd": 642904,
+   "imdb": "tt0319061",
+   "tmdb": 587,
+   "ficha": "2026-12-29"
+  },
   "blade-runner": {
    "titulo": "Blade Runner",
    "anio": 1982,
@@ -314,6 +353,45 @@
    "imdb": "tt0083658",
    "tmdb": 78,
    "ficha": "2026-12-28"
+  },
+  "cinema-paradiso": {
+   "titulo": "Cinema Paradiso",
+   "anio": 1988,
+   "url": "https://letterboxd.com/film/cinema-paradiso/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Giuseppe Tornatore"
+   ],
+   "reparto": [
+    "Philippe Noiret",
+    "Jacques Perrin",
+    "Marco Leonardi",
+    "Salvatore Cascio",
+    "Agnese Nano",
+    "Antonella Attili",
+    "Pupella Maggio",
+    "Brigitte Fossey",
+    "Enzo Cannavale",
+    "Isa Danieli"
+   ],
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "Italy",
+    "France"
+   ],
+   "duracion": 155,
+   "media_letterboxd": 4.52,
+   "votos_letterboxd": 599544,
+   "imdb": "tt0095765",
+   "tmdb": 11216,
+   "ficha": "2026-12-29"
   },
   "dead-poets-society": {
    "titulo": "Dead Poets Society",
@@ -1372,6 +1450,45 @@
    "imdb": "tt35511966",
    "tmdb": 1422041,
    "ficha": "2026-12-15"
+  },
+  "little-miss-sunshine": {
+   "titulo": "Little Miss Sunshine",
+   "anio": 2006,
+   "url": "https://letterboxd.com/film/little-miss-sunshine/",
+   "vista": false,
+   "nota": null,
+   "fecha": null,
+   "en_watchlist": true,
+   "serie": false,
+   "directores": [
+    "Valerie Faris",
+    "Jonathan Dayton"
+   ],
+   "reparto": [
+    "Greg Kinnear",
+    "Toni Collette",
+    "Steve Carell",
+    "Paul Dano",
+    "Abigail Breslin",
+    "Alan Arkin",
+    "Bryan Cranston",
+    "Beth Grant",
+    "Wallace Langham",
+    "Matt Winston"
+   ],
+   "generos": [
+    "Drama",
+    "Comedy"
+   ],
+   "paises": [
+    "USA"
+   ],
+   "duracion": 102,
+   "media_letterboxd": 4.22,
+   "votos_letterboxd": 2661661,
+   "imdb": "tt0449059",
+   "tmdb": 773,
+   "ficha": "2026-12-29"
   },
   "meet-the-spartans": {
    "titulo": "Meet the Spartans",
@@ -2824,12 +2941,15 @@
  "watchlist_web": [
   "2001-a-space-odyssey",
   "american-psycho",
+  "big-fish",
   "blade-runner",
+  "cinema-paradiso",
   "dead-poets-society",
   "django-unchained",
   "fear-and-loathing-in-las-vegas",
   "goodfellas",
   "harakiri",
+  "little-miss-sunshine",
   "oceans-eleven-2001",
   "oppenheimer-2023",
   "sinners-2025",
@@ -2839,8 +2959,8 @@
  "resumen": {
   "vistas": 58,
   "con_nota": 25,
-  "watchlist": 13,
+  "watchlist": 16,
   "media": 3.62
  },
- "actualizado": "2026-12-28T14:15:49+00:00"
+ "actualizado": "2026-12-29T13:30:27+00:00"
 }
