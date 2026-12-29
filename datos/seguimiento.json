@@ -2579,6 +2579,114 @@
    "peso": 4,
    "vista": false
   },
+  "587": {
+   "letterboxd": "big-fish",
+   "titulo_letterboxd": "Big Fish",
+   "anio": 2003,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "big-fish"
+   ],
+   "tmdb": 587,
+   "imdb": "tt0319061",
+   "titulo": "Big Fish",
+   "titulo_original": "Big Fish",
+   "anio_tmdb": 2003,
+   "directores": [
+    "Tim Burton"
+   ],
+   "reparto": [
+    "Ewan McGregor",
+    "Albert Finney",
+    "Billy Crudup",
+    "Jessica Lange",
+    "Helena Bonham Carter",
+    "Alison Lohman",
+    "Robert Guillaume",
+    "Marion Cotillard"
+   ],
+   "sinopsis": "\"Big Fish\" cuenta la historia entre un padre moribundo, Edward Bloom (Albert Finney), y su hijo Will (Ewan McGregor), quien trata de aprender más acerca de su progenitor, reuniendo las distintas historias que este le ha contado. Así, Will recrea su vida en una serie de leyendas y mitos inspirados por los pocos hechos que conoce. Pero a partir del deseo de su madre Sandy, por reunir al padre con su hijo, este comienza a comprender la debacle de su padre. En sus relatos hay viajes alrededor del mundo, y delirios que incluyen gigantes, tornados y brujas.",
+   "duracion": 125,
+   "generos": [
+    "Aventura",
+    "Fantasía",
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/m4gYCeV4GfGDw4PpMgU9kFIaNxP.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/bLqUd0tBvKezDr9MEla7k34i3rp.jpg",
+   "nota_tmdb": 7.742,
+   "votos_tmdb": 8148,
+   "estreno_es": {
+    "cines": "2004-03-05"
+   },
+   "digital_mundo": "2004-08-17",
+   "tmdb_leido": "2026-12-29",
+   "justwatch": "tm139658",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/big-fish",
+   "titulo_jw": "Big fish",
+   "anio_jw": 2003,
+   "sinopsis_jw": "\"Big Fish\" cuenta la historia entre un padre moribundo, Edward Bloom (Albert Finney), y su hijo Will (Ewan McGregor), quien trata de aprender más acerca de su progenitor, reuniendo las distintas historias que este le ha contado. Así, Will recrea su vida en una serie de leyendas y mitos inspirados por los pocos hechos que conoce. Pero a partir del deseo de su madre Sandy, por reunir al padre con su hijo, este comienza a comprender la debacle de su padre. En sus relatos hay viajes alrededor del mundo, y delirios que incluyen gigantes, tornados y brujas.",
+   "duracion_jw": 125,
+   "poster_jw": "https://images.justwatch.com/poster/110903560/s592/big-fish.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/197926139/s1440/big-fish.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=417404&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=417404&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.92a9f70c-1c13-55d6-e6c5-dc394e816353"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/big-fish/umc.cmc.7ke8x6knz1tn75k5buqj3mbyx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A531569704"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/big-fish"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0319061",
+   "poster": "https://images.justwatch.com/poster/110903560/s592/big-fish.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/197926139/s1440/big-fish.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1736494": {
    "letterboxd": "life-of-jorge-luis-borges",
    "titulo_letterboxd": "Life of Jorge Luis Borges",
@@ -4051,6 +4159,130 @@
     "digital"
    ],
    "peso": 3,
+   "vista": false
+  },
+  "11216": {
+   "letterboxd": "cinema-paradiso",
+   "titulo_letterboxd": "Cinema Paradiso",
+   "anio": 1988,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "cinema-paradiso"
+   ],
+   "tmdb": 11216,
+   "imdb": "tt0095765",
+   "titulo": "Cinema Paradiso",
+   "titulo_original": "Nuovo Cinema Paradiso",
+   "anio_tmdb": 1988,
+   "directores": [
+    "Giuseppe Tornatore"
+   ],
+   "reparto": [
+    "Philippe Noiret",
+    "Jacques Perrin",
+    "Marco Leonardi",
+    "Salvatore Cascio",
+    "Agnese Nano",
+    "Antonella Attili",
+    "Pupella Maggio",
+    "Brigitte Fossey"
+   ],
+   "sinopsis": "En un pequeño pueblo siciliano durante los años previos a la llegada de la televisión (justo al finalizar la Segunda Guerra Mundial) el joven Toto vivía fascinado por el cine. Toto trata de entablar amistad con Alfredo, el proyeccionista del cine local, una persona muy irritable pero con un gran corazón. Todos estos hechos se presentan en forma de nostálgicos recuerdos de Toto que ha crecido hasta convertirse en un cineasta de éxito, y que revive a su infancia cuando recibe la noticia de que Alfredo ha muerto.",
+   "duracion": 155,
+   "generos": [
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "IT",
+    "FR"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/hHwsr3t5n7VVUbPyU8VZswn0jkL.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
+   "nota_tmdb": 8.429,
+   "votos_tmdb": 5131,
+   "estreno_es": {
+    "cines": "1989-12-15"
+   },
+   "digital_mundo": "1990-10-25",
+   "tmdb_leido": "2026-12-29",
+   "justwatch": "tm39338",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/cinema-paradiso",
+   "titulo_jw": "Nuevo Cinema Paradiso",
+   "anio_jw": 1988,
+   "sinopsis_jw": "En un pequeño pueblo siciliano durante los años previos a la llegada de la televisión (justo al finalizar la Segunda Guerra Mundial) el joven Toto vivía fascinado por el cine. Toto trata de entablar amistad con Alfredo, el proyeccionista del cine local, una persona muy irritable pero con un gran corazón. Todos estos hechos se presentan en forma de nostálgicos recuerdos de Toto que ha crecido hasta convertirse en un cineasta de éxito, y que revive a su infancia cuando recibe la noticia de que Alfredo ha muerto.",
+   "duracion_jw": 174,
+   "poster_jw": "https://images.justwatch.com/poster/15028795/s592/cinema-paradiso.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/239517004/s1440/cinema-paradiso.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fab52893-d7a1-f0ea-5531-13f7cce53221",
+   "otras_plataformas": [
+    {
+     "plataforma": "Acontra Plus",
+     "url": "https://ver.acontraplus.com/content/Drama/cinema-paradiso-el-montaje-del-director"
+    },
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=16094&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=16094&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "rtve",
+     "url": "https://www.rtve.es/play/videos/dias-de-cine-clasico/dias-cine-clasico-cinema-paradiso-presentacion/5619653/"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Acontra Plus",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://ver.acontraplus.com/content/Drama/cinema-paradiso-el-montaje-del-director"
+    },
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.fab52893-d7a1-f0ea-5531-13f7cce53221"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/cinema-paradiso/umc.cmc.hb9z911n4zjfg96n5vp5mokb?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A899694386"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/cinema-paradiso"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0095765",
+   "poster": "https://images.justwatch.com/poster/15028795/s592/cinema-paradiso.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/239517004/s1440/cinema-paradiso.jpg",
+   "donde": [
+    "prime",
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1630464": {
@@ -20314,6 +20546,117 @@
    "vista": false,
    "letterboxd": "paper-tiger-2026"
   },
+  "773": {
+   "letterboxd": "little-miss-sunshine",
+   "titulo_letterboxd": "Little Miss Sunshine",
+   "anio": 2006,
+   "origenes": [
+    {
+     "tipo": "watchlist",
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "little-miss-sunshine"
+   ],
+   "tmdb": 773,
+   "imdb": "tt0449059",
+   "titulo": "Pequeña Miss Sunshine",
+   "titulo_original": "Little Miss Sunshine",
+   "anio_tmdb": 2006,
+   "directores": [
+    "Valerie Faris",
+    "Jonathan Dayton"
+   ],
+   "reparto": [
+    "Greg Kinnear",
+    "Toni Collette",
+    "Steve Carell",
+    "Paul Dano",
+    "Abigail Breslin",
+    "Alan Arkin",
+    "Bryan Cranston",
+    "Beth Grant"
+   ],
+   "sinopsis": "Los Hoover son una familia conflictiva: el abuelo esnifa cocaína y suelta palabrotas, el padre da cursos sobre el éxito con estrepitoso fracaso, la madre no da abasto, el tío se recupera de un suicidio frustrado al ser abandonado por su novio, el hijo adolescente lee a Nietzsche y se niega a hablar, y la hija pequeña, Olive, gafotas y ligeramente gordinflona, quiere ser una belleza. Cuando un golpe de suerte lleva a Olive a ser invitada a participar en el muy competitivo concurso de 'Pequeña Miss Sunshine' en California, toda la familia Hoover se reúne para ir con ella. Se apilan en su oxidada furgoneta Volkswagen y se dirigen hacia el Oeste en un trágicómico periplo de tres días lleno de locas sorpresas que les lleva al gran debut de Olive, el cual cambiará a esta familia de inadaptados de una forma que nunca hubieran imaginado.",
+   "duracion": 101,
+   "generos": [
+    "Comedia",
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/qE2ii6o1ndrhpI5ZYpxStvF5sKN.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/wxY56tl2Rj0GRCQZ9pome0bi7JS.jpg",
+   "nota_tmdb": 7.7,
+   "votos_tmdb": 8346,
+   "estreno_es": {
+    "cines": "2006-10-20"
+   },
+   "digital_mundo": "2006-12-19",
+   "tmdb_leido": "2026-12-29",
+   "justwatch": "tm26292",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/pequena-miss-sunshine",
+   "titulo_jw": "Pequeña Miss Sunshine",
+   "anio_jw": 2006,
+   "sinopsis_jw": "Los Hoover son una familia conflictiva: el abuelo esnifa cocaína y suelta palabrotas, el padre da cursos sobre el éxito con estrepitoso fracaso, la madre no da abasto, el tío se recupera de un suicidio frustrado al ser abandonado por su novio, el hijo adolescente lee a Nietzsche y se niega a hablar, y la hija pequeña, Olive, gafotas y ligeramente gordinflona, quiere ser una belleza. Cuando un golpe de suerte lleva a Olive a ser invitada a participar en el muy competitivo concurso de 'Pequeña Miss Sunshine' en California, toda la familia Hoover se reúne para ir con ella. Se apilan en su oxidada furgoneta Volkswagen y se dirigen hacia el Oeste en un trágicómico periplo de tres días lleno de locas sorpresas que les lleva al gran debut de Olive, el cual cambiará a esta familia de inadaptados de una forma que nunca hubieran imaginado.",
+   "duracion_jw": 103,
+   "poster_jw": "https://images.justwatch.com/poster/267233161/s592/pequena-miss-sunshine.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/323284651/s1440/pequena-miss-sunshine.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Disney Plus",
+     "url": "https://www.disneyplus.com/browse/entity-600d042e-7905-4474-8867-5a9fdce5f90e"
+    },
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=560267&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=560267&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9b5ee14b-a7d6-4075-a88e-8601d04a064a"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler"
+     ],
+     "url": "https://tv.apple.com/es/movie/pequena-miss-sunshine/umc.cmc.39trxqhqfin42c3loja0ka8oh?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A398470161"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/pequena-miss-sunshine"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0449059",
+   "poster": "https://images.justwatch.com/poster/267233161/s592/pequena-miss-sunshine.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/323284651/s1440/pequena-miss-sunshine.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1287141": {
    "letterboxd": "pillion-2025",
    "titulo_letterboxd": "Pillion",
@@ -28976,15 +29319,15 @@
   }
  },
  "resumen": {
-  "seguidas": 323,
+  "seguidas": 326,
   "vistas": 11,
   "en_cines": 42,
-  "en_prime": 27,
-  "copia_digital": 233,
+  "en_prime": 28,
+  "copia_digital": 236,
   "fuera": 0,
-  "sin_plataformas": 1
+  "sin_plataformas": 0
  },
- "actualizado": "2026-12-28T14:52:42+00:00",
+ "actualizado": "2026-12-29T13:59:34+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
