@@ -5915,6 +5915,320 @@
    "fecha": "2026-12-29",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1214931": {
+   "titulo": "Núremberg",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "La pelicula de James Vanderbilt cuenta con una nota de 7,3 sobre 10 basada en 129191 votos en IMDb. El drama historico participo en la seccion oficial del Festival de San Sebastian en 2025. La trama sigue al psiquiatra Douglas Kelley evaluando a los oficiales nazis tras el fin de la Segunda Guerra Mundial.",
+   "encaje": "Te encaja bien por tu interes en el drama historico con peso moral, apoyandose en 4 peliculas, ademas de sumar tus valoraciones positivas en el genero de historia en 2 peliculas y de drama en 10 peliculas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,67 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 129191,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|1|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1392527": {
+   "titulo": "Renoir",
+   "anio": 2025,
+   "estado": "En observación",
+   "resumen": "Esta obra dirigida por Chie Hayakawa obtuvo una calificacion de 6,4 sobre 10 con 1057 votos en IMDb. Su paso por los festivales incluye la competicion oficial en el Festival de Cannes de 2025. La historia se ambienta en Tokio en 1987 y retrata el verano de una niña de once años.",
+   "encaje": "Encaja tibiamente porque aunque te gusta el genero de drama en 10 peliculas, tu experiencia con el pais de Francia en 2 peliculas se queda por debajo de tu media, asi que debes tener cautela.",
+   "encaje_n": 11,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,58 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.4,
+    "votos": 1057,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1182861": {
+   "titulo": "Romería",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Dirigida por Carla Simon, la cinta registra una puntuacion de 6,7 sobre 10 con 3861 votos en IMDb. El filme formo parte de la seleccion oficial en el Festival de Cannes en 2025. La narracion gira en torno a Marina y su viaje a Vigo para reencontrarse con los familiares de su padre fallecido.",
+   "encaje": "Te puede resultar interesante gracias a tu buena acogida del genero de drama en 10 peliculas, aunque tu paso por el pais de Alemania en 2 peliculas no destaca tanto en tus notas.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,33 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 3861,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "891584": {
+   "titulo": "The History of Sound",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "Oliver Hermanus dirige este largometraje que alcanza un 6,9 sobre 10 gracias a 10515 votos en IMDb. La produccion compitio oficialmente en el Festival de Cannes del año 2025. El argumento se situa en 1917 y relata la union de dos estudiantes de musica en Boston.",
+   "encaje": "Te cuadra de forma notable por tu excelente respuesta al genero de drama en 10 peliculas y al pais de Reino Unido en 3 peliculas, aunque incluye elementos de romance.",
+   "encaje_n": 13,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 10515,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|0|1|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "776501": {
+   "titulo": "We're All Going to the World's Fair",
+   "anio": 2022,
+   "estado": "Pasa",
+   "resumen": "La adolescente Casey se sumerge en un juego de rol de terror en línea donde la realidad y la fantasía se desdibujan. IMDb le otorga una valoración de 5,5 sobre 10 con un total de 10009 votos. Esta obra cuenta con la dirección de Jane Schoenbrun.",
+   "encaje": "Aunque el género drama aparca un aprobado en 10 de tus películas, este terror en línea no encaja con tus preferencias habituales.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.5,
+    "votos": 10009,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "284054": {
+   "titulo": "Black Panther",
+   "anio": 2018,
+   "estado": "En observación",
+   "resumen": "T'Challa regresa a la avanzada nación de Wakanda para ser proclamado Rey tras los hechos ocurridos en Capitán América. Ryan Coogler dirige esta producción que obtiene un 7,3 sobre 10 en IMDb gracias a 939839 votos. SensaCine destaca la marcada seña de identidad visual de su director.",
+   "encaje": "La ciencia ficción se desploma a un 2,8 en 5 películas y la aventura apenas alcanza un 2,38 en 4, penalizando su visionado.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 939839,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "335984": {
+   "titulo": "Blade Runner 2049",
+   "anio": 2017,
+   "estado": "Probable",
+   "resumen": "El oficial K descubre un secreto largo tiempo enterrado que podría llevar a la sociedad al caos en Los Ángeles. Esta secuela dirigida por Denis Villeneuve consigue un 8 sobre 10 en IMDb con 784753 votos. SensaCine remarca que el director hereda con absoluto respeto el legado original de ciencia ficción.",
+   "encaje": "Aunque el drama suma notas altas con un 4,2 de media en 10 películas y el Reino Unido promedia un 4,17 en 3, Denis Villeneuve se queda en un 2,25 en 2 y Canadá en un 2,75 en 2.",
+   "encaje_n": 18,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Director Denis Villeneuve: Joan da 2,25 de media en 2 películas (-1,33 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)",
+    "País Canadá: Joan da 2,75 de media en 2 películas (-0,83 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.0,
+    "votos": 784753,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|2|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "270303": {
+   "titulo": "It Follows",
+   "anio": 2015,
+   "estado": "En observación",
+   "resumen": "Esta película de terror cuenta con una nota de 6,8 sobre 10 en IMDb y 309678 votos. SensaCine la calificó como una obra maestra del terror dirigida por David Robert Mitchell. La sinopsis detalla el acoso sobrenatural que sufre una joven tras un encuentro sexual.",
+   "encaje": "Te encaja a medias porque, aunque el terror suele costarle con una media de 2,75 en 2 películas, el misterio claustrofóbico puede atraparte.",
+   "encaje_n": 2,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Patrón «Terror»: Joan da 2,75 de media en 2 películas (Funciona el misterio claustrofóbico; no el susto plano ni la adaptación de videojuego.)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.8,
+    "votos": 309678,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "209274": {
+   "titulo": "Ida",
+   "anio": 2013,
+   "estado": "Probable",
+   "resumen": "El largometraje obtuvo un 7,4 en IMDb con 64142 votos acumulados. Paweł Pawlikowski dirigió esta obra premiada con el Óscar que retrata a una novicia polaca en los años sesenta. La producción cuenta con participación de Reino Unido, Dinamarca y Polonia.",
+   "encaje": "Encaja muy bien con tus gustos gracias al género drama, donde promedias 4,2 en 10 películas, y al peso moral que encuentras en 4 películas con 4,38 de media.",
+   "encaje_n": 13,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)",
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 64142,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "76338": {
+   "titulo": "Thor: el mundo oscuro",
+   "anio": 2013,
+   "estado": "Pasa",
+   "resumen": "Esta entrega de Marvel suma 804132 votos en IMDb con una calificación de 6,7 sobre 10. SensaCine criticó en su opinión que carece de una seña autoral reconocible. La historia muestra al protagonista enfrentándose a la amenaza de una antigua raza liderada por Malekith.",
+   "encaje": "No es para ti debido a tu baja afinidad con el género aventura, donde promedias 2,38 en 4 películas, y a la falta de tensión psicológica que buscas en estos mundos.",
+   "encaje_n": 4,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 804132,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1771": {
+   "titulo": "Capitán América: El primer vengador",
+   "anio": 2011,
+   "estado": "Probable",
+   "resumen": "Esta película de Joe Johnston obtuvo una puntuación de 6,9 sobre 10 con 1003532 votos en IMDb. SensaCine destacó que tuvo propuestas con cierta personalidad y un gran éxito ante el público. La historia sigue a Steve Rogers, un joven enclenque rechazado por el ejército que es elegido para un programa experimental durante la Segunda Guerra Mundial.",
+   "encaje": "Te encaja de forma muy justa ya que, aunque el género ciencia ficción se apoya en 5 películas y la aventura en 4 películas, las notas medias de ambos géneros están por debajo de tu media.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 1003532,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "37799": {
+   "titulo": "La red social",
+   "anio": 2010,
+   "estado": "Imprescindible",
+   "resumen": "Dirigida por David Fincher, la cinta alcanzó un 7,8 sobre 10 con 838387 votos en IMDb. SensaCine la calificó como una obra maestra absoluta con un guion brutal de Aaron Sorkin. El argumento detalla cómo Mark Zuckerberg ideó la famosa red social desde su habitación de Harvard.",
+   "encaje": "Te encaja perfectamente al tratarse de un drama, un género en el que te mueves con comodidad y que se apoya en 10 películas de tu historial.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.8,
+    "votos": 838387,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "8319": {
+   "titulo": "El asesinato de John Lennon",
+   "anio": 2007,
+   "estado": "Pasa",
+   "resumen": "El filme dirigido por Jarrett Schaefer cuenta con un paso por el festival de Cannes y una nota de 5,6 sobre 10 basada en 12177 votos en IMDb. SensaCine afirmó que la cinta no es ni muy conocida ni muy buena sinceramente. La trama recrea los días previos al asesinato de John Lennon a manos de Mark Chapman.",
+   "encaje": "Aunque el crimen y el drama suman en 8 y 10 películas respectivamente con valoraciones positivas, la baja nota de la obra y el antecedente desfavorable de Canadá en 2 películas hacen que no resulte atractiva.",
+   "encaje_n": 16,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,25 de media en 8 películas (+0,67 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Canadá: Joan da 2,75 de media en 2 películas (-0,83 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.6,
+    "votos": 12177,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|1|0|False",
+   "fecha": "2026-12-30",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -5986,6 +6300,48 @@
    "veces": 1,
    "motivo": "el encaje dice 4 películas y sus gustos citados son [2, 9, 11]",
    "fecha": "2026-12-29"
+  },
+  "1581988": {
+   "titulo": "The Stranger",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «Carece de puntuaciones publicas registradas en las principal»",
+   "fecha": "2026-12-30"
+  },
+  "524434": {
+   "titulo": "Eternals",
+   "veces": 1,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-30"
+  },
+  "299534": {
+   "titulo": "Vengadores: Endgame",
+   "veces": 1,
+   "motivo": "el resumen dice «plataforma»",
+   "fecha": "2026-12-30"
+  },
+  "118340": {
+   "titulo": "Guardianes de la galaxia",
+   "veces": 1,
+   "motivo": "el encaje dice 8 películas y sus gustos citados son [4, 5]",
+   "fecha": "2026-12-30"
+  },
+  "146233": {
+   "titulo": "Prisioneros",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La trama sigue la desesperada búsqueda de un padre cuya hija»",
+   "fecha": "2026-12-30"
+  },
+  "13430": {
+   "titulo": "Always: Sunset on Third Street",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «SensaCine la incluyó dentro de la filmografía del cineasta.»",
+   "fecha": "2026-12-30"
+  },
+  "11171": {
+   "titulo": "Mysterious Skin (Oscura inocencia)",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La historia entrelaza las vidas de dos jóvenes marcados por »",
+   "fecha": "2026-12-30"
   }
  },
  "reglas": {
@@ -5995,14 +6351,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 245,
-  "Imprescindible": 22,
-  "Probable": 91,
-  "En observación": 109,
-  "Pasa": 23,
-  "rechazados": 10,
-  "pendientes": 62,
-  "a_revisar": 25
+  "con_veredicto": 258,
+  "Imprescindible": 23,
+  "Probable": 97,
+  "En observación": 112,
+  "Pasa": 26,
+  "rechazados": 17,
+  "pendientes": 51,
+  "a_revisar": 26
  },
- "actualizado": "2026-12-29T15:26:19+00:00"
+ "actualizado": "2026-12-30T14:38:54+00:00"
 }
