@@ -521,14 +521,14 @@
    },
    "digital_mundo": null,
    "tmdb_leido": "2026-12-27",
-   "justwatch": "tm1911563",
-   "justwatch_url": "https://www.justwatch.com/es/pelicula/cinco-minutos-mas",
-   "titulo_jw": "Cinco minutos más",
+   "justwatch": "tm2934680",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/5-minutos-mas",
+   "titulo_jw": "5 minutos más",
    "anio_jw": 2027,
-   "sinopsis_jw": "Un matrimonio en crisis pasa un fin de semana rural en una casa aislada en el campo. Un encargado de la agencia les enseña la casa y les da las llaves. Antes de marcharse, ocurre algo extraordinario: el mundo entra en un bucle temporal.",
+   "sinopsis_jw": "Un matrimonio en crisis decide pasar un fin de semana de turismo rural en una casa aislada en el campo. Allí se reúnen con un encargado de la agencia que les enseña la casa y les entrega las llaves. Pero antes de que les deje solos, sucede una cosa extraordinaria: el mundo entero entra en un bucle temporal. Los últimos cinco minutos se repiten una y otra vez, como si saltara la aguja de un tocadiscos.",
    "duracion_jw": 93,
-   "poster_jw": "https://images.justwatch.com/poster/358340307/s592/cinco-minutos-mas.jpg",
-   "fondo_jw": null,
+   "poster_jw": "https://images.justwatch.com/poster/358373601/s592/5-minutos-mas.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/357620597/s1440/5-minutos-mas.jpg",
    "prime": null,
    "otras_plataformas": [],
    "alquiler_compra": [],
@@ -537,8 +537,8 @@
    "proximamente_cines": "2027-01-22",
    "copia_digital": false,
    "stremio": null,
-   "poster": "https://images.justwatch.com/poster/358340307/s592/cinco-minutos-mas.jpg",
-   "fondo": "https://image.tmdb.org/t/p/w1280/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg",
+   "poster": "https://images.justwatch.com/poster/358373601/s592/5-minutos-mas.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/357620597/s1440/5-minutos-mas.jpg",
    "donde": [],
    "peso": 4,
    "vista": false
@@ -873,14 +873,14 @@
     "US"
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/8UTCpwvHxWPllCJ7YnaCbffmYyD.jpg",
-   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-   "nota_tmdb": 6.18,
-   "votos_tmdb": 477,
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
+   "nota_tmdb": 6.207,
+   "votos_tmdb": 489,
    "estreno_es": {
     "cines": "2026-11-20"
    },
    "digital_mundo": "2026-09-18",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1961056",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/adolescencia-sexo-y-muerte-en-camp-miasma",
    "titulo_jw": "Adolescencia, sexo y muerte en campamento Miasma",
@@ -1333,14 +1333,14 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/vkaujALtN1SZGr4M54selGTImVY.jpg",
-   "nota_tmdb": 6.125,
-   "votos_tmdb": 188,
+   "nota_tmdb": 6.132,
+   "votos_tmdb": 193,
    "estreno_es": {
     "cines": "2026-03-20",
     "digital": "2026-07-10"
    },
    "digital_mundo": "2026-07-10",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1897724",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/amarga-navidad-2026",
    "titulo_jw": "Amarga Navidad",
@@ -1379,12 +1379,7 @@
    "letterboxd": "american-psycho",
    "titulo_letterboxd": "American Psycho",
    "anio": 2000,
-   "origenes": [
-    {
-     "tipo": "watchlist",
-     "peso": 1
-    }
-   ],
+   "origenes": [],
    "tmdb": 1359,
    "imdb": "tt0144084",
    "directores": [
@@ -1484,6 +1479,118 @@
    "tmdb_leido": "2026-12-27",
    "claves": [
     "american-psycho"
+   ],
+   "peso": 0,
+   "vista": true
+  },
+  "703": {
+   "titulo_letterboxd": "Annie Hall",
+   "anio": 1977,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "annie-hall-1977"
+   ],
+   "tmdb": 703,
+   "imdb": "tt0075686",
+   "titulo": "Annie Hall",
+   "titulo_original": "Annie Hall",
+   "anio_tmdb": 1977,
+   "directores": [
+    "Woody Allen"
+   ],
+   "reparto": [
+    "Diane Keaton",
+    "Woody Allen",
+    "Tony Roberts",
+    "Carol Kane",
+    "Paul Simon",
+    "Shelley Duvall",
+    "Janet Margolin",
+    "Colleen Dewhurst"
+   ],
+   "sinopsis": "Alvy Singer, un tipo algo neurótico, trabaja como humorista en clubs nocturnos. A sus 40 años, tras romper con Annie, su última novia, reflexiona sobre su vida, rememorando sus amores, sus matrimonios, pero muy en especial su relación con Annie, a la que conoció en una cancha de tenis. Al final, llega a la conclusión de que son sus manías y obsesiones las que siempre acaban arruinando su relación con las mujeres.",
+   "duracion": 94,
+   "generos": [
+    "Comedia",
+    "Drama",
+    "Romance"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/8zsJ5bgIjOBc9YGFE7jVffDom0Z.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/8n9dYsTbXTykzm2Nuy7R2ftapXQ.jpg",
+   "nota_tmdb": 7.7,
+   "votos_tmdb": 4460,
+   "estreno_es": {
+    "cines": "1978-02-22"
+   },
+   "digital_mundo": "2000-05-30",
+   "tmdb_leido": "2026-12-30",
+   "justwatch": "tm92591",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/annie-hall",
+   "titulo_jw": "Annie Hall",
+   "anio_jw": 1977,
+   "sinopsis_jw": "Alvy Singer, un tipo algo neurótico, trabaja como humorista en clubs nocturnos. A sus 40 años, tras romper con Annie, su última novia, reflexiona sobre su vida, rememorando sus amores, sus matrimonios, pero muy en especial su relación con Annie, a la que conoció en una cancha de tenis. Al final, llega a la conclusión de que son sus manías y obsesiones las que siempre acaban arruinando su relación con las mujeres.",
+   "duracion_jw": 93,
+   "poster_jw": "https://images.justwatch.com/poster/199724733/s592/annie-hall.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/219754998/s1440/annie-hall.jpg",
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa",
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/annie-hall"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000147810000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/annie-hall/umc.cmc.4dvvln3yxyv2fpm62ostt0u5h?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A303821906"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/annie-hall"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0075686",
+   "poster": "https://images.justwatch.com/poster/199724733/s592/annie-hall.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/219754998/s1440/annie-hall.jpg",
+   "donde": [
+    "prime",
+    "digital"
    ],
    "peso": 1,
    "vista": false
@@ -2087,7 +2194,12 @@
    "poster_jw": "https://images.justwatch.com/poster/101452628/s592/babe-pig-in-the-city.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/336269200/s1440/babe-pig-in-the-city.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000653850000?irmp=1206980&irad=599309"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -2282,12 +2394,12 @@
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/NYzUSchNAs0Q3K2ebPRvkPrlrs.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ywWva4trKw7f3wtbz81Fe3FnrtC.jpg",
    "nota_tmdb": 7.84,
-   "votos_tmdb": 4978,
+   "votos_tmdb": 4991,
    "estreno_es": {
     "cines": "1991-03-08"
    },
    "digital_mundo": "1991-02-08",
-   "tmdb_leido": "2026-12-24",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm155112",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/bailando-con-lobos",
    "titulo_jw": "Bailando con Lobos",
@@ -2456,12 +2568,8 @@
      "url": "https://wl.movistarplus.es/ficha/?id=3082419&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     },
     {
-     "plataforma": "Netflix",
-     "url": "https://www.netflix.com/title/80157969"
-    },
-    {
-     "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/80157969"
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV020684020000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -3136,13 +3244,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/8qy2dbkyeLj0Jh2lUPLCNTHMmxy.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/tHsys2z7hn1UexGwEiQ3UbF3y4n.jpg",
-   "nota_tmdb": 6.75,
-   "votos_tmdb": 68,
+   "nota_tmdb": 6.8,
+   "votos_tmdb": 69,
    "estreno_es": {
     "cines": "2026-10-23"
    },
    "digital_mundo": "2026-07-21",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1658380",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/blue-heron",
    "titulo_jw": "Blue Heron",
@@ -3403,13 +3511,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/vzJkrTx01ol7FTIhzS50pms5xEG.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
-   "nota_tmdb": 7.071,
-   "votos_tmdb": 1330,
+   "nota_tmdb": 7.061,
+   "votos_tmdb": 1349,
    "estreno_es": {
     "cines": "2026-04-09"
    },
    "digital_mundo": "2026-03-10",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1602729",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/buena-suerte-diviertete-no-mueras",
    "titulo_jw": "Buena suerte, pásalo bien, no mueras",
@@ -3914,8 +4022,8 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "compra",
-      "alquiler"
+      "alquiler",
+      "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.d6e46deb-31db-496e-ad4b-36c3279188cd"
     },
@@ -4076,7 +4184,7 @@
    "votos_tmdb": 1,
    "estreno_es": {},
    "digital_mundo": "2026-10-23",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "sin_justwatch": "JustWatch no la encuentra",
    "prime": null,
    "cines_jw": false,
@@ -4609,7 +4717,7 @@
    "prime": null,
    "otras_plataformas": [],
    "alquiler_compra": [],
-   "cines_jw": false,
+   "cines_jw": true,
    "en_cines": false,
    "proximamente_cines": "2027-01-01",
    "copia_digital": false,
@@ -6031,16 +6139,25 @@
    "fondo_jw": "https://images.justwatch.com/backdrop/350387153/s1440/digger-2026.jpg",
    "prime": null,
    "otras_plataformas": [],
-   "alquiler_compra": [],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.adcf011f-ff5e-4192-bdb2-2385f40136dc"
+    }
+   ],
    "cines_jw": false,
    "en_cines": true,
    "proximamente_cines": null,
-   "copia_digital": false,
-   "stremio": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt31450459",
    "poster": "https://images.justwatch.com/poster/347336632/s592/digger-2026.jpg",
    "fondo": "https://images.justwatch.com/backdrop/350387153/s1440/digger-2026.jpg",
    "donde": [
-    "cines"
+    "cines",
+    "digital"
    ],
    "peso": 3,
    "vista": false
@@ -6288,13 +6405,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/nS4eutSuSidh8RKaorGfuBsSnZM.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/2WRe1y5S1jGWTKUcSPPmD1Ixq56.jpg",
-   "nota_tmdb": 6.645,
-   "votos_tmdb": 1568,
+   "nota_tmdb": 6.642,
+   "votos_tmdb": 1579,
    "estreno_es": {
     "cines": "2024-03-01"
    },
    "digital_mundo": "2023-12-22",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1293137",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/dream-scenario",
    "titulo_jw": "El hombre de los sueños",
@@ -6411,7 +6528,7 @@
    "otras_plataformas": [
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV027454660000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV026934960000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [],
@@ -6510,10 +6627,6 @@
     {
      "plataforma": "Netflix Standard with Ads",
      "url": "https://www.netflix.com/title/81199139"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV017125420000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -6647,18 +6760,14 @@
     {
      "plataforma": "HBO Max Amazon Channel",
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9392c069-96f9-421b-ac7a-275308e1327a"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV021664280000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "compra",
-      "alquiler"
+      "alquiler",
+      "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9392c069-96f9-421b-ac7a-275308e1327a"
     },
@@ -6913,7 +7022,7 @@
     "cines": "2026-02-27"
    },
    "digital_mundo": "2026-04-06",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1663302",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/epic-elvis-presley-in-concert",
    "titulo_jw": "EPiC: Elvis Presley in Concert",
@@ -7320,14 +7429,15 @@
      "url": "https://www.rakuten.tv/es/movies/el-sendero-azul"
     }
    ],
-   "cines_jw": false,
-   "en_cines": false,
+   "cines_jw": true,
+   "en_cines": true,
    "proximamente_cines": null,
    "copia_digital": true,
    "stremio": "https://web.stremio.com/#/detail/movie/tt35340614",
    "poster": "https://images.justwatch.com/poster/344482738/s592/o-ultimo-azul.jpg",
    "fondo": "https://images.justwatch.com/backdrop/348782584/s1440/o-ultimo-azul.jpg",
    "donde": [
+    "cines",
     "digital"
    ],
    "peso": 4,
@@ -7414,14 +7524,14 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/fB0uqqzq6mSuAZQBvDDpx9JfA6v.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/eeGRpU64sIrRApjWXvTpK5Lep2K.jpg",
-   "nota_tmdb": 7.121,
-   "votos_tmdb": 1014,
+   "nota_tmdb": 7.127,
+   "votos_tmdb": 1024,
    "estreno_es": {
     "cines": "2026-01-30",
     "digital": "2025-11-12"
    },
    "digital_mundo": "2025-11-12",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1492505",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/agente-secreto",
    "titulo_jw": "El Agente Secreto",
@@ -7778,14 +7888,14 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/l7em0F7aK6dYPfBMP4zR0POAADA.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/jKulL2hdp5S7dVbpoItAtdCyzXI.jpg",
-   "nota_tmdb": 6.2,
-   "votos_tmdb": 906,
+   "nota_tmdb": 6.186,
+   "votos_tmdb": 914,
    "estreno_es": {
     "cines": "2024-08-09",
     "digital": "2024-09-30"
    },
    "digital_mundo": "2024-06-14",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1419476",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/i-saw-the-tv-glow",
    "titulo_jw": "El brillo de la televisión",
@@ -8185,13 +8295,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/dPTa7jSIeaDhie2d9JSZr7qI0Tf.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
-   "nota_tmdb": 7.367,
-   "votos_tmdb": 4272,
+   "nota_tmdb": 7.351,
+   "votos_tmdb": 4327,
    "estreno_es": {
     "cines": "2026-06-12"
    },
    "digital_mundo": "2026-07-21",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1526979",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/el-dia-de-la-revelacion",
    "titulo_jw": "El día de la revelación",
@@ -8301,13 +8411,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/g9DUGw8ufetrwhCIrwq3h1NlpWO.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-   "nota_tmdb": 6.917,
-   "votos_tmdb": 2853,
+   "nota_tmdb": 6.897,
+   "votos_tmdb": 2899,
    "estreno_es": {
     "cines": "2026-08-14"
    },
    "digital_mundo": "2026-09-15",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1465819",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/flowervale-street",
    "titulo_jw": "El final de Oak Street",
@@ -9023,14 +9133,14 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
-   "nota_tmdb": 7.1,
-   "votos_tmdb": 156,
+   "nota_tmdb": 7.109,
+   "votos_tmdb": 161,
    "estreno_es": {
     "cines": "2026-08-28",
     "digital": "2026-12-04"
    },
    "digital_mundo": "2026-10-20",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1536120",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/el-ser-querido",
    "titulo_jw": "El ser querido",
@@ -9065,6 +9175,121 @@
    "letterboxd": "the-beloved-2026",
    "peso": 3,
    "vista": false
+  },
+  "274": {
+   "titulo_letterboxd": "The Silence of the Lambs",
+   "anio": 1991,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "the-silence-of-the-lambs-1991"
+   ],
+   "tmdb": 274,
+   "imdb": "tt0102926",
+   "titulo": "El silencio de los corderos",
+   "titulo_original": "The Silence of the Lambs",
+   "anio_tmdb": 1991,
+   "directores": [
+    "Jonathan Demme"
+   ],
+   "reparto": [
+    "Jodie Foster",
+    "Anthony Hopkins",
+    "Scott Glenn",
+    "Ted Levine",
+    "Anthony Heald",
+    "Brooke Smith",
+    "Diane Baker",
+    "Kasi Lemmons"
+   ],
+   "sinopsis": "Clarice Starling, del FBI, se aventura a una prisión de máxima seguridad para analizar el cerebro enfermo de Hannibal Lecter, un psiquiatra convertido en caníbal.",
+   "duracion": 119,
+   "generos": [
+    "Crimen",
+    "Suspense",
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/8FdQQ3cUCs9goEOr1qUFaHackoJ.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/mbOx1wxMLikzwWUO9TKAcFIy6op.jpg",
+   "nota_tmdb": 8.346,
+   "votos_tmdb": 19132,
+   "estreno_es": {
+    "cines": "1991-09-04"
+   },
+   "digital_mundo": "1992-01-23",
+   "tmdb_leido": "2026-12-30",
+   "justwatch": "tm8843",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/el-silencio-de-los-corderos",
+   "titulo_jw": "El silencio de los corderos",
+   "anio_jw": 1991,
+   "sinopsis_jw": "Clarice Starling, del FBI, se aventura a una prisión de máxima seguridad para analizar el cerebro enfermo de Hannibal Lecter, un psiquiatra convertido en caníbal.",
+   "duracion_jw": 119,
+   "poster_jw": "https://images.justwatch.com/poster/65513666/s592/el-silencio-de-los-corderos.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/300719402/s1440/el-silencio-de-los-corderos.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/el-silencio-de-los-corderos"
+    },
+    {
+     "plataforma": "MGM Plus Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.980c9d35-6004-49ea-a47a-819fe3a9a1b4"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000328370000?irmp=1206980&irad=599309"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.980c9d35-6004-49ea-a47a-819fe3a9a1b4"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/el-silencio-de-los-corderos/umc.cmc.vo1hrvp25kr64fq8irp5jx75?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A300887252"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/el-silencio-de-los-corderos-90f46a75-dcf9-4754-8f3e-3c60f16df3bb"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0102926",
+   "poster": "https://images.justwatch.com/poster/65513666/s592/el-silencio-de-los-corderos.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/300719402/s1440/el-silencio-de-los-corderos.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": true
   },
   "1329673": {
    "titulo_letterboxd": "The Sun Rises on Us All",
@@ -9189,13 +9414,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/2Wlv1uIx9nIT2VfAFbtxktbvLfE.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/cXr5YOMJKZBkokgNogHjEyFZLc6.jpg",
-   "nota_tmdb": 7.024,
-   "votos_tmdb": 147,
+   "nota_tmdb": 7.036,
+   "votos_tmdb": 151,
    "estreno_es": {
     "cines": "2026-04-24"
    },
    "digital_mundo": "2026-01-15",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1613945",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/sound-of-falling",
    "titulo_jw": "El sonido de la caída",
@@ -9655,13 +9880,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/7dkh168bJBPAl3tjcnhDHXowyWt.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/9cd1zsxcOAcBW01WDOWz8EODTS0.jpg",
-   "nota_tmdb": 5.484,
-   "votos_tmdb": 160,
+   "nota_tmdb": 5.454,
+   "votos_tmdb": 162,
    "estreno_es": {
     "cines": "2026-02-27"
    },
    "digital_mundo": "2026-01-27",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1528626",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/ella-mccay",
    "titulo_jw": "Ella McCay: Imperfectamente perfecta",
@@ -9830,14 +10055,14 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/z4miRBGEqhkIkUr0ausHLfUytgq.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/rLo9T9jEg67UZPq3midjLnTUYYi.jpg",
-   "nota_tmdb": 7.428,
-   "votos_tmdb": 4163,
+   "nota_tmdb": 7.424,
+   "votos_tmdb": 4170,
    "estreno_es": {
     "cines": "2022-06-24",
     "fisico": "2022-09-22"
    },
    "digital_mundo": "2022-08-08",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm823717",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/elvis",
    "titulo_jw": "Elvis",
@@ -9847,16 +10072,7 @@
    "poster_jw": "https://images.justwatch.com/poster/313983367/s592/elvis.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/288613867/s1440/elvis.jpg",
    "prime": null,
-   "otras_plataformas": [
-    {
-     "plataforma": "Netflix",
-     "url": "https://www.netflix.com/title/81591116"
-    },
-    {
-     "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81591116"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -10408,7 +10624,7 @@
     "cines": "2026-10-30"
    },
    "digital_mundo": null,
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm2871722",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/esta-soledad-2026",
    "titulo_jw": "Esta soledad",
@@ -11428,12 +11644,12 @@
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/gwli1EMll3AJfL5waL9SWEtg3ZI.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/6nLdSON3ErniBZTXWG7WRqs5jGz.jpg",
    "nota_tmdb": 7.247,
-   "votos_tmdb": 6382,
+   "votos_tmdb": 6392,
    "estreno_es": {
     "cines": "1990-12-14"
    },
    "digital_mundo": "1991-03-21",
-   "tmdb_leido": "2026-12-24",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm148145",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/ghost-mas-alla-del-amor",
    "titulo_jw": "Ghost (Más allá del amor)",
@@ -11447,14 +11663,6 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=4012589&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-    },
-    {
-     "plataforma": "Netflix",
-     "url": "https://www.netflix.com/title/60010395"
-    },
-    {
-     "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/60010395"
     },
     {
      "plataforma": "Sky Showtime Amazon Channel",
@@ -11717,7 +11925,7 @@
     },
     {
      "plataforma": "Netflix Standard with Ads",
-     "url": "https://www.netflix.com/title/81767635"
+     "url": "https://www.netflix.com/title/81767637"
     }
    ],
    "alquiler_compra": [
@@ -12437,7 +12645,7 @@
     "cines": "2026-02-20"
    },
    "digital_mundo": null,
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1665435",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/historias-del-buen-valle",
    "titulo_jw": "Historias del buen valle",
@@ -12991,13 +13199,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/rxDuVSUyu8EbX95T87mUqq9nExg.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/c9SvfYLJyai34bafR1AvqD9vAJi.jpg",
-   "nota_tmdb": 7.2,
-   "votos_tmdb": 1130,
+   "nota_tmdb": 7.214,
+   "votos_tmdb": 1133,
    "estreno_es": {
     "cines": "2014-03-28"
    },
    "digital_mundo": "2014-08-19",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm140856",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/ida",
    "titulo_jw": "Ida",
@@ -13219,14 +13427,14 @@
     "US"
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/r0G73SD2Ij0BQGgKqkjjO6Mx4wn.jpg",
-   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ikaRI4yMxKOje5SmOlAhOBUnicL.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/xOkFrVBjpVk9aKksEt4WFV01JTs.jpg",
    "nota_tmdb": 6.58,
-   "votos_tmdb": 7359,
+   "votos_tmdb": 7373,
    "estreno_es": {
     "cines": "2015-05-29"
    },
    "digital_mundo": "2014-07-05",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm150928",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/it-follows",
    "titulo_jw": "Te sigue",
@@ -13317,7 +13525,7 @@
    "votos_tmdb": 0,
    "estreno_es": {},
    "digital_mundo": null,
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm2937276",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/jaleos",
    "titulo_jw": "Jaleos",
@@ -13443,7 +13651,9 @@
    "titulo": "Jianyu Laide Mama",
    "titulo_original": "重复待使用",
    "anio_tmdb": null,
-   "directores": [],
+   "directores": [
+    "Xiaoyu Qin"
+   ],
    "reparto": [],
    "sinopsis": "Hong pasó diez años en prisión por matar a su esposo. Gracias a su contribución al taller de arte de la prisión, recibe una oportunidad inesperada de reducir su sentencia. Su hijo, Lele, fue criado por su abuela y nunca estuvo preparado para vivir con su madre. Después de su reunión, Lele siempre la trata con frialdad. Frente a una abuela solitaria que anhela que Lele regrese con ella y una sociedad que trata mal a los ex convictos, ¿podrá Hong escapar de su prisión invisible y recuperar la felicidad?",
    "duracion": 86,
@@ -15116,13 +15326,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/kLJI574pFqKRWKhuO6SUxO7jsk9.jpg",
-   "nota_tmdb": 6.893,
-   "votos_tmdb": 14,
+   "nota_tmdb": 6.833,
+   "votos_tmdb": 15,
    "estreno_es": {
     "cines": "2026-06-05"
    },
    "digital_mundo": null,
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1665325",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/la-luz-2026",
    "titulo_jw": "La Luz",
@@ -15202,13 +15412,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/btXGqRlctQdbML6ifPmacZuykcC.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/wr8k3DsJvqlFeR3xE1xfIsasNUb.jpg",
-   "nota_tmdb": 7.76,
-   "votos_tmdb": 2945,
+   "nota_tmdb": 7.746,
+   "votos_tmdb": 2966,
    "estreno_es": {
     "cines": "2026-04-17"
    },
    "digital_mundo": "2026-05-19",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1510509",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/la-posesion-de-la-momia",
    "titulo_jw": "La Posesión de la Momia",
@@ -15447,7 +15657,7 @@
     "cines": "2026-04-24"
    },
    "digital_mundo": null,
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1627847",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/o-riso-e-a-faca",
    "titulo_jw": "La risa y la navaja",
@@ -16402,6 +16612,109 @@
    "peso": 3,
    "vista": false
   },
+  "947": {
+   "titulo_letterboxd": "Lawrence of Arabia",
+   "anio": 1962,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "lawrence-of-arabia-1962"
+   ],
+   "tmdb": 947,
+   "imdb": "tt0056172",
+   "titulo": "Lawrence de Arabia",
+   "titulo_original": "Lawrence of Arabia",
+   "anio_tmdb": 1962,
+   "directores": [
+    "David Lean"
+   ],
+   "reparto": [
+    "Peter O'Toole",
+    "Alec Guinness",
+    "Anthony Quinn",
+    "Jack Hawkins",
+    "Omar Sharif",
+    "José Ferrer",
+    "Anthony Quayle",
+    "Claude Rains"
+   ],
+   "sinopsis": "Biografía de T.E. Lawrence. El Cairo, 1917. Un conflictivo y enigmático oficial británico es enviado al desierto árabe durante la Gran Guerra en la campaña de ayuda a Arabia contra Turquía. En el desierto, se hace amigo de Sherif Ali Ben El Kharish y pone todo su empeño en la ayuda a los árabes. Éstos creen que Lawrence es otro amante del desierto que ayuda porque cree que Arabia es débil, mientras que sus superiores británicos creen que se ha vuelto loco. Cuando los planes de Lawrence consiguen llevarse a cabo con éxito, comienza a ganarse enemigos.",
+   "duracion": 228,
+   "generos": [
+    "Aventura",
+    "Historia",
+    "Bélica"
+   ],
+   "paises": [
+    "GB"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/UmgjvObk7ugIDLLcwJsqNF1TIC.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/eULrEMwgXnWmzdowUfegaw2YYgD.jpg",
+   "nota_tmdb": 8.001,
+   "votos_tmdb": 3754,
+   "estreno_es": {
+    "cines": "1963-10-01"
+   },
+   "digital_mundo": "1993-06-01",
+   "tmdb_leido": "2026-12-30",
+   "justwatch": "tm10529",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/lawrence-de-arabia",
+   "titulo_jw": "Lawrence de Arabia",
+   "anio_jw": 1962,
+   "sinopsis_jw": "Biografía de T.E. Lawrence. El Cairo, 1917. Un conflictivo y enigmático oficial británico es enviado al desierto árabe durante la Gran Guerra en la campaña de ayuda a Arabia contra Turquía. En el desierto, se hace amigo de Sherif Ali Ben El Kharish y pone todo su empeño en la ayuda a los árabes. Éstos creen que Lawrence es otro amante del desierto que ayuda porque cree que Arabia es débil, mientras que sus superiores británicos creen que se ha vuelto loco. Cuando los planes de Lawrence consiguen llevarse a cabo con éxito, comienza a ganarse enemigos.",
+   "duracion_jw": 228,
+   "poster_jw": "https://images.justwatch.com/poster/136422664/s592/lawrence-de-arabia.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/331532139/s1440/lawrence-de-arabia.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=26349&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=26349&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12a9f772-4ec7-72eb-1d60-fad9a35f8e5f"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/lawrence-de-arabia/umc.cmc.2s4go74gbzljtyng2w5isg0ny?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A565687298"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0056172",
+   "poster": "https://images.justwatch.com/poster/136422664/s592/lawrence-de-arabia.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/331532139/s1440/lawrence-de-arabia.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
+   "vista": false
+  },
   "1254800": {
    "titulo_letterboxd": "The Fence",
    "anio": 2025,
@@ -16578,12 +16891,12 @@
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/q4C2Kbc1eGOTCUdMetsjvhxUhMV.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
    "nota_tmdb": 6.8,
-   "votos_tmdb": 704,
+   "votos_tmdb": 712,
    "estreno_es": {
     "cines": "2026-10-30"
    },
    "digital_mundo": "2026-07-28",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1931894",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/leviticus-ritual-de-sangre",
    "titulo_jw": "Leviticus",
@@ -16662,13 +16975,15 @@
    "cines_jw": false,
    "otras_plataformas": [],
    "alquiler_compra": [],
-   "en_cines": false,
-   "proximamente_cines": "2026-12-29",
+   "en_cines": true,
+   "proximamente_cines": null,
    "copia_digital": false,
    "stremio": null,
    "poster": "https://images.justwatch.com/poster/346243449/s592/look-back-2026.jpg",
    "fondo": "https://images.justwatch.com/backdrop/357568995/s1440/look-back-2026.jpg",
-   "donde": [],
+   "donde": [
+    "cines"
+   ],
    "peso": 2,
    "vista": false,
    "justwatch": "tm2892142",
@@ -17378,7 +17693,7 @@
    "votos_tmdb": 21,
    "estreno_es": {},
    "digital_mundo": null,
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1867297",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/luger",
    "titulo_jw": "Luger",
@@ -18007,7 +18322,7 @@
    "duracion_jw": 136,
    "poster_jw": "https://images.justwatch.com/poster/306311161/s592/matrix.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/8668185/s1440/matrix.jpg",
-   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0",
+   "prime": null,
    "otras_plataformas": [
     {
      "plataforma": "Movistar Plus+",
@@ -18052,7 +18367,6 @@
    "poster": "https://images.justwatch.com/poster/306311161/s592/matrix.jpg",
    "fondo": "https://images.justwatch.com/backdrop/8668185/s1440/matrix.jpg",
    "donde": [
-    "prime",
     "digital"
    ],
    "peso": 1,
@@ -18253,12 +18567,7 @@
    "poster_jw": "https://images.justwatch.com/poster/332198646/s592/hard-truths.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/326249485/s1440/hard-truths.jpg",
    "prime": null,
-   "otras_plataformas": [
-    {
-     "plataforma": "rtve",
-     "url": "https://www.rtve.es/play/videos/somos-cine/unica-familia-hard-truths/17351624/"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": false,
    "en_cines": false,
@@ -18573,13 +18882,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/hs9huYKLyKdcI8LJw9DZ8eiW850.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
-   "nota_tmdb": 7.6,
-   "votos_tmdb": 32,
+   "nota_tmdb": 7.662,
+   "votos_tmdb": 34,
    "estreno_es": {
     "cines": "2026-12-11"
    },
    "digital_mundo": null,
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1955880",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/moscas",
    "titulo_jw": "Moscas",
@@ -19260,7 +19569,16 @@
    "poster_jw": "https://images.justwatch.com/poster/345639370/s592/nirvanna-the-band-the-show-the-movie.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/342292504/s1440/nirvanna-the-band-the-show-the-movie.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=4206639&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=4206639&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -19877,12 +20195,12 @@
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/ohi9xvbBUymM4SuIOSlt1xbLRQQ.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
    "nota_tmdb": 8.1,
-   "votos_tmdb": 7119,
+   "votos_tmdb": 7193,
    "estreno_es": {
     "cines": "2026-06-26"
    },
    "digital_mundo": "2026-06-30",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1674759",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/obsession-2026",
    "titulo_jw": "Obsession",
@@ -21083,13 +21401,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/iKaKr8aUqOy1aojENu5XuwBI8Uj.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/sGEqHTylawwS6hwKultk1mKUjdB.jpg",
-   "nota_tmdb": 7.433,
-   "votos_tmdb": 9408,
+   "nota_tmdb": 7.432,
+   "votos_tmdb": 9422,
    "estreno_es": {
     "cines": "1990-10-09"
    },
    "digital_mundo": "1999-02-01",
-   "tmdb_leido": "2026-12-24",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm153016",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/pretty-woman",
    "titulo_jw": "Pretty Woman",
@@ -21202,7 +21520,7 @@
    "estreno_es": {},
    "digital_mundo": "2026-11-03",
    "tmdb_leido": "2026-12-27",
-   "prime": null,
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ebd5b822-c742-451f-90a2-cb371e705e0d",
    "cines_jw": false,
    "otras_plataformas": [],
    "alquiler_compra": [],
@@ -21213,6 +21531,7 @@
    "poster": "https://images.justwatch.com/poster/345847301/s592/primetime.jpg",
    "fondo": "https://images.justwatch.com/backdrop/353478436/s1440/primetime.jpg",
    "donde": [
+    "prime",
     "digital"
    ],
    "peso": 3,
@@ -21385,14 +21704,14 @@
     "US"
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg",
-   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg",
    "nota_tmdb": 8.6,
-   "votos_tmdb": 9433,
+   "votos_tmdb": 9531,
    "estreno_es": {
     "cines": "2026-03-27"
    },
    "digital_mundo": "2026-05-12",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1486587",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/proyecto-salvacion",
    "titulo_jw": "Proyecto Salvación",
@@ -21451,6 +21770,113 @@
    ],
    "letterboxd": "project-hail-mary",
    "peso": 3,
+   "vista": false
+  },
+  "539": {
+   "titulo_letterboxd": "Psycho",
+   "anio": 1960,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "psycho-1960"
+   ],
+   "tmdb": 539,
+   "imdb": "tt0054215",
+   "titulo": "Psicosis",
+   "titulo_original": "Psycho",
+   "anio_tmdb": 1960,
+   "directores": [
+    "Alfred Hitchcock"
+   ],
+   "reparto": [
+    "Anthony Perkins",
+    "Janet Leigh",
+    "Vera Miles",
+    "John Gavin",
+    "Martin Balsam",
+    "John McIntire",
+    "Simon Oakland",
+    "Frank Albertson"
+   ],
+   "sinopsis": "Una joven secretaria, tras cometer un robo, se marcha de la ciudad y conduce durante horas, parando para descansar en un pequeño motel de carretera regentado por un joven llamado Norman. Todo parece normal y tranquilo en el apartado motel y en la casa de al lado en la que viven Norman y su madre pero, mientras está en la ducha, la joven es asesinada salvajemente a cuchilladas.",
+   "duracion": 109,
+   "generos": [
+    "Terror",
+    "Suspense",
+    "Misterio"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/xFbnc2QPG5H5gYWsGbZT4q8Akya.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/mufF1aYvwdpKerhq5R1YrVcbJLY.jpg",
+   "nota_tmdb": 8.401,
+   "votos_tmdb": 11603,
+   "estreno_es": {
+    "cines": "1961-02-21"
+   },
+   "digital_mundo": "1984-02-01",
+   "tmdb_leido": "2026-12-30",
+   "justwatch": "tm47802",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/psicosis",
+   "titulo_jw": "Psicosis",
+   "anio_jw": 1960,
+   "sinopsis_jw": "Una joven secretaria, tras cometer un robo, se marcha de la ciudad y conduce durante horas, parando para descansar en un pequeño motel de carretera regentado por un joven llamado Norman. Todo parece normal y tranquilo en el apartado motel y en la casa de al lado en la que viven Norman y su madre pero, mientras está en la ducha, la joven es asesinada salvajemente a cuchilladas.",
+   "duracion_jw": 109,
+   "poster_jw": "https://images.justwatch.com/poster/313454717/s592/psicosis.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/315430040/s1440/psicosis.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/psicosis"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.76a9f7b3-cdc0-bdd0-6a22-e27e4197ddfd"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/psicosis/umc.cmc.4v3c9578iqv2wvizz23izdkx3?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A524091626"
+    },
+    {
+     "plataforma": "Rakuten TV",
+     "tipos": [
+      "alquiler",
+      "compra"
+     ],
+     "url": "https://www.rakuten.tv/es/movies/psicosis-1960"
+    }
+   ],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0054215",
+   "poster": "https://images.justwatch.com/poster/313454717/s592/psicosis.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/315430040/s1440/psicosis.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1765072": {
@@ -21704,11 +22130,11 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/x21g1lm4w7mBRqBEfO1brphECsU.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/AePlQ3osZShJmbNj8tzQ3NoMTQF.jpg",
-   "nota_tmdb": 6.1,
-   "votos_tmdb": 102,
+   "nota_tmdb": 6.078,
+   "votos_tmdb": 103,
    "estreno_es": {},
    "digital_mundo": "2026-01-29",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1587742",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/reflection-in-a-dead-diamond",
    "titulo_jw": "Reflejo en un diamante muerto",
@@ -22248,7 +22674,12 @@
    "poster_jw": "https://images.justwatch.com/poster/357729685/s592/rocky.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/315728701/s1440/rocky.jpg",
    "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000481050000?irmp=1206980&irad=599309"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -22472,7 +22903,7 @@
    "prime": null,
    "otras_plataformas": [],
    "alquiler_compra": [],
-   "cines_jw": true,
+   "cines_jw": false,
    "en_cines": true,
    "proximamente_cines": null,
    "copia_digital": false,
@@ -22946,6 +23377,92 @@
    "fondo": null,
    "donde": [],
    "peso": 3,
+   "vista": false
+  },
+  "1480": {
+   "titulo_letterboxd": "Touch of Evil",
+   "anio": 1958,
+   "origenes": [
+    {
+     "tipo": "critico",
+     "video": "8Z4KcxPVapA",
+     "fecha": "2026-12-29",
+     "tono": "positivo",
+     "principal": false,
+     "peso": 1
+    }
+   ],
+   "claves": [
+    "touch-of-evil-1958"
+   ],
+   "tmdb": 1480,
+   "imdb": "tt0052311",
+   "titulo": "Sed de mal",
+   "titulo_original": "Touch of Evil",
+   "anio_tmdb": 1958,
+   "directores": [
+    "Orson Welles"
+   ],
+   "reparto": [
+    "Charlton Heston",
+    "Janet Leigh",
+    "Orson Welles",
+    "Joseph Calleia",
+    "Akim Tamiroff",
+    "Joanna Moore",
+    "Ray Collins",
+    "Dennis Weaver"
+   ],
+   "sinopsis": "Un agente de la policía de narcóticos (Heston) llega a la frontera mexicana con su esposa justo en el momento en que explota una bomba. Inmediatamente se hace cargo de la investigación contando con la colaboración de Quinlan (Welles), el jefe de la policía local, muy conocido en la zona por sus métodos expeditivos y poco ortodoxos. Una lucha feroz se desata entre los dos hombres, pues cada uno de ellos tiene pruebas contra el otro.",
+   "duracion": 108,
+   "generos": [
+    "Crimen",
+    "Suspense",
+    "Drama"
+   ],
+   "paises": [
+    "US"
+   ],
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/vTJXbaDIsJVO2L2IyHLqalRogwu.jpg",
+   "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/4VoHeMD5EugrxmEfeUgxXpXyzuR.jpg",
+   "nota_tmdb": 7.735,
+   "votos_tmdb": 1713,
+   "estreno_es": {
+    "cines": "1961-03-23"
+   },
+   "digital_mundo": "2005-03-01",
+   "tmdb_leido": "2026-12-30",
+   "justwatch": "tm132465",
+   "justwatch_url": "https://www.justwatch.com/es/pelicula/sed-de-mal",
+   "titulo_jw": "Sed de mal",
+   "anio_jw": 1958,
+   "sinopsis_jw": "Un agente de la policía de narcóticos (Heston) llega a la frontera mexicana con su esposa justo en el momento en que explota una bomba. Inmediatamente se hace cargo de la investigación contando con la colaboración de Quinlan (Welles), el jefe de la policía local, muy conocido en la zona por sus métodos expeditivos y poco ortodoxos. Una lucha feroz se desata entre los dos hombres, pues cada uno de ellos tiene pruebas contra el otro.",
+   "duracion_jw": 111,
+   "poster_jw": "https://images.justwatch.com/poster/176199518/s592/sed-de-mal.jpg",
+   "fondo_jw": "https://images.justwatch.com/backdrop/342080823/s1440/sed-de-mal.jpg",
+   "prime": null,
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/sed-de-mal"
+    },
+    {
+     "plataforma": "Plex",
+     "url": "https://watch.plex.tv/movie/touch-of-evil-1958?catalog=1&utm_content=5d7768297e9a3c0020c6b0e6&utm_medium=deeplink&utm_source=justWatch-v2-catalog&autoplay=1"
+    }
+   ],
+   "alquiler_compra": [],
+   "cines_jw": false,
+   "en_cines": false,
+   "proximamente_cines": null,
+   "copia_digital": true,
+   "stremio": "https://web.stremio.com/#/detail/movie/tt0052311",
+   "poster": "https://images.justwatch.com/poster/176199518/s592/sed-de-mal.jpg",
+   "fondo": "https://images.justwatch.com/backdrop/342080823/s1440/sed-de-mal.jpg",
+   "donde": [
+    "digital"
+   ],
+   "peso": 1,
    "vista": false
   },
   "1154728": {
@@ -23521,13 +24038,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg",
-   "nota_tmdb": 7.487,
-   "votos_tmdb": 13441,
+   "nota_tmdb": 7.493,
+   "votos_tmdb": 13552,
    "estreno_es": {
     "cines": "1990-12-20"
    },
    "digital_mundo": "1991-08-22",
-   "tmdb_leido": "2026-12-24",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm155184",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/home-alone",
    "titulo_jw": "Solo en casa",
@@ -23632,13 +24149,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/7sdiRUyc0ANHJptPhsgb1KL6hoq.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-   "nota_tmdb": 6.811,
-   "votos_tmdb": 11270,
+   "nota_tmdb": 6.8,
+   "votos_tmdb": 11342,
    "estreno_es": {
     "cines": "1992-11-25"
    },
    "digital_mundo": "1999-10-05",
-   "tmdb_leido": "2026-12-24",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm130837",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/solo-en-casa-2-perdido-en-nueva-york",
    "titulo_jw": "Solo en casa 2: Perdido en Nueva York",
@@ -23655,7 +24172,7 @@
     },
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000550070000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV000359530000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -24554,13 +25071,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/9dEn8a12dqkQw48zxQhPcpQ7D5W.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/qnTdOizsXBzYu3uIbfhHSfE29TE.jpg",
-   "nota_tmdb": 6.855,
-   "votos_tmdb": 1298,
+   "nota_tmdb": 6.844,
+   "votos_tmdb": 1308,
    "estreno_es": {
     "cines": "2026-03-27"
    },
    "digital_mundo": "2026-04-28",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1875155",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/they-will-kill-you",
    "titulo_jw": "Te van a matar",
@@ -24980,13 +25497,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/zP19YO60jwEsfKd5Qf1UvA5uJu8.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/1AVF2fAevpfi2HP6AEpptG1kg8R.jpg",
-   "nota_tmdb": 8.2,
-   "votos_tmdb": 970,
+   "nota_tmdb": 8.149,
+   "votos_tmdb": 982,
    "estreno_es": {
     "cines": "2026-06-12"
    },
    "digital_mundo": "2026-06-24",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1673707",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/the-furious",
    "titulo_jw": "The Furious",
@@ -25516,7 +26033,9 @@
    "titulo": "The Stranger",
    "titulo_original": "The Stranger",
    "anio_tmdb": 2025,
-   "directores": [],
+   "directores": [
+    "François Ozon"
+   ],
    "reparto": [
     "Brandon Garcia",
     "Christian Jacobson",
@@ -25958,7 +26477,7 @@
    "prime": null,
    "otras_plataformas": [],
    "alquiler_compra": [],
-   "cines_jw": true,
+   "cines_jw": false,
    "en_cines": true,
    "proximamente_cines": null,
    "copia_digital": false,
@@ -26183,13 +26702,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/bYlv7oanFQB4zfTdDSGMz9cz1df.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/k0BY5D4Ya6NHhsvNYMmaabpvUtS.jpg",
-   "nota_tmdb": 7.295,
-   "votos_tmdb": 171,
+   "nota_tmdb": 7.4,
+   "votos_tmdb": 183,
    "estreno_es": {
     "digital": "2026-11-06"
    },
    "digital_mundo": "2026-11-05",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm2925258",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/possible-love",
    "titulo_jw": "Un amor posible",
@@ -26553,13 +27072,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/3NO6IIAJ6RZ450CKpobAbvYag9T.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/jlqan4iTqliIjIRivtqDDRJh2H5.jpg",
-   "nota_tmdb": 6.584,
-   "votos_tmdb": 269,
+   "nota_tmdb": 6.589,
+   "votos_tmdb": 270,
    "estreno_es": {
     "digital": "2026-09-06"
    },
    "digital_mundo": "2025-12-26",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1616151",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/fackham-hall",
    "titulo_jw": "Un muerto a la hora del té",
@@ -26638,13 +27157,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/iD5mbxxy5SPCgsp5qzyS6k2QQrn.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/m6bfs25wF0NXPKYoqFCaA6oQOaG.jpg",
-   "nota_tmdb": 6.492,
-   "votos_tmdb": 3753,
+   "nota_tmdb": 6.491,
+   "votos_tmdb": 3763,
    "estreno_es": {
     "cines": "1999-10-15"
    },
    "digital_mundo": "2000-04-20",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm53991",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/un-papa-genial",
    "titulo_jw": "Un papá genial",
@@ -26803,13 +27322,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/jd2p3fdosgWgsZh558TQ1lbGbjl.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/kJQ56bguSWbXAzN7EK1RUekfY0S.jpg",
-   "nota_tmdb": 8.651,
-   "votos_tmdb": 162,
+   "nota_tmdb": 8.662,
+   "votos_tmdb": 164,
    "estreno_es": {
     "cines": "2026-04-17"
    },
    "digital_mundo": "2026-03-24",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1628760",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/un-poeta",
    "titulo_jw": "Un poeta",
@@ -27758,15 +28277,15 @@
    "paises": [
     "US"
    ],
-   "poster_tmdb": "https://image.tmdb.org/t/p/w500/fXn4Nz1WCTEmzAFvwgEZoPHvptR.jpg",
+   "poster_tmdb": "https://image.tmdb.org/t/p/w500/7SLOd5gvxuEgw5e2u7Yh0o8LtPJ.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/8ruxjzQ8Zl0QDbWXvSzViXTZIX.jpg",
-   "nota_tmdb": 5.634,
-   "votos_tmdb": 194,
+   "nota_tmdb": 5.7,
+   "votos_tmdb": 195,
    "estreno_es": {
     "digital": "2022-03-26"
    },
    "digital_mundo": "2021-01-31",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm983634",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/were-all-going-to-the-worlds-fair",
    "titulo_jw": "Todos vamos a la feria del mundo",
@@ -27971,20 +28490,16 @@
    "prime": null,
    "otras_plataformas": [
     {
-     "plataforma": "Movistar Plus+",
-     "url": "https://wl.movistarplus.es/ficha/?id=3913947&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-    },
-    {
-     "plataforma": "Movistar Plus+ Ficción Total",
-     "url": "https://wl.movistarplus.es/ficha/?id=3913947&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+     "plataforma": "rtve",
+     "url": "https://www.rtve.es/play/videos/cine-internacional/wicked-parte/17372796/"
     }
    ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "alquiler",
-      "compra"
+      "compra",
+      "alquiler"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a4de0506-beba-41ae-97ba-8637ad9f7e2e"
     },
@@ -28040,8 +28555,8 @@
    "titulo_original": "Wicker",
    "anio_tmdb": 2026,
    "directores": [
-    "Alex Huston Fischer",
-    "Eleanor Wilson"
+    "Eleanor Wilson",
+    "Alex Huston Fischer"
    ],
    "reparto": [
     "Olivia Colman",
@@ -28066,13 +28581,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/ewPz6uvKrbKlQrLRi1r9NTZQLzN.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-   "nota_tmdb": 7.387,
-   "votos_tmdb": 194,
+   "nota_tmdb": 7.4,
+   "votos_tmdb": 211,
    "estreno_es": {
     "cines": "2026-10-30"
    },
    "digital_mundo": "2026-11-24",
-   "tmdb_leido": "2026-12-25",
+   "tmdb_leido": "2026-12-30",
    "justwatch": "tm1933753",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/wicker",
    "titulo_jw": "Wicker",
@@ -29319,91 +29834,91 @@
   }
  },
  "resumen": {
-  "seguidas": 326,
-  "vistas": 11,
-  "en_cines": 42,
-  "en_prime": 28,
-  "copia_digital": 236,
-  "fuera": 0,
-  "sin_plataformas": 0
+  "seguidas": 331,
+  "vistas": 13,
+  "en_cines": 44,
+  "en_prime": 29,
+  "copia_digital": 242,
+  "fuera": 20,
+  "sin_plataformas": 70
  },
- "actualizado": "2026-12-29T13:59:34+00:00",
+ "actualizado": "2026-12-30T13:20:41+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "woman-and-child-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "mr-nelson-did-you-kill-people-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "silent-friend-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "at-the-sea-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "we-are-all-strangers-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "ari-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "living-the-land-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "timestamp-2025": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "in-my-father-s-room-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "krux-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "my-sad-dead-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "the-castle-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "beyond-society-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "undercover-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "a-house-on-fire-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "the-blue-star-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director); existe una serie con ese título",
-   "fecha": "2026-12-22"
+   "fecha": "2026-12-30"
   },
   "coyote-vs-acme-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-30"
   },
   "milk-serial-2024": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
-   "fecha": "2026-12-21"
+   "fecha": "2026-12-30"
   },
   "national-lampoon-s-christmas-vacation-1989": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
