@@ -1,6 +1,6 @@
 {
- "media": 3.56,
- "con_nota": 24,
+ "media": 3.58,
+ "con_nota": 25,
  "reglas": [
   "No hay género vetado, pero no recomendar solo películas románticas.",
   "Le gustan: thriller con giro, crimen y drama con fondo.",
@@ -80,7 +80,7 @@
     "nombre": "Martin Scorsese",
     "media": 4.25,
     "n": 2,
-    "diferencia": 0.69,
+    "diferencia": 0.67,
     "sentido": "encima",
     "peliculas": [
      "shutter-island",
@@ -91,7 +91,7 @@
     "nombre": "Christopher Nolan",
     "media": 4.0,
     "n": 2,
-    "diferencia": 0.44,
+    "diferencia": 0.42,
     "sentido": "encima",
     "peliculas": [
      "inception",
@@ -102,7 +102,7 @@
     "nombre": "Quentin Tarantino",
     "media": 3.83,
     "n": 3,
-    "diferencia": 0.27,
+    "diferencia": 0.25,
     "sentido": "encima",
     "peliculas": [
      "inglourious-basterds",
@@ -114,7 +114,7 @@
     "nombre": "Denis Villeneuve",
     "media": 2.25,
     "n": 2,
-    "diferencia": -1.31,
+    "diferencia": -1.33,
     "sentido": "debajo",
     "peliculas": [
      "dune-2021",
@@ -127,7 +127,7 @@
     "nombre": "War",
     "media": 4.33,
     "n": 3,
-    "diferencia": 0.77,
+    "diferencia": 0.75,
     "sentido": "encima",
     "peliculas": [
      "inglourious-basterds",
@@ -137,11 +137,12 @@
    },
    {
     "nombre": "Crime",
-    "media": 4.29,
-    "n": 7,
-    "diferencia": 0.72,
+    "media": 4.25,
+    "n": 8,
+    "diferencia": 0.67,
     "sentido": "encima",
     "peliculas": [
+     "american-psycho",
      "inception",
      "kill-bill-vol-1",
      "kill-bill-vol-2",
@@ -155,7 +156,7 @@
     "nombre": "History",
     "media": 4.25,
     "n": 2,
-    "diferencia": 0.69,
+    "diferencia": 0.67,
     "sentido": "encima",
     "peliculas": [
      "green-book",
@@ -164,12 +165,13 @@
    },
    {
     "nombre": "Drama",
-    "media": 4.22,
-    "n": 9,
-    "diferencia": 0.66,
+    "media": 4.2,
+    "n": 10,
+    "diferencia": 0.62,
     "sentido": "encima",
     "peliculas": [
      "american-history-x",
+     "american-psycho",
      "green-book",
      "inglourious-basterds",
      "la-bola-negra",
@@ -183,10 +185,11 @@
    {
     "nombre": "Thriller",
     "media": 4.0,
-    "n": 9,
-    "diferencia": 0.44,
+    "n": 10,
+    "diferencia": 0.42,
     "sentido": "encima",
     "peliculas": [
+     "american-psycho",
      "exam",
      "inglourious-basterds",
      "kill-bill-vol-2",
@@ -199,10 +202,23 @@
     ]
    },
    {
+    "nombre": "Horror",
+    "media": 3.62,
+    "n": 4,
+    "diferencia": 0.04,
+    "sentido": "en la media",
+    "peliculas": [
+     "american-psycho",
+     "silent-hill",
+     "the-autopsy-of-jane-doe",
+     "the-silence-of-the-lambs"
+    ]
+   },
+   {
     "nombre": "Mystery",
     "media": 3.57,
     "n": 7,
-    "diferencia": 0.01,
+    "diferencia": -0.01,
     "sentido": "en la media",
     "peliculas": [
      "exam",
@@ -215,22 +231,10 @@
     ]
    },
    {
-    "nombre": "Horror",
-    "media": 3.5,
-    "n": 3,
-    "diferencia": -0.06,
-    "sentido": "en la media",
-    "peliculas": [
-     "silent-hill",
-     "the-autopsy-of-jane-doe",
-     "the-silence-of-the-lambs"
-    ]
-   },
-   {
     "nombre": "Action",
     "media": 3.4,
     "n": 5,
-    "diferencia": -0.16,
+    "diferencia": -0.18,
     "sentido": "en la media",
     "peliculas": [
      "everything-everywhere-all-at-once",
@@ -244,7 +248,7 @@
     "nombre": "Comedy",
     "media": 2.92,
     "n": 6,
-    "diferencia": -0.65,
+    "diferencia": -0.66,
     "sentido": "debajo",
     "peliculas": [
      "everything-everywhere-all-at-once",
@@ -259,7 +263,7 @@
     "nombre": "Science Fiction",
     "media": 2.8,
     "n": 5,
-    "diferencia": -0.76,
+    "diferencia": -0.78,
     "sentido": "debajo",
     "peliculas": [
      "dune-2021",
@@ -273,7 +277,7 @@
     "nombre": "Adventure",
     "media": 2.38,
     "n": 4,
-    "diferencia": -1.19,
+    "diferencia": -1.21,
     "sentido": "debajo",
     "peliculas": [
      "dune-2021",
@@ -288,7 +292,7 @@
     "nombre": "UK",
     "media": 4.17,
     "n": 3,
-    "diferencia": 0.6,
+    "diferencia": 0.59,
     "sentido": "encima",
     "peliculas": [
      "exam",
@@ -298,12 +302,13 @@
    },
    {
     "nombre": "USA",
-    "media": 3.58,
-    "n": 20,
-    "diferencia": 0.01,
+    "media": 3.6,
+    "n": 21,
+    "diferencia": 0.02,
     "sentido": "en la media",
     "peliculas": [
      "american-history-x",
+     "american-psycho",
      "dune-2021",
      "dune-part-two",
      "everything-everywhere-all-at-once",
@@ -329,7 +334,7 @@
     "nombre": "Germany",
     "media": 3.25,
     "n": 2,
-    "diferencia": -0.31,
+    "diferencia": -0.33,
     "sentido": "debajo",
     "peliculas": [
      "good-luck-have-fun-dont-die",
@@ -340,10 +345,21 @@
     "nombre": "France",
     "media": 3.0,
     "n": 2,
-    "diferencia": -0.56,
+    "diferencia": -0.58,
     "sentido": "debajo",
     "peliculas": [
      "la-bola-negra",
+     "silent-hill"
+    ]
+   },
+   {
+    "nombre": "Canada",
+    "media": 2.75,
+    "n": 2,
+    "diferencia": -0.83,
+    "sentido": "debajo",
+    "peliculas": [
+     "american-psycho",
      "silent-hill"
     ]
    }
@@ -353,7 +369,7 @@
     "nombre": "Leonardo DiCaprio",
     "media": 4.5,
     "n": 2,
-    "diferencia": 0.94,
+    "diferencia": 0.92,
     "sentido": "encima",
     "peliculas": [
      "inception",
@@ -364,7 +380,7 @@
     "nombre": "Ben Kingsley",
     "media": 4.5,
     "n": 2,
-    "diferencia": 0.94,
+    "diferencia": 0.92,
     "sentido": "encima",
     "peliculas": [
      "schindlers-list",
@@ -375,7 +391,7 @@
     "nombre": "Jodie Foster",
     "media": 4.5,
     "n": 2,
-    "diferencia": 0.94,
+    "diferencia": 0.92,
     "sentido": "encima",
     "peliculas": [
      "taxi-driver",
@@ -386,7 +402,7 @@
     "nombre": "Brad Pitt",
     "media": 4.25,
     "n": 2,
-    "diferencia": 0.69,
+    "diferencia": 0.67,
     "sentido": "encima",
     "peliculas": [
      "inglourious-basterds",
@@ -397,7 +413,7 @@
     "nombre": "Edward Norton",
     "media": 4.0,
     "n": 2,
-    "diferencia": 0.44,
+    "diferencia": 0.42,
     "sentido": "encima",
     "peliculas": [
      "american-history-x",
@@ -408,7 +424,7 @@
     "nombre": "Uma Thurman",
     "media": 3.75,
     "n": 2,
-    "diferencia": 0.19,
+    "diferencia": 0.17,
     "sentido": "en la media",
     "peliculas": [
      "kill-bill-vol-1",
@@ -419,7 +435,7 @@
     "nombre": "Daryl Hannah",
     "media": 3.75,
     "n": 2,
-    "diferencia": 0.19,
+    "diferencia": 0.17,
     "sentido": "en la media",
     "peliculas": [
      "kill-bill-vol-1",
@@ -430,7 +446,7 @@
     "nombre": "David Carradine",
     "media": 3.75,
     "n": 2,
-    "diferencia": 0.19,
+    "diferencia": 0.17,
     "sentido": "en la media",
     "peliculas": [
      "kill-bill-vol-1",
@@ -441,7 +457,7 @@
     "nombre": "Timothée Chalamet",
     "media": 2.25,
     "n": 2,
-    "diferencia": -1.31,
+    "diferencia": -1.33,
     "sentido": "debajo",
     "peliculas": [
      "dune-2021",
@@ -452,7 +468,7 @@
     "nombre": "Rebecca Ferguson",
     "media": 2.25,
     "n": 2,
-    "diferencia": -1.31,
+    "diferencia": -1.33,
     "sentido": "debajo",
     "peliculas": [
      "dune-2021",
@@ -462,11 +478,12 @@
   ]
  },
  "cambios": [
-  "Cambia (generos): Crime 4.25→4.29 (6→7 películas)",
-  "Cambia (generos): Thriller 3.94→4.0 (8→9 películas)",
-  "Cambia (generos): Mystery 3.42→3.57 (6→7 películas)",
-  "Cambia (paises): USA 3.53→3.58 (19→20 películas)",
-  "Nuevo patrón (actores): Brad Pitt 4.25 en 2 películas"
+  "Cambia (generos): Crime 4.29→4.25 (7→8 películas)",
+  "Cambia (generos): Drama 4.22→4.2 (9→10 películas)",
+  "Cambia (generos): Thriller 4.0→4.0 (9→10 películas)",
+  "Cambia (generos): Horror 3.5→3.62 (3→4 películas)",
+  "Cambia (paises): USA 3.58→3.6 (20→21 películas)",
+  "Nuevo patrón (paises): Canada 2.75 en 2 películas"
  ],
- "actualizado": "2026-12-27T11:47:52+00:00"
+ "actualizado": "2026-12-30T12:50:02+00:00"
 }
