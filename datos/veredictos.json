@@ -6229,6 +6229,415 @@
    "fecha": "2026-12-30",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "1189738": {
+   "titulo": "Yunan",
+   "anio": 2025,
+   "estado": "Probable",
+   "resumen": "El director Ameer Fakher Eldin presenta un drama protagonizado por Georges Khabbaz y Hanna Schygulla. La obra obtuvo una puntuación de seis con seis en IMDb tras recibir mil ciento treinta y siete votos. Su trama formó parte de la selección oficial en la Berlin 2025.",
+   "encaje": "Aunque las producciones de Alemania, Francia y Canadá no suelen convencerte del todo basándote en las 2 películas de cada país, el formato de drama encaja muy bien con tus gustos apoyándose en las 10 películas de ese género.",
+   "encaje_n": 12,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,33 sobre su media 3,58)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,58 sobre su media 3,58)",
+    "País Canadá: Joan da 2,75 de media en 2 películas (-0,83 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 1137,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "858017": {
+   "titulo": "El brillo de la televisión",
+   "anio": 2024,
+   "estado": "Pasa",
+   "resumen": "Jane Schoenbrun dirige esta propuesta de drama y terror protagonizada por Justice Smith e Ian Foreman. La obra acumula cincuenta mil quinientos cuarenta y uno votos en IMDb con una calificación media de cinco con ocho. SensaCine destacó que se trata de una notable película previa de la directora.",
+   "encaje": "A pesar de que el drama es un género que te atrae apoyándose en tus 10 películas previas, el tono general de esta obra no termina de alinearse con lo que buscas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.8,
+    "votos": 50541,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|6.0|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "640146": {
+   "titulo": "Ant-Man y la Avispa: Quantumanía",
+   "anio": 2023,
+   "estado": "Pasa",
+   "resumen": "Peyton Reed dirige este filme de acción y ciencia ficción protagonizado por Paul Rudd y Evangeline Lilly. La producción registra una nota media de seis sobre diez en IMDb con un total de doscientos ochenta y ocho mil novecientos cincuenta y cinco votos. SensaCine criticó duramente las decisiones de mando que afearon el resultado final en pantalla.",
+   "encaje": "Te aleja por completo al tratarse de ciencia ficción y aventuras, apoyándose en las 5 películas del primer género y las 4 del segundo que decepcionaron tus expectativas.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.0,
+    "votos": 288955,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "346698": {
+   "titulo": "Barbie",
+   "anio": 2023,
+   "estado": "Probable",
+   "resumen": "Greta Gerwig dirige esta comedia de aventuras y fantasía protagonizada por Margot Robbie y Ryan Gosling. La película alcanzó una recaudación masiva y una puntuación de seis con siete en IMDb con setecientos catorce mil seiscientos cuarenta y ocho votos. SensaCine la calificó como un auténtico fenómeno cultural pop e indiscutible artefacto perfecto.",
+   "encaje": "Te acerca la procedencia británica apoyándose en las 3 películas de ese origen, aunque la comedia y la aventura suelen costarte basándonos en las 6 y 4 películas puntuadas respectivamente.",
+   "encaje_n": 11,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 714648,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "614934": {
+   "titulo": "Elvis",
+   "anio": 2022,
+   "estado": "Probable",
+   "resumen": "Esta obra dirigida por Baz Luhrmann cuenta con una nota de 7,3 sobre 10 basada en 267473 votos en IMDb. La trama explora la vida y la música de Elvis Presley a través de su compleja relación con su manager. SensaCine destaca que se trata de un biopic musical del director australiano.",
+   "encaje": "Te encaja bien por tu gran interés en la historia, apoyándote en 2 películas, aunque también influye tu buena nota en drama con 10 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,67 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 267473,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "118340": {
+   "titulo": "Guardianes de la galaxia",
+   "anio": 2014,
+   "estado": "En observación",
+   "resumen": "Este largometraje dirigido por James Gunn obtiene una calificación de 8 sobre 10 con 1400890 votos en IMDb. La historia narra las peripecias del aventurero Peter Quill obligado a pactar con un grupo de inadaptados para proteger el universo. SensaCine destaca que los mayores éxitos de la franquicia son los que tienen una seña de identidad de su director muy marcada.",
+   "encaje": "Aunque cuenta con una valoración alta, choca con tu baja media en ciencia ficción con 5 películas y en aventura con 4 películas.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.0,
+    "votos": 1400890,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "13430": {
+   "titulo": "Always: Sunset on Third Street",
+   "anio": 2005,
+   "estado": "Probable",
+   "resumen": "La adolescente Mutsuko llega a Tokyo para trabajar en un taller dirigido por Norifumi Suzuki en esta comedia dramática de 2005. Cuenta con una puntuación de 7,7 sobre 10 basada en 2737 votos en IMDb. SensaCine destaca que está dirigida por Takashi Yamazaki.",
+   "encaje": "Te encaja bien por tu gran interés en el género drama con una media de 4,2 en 10 películas, aunque choca un poco con tu mala experiencia en comedia con una media de 2,92 en 6 películas.",
+   "encaje_n": 13,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.7,
+    "votos": 2737,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1807": {
+   "titulo": "Elephant",
+   "anio": 2003,
+   "estado": "Probable",
+   "resumen": "Esta película recrea la matanza perpetrada por dos adolescentes en el instituto Columbine bajo la dirección de Gus Van Sant. Obtiene una calificación de 7,1 sobre 10 con 106704 votos en IMDb. SensaCine la define como una gran película dentro de su trayectoria.",
+   "encaje": "Te encaja muy bien al combinar tus géneros favoritos, apoyándose en tus 8 películas de crimen con una media de 4,25 y tus 10 películas de drama con una media de 4,2.",
+   "encaje_n": 15,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,25 de media en 8 películas (+0,67 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 106704,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "10390": {
+   "titulo": "Entre el amor y el juego",
+   "anio": 1999,
+   "estado": "Probable",
+   "resumen": "El veterano jugador de béisbol Billy Chapel se enfrenta al final de su carrera y a una posible ruptura sentimental en este drama dirigido por Sam Raimi. Logra una puntuación de 6,6 sobre 10 con 40998 votos en IMDb. SensaCine valora su retrato del proceso interior del deportista.",
+   "encaje": "Te encaja positivamente gracias a tu excelente media de 4,2 en 10 películas dentro del género drama.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.6,
+    "votos": 40998,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "26149": {
+   "titulo": "Música del corazón",
+   "anio": 1999,
+   "estado": "Probable",
+   "resumen": "Wes Craven dirige este drama protagonizado por Meryl Streep sobre una mujer que enseña violín en Nueva York. La película cuenta con una puntuación de 6,7 sobre 10 basada en 14088 votos en IMDb. SensaCine destaca que se trata de un dulce drama sobre una madre coraje.",
+   "encaje": "Te encaja bien porque pertenece al género drama, en el que te apoyas en 10 películas de tus valoraciones.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.7,
+    "votos": 14088,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "9032": {
+   "titulo": "Un papá genial",
+   "anio": 1999,
+   "estado": "Pasa",
+   "resumen": "Dennis Dugan dirige esta comedia protagonizada por Adam Sandler donde un abogado inmaduro adopta a un niño. Obtiene una calificación de 6,5 sobre 10 con 256374 votos en IMDb. SensaCine la menciona como una referencia sentimental dentro del cine del actor.",
+   "encaje": "Aunque te gusta el género drama con 10 películas, la comedia baja tu media con 6 películas, y además no es un thriller.",
+   "encaje_n": 13,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 256374,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "27958": {
+   "titulo": "A la caza",
+   "anio": 1980,
+   "estado": "Probable",
+   "resumen": "William Friedkin dirige este filme de crimen y suspense donde Al Pacino se infiltra para cazar a un asesino. Registra una nota de 6,5 sobre 10 a partir de 32011 votos en IMDb. SensaCine apunta que su atmósfera de drogas y fiesta queer aporta un toque muy bestia y violento.",
+   "encaje": "Te atrae de pleno al combinar el género crimen con 8 películas y el suspense con 10 películas, aunque el país Alemania se queda en 2 películas.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,25 de media en 8 películas (+0,67 sobre su media 3,58)",
+    "Género Suspense: Joan da 4 de media en 10 películas (+0,42 sobre su media 3,58)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,33 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 32011,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "703": {
+   "titulo": "Annie Hall",
+   "anio": 1977,
+   "estado": "Probable",
+   "resumen": "Woody Allen dirige y protagoniza esta comedia dramática junto a Diane Keaton reflexionando sobre sus relaciones sentimentales. Cosecha una alta nota de 7,9 sobre 10 con 294392 votos en IMDb. SensaCine recuerda que el proyecto iba a titularse inicialmente Anhedonia.",
+   "encaje": "Te convence por el género drama con 10 películas, aunque la comedia con 6 películas y la ausencia de thriller exigen cierta cautela.",
+   "encaje_n": 13,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.9,
+    "votos": 294392,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "28": {
+   "titulo": "Apocalypse Now",
+   "anio": 1979,
+   "estado": "Imprescindible",
+   "resumen": "Esta película bélica dirigida por Francis Ford Coppola alcanza una nota de 8,4 sobre 10 con 784997 votos en IMDb. SensaCine destaca que Marlon Brando no leyó el guion y que el director lo vistió de negro y grabó a oscuras. La trama sigue al capitán Willard en su peligrosa misión por el río para eliminar a un coronel renegado en Camboya.",
+   "encaje": "Te encaja a la perfección al cumplir con el patrón de drama histórico y social con peso moral, apoyándose en tus valoraciones del género bélico en 3 películas y del género dramático en 10 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas",
+    "Género Bélica: Joan da 4,33 de media en 3 películas (+0,75 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.4,
+    "votos": 784997,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "581": {
+   "titulo": "Bailando con lobos",
+   "anio": 1990,
+   "estado": "Probable",
+   "resumen": "La obra dirigida por Kevin Costner cuenta con una puntuación de 8 sobre 10 basada en 315535 votos en IMDb. SensaCine recuerda que la producción recaudó más de 476 millones de dólares en todo el mundo. El argumento narra la vida de un teniente destinado a un puesto fronterizo que entra en contacto con los indios sioux.",
+   "encaje": "Aunque el género de aventura frena un poco tu media en 4 películas, tu buena nota en 10 películas de drama y en 3 cintas del Reino Unido salvan notablemente el interés.",
+   "encaje_n": 17,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.0,
+    "votos": 315535,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "289": {
+   "titulo": "Casablanca",
+   "anio": 1943,
+   "estado": "Imprescindible",
+   "resumen": "Este drama romántico dirigido por Michael Curtiz obtiene una nota de 8,5 sobre 10 respaldada por 666653 votos en IMDb. SensaCine destaca que el equipo utilizó un avión de cartón piedra y actores bajitos para forzar la perspectiva. La acción se sitúa en Casablanca durante la Segunda Guerra Mundial en torno a la huida del nazismo.",
+   "encaje": "Te atrae de forma directa por tu excelente media en el género dramático recogida a lo largo de 10 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.5,
+    "votos": 666653,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "24961": {
+   "titulo": "El mago",
+   "anio": 1978,
+   "estado": "Pasa",
+   "resumen": "Esta adaptación dirigida por Sidney Lumet se queda con una puntuación de 5,7 sobre 10 y 20330 votos en IMDb. SensaCine menciona que el origen de esta versión blaxploitation de El mago de Oz con Michael Jackson resulta un tanto rocambolesco. La trama sigue a una profesora de guardería de Harlem transportada a un mundo fantástico.",
+   "encaje": "No cumple con tus expectativas al situarse el género de aventura con un rendimiento bajo en 4 de tus puntuaciones registradas.",
+   "encaje_n": 4,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.7,
+    "votos": 20330,
+    "escala": 10
+   },
+   "regla": "nota baja con muchos votos",
+   "firma": "Pasa|5.5|1|0|False",
+   "fecha": "2026-12-31",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -6295,53 +6704,53 @@
    "fecha": "2026-12-29",
    "avisado": true
   },
-  "1189738": {
-   "titulo": "Yunan",
-   "veces": 1,
-   "motivo": "el encaje dice 4 películas y sus gustos citados son [2, 9, 11]",
-   "fecha": "2026-12-29"
-  },
   "1581988": {
    "titulo": "The Stranger",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «Carece de puntuaciones publicas registradas en las principal»",
-   "fecha": "2026-12-30"
+   "veces": 2,
+   "motivo": "frase sin hecho concreto: «Por el momento carece de valoraciones registradas en las pla»",
+   "fecha": "2026-12-31"
   },
   "524434": {
    "titulo": "Eternals",
-   "veces": 1,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-30"
+   "veces": 2,
+   "motivo": "el resumen dice «plataforma»",
+   "fecha": "2026-12-31"
   },
   "299534": {
    "titulo": "Vengadores: Endgame",
-   "veces": 1,
-   "motivo": "el resumen dice «plataforma»",
-   "fecha": "2026-12-30"
-  },
-  "118340": {
-   "titulo": "Guardianes de la galaxia",
-   "veces": 1,
-   "motivo": "el encaje dice 8 películas y sus gustos citados son [4, 5]",
-   "fecha": "2026-12-30"
+   "veces": 2,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-31"
   },
   "146233": {
    "titulo": "Prisioneros",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «La trama sigue la desesperada búsqueda de un padre cuya hija»",
-   "fecha": "2026-12-30"
-  },
-  "13430": {
-   "titulo": "Always: Sunset on Third Street",
-   "veces": 1,
-   "motivo": "frase sin hecho concreto: «SensaCine la incluyó dentro de la filmografía del cineasta.»",
-   "fecha": "2026-12-30"
+   "veces": 2,
+   "motivo": "frase sin hecho concreto: «La trama aborda la desesperada búsqueda de un padre cuya hij»",
+   "fecha": "2026-12-31"
   },
   "11171": {
    "titulo": "Mysterious Skin (Oscura inocencia)",
+   "veces": 2,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2026-12-31"
+  },
+  "1927": {
+   "titulo": "Hulk",
    "veces": 1,
-   "motivo": "frase sin hecho concreto: «La historia entrelaza las vidas de dos jóvenes marcados por »",
-   "fecha": "2026-12-30"
+   "motivo": "el resumen dice «en cines»",
+   "fecha": "2026-12-31"
+  },
+  "348": {
+   "titulo": "Alien: El octavo pasajero",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2026-12-31"
+  },
+  "78": {
+   "titulo": "Blade Runner",
+   "veces": 1,
+   "motivo": "frase sin hecho concreto: «La historia explora la persecución de replicantes humanoides»",
+   "fecha": "2026-12-31"
   }
  },
  "reglas": {
@@ -6351,14 +6760,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 258,
-  "Imprescindible": 23,
-  "Probable": 97,
-  "En observación": 112,
-  "Pasa": 26,
+  "con_veredicto": 275,
+  "Imprescindible": 25,
+  "Probable": 107,
+  "En observación": 113,
+  "Pasa": 30,
   "rechazados": 17,
-  "pendientes": 51,
-  "a_revisar": 26
+  "pendientes": 34,
+  "a_revisar": 29
  },
- "actualizado": "2026-12-30T14:38:54+00:00"
+ "actualizado": "2026-12-31T14:47:00+00:00"
 }
