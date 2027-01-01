@@ -106,13 +106,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/pGabanxaE2YvN4jhZuSN3oXO0mi.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-   "nota_tmdb": 8.044,
-   "votos_tmdb": 13345,
+   "nota_tmdb": 8.043,
+   "votos_tmdb": 13360,
    "estreno_es": {
     "cines": "1968-10-17"
    },
    "digital_mundo": "2001-06-07",
-   "tmdb_leido": "2026-12-28",
+   "tmdb_leido": "2027-01-01",
    "justwatch": "tm362",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/2001-una-odisea-del-espacio",
    "titulo_jw": "2001. Una odisea del espacio",
@@ -1544,15 +1544,15 @@
    "duracion_jw": 93,
    "poster_jw": "https://images.justwatch.com/poster/199724733/s592/annie-hall.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/219754998/s1440/annie-hall.jpg",
-   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa",
+   "prime": null,
    "otras_plataformas": [
     {
      "plataforma": "Filmin",
      "url": "https://www.filmin.es/pelicula/annie-hall"
     },
     {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000147810000?irmp=1206980&irad=599309"
+     "plataforma": "MGM Plus Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa"
     }
    ],
    "alquiler_compra": [
@@ -1589,7 +1589,6 @@
    "poster": "https://images.justwatch.com/poster/199724733/s592/annie-hall.jpg",
    "fondo": "https://images.justwatch.com/backdrop/219754998/s1440/annie-hall.jpg",
    "donde": [
-    "prime",
     "digital"
    ],
    "peso": 1,
@@ -2194,12 +2193,7 @@
    "poster_jw": "https://images.justwatch.com/poster/101452628/s592/babe-pig-in-the-city.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/336269200/s1440/babe-pig-in-the-city.jpg",
    "prime": null,
-   "otras_plataformas": [
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000653850000?irmp=1206980&irad=599309"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -3019,13 +3013,13 @@
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/pBA2J6iQMiP5Zd4ewMKdOWfq1HV.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
    "nota_tmdb": 7.935,
-   "votos_tmdb": 15904,
+   "votos_tmdb": 15934,
    "estreno_es": {
     "cines": "1982-08-21",
     "fisico": "1992-12-29"
    },
    "digital_mundo": "1984-09-07",
-   "tmdb_leido": "2026-12-28",
+   "tmdb_leido": "2027-01-01",
    "justwatch": "tm40461",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/blade-runner",
    "titulo_jw": "Blade Runner",
@@ -4718,13 +4712,15 @@
    "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": true,
-   "en_cines": false,
-   "proximamente_cines": "2027-01-01",
+   "en_cines": true,
+   "proximamente_cines": null,
    "copia_digital": false,
    "stremio": null,
    "poster": "https://images.justwatch.com/poster/356121017/s592/cobarde.jpg",
    "fondo": "https://images.justwatch.com/backdrop/358565576/s1440/cobarde.jpg",
-   "donde": [],
+   "donde": [
+    "cines"
+   ],
    "peso": 4,
    "vista": false
   },
@@ -5691,10 +5687,6 @@
     {
      "plataforma": "Disney Plus",
      "url": "https://www.disneyplus.com/browse/entity-120ae1e6-2240-4924-a4ce-f8de6e28b0b1"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV018996120000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -6650,8 +6642,8 @@
     {
      "plataforma": "Amazon Video",
      "tipos": [
-      "alquiler",
-      "compra"
+      "compra",
+      "alquiler"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8025548-3908-4562-8896-8fffd945cfb6"
     },
@@ -10087,7 +10079,7 @@
    "duracion_jw": 159,
    "poster_jw": "https://images.justwatch.com/poster/313983367/s592/elvis.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/288613867/s1440/elvis.jpg",
-   "prime": null,
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.47122eed-f2bc-4791-b08c-f867a5710391",
    "otras_plataformas": [],
    "alquiler_compra": [
     {
@@ -10123,6 +10115,7 @@
    "poster": "https://images.justwatch.com/poster/313983367/s592/elvis.jpg",
    "fondo": "https://images.justwatch.com/backdrop/288613867/s1440/elvis.jpg",
    "donde": [
+    "prime",
     "digital"
    ],
    "peso": 1,
@@ -11037,7 +11030,7 @@
     },
     {
      "plataforma": "Apple TV Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30eaeecc-eab5-4d4f-8ec0-73e490687e71"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3fa86cfe-63ed-4811-a4f2-8a74b0f2ec70"
     }
    ],
    "alquiler_compra": [
@@ -11685,6 +11678,10 @@
     {
      "plataforma": "SkyShowtime",
      "url": "https://www.skyshowtime.com/es/stream/movies/ghost/355bfafe-ead8-3e4b-993e-0270eca9d119"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000317690000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -12104,10 +12101,6 @@
     {
      "plataforma": "Filmin",
      "url": "https://www.filmin.es/pelicula/japon-bajo-el-terror-del-monstruo"
-    },
-    {
-     "plataforma": "MUBI Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f8f5ace9-9b41-4a72-8bce-b844b318148e"
     }
    ],
    "alquiler_compra": [],
@@ -12909,8 +12902,21 @@
    "poster_jw": "https://images.justwatch.com/poster/355781152/s592/hope-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/356317575/s1440/hope-2026.jpg",
    "prime": null,
-   "otras_plataformas": [],
-   "alquiler_compra": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "MUBI Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12c3bed9-da6b-43bc-86ae-bf0e6ac10167"
+    }
+   ],
+   "alquiler_compra": [
+    {
+     "plataforma": "Amazon Video",
+     "tipos": [
+      "compra"
+     ],
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12c3bed9-da6b-43bc-86ae-bf0e6ac10167"
+    }
+   ],
    "cines_jw": true,
    "en_cines": true,
    "proximamente_cines": null,
@@ -13379,13 +13385,15 @@
    "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": true,
-   "en_cines": false,
-   "proximamente_cines": "2027-01-01",
+   "en_cines": true,
+   "proximamente_cines": null,
    "copia_digital": false,
    "stremio": null,
    "poster": "https://images.justwatch.com/poster/358080362/s592/ink-2026.jpg",
    "fondo": "https://images.justwatch.com/backdrop/355273244/s1440/ink-2026.jpg",
-   "donde": [],
+   "donde": [
+    "cines"
+   ],
    "peso": 2,
    "vista": false
   },
@@ -13659,7 +13667,9 @@
    "titulo": "Jianyu Laide Mama",
    "titulo_original": "重复待使用",
    "anio_tmdb": null,
-   "directores": [],
+   "directores": [
+    "Xiaoyu Qin"
+   ],
    "reparto": [],
    "sinopsis": "Hong pasó diez años en prisión por matar a su esposo. Gracias a su contribución al taller de arte de la prisión, recibe una oportunidad inesperada de reducir su sentencia. Su hijo, Lele, fue criado por su abuela y nunca estuvo preparado para vivir con su madre. Después de su reunión, Lele siempre la trata con frialdad. Frente a una abuela solitaria que anhela que Lele regrese con ella y una sociedad que trata mal a los ex convictos, ¿podrá Hong escapar de su prisión invisible y recuperar la felicidad?",
    "duracion": 86,
@@ -14802,7 +14812,16 @@
    "poster_jw": "https://images.justwatch.com/poster/350985376/s592/la-bola-negra-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/345731712/s1440/la-bola-negra-2026.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+",
+     "url": "https://wl.movistarplus.es/ficha/?id=3927659&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=3927659&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    }
+   ],
    "alquiler_compra": [],
    "cines_jw": true,
    "en_cines": true,
@@ -18313,13 +18332,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/8rT9kG2EYkZpJmYCuTJNnPDEube.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
-   "nota_tmdb": 8.268,
-   "votos_tmdb": 29652,
+   "nota_tmdb": 8.269,
+   "votos_tmdb": 29696,
    "estreno_es": {
     "cines": "1999-06-25"
    },
    "digital_mundo": "1999-11-25",
-   "tmdb_leido": "2026-12-28",
+   "tmdb_leido": "2027-01-01",
    "justwatch": "tm10",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/matrix",
    "titulo_jw": "Matrix",
@@ -18330,6 +18349,14 @@
    "fondo_jw": "https://images.justwatch.com/backdrop/8668185/s1440/matrix.jpg",
    "prime": null,
    "otras_plataformas": [
+    {
+     "plataforma": "HBO Max",
+     "url": "https://play.hbomax.com/show/012cacbd-5893-4379-b7a6-d3737c61d4b5?utm_source=universal_search"
+    },
+    {
+     "plataforma": "HBO Max Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0"
+    },
     {
      "plataforma": "Movistar Plus+",
      "url": "https://wl.movistarplus.es/ficha/?id=184188&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
@@ -18572,7 +18599,7 @@
    "duracion_jw": 97,
    "poster_jw": "https://images.justwatch.com/poster/332198646/s592/hard-truths.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/326249485/s1440/hard-truths.jpg",
-   "prime": null,
+   "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.7bc94978-e346-45c3-94f1-5349be07e2f5",
    "otras_plataformas": [],
    "alquiler_compra": [],
    "cines_jw": false,
@@ -18583,6 +18610,7 @@
    "poster": "https://images.justwatch.com/poster/332198646/s592/hard-truths.jpg",
    "fondo": "https://images.justwatch.com/backdrop/326249485/s1440/hard-truths.jpg",
    "donde": [
+    "prime",
     "digital"
    ],
    "peso": 3,
@@ -19197,7 +19225,12 @@
    "poster_jw": "https://images.justwatch.com/poster/294108451/s592/mysterious-skin.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/342891753/s1440/mysterious-skin.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "Filmin",
+     "url": "https://www.filmin.es/pelicula/mysterious-skin"
+    }
+   ],
    "alquiler_compra": [],
    "cines_jw": false,
    "en_cines": false,
@@ -20209,7 +20242,16 @@
    "poster_jw": "https://images.justwatch.com/poster/347465590/s592/obsession-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/345890808/s1440/obsession-2026.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "Movistar Plus+ Ficción Total",
+     "url": "https://wl.movistarplus.es/ficha/?id=4376315&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "SkyShowtime",
+     "url": "https://www.skyshowtime.com/es/stream/movies/obsession/04063f01-b8d9-3b33-a413-c227bd775abe"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -22744,12 +22786,7 @@
    "poster_jw": "https://images.justwatch.com/poster/357729685/s592/rocky.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/315728701/s1440/rocky.jpg",
    "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
-   "otras_plataformas": [
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000481050000?irmp=1206980&irad=599309"
-    }
-   ],
+   "otras_plataformas": [],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -24132,7 +24169,7 @@
     },
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000324900000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV006420690000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -24243,7 +24280,7 @@
     },
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV000359530000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV006443410000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -26104,7 +26141,9 @@
    "titulo": "The Stranger",
    "titulo_original": "The Stranger",
    "anio_tmdb": 2025,
-   "directores": [],
+   "directores": [
+    "François Ozon"
+   ],
    "reparto": [
     "Brandon Garcia",
     "Christian Jacobson",
@@ -28185,10 +28224,6 @@
     {
      "plataforma": "Disney Plus",
      "url": "https://www.disneyplus.com/browse/entity-b39aa962-be56-4b09-a536-98617031717f"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV011041560000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -29839,13 +29874,13 @@
  "resumen": {
   "seguidas": 331,
   "vistas": 13,
-  "en_cines": 45,
-  "en_prime": 29,
+  "en_cines": 47,
+  "en_prime": 30,
   "copia_digital": 243,
   "fuera": 20,
   "sin_plataformas": 70
  },
- "actualizado": "2026-12-31T13:40:24+00:00",
+ "actualizado": "2027-01-01T14:06:55+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
