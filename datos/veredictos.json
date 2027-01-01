@@ -6638,6 +6638,262 @@
    "fecha": "2026-12-31",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "11171": {
+   "titulo": "Mysterious Skin (Oscura inocencia)",
+   "anio": 2005,
+   "estado": "Imprescindible",
+   "resumen": "Gregg Araki dirige este drama de noventa y nueve minutos estrenado en España en enero de 2007. Cuenta con una nota de 7,6 sobre 10 y 88.090 votos en IMDb. SensaCine menciona que se trata de una película básica del personaje en su vida.",
+   "encaje": "Encaja con tu afinidad por el género drama, donde consigues una media de 4,2 en 10 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 88090,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1927": {
+   "titulo": "Hulk",
+   "anio": 2003,
+   "estado": "Probable",
+   "resumen": "Dirigida por Ang Lee en 2003, obtuvo una nota de 5,7 en IMDb con 298470 votos. SensaCine destaca que es una película malinterpretada que reivindica al gigante verde mediante viñetas. Aborda la historia de un brillante investigador con un pasado doloroso y tecnología genética.",
+   "encaje": "Aunque el drama encaja bien al apoyarse en 10 películas de su agrado, el componente de ciencia ficción resta puntos al contar con solo 5 referencias desfavorables.",
+   "encaje_n": 15,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.7,
+    "votos": 298470,
+    "escala": 10
+   },
+   "regla": "nota baja, pero la crítica la defiende",
+   "firma": "Probable,Pasa|5.5|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "40047": {
+   "titulo": "Elvis",
+   "anio": 1979,
+   "estado": "Probable",
+   "resumen": "Bajo la dirección de John Carpenter en 1979, este filme obtuvo un 6,9 en IMDb basado en 5848 votos. SensaCine la define como uno de los mejores acercamientos cinematográficos a la figura del rey del rock. Explora los recuerdos del pasado, la juventud y la fama de Elvis Presley antes de su reaparición.",
+   "encaje": "Se alinea adecuadamente con tu predilección por el género dramático reflejada en 10 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.9,
+    "votos": 5848,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "45941": {
+   "titulo": "Esto no puede ocurrir aquí",
+   "anio": 1950,
+   "estado": "En observación",
+   "resumen": "Esta obra de 1950 dirigida por Ingmar Bergman recibió una nota de 5,0 en IMDb con 639 votos. SensaCine indica que el director aceptó dirigirla por motivos económicos dentro de una campaña de Suecia. La historia sigue a los refugiados y espías que confluyen en un país vecino acosado por una dictadura.",
+   "encaje": "Resulta interesante por tu gusto hacia el suspense en 10 películas, aunque el escaso respaldo de votos exige precaución.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 4 de media en 10 películas (+0,42 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.0,
+    "votos": 639,
+    "escala": 10
+   },
+   "regla": "sin nota o con pocos votos",
+   "firma": "En observación|5.0|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "251": {
+   "titulo": "Ghost (Más allá del amor)",
+   "anio": 1990,
+   "estado": "Probable",
+   "resumen": "Una pareja de enamorados ve truncada su felicidad cuando él es asesinado por un ladrón y debe intentar advertirla en forma de fantasma. La película consiguió un éxito masivo de taquilla en 1990 y se situó en el puesto número dos del box office mundial. IMDb le otorga una valoración de 7,1 sobre diez con 262097 votos registrados.",
+   "encaje": "Te encaja bien porque el suspense es un punto a favor en 10 películas de tu historial, aunque la presencia romántica rebaja las expectativas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Suspense: Joan da 4 de media en 10 películas (+0,42 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 262097,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "15766": {
+   "titulo": "Godzilla contra Ghidorah, el dragón de tres cabezas",
+   "anio": 1964,
+   "estado": "Probable",
+   "resumen": "Tres monstruos se alían para salvar a Japón de la destrucción amenazada por un terrible rival de tres cabezas. Esta producción japonesa de Ishiro Honda conecta directamente con otras entregas de la franquicia según la crítica. Cuenta con una puntuación de 6,5 en IMDb basada en 9681 votos.",
+   "encaje": "La ciencia ficción no suele convencerte y baja enteros en 5 de tus visionados, penalizando el conjunto a pesar de la acción.",
+   "encaje_n": 5,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.5,
+    "votos": 9681,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.5|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1678": {
+   "titulo": "Godzilla. Japón bajo el terror del monstruo",
+   "anio": 1954,
+   "estado": "Imprescindible",
+   "resumen": "Un lagarto mutante gigantesco surgido de radiaciones atómicas se prepara para atacar las principales ciudades de Japón tras destruir barcos en el Pacífico. SensaCine la define como el gran clásico de las películas de kaijus de la historia del cine. IMDb la valora con un 7,6 sobre diez tras sumar 47809 votos.",
+   "encaje": "Aunque la ciencia ficción flojea en 5 de tus elecciones, el suspense destaca positivamente en 10 de tus películas favoritas.",
+   "encaje_n": 15,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Suspense: Joan da 4 de media en 10 películas (+0,42 sobre su media 3,58)",
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.6,
+    "votos": 47809,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "764": {
+   "titulo": "Posesión infernal",
+   "anio": 1983,
+   "estado": "Pasa",
+   "resumen": "Cinco chicos van a pasar el fin de semana a una cabaña aislada donde descubren un libro antiquísimo y un magnetófono en el sótano. Esta película de terror dirigida por Sam Raimi cuenta con una nota de 7,3 sobre 10 basada en 260581 votos en IMDb. SensaCine destaca que en este rodaje nació un estilo de cámara que hoy en día se sigue copiando.",
+   "encaje": "Aunque el terror no es tu género preferido, te puede interesar ver este clásico de culto.",
+   "encaje_n": 0,
+   "encaje_sentido": "sin datos",
+   "encaje_senales": [],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.3,
+    "votos": 260581,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "114": {
+   "titulo": "Pretty Woman",
+   "anio": 1990,
+   "estado": "Pasa",
+   "resumen": "Un hombre de negocios contrata temporalmente a una atractiva prostituta para que sea su acompañante en cenas con clientes. La comedia romántica dirigida por Garry Marshall alcanza una nota de 7,1 sobre 10 con 416606 votos en IMDb. SensaCine apunta que la película acabó recaudando más de 476 millones de dólares en todo el mundo.",
+   "encaje": "Aunque te guste el cine con más trasfondo, este gran éxito comercial se apoya en el género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58).",
+   "encaje_n": 6,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.1,
+    "votos": 416606,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.0|1|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "68718": {
+   "titulo": "Django desencadenado",
+   "anio": 2012,
+   "estado": "Imprescindible",
+   "resumen": "Quentin Tarantino dirige este western dramático donde un cazarrecompensas alemán libera a un esclavo a cambio de ayuda. Cuenta con una valoración de 8,5 sobre 10 y 1935802 votos en IMDb. La trama se sitúa dos años antes de estallar la Guerra Civil.",
+   "encaje": "Te atrae de lleno ya que disfrutas del drama en 10 películas y del actor Leonardo DiCaprio en 2 películas.",
+   "encaje_n": 12,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Actor/actriz Leonardo DiCaprio: Joan da 4,5 de media en 2 películas (+0,92 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.5,
+    "votos": 1935802,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|0|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "587": {
+   "titulo": "Big Fish",
+   "anio": 2003,
+   "estado": "Probable",
+   "resumen": "Tim Burton dirige este drama fantástico sobre la relación entre un padre moribundo y su hijo. La película registra una nota de 7,9 sobre 10 y 482803 votos en IMDb. El hijo intenta descubrir la verdad sobre su progenitor a través de las historias fantásticas que este le cuenta.",
+   "encaje": "Aunque el género aventura no convence demasiado en 4 películas, te atrapa por completo gracias al drama en 10 películas.",
+   "encaje_n": 14,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.9,
+    "votos": 482803,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|0|False",
+   "fecha": "2027-01-01",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -6706,51 +6962,91 @@
   },
   "1581988": {
    "titulo": "The Stranger",
-   "veces": 2,
-   "motivo": "frase sin hecho concreto: «Por el momento carece de valoraciones registradas en las pla»",
-   "fecha": "2026-12-31"
+   "veces": 3,
+   "motivo": "frase sin hecho concreto: «Carece de puntuación y acumula cero votos en la plataforma.»",
+   "fecha": "2027-01-01",
+   "avisado": true
   },
   "524434": {
    "titulo": "Eternals",
-   "veces": 2,
-   "motivo": "el resumen dice «plataforma»",
-   "fecha": "2026-12-31"
+   "veces": 3,
+   "motivo": "el resumen dice «en cines»",
+   "fecha": "2027-01-01",
+   "avisado": true
   },
   "299534": {
    "titulo": "Vengadores: Endgame",
-   "veces": 2,
+   "veces": 3,
    "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-31"
+   "fecha": "2027-01-01",
+   "avisado": true
   },
   "146233": {
    "titulo": "Prisioneros",
-   "veces": 2,
-   "motivo": "frase sin hecho concreto: «La trama aborda la desesperada búsqueda de un padre cuya hij»",
-   "fecha": "2026-12-31"
-  },
-  "11171": {
-   "titulo": "Mysterious Skin (Oscura inocencia)",
-   "veces": 2,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2026-12-31"
-  },
-  "1927": {
-   "titulo": "Hulk",
-   "veces": 1,
-   "motivo": "el resumen dice «en cines»",
-   "fecha": "2026-12-31"
+   "veces": 3,
+   "motivo": "el encaje dice 4 películas y sus gustos citados son [2, 8, 10, 20]",
+   "fecha": "2027-01-01",
+   "avisado": true
   },
   "348": {
    "titulo": "Alien: El octavo pasajero",
-   "veces": 1,
+   "veces": 2,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2026-12-31"
+   "fecha": "2027-01-01"
   },
   "78": {
    "titulo": "Blade Runner",
+   "veces": 2,
+   "motivo": "frase sin hecho concreto: «Narra la persecución de replicantes avanzados por parte de a»",
+   "fecha": "2027-01-01"
+  },
+  "947": {
+   "titulo": "Lawrence de Arabia",
    "veces": 1,
-   "motivo": "frase sin hecho concreto: «La historia explora la persecución de replicantes humanoides»",
-   "fecha": "2026-12-31"
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2027-01-01"
+  },
+  "11335": {
+   "titulo": "Popeye",
+   "veces": 1,
+   "motivo": "el resumen tiene 5 frases (deben ser 2-3)",
+   "fecha": "2027-01-01"
+  },
+  "539": {
+   "titulo": "Psicosis",
+   "veces": 1,
+   "motivo": "el encaje dice 4 películas y sus gustos citados son [10]",
+   "fecha": "2027-01-01"
+  },
+  "1366": {
+   "titulo": "Rocky",
+   "veces": 1,
+   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
+   "fecha": "2027-01-01"
+  },
+  "1480": {
+   "titulo": "Sed de mal",
+   "veces": 1,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2027-01-01"
+  },
+  "27470": {
+   "titulo": "Skidoo",
+   "veces": 1,
+   "motivo": "el resumen dice «señal»",
+   "fecha": "2027-01-01"
+  },
+  "872585": {
+   "titulo": "Oppenheimer",
+   "veces": 1,
+   "motivo": "el resumen tiene 5 frases (deben ser 2-3)",
+   "fecha": "2027-01-01"
+  },
+  "773": {
+   "titulo": "Pequeña Miss Sunshine",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2027-01-01"
   }
  },
  "reglas": {
@@ -6760,14 +7056,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 275,
-  "Imprescindible": 25,
-  "Probable": 107,
-  "En observación": 113,
-  "Pasa": 30,
-  "rechazados": 17,
-  "pendientes": 34,
-  "a_revisar": 29
+  "con_veredicto": 286,
+  "Imprescindible": 28,
+  "Probable": 112,
+  "En observación": 114,
+  "Pasa": 32,
+  "rechazados": 23,
+  "pendientes": 23,
+  "a_revisar": 27
  },
- "actualizado": "2026-12-31T14:47:00+00:00"
+ "actualizado": "2027-01-01T15:13:43+00:00"
 }
