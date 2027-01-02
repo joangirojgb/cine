@@ -270,27 +270,27 @@
    "titulo": "Fatherland",
    "anio": 2026,
    "estado": "Probable",
-   "resumen": "Esta producción dirigida por Paweł Pawlikowski obtuvo una nota de 7,3 sobre 10 con 7188 votos en IMDb. Su metraje de 82 minutos relata el viaje de Thomas Mann y su hija por Alemania en el año 1949. El trabajo fue distinguido con el premio a la mejor dirección en el Festival de Cannes 2026.",
-   "encaje": "Encaja muy bien contigo al apoyarse en 8 películas de drama, 2 de historia y 3 producciones británicas.",
-   "encaje_n": 11,
-   "encaje_sentido": "a favor",
+   "resumen": "Paweł Pawlikowski dirige este largometraje que recibió el premio al mejor director en el festival de Cannes 2026 y cuenta con un 7,2 en IMDb y 10346 votos. La crítica de SensaCine destacó que se trata de un retrato devastador sobre la Alemania de posguerra en blanco y negro.",
+   "encaje": "Te cuadra por tu buena valoración del género histórico en 2 películas y el drama en 10, aunque bajan un punto los filmes procedentes de Alemania en 2 y de Francia en 2.",
+   "encaje_n": 12,
+   "encaje_sentido": "neutro",
    "encaje_senales": [
-    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
-    "Género History: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
-    "País UK: Joan da 4,17 de media en 3 películas (+0,67 sobre su media 3,5)",
-    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,67 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,33 sobre su media 3,58)",
+    "País Francia: Joan da 3 de media en 2 películas (-0,58 sobre su media 3,58)"
    ],
    "nota": {
     "fuente": "IMDb",
-    "valor": 7.3,
-    "votos": 7188,
+    "valor": 7.2,
+    "votos": 10346,
     "escala": 10
    },
    "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
-   "firma": "Probable,En observación,Pasa|7.5|0|2|False",
-   "fecha": "2026-12-15",
+   "firma": "Probable,En observación,Pasa|7.0|1|2|False",
+   "fecha": "2027-01-02",
    "modelo": "gemini-flash-lite-latest",
-   "revision": 0
+   "revision": 1
   },
   "848700": {
    "titulo": "Minotauro",
@@ -347,27 +347,26 @@
    "titulo": "Rose",
    "anio": 2026,
    "estado": "Probable",
-   "resumen": "Markus Schleinzer dirige este drama ambientado en la Guerra de los Treinta Años sobre un soldado que oculta su verdadera identidad al llegar a una remota aldea protestante. Protagonizada por Sandra Hüller, la cinta obtuvo el Silver Bear for Best Leading Performance en Berlín 2026 y figura en el puesto 50 de la selección anual de Sight and Sound. En IMDb cuenta con una puntuación de 7,4 sobre 10 basada en 4558 votos.",
-   "encaje": "Te encaja de lleno por su combinación de drama histórico y conflicto bélico con calado moral, temáticas donde acreditas una media de 4,33 en 3 películas de guerra, 4,25 en 8 dramas y 4,38 en 4 títulos afines a este patrón.",
-   "encaje_n": 8,
+   "resumen": "Markus Schleinzer dirige este drama histórico en blanco y negro ambientado en la Guerra de los Treinta Años sobre la llegada de un soldado con identidad falsa a una aldea protestante. La interpretación principal fue galardonada con el Oso de Plata a la mejor interpretación protagonista en el Festival de Berlín de 2026 y figura en el puesto 50 de la lista de Sight and Sound de 2026. En IMDb cuenta con una calificación de 7,4 respaldada por 5323 votos.",
+   "encaje": "Te atrae el drama histórico con peso moral, donde promedias un 4,38 en 4 películas, y el drama en general con un 4,2 en 10 películas, aunque la producción de Alemania te despierta más reservas con un 3,25 en 2 títulos.",
+   "encaje_n": 11,
    "encaje_sentido": "a favor",
    "encaje_senales": [
-    "Género War: Joan da 4,33 de media en 3 películas (+0,83 sobre su media 3,5)",
-    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
-    "Género History: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
-    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas"
+    "Patrón «Drama histórico/social con peso moral»: Joan da 4,38 de media en 4 películas",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Alemania: Joan da 3,25 de media en 2 películas (-0,33 sobre su media 3,58)"
    ],
    "nota": {
     "fuente": "IMDb",
     "valor": 7.4,
-    "votos": 4558,
+    "votos": 5323,
     "escala": 10
    },
    "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
-   "firma": "Probable,En observación,Pasa|7.5|0|2|False",
-   "fecha": "2026-12-15",
+   "firma": "Probable,En observación,Pasa|7.5|1|2|False",
+   "fecha": "2027-01-02",
    "modelo": "gemini-flash-latest",
-   "revision": 0
+   "revision": 1
   },
   "1378791": {
    "titulo": "Todo el mundo quiere a Bill Evans",
@@ -570,48 +569,51 @@
    "titulo": "Adolescencia, sexo y muerte en campamento Miasma",
    "anio": 2026,
    "estado": "Pasa",
-   "resumen": "Jane Schoenbrun dirige esta sátira slasher en la que una realizadora intenta reflotar una saga decadente sumergiéndose en un delirio junto a su antigua estrella. Ocupa el octavo puesto en la selección de 2026 de la revista Sight and Sound. Cosecha una nota de 6,4 tras registrar 30197 votos en IMDb.",
-   "encaje": "No te convencerá por su combinación de comedia y terror, dos géneros en los que tropiezas con notas medias de 2,92 en 6 películas y de 2,75 en 2 películas respectivamente.",
-   "encaje_n": 8,
+   "resumen": "Jane Schoenbrun plantea un viaje metafílmico centrado en el intento de una joven directora por resucitar una franquicia slasher junto a su recluida estrella original. El largometraje alcanzó el puesto 8 entre las mejores películas de 2026 según la revista Sight and Sound. En IMDb computa una nota de 6,4 sostenida por 32429 votos.",
+   "encaje": "Te beneficia la procedencia de Reino Unido con un 4,17 en 3 películas, aunque su cruce de comedia y terror choca con tus medias de 2,92 en 6 obras y 2,75 en 2 títulos respectivamente.",
+   "encaje_n": 10,
    "encaje_sentido": "en contra",
    "encaje_senales": [
-    "Género Comedy: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)",
     "Patrón «Terror»: Joan da 2,75 de media en 2 películas (Funciona el misterio claustrofóbico; no el susto plano ni la adaptación de videojuego.)"
    ],
    "nota": {
     "fuente": "IMDb",
     "valor": 6.4,
-    "votos": 30197,
+    "votos": 32429,
     "escala": 10
    },
    "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
-   "firma": "Probable,En observación,Pasa|6.5|0|1|False",
-   "fecha": "2026-12-15",
+   "firma": "Probable,En observación,Pasa|6.5|1|1|False",
+   "fecha": "2027-01-02",
    "modelo": "gemini-flash-latest",
-   "revision": 0
+   "revision": 1
   },
   "1184941": {
    "titulo": "Blue Heron",
    "anio": 2026,
-   "estado": "Probable",
-   "resumen": "Sophy Romvari dirige este drama ambientado a finales de los años 90 sobre una familia de inmigrantes húngaros. La película cuenta con una puntuación de 7,1 sobre 10 basada en 4734 votos en IMDb. Además, aparece en el puesto 13 de las mejores de 2026 según Sight and Sound.",
-   "encaje": "Te encaja bien porque comparte el género de drama con 8 películas de tu historial.",
-   "encaje_n": 8,
-   "encaje_sentido": "a favor",
+   "estado": "En observación",
+   "resumen": "Sophy Romvari narra la adaptación de una familia húngara a la isla de Vancouver en los años 90 mientras afrontan la conducta destructiva del primogénito. SensaCine ensalzó la cinta como un debut categórico y desgarrador, respaldado por su puesto 13 en el balance de 2026 de Sight and Sound. Su registro en IMDb se sitúa en un 7,1 sobre 5175 votos.",
+   "encaje": "Te encaja por tu predilección hacia el drama, donde promedias un 4,2 a lo largo de 10 películas, aunque el origen de Canadá te suscita dudas con un 2,75 en 2 ocasiones.",
+   "encaje_n": 11,
+   "encaje_sentido": "en contra",
    "encaje_senales": [
-    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)"
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Canadá: Joan da 2,75 de media en 2 películas (-0,83 sobre su media 3,58)"
    ],
    "nota": {
     "fuente": "IMDb",
     "valor": 7.1,
-    "votos": 4734,
+    "votos": 5175,
     "escala": 10
    },
    "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
-   "firma": "Probable,En observación,Pasa|7.0|0|2|False",
-   "fecha": "2026-12-15",
-   "modelo": "gemini-flash-lite-latest",
-   "revision": 0
+   "firma": "Probable,En observación,Pasa|7.0|1|2|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-latest",
+   "revision": 1,
+   "antes": "Probable"
   },
   "1510306": {
    "titulo": "Con Hasan en Gaza",
@@ -688,27 +690,28 @@
   "1492198": {
    "titulo": "Artificial",
    "anio": 2026,
-   "estado": "En observación",
-   "resumen": "Luca Guadagnino dirige este drama histórico centrado en la crisis interna de OpenAI y el cese de Sam Altman en 2023. Acumula una nota de 7,1 sobre 10 con 660 votos en IMDb. En SensaCine elogiaron su mirada generacional comparando su enfoque con el de La red social.",
-   "encaje": "Te encaja por tu aprecio al drama en 8 películas y al cine histórico en 2, aunque la comedia te suele convencer menos en 6 títulos.",
-   "encaje_n": 11,
+   "estado": "Probable",
+   "resumen": "Luca Guadagnino retrata la crisis interna en OpenAI y el cese temporal de Sam Altman durante la eclosión global de la inteligencia artificial. La crítica de SensaCine destacó su enfoque generacional y contemporáneo emparentándolo con el tono de La red social. Su puntuación en IMDb alcanza un 7,3 con 1224 votos.",
+   "encaje": "Te convence el drama con una media de 4,2 en 10 películas y las producciones de Reino Unido con un 4,17 en 3, aunque el matiz de comedia te frena con un 2,92 en 6 títulos.",
+   "encaje_n": 16,
    "encaje_sentido": "a favor",
    "encaje_senales": [
-    "Género Drama: Joan da 4,25 de media en 8 películas (+0,75 sobre su media 3,5)",
-    "Género Historia: Joan da 4,25 de media en 2 películas (+0,75 sobre su media 3,5)",
-    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,58 sobre su media 3,5)"
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)"
    ],
    "nota": {
     "fuente": "IMDb",
-    "valor": 7.1,
-    "votos": 660,
+    "valor": 7.3,
+    "votos": 1224,
     "escala": 10
    },
-   "regla": "sin nota o con pocos votos",
-   "firma": "En observación|7.0|1|0|False",
-   "fecha": "2026-12-16",
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|1|0|False",
+   "fecha": "2027-01-02",
    "modelo": "gemini-flash-latest",
-   "revision": 0
+   "revision": 1,
+   "antes": "En observación"
   },
   "1457866": {
    "titulo": "Las nuevas desventuras de Cliff Booth",
@@ -6894,6 +6897,251 @@
    "fecha": "2027-01-01",
    "modelo": "gemini-flash-lite-latest",
    "revision": 0
+  },
+  "348": {
+   "titulo": "Alien: El octavo pasajero",
+   "anio": 1979,
+   "estado": "En observación",
+   "resumen": "Esta obra de Ridley Scott acumuló una nota de 8.4 con 1087806 votos en IMDb. SensaCine destacó que inventó el terror espacial moderno al ocultar al monstruo. La trama sigue a una nave de carga que interrumpe su viaje para investigar una transmisión desconocida.",
+   "encaje": "Aunque el género ciencia ficción no suele convencerte tanto con una media de 2,8 en 5 películas, el origen británico suma puntos al apoyarse en 3 de tus visualizaciones con una media de 4,17.",
+   "encaje_n": 7,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Ciencia ficción: Joan da 2,8 de media en 5 películas (-0,78 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.4,
+    "votos": 1087806,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|1|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "947": {
+   "titulo": "Lawrence de Arabia",
+   "anio": 1962,
+   "estado": "Probable",
+   "resumen": "Este relato biográfico de David Lean muestra a un oficial enviado al desierto árabe durante la Gran Guerra. SensaCine recordó cómo la imagen de la cerilla se disuelve en el desierto. Alcanzó una calificación de 8.3 en IMDb con 350340 votos.",
+   "encaje": "Funciona muy bien gracias a los géneros bélico e historia, donde promedias 4,33 en 3 películas y 4,25 en 2 películas, y se alinea con el origen británico de otras 3 de tus favoritas aunque la aventura baje el listón.",
+   "encaje_n": 11,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Bélica: Joan da 4,33 de media en 3 películas (+0,75 sobre su media 3,58)",
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,67 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)",
+    "País Reino Unido: Joan da 4,17 de media en 3 películas (+0,59 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.3,
+    "votos": 350340,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|1|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "11335": {
+   "titulo": "Popeye",
+   "anio": 1980,
+   "estado": "Pasa",
+   "resumen": "Robert Altman dirigió esta comedia musical estrenada comercialmente en diciembre de 1981. La crítica de SensaCine defendió que la producción merece la pena a pesar de su rodaje demencial. Cierra su paso por IMDb con una nota de 5.4 y 38481 votos.",
+   "encaje": "No encaja demasiado con tus preferencias debido a que la comedia y la aventura obtienen medias bajas de 2,92 en 6 películas y 2,38 en 4 películas respectivamente.",
+   "encaje_n": 8,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 5.4,
+    "votos": 38481,
+    "escala": 10
+   },
+   "regla": "nota baja, pero la crítica la defiende",
+   "firma": "Probable,Pasa|5.5|1|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1366": {
+   "titulo": "Rocky",
+   "anio": 1976,
+   "estado": "Probable",
+   "resumen": "Rocky Balboa es un desconocido boxeador de Philadelphia a quien se le ofrece la posibilidad de alcanzar la fama y ganar el título mundial de los pesos pesados enfrentándose al actual campeón, Apollo Creed. La película logró un 8,1 sobre 10 con 716243 votos en IMDb y un 7,81 sobre 10 en TMDB. SensaCine destacó que sin presupuesto pagaron al conserje para grabar en la pista antes de abrir.",
+   "encaje": "Te encaja bien por tu debilidad por el género dramático, reflejado en 10 películas, aunque el componente deportivo difiere de tus thrillers habituales.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.1,
+    "votos": 716243,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|1|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "161": {
+   "titulo": "Ocean's Eleven. Hagan juego",
+   "anio": 2001,
+   "estado": "Imprescindible",
+   "resumen": "Steven Soderbergh dirige esta comedia de suspense y crimen protagonizada por George Clooney y Brad Pitt. La película alcanza una puntuación de 7.7 en IMDb respaldada por 692065 votos. Narra el plan de Danny Ocean para perpetrar el mayor atraco de casinos de la historia junto a un equipo de once hombres.",
+   "encaje": "Te encaja de maravilla por tu afinidad con el género crimen en 8 películas y con el actor Brad Pitt en 2 películas, además de tu debilidad por los thrillers con tensión psicológica.",
+   "encaje_n": 14,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Actor/actriz Brad Pitt: Joan da 4,25 de media en 2 películas (+0,67 sobre su media 3,58)",
+    "Género Crimen: Joan da 4,25 de media en 8 películas (+0,67 sobre su media 3,58)",
+    "Género Suspense: Joan da 4 de media en 10 películas (+0,42 sobre su media 3,58)",
+    "Patrón «Thriller/misterio con giro o tensión psicológica»: Joan da 4,06 de media en 8 películas",
+    "Patrón «Crimen/venganza estilizada»: Joan da 4,12 de media en 4 películas"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.7,
+    "votos": 692065,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|7.5|0|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "1878": {
+   "titulo": "Miedo y asco en Las Vegas",
+   "anio": 1998,
+   "estado": "En observación",
+   "resumen": "Terry Gilliam dirige este drama y comedia de aventuras protagonizado por Johnny Depp y Benicio del Toro. Obtiene un 7.4 en IMDb a partir de 323807 votos. Relata el alucinado viaje físico y mental de un periodista y su abogado por la América de los setenta.",
+   "encaje": "Aunque el género drama destaca positivamente en 10 de tus revisiones, las comedias y las aventuras lastran tu puntuación en 6 y 4 películas respectivamente.",
+   "encaje_n": 15,
+   "encaje_sentido": "en contra",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)",
+    "Género Aventura: Joan da 2,38 de media en 4 películas (-1,21 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 7.4,
+    "votos": 323807,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|7.5|0|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "207": {
+   "titulo": "El club de los poetas muertos",
+   "anio": 1989,
+   "estado": "Imprescindible",
+   "resumen": "Dirigida por Peter Weir, esta obra de 1989 cuenta con una nota de 8,1 en IMDb respaldada por 681895 votos. La trama sigue a un grupo de alumnos de un elitista colegio privado que descubren la poesía gracias a un excéntrico profesor.",
+   "encaje": "Te encaja de maravilla por tu afinidad con el género dramático, apoyándose en 10 películas de tu historial.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.1,
+    "votos": 681895,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.0|0|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "14537": {
+   "titulo": "Harakiri",
+   "anio": 1962,
+   "estado": "Imprescindible",
+   "resumen": "La película dirigida por Masaki Kobayashi alcanza una nota de 8,6 en IMDb con 96699 votos. Narra la historia de un samurái que solicita permiso para realizar el ritual de suicidio conocido como Harakiri.",
+   "encaje": "Encaja perfectamente contigo gracias a tu gusto por la historia en 2 películas y el drama en 10 películas.",
+   "encaje_n": 10,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Género Historia: Joan da 4,25 de media en 2 películas (+0,67 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.6,
+    "votos": 96699,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|0|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "5971": {
+   "titulo": "Nunca fuimos ángeles",
+   "anio": 1989,
+   "estado": "Probable",
+   "resumen": "Bajo la dirección de Neil Jordan, este título de 1989 obtuvo una nota de 6,1 en IMDb a partir de 26742 votos. La historia aborda la huida de unos reos que llegan a una pequeña ciudad fronteriza.",
+   "encaje": "Conecta bien con tu faceta de crimen en 8 películas, aunque choca un poco con tu mala media en comedia en 6 películas.",
+   "encaje_n": 14,
+   "encaje_sentido": "neutro",
+   "encaje_senales": [
+    "Género Crimen: Joan da 4,25 de media en 8 películas (+0,67 sobre su media 3,58)",
+    "Género Comedia: Joan da 2,92 de media en 6 películas (-0,66 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 6.1,
+    "votos": 26742,
+    "escala": 10
+   },
+   "regla": "nota media (Imprescindible pide nota alta o premio gordo)",
+   "firma": "Probable,En observación,Pasa|6.0|0|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
+  },
+  "769": {
+   "titulo": "Uno de los nuestros",
+   "anio": 1990,
+   "estado": "Imprescindible",
+   "resumen": "Martin Scorsese dirige este filme que ostenta un 8,7 en IMDb basado en 1430812 votos. La sinopsis detalla cómo un joven de Brooklyn se introduce en el mundo de la mafia y los gángsters.",
+   "encaje": "Es un acierto total para ti debido a la dirección de Martin Scorsese en 2 de tus visionados, el género de crimen en 8 y el drama en 10.",
+   "encaje_n": 15,
+   "encaje_sentido": "a favor",
+   "encaje_senales": [
+    "Director Martin Scorsese: Joan da 4,25 de media en 2 películas (+0,67 sobre su media 3,58)",
+    "Género Crimen: Joan da 4,25 de media en 8 películas (+0,67 sobre su media 3,58)",
+    "Género Drama: Joan da 4,2 de media en 10 películas (+0,62 sobre su media 3,58)"
+   ],
+   "nota": {
+    "fuente": "IMDb",
+    "valor": 8.7,
+    "votos": 1430812,
+    "escala": 10
+   },
+   "regla": "nota alta",
+   "firma": "Imprescindible,Probable,En observación,Pasa|8.5|0|0|False",
+   "fecha": "2027-01-02",
+   "modelo": "gemini-flash-lite-latest",
+   "revision": 0
   }
  },
  "rechazados": {
@@ -6988,65 +7236,66 @@
    "fecha": "2027-01-01",
    "avisado": true
   },
-  "348": {
-   "titulo": "Alien: El octavo pasajero",
-   "veces": 2,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2027-01-01"
-  },
   "78": {
    "titulo": "Blade Runner",
-   "veces": 2,
-   "motivo": "frase sin hecho concreto: «Narra la persecución de replicantes avanzados por parte de a»",
-   "fecha": "2027-01-01"
-  },
-  "947": {
-   "titulo": "Lawrence de Arabia",
-   "veces": 1,
-   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2027-01-01"
-  },
-  "11335": {
-   "titulo": "Popeye",
-   "veces": 1,
-   "motivo": "el resumen tiene 5 frases (deben ser 2-3)",
-   "fecha": "2027-01-01"
+   "veces": 3,
+   "motivo": "el encaje dice 4 películas y sus gustos citados son [3, 5, 10, 22]",
+   "fecha": "2027-01-02",
+   "avisado": true
   },
   "539": {
    "titulo": "Psicosis",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el encaje dice 4 películas y sus gustos citados son [10]",
-   "fecha": "2027-01-01"
-  },
-  "1366": {
-   "titulo": "Rocky",
-   "veces": 1,
-   "motivo": "el resumen tiene 4 frases (deben ser 2-3)",
-   "fecha": "2027-01-01"
+   "fecha": "2027-01-02"
   },
   "1480": {
    "titulo": "Sed de mal",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el resumen dice «señal»",
-   "fecha": "2027-01-01"
+   "fecha": "2027-01-02"
   },
   "27470": {
    "titulo": "Skidoo",
-   "veces": 1,
-   "motivo": "el resumen dice «señal»",
-   "fecha": "2027-01-01"
+   "veces": 2,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2027-01-02"
   },
   "872585": {
    "titulo": "Oppenheimer",
-   "veces": 1,
+   "veces": 2,
    "motivo": "el resumen tiene 5 frases (deben ser 2-3)",
-   "fecha": "2027-01-01"
+   "fecha": "2027-01-02"
   },
   "773": {
    "titulo": "Pequeña Miss Sunshine",
+   "veces": 2,
+   "motivo": "frase sin hecho concreto: «SensaCine recoge las complejas y peculiares situaciones por »",
+   "fecha": "2027-01-02"
+  },
+  "603": {
+   "titulo": "Matrix",
    "veces": 1,
    "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
-   "fecha": "2027-01-01"
+   "fecha": "2027-01-02"
+  },
+  "62": {
+   "titulo": "2001. Una odisea del espacio",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2027-01-02"
+  },
+  "11216": {
+   "titulo": "Cinema Paradiso",
+   "veces": 1,
+   "motivo": "cita como apoyo un gusto que Joan puntúa por debajo de su media",
+   "fecha": "2027-01-02"
+  },
+  "891621": {
+   "titulo": "Wild Horse Nine",
+   "veces": 1,
+   "motivo": "el encaje dice 4 películas y sus gustos citados son [3, 6, 8, 10, 19]",
+   "fecha": "2027-01-02"
   }
  },
  "reglas": {
@@ -7056,14 +7305,14 @@
   "nota_principal": "IMDb > Letterboxd > TMDB"
  },
  "resumen": {
-  "con_veredicto": 286,
-  "Imprescindible": 28,
-  "Probable": 112,
-  "En observación": 114,
-  "Pasa": 32,
+  "con_veredicto": 296,
+  "Imprescindible": 32,
+  "Probable": 115,
+  "En observación": 116,
+  "Pasa": 33,
   "rechazados": 23,
-  "pendientes": 23,
-  "a_revisar": 27
+  "pendientes": 4,
+  "a_revisar": 28
  },
- "actualizado": "2027-01-01T15:13:43+00:00"
+ "actualizado": "2027-01-02T13:58:27+00:00"
 }
