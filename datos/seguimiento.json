@@ -1173,6 +1173,10 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=4205869&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV028410460000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -1553,6 +1557,10 @@
     {
      "plataforma": "MGM Plus Amazon Channel",
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f2b9e5b7-18d4-4596-9b50-638268ea1caa"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000147810000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -2315,6 +2323,10 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=4410947&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV028277200000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -2560,10 +2572,6 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=3082419&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-    },
-    {
-     "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV009483060000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -2724,13 +2732,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/m4gYCeV4GfGDw4PpMgU9kFIaNxP.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/bLqUd0tBvKezDr9MEla7k34i3rp.jpg",
-   "nota_tmdb": 7.742,
-   "votos_tmdb": 8148,
+   "nota_tmdb": 7.741,
+   "votos_tmdb": 8159,
    "estreno_es": {
     "cines": "2004-03-05"
    },
    "digital_mundo": "2004-08-17",
-   "tmdb_leido": "2026-12-29",
+   "tmdb_leido": "2027-01-02",
    "justwatch": "tm139658",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/big-fish",
    "titulo_jw": "Big fish",
@@ -4307,12 +4315,12 @@
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/hHwsr3t5n7VVUbPyU8VZswn0jkL.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/zoVeIgKzGJzpdG6Gwnr7iOYfIMU.jpg",
    "nota_tmdb": 8.429,
-   "votos_tmdb": 5131,
+   "votos_tmdb": 5134,
    "estreno_es": {
     "cines": "1989-12-15"
    },
    "digital_mundo": "1990-10-25",
-   "tmdb_leido": "2026-12-29",
+   "tmdb_leido": "2027-01-02",
    "justwatch": "tm39338",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/cinema-paradiso",
    "titulo_jw": "Nuevo Cinema Paradiso",
@@ -5284,7 +5292,12 @@
    "poster_jw": "https://images.justwatch.com/poster/324475736/s592/conclave.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/319290288/s1440/conclave.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV021792870000?irmp=1206980&irad=599309"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -8211,6 +8224,10 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=4384700&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV028758620000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -8448,6 +8465,10 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=4365806&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV028671880000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -8462,8 +8483,8 @@
     {
      "plataforma": "Apple TV Store",
      "tipos": [
-      "alquiler",
-      "compra"
+      "compra",
+      "alquiler"
      ],
      "url": "https://tv.apple.com/es/movie/el-final-de-oak-street/umc.cmc.zgc43vpna42wfgfi645em0sm?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6788867495"
     },
@@ -11030,7 +11051,7 @@
     },
     {
      "plataforma": "Apple TV Amazon Channel",
-     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3fa86cfe-63ed-4811-a4f2-8a74b0f2ec70"
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.30eaeecc-eab5-4d4f-8ec0-73e490687e71"
     }
    ],
    "alquiler_compra": [
@@ -12904,6 +12925,10 @@
    "prime": null,
    "otras_plataformas": [
     {
+     "plataforma": "MUBI",
+     "url": "https://mubi.com/films/hope-2026"
+    },
+    {
      "plataforma": "MUBI Amazon Channel",
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12c3bed9-da6b-43bc-86ae-bf0e6ac10167"
     }
@@ -12915,6 +12940,13 @@
       "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.12c3bed9-da6b-43bc-86ae-bf0e6ac10167"
+    },
+    {
+     "plataforma": "Apple TV Store",
+     "tipos": [
+      "compra"
+     ],
+     "url": "https://tv.apple.com/es/movie/hope/umc.cmc.y7xcsbmsxy9cy499o5sel7oy?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A6821125108"
     }
    ],
    "cines_jw": true,
@@ -15173,7 +15205,12 @@
    "poster_jw": "https://images.justwatch.com/poster/346930643/s592/la-invitacion-2026.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/344771245/s1440/la-invitacion-2026.jpg",
    "prime": null,
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV028716930000?irmp=1206980&irad=599309"
+    }
+   ],
    "alquiler_compra": [],
    "cines_jw": true,
    "en_cines": true,
@@ -15465,6 +15502,10 @@
     {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=4307043&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV028056410000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -18358,10 +18399,6 @@
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.dea9f6b7-e0a0-38c9-7467-d6079c6fb4f0"
     },
     {
-     "plataforma": "Movistar Plus+",
-     "url": "https://wl.movistarplus.es/ficha/?id=184188&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
-    },
-    {
      "plataforma": "Movistar Plus+ Ficción Total",
      "url": "https://wl.movistarplus.es/ficha/?id=184188&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     }
@@ -20248,6 +20285,10 @@
      "url": "https://wl.movistarplus.es/ficha/?id=4376315&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     },
     {
+     "plataforma": "Sky Showtime Amazon Channel",
+     "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.744991dc-8b35-4ceb-b982-0bcdd8b133eb"
+    },
+    {
      "plataforma": "SkyShowtime",
      "url": "https://www.skyshowtime.com/es/stream/movies/obsession/04063f01-b8d9-3b33-a413-c227bd775abe"
     }
@@ -20275,13 +20316,6 @@
       "alquiler"
      ],
      "url": "https://www.filmin.es/pelicula/obsession"
-    },
-    {
-     "plataforma": "Movistar Plus+ Ficción Total",
-     "tipos": [
-      "alquiler"
-     ],
-     "url": "https://wl.movistarplus.es/ficha/?id=4376315&utm_source=justwatch&utm_medium=aggregator&utm_campaign=product_feed"
     }
    ],
    "cines_jw": false,
@@ -21012,13 +21046,13 @@
    ],
    "poster_tmdb": "https://image.tmdb.org/t/p/w500/qE2ii6o1ndrhpI5ZYpxStvF5sKN.jpg",
    "fondo_tmdb": "https://image.tmdb.org/t/p/w1280/wxY56tl2Rj0GRCQZ9pome0bi7JS.jpg",
-   "nota_tmdb": 7.7,
-   "votos_tmdb": 8346,
+   "nota_tmdb": 7.688,
+   "votos_tmdb": 8362,
    "estreno_es": {
     "cines": "2006-10-20"
    },
    "digital_mundo": "2006-12-19",
-   "tmdb_leido": "2026-12-29",
+   "tmdb_leido": "2027-01-02",
    "justwatch": "tm26292",
    "justwatch_url": "https://www.justwatch.com/es/pelicula/pequena-miss-sunshine",
    "titulo_jw": "Pequeña Miss Sunshine",
@@ -22786,7 +22820,12 @@
    "poster_jw": "https://images.justwatch.com/poster/357729685/s592/rocky.jpg",
    "fondo_jw": "https://images.justwatch.com/backdrop/315728701/s1440/rocky.jpg",
    "prime": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b051ef6a-6336-4a7a-a2aa-39e4ed092974",
-   "otras_plataformas": [],
+   "otras_plataformas": [
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV000090190000?irmp=1206980&irad=599309"
+    }
+   ],
    "alquiler_compra": [
     {
      "plataforma": "Amazon Video",
@@ -22905,13 +22944,6 @@
       "compra"
      ],
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f8b93f39-4143-47dd-83b0-18facd39eaa3"
-    },
-    {
-     "plataforma": "Filmin Plus",
-     "tipos": [
-      "alquiler"
-     ],
-     "url": "https://www.filmin.es/pelicula/romeria"
     },
     {
      "plataforma": "Rakuten TV",
@@ -24169,7 +24201,7 @@
     },
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV006420690000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV000324900000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -24280,7 +24312,7 @@
     },
     {
      "plataforma": "fuboTV",
-     "url": "https://www.fubo.tv/welcome/program/MV006443410000?irmp=1206980&irad=599309"
+     "url": "https://www.fubo.tv/welcome/program/MV000359530000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -26081,6 +26113,10 @@
     {
      "plataforma": "HBO Max Amazon Channel",
      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1e4337c1-91de-439a-96cf-28a2267920b7"
+    },
+    {
+     "plataforma": "fuboTV",
+     "url": "https://www.fubo.tv/welcome/program/MV027381530000?irmp=1206980&irad=599309"
     }
    ],
    "alquiler_compra": [
@@ -29880,7 +29916,7 @@
   "fuera": 20,
   "sin_plataformas": 70
  },
- "actualizado": "2027-01-01T14:06:55+00:00",
+ "actualizado": "2027-01-02T12:47:58+00:00",
  "no_encontradas": {
   "nagi-notes-2026": {
    "motivo": "TMDB no la encuentra como película (título + año + director)",
